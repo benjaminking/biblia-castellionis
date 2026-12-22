@@ -1,0 +1,70 @@
+\id TIT Biblia sacra, Sebastiano Castellione interprete - 1697 edition, transcribed from page images, corrected and standardized
+\usfm 3.0
+\ide UTF-8
+\rem Source: Biblia sacra ex Sebastiani Castellionis interpretatione ... Frankfurt/Leipzig: Fritsch, 1697 (folio); MDZ bsb10212493, images 988, 989.
+\rem Standardized (stage 3) following docs/standardization-policy.md: modern spelling (Oxford Latin Dictionary families, Lewis & Short), i for j, u/v by sound, modern capitals, punctuation and quotation marks; no diacritics or ligatures.
+\h Pauli epistula ad Titum
+\toc1 Pauli apostoli epistula ad Titum
+\toc2 Pauli epistula ad Titum
+\toc3 Tit
+\mt1 Pauli apostoli epistula ad Titum
+\is Argumentum Athanasii in epistulam ad Titum
+\ip Hanc misit e Nicopoli; nam ibi hibernavit. Est autem epistulae argumentum tale: in Creta reliquerat Titum, ut clericos oppidatim constitueret. Cum autem illic multi legis praetextu populum credentem seducere conarentur, id ubi cognovit apostolus, epistulam hanc Tito scripsit. Et principio, gratiis actis Deo propter ipsius pietatem, indicat fidem in Christum non esse recentis inventi, sed a saeculo praeparatam et a Deo promissam. Deinde de constituendis clericis docet quomodo illi conversari et quales esse debeant. Praecipit etiam illi ut increpet eos qui sanae fidei contradicebant, maxime eos qui erant ex circumcisione, sciatque Cretenses esse otiosos et opus habere increpatione. Et postquam docuit omnis generis escas esse mundas mundis, et quales esse debeant anus, quarum est officium castigare adulescentulas, admonet quomodo servi dominis suis subici debeant. Denique, ubi admonuit quod gratia servatoris non ex operibus nos iustificaverit, sed ex divina benignitate, denuntiavitque ut legales pugnas, tamquam temerarias et impudentes, aversetur, significat illi ut, quamprimum ad ipsum miserit Artemam, ad se veniat. Praecipit etiam ut auditores suos bonis operibus praeesse doceat, atque ita terminat epistulam.
+\c 1
+\cd Docet quales oporteat ministros eligere; simul ostendit quomodo vaniloquis os obturare oportet. Hac occasione perstringit Cretensium mores ac Iudaeos qui in rebus externis sanctitatem locabant.
+\p
+\v 1 Paulus, Dei servus et Iesu Christi apostolus, quod attinet ad fidem electorum Dei et veritatis cognitionem,
+\v 2 quae in religione cum spe vitae sempiternae coniuncta sita est, quam Deus, qui numquam mentitur, ante aeterna tempora promiserat
+\v 3 et suis temporibus exhibuit, videlicet suum sermonem praeconio promulgandum, quod praeconium mihi servatoris nostri Dei mandato commissum est,
+\v 4 Tito germano, quod ad communem fidem attinet, filio, gratiam, misericordiam, pacem a Deo Patre et Domino Iesu Christo servatore nostro.
+\v 5 \x - \xo 1:5 \xt 2 Tim. 3:2.|link-href="2TI 3:2"\xt*\x*Ego te idcirco in Creta reliqui, ut reliqua componas et oppidatim seniores constituas, ut ego tibi praecepi:
+\v 6 si quis est inculpatus, unius uxoris vir, liberos habens fidentes, non luxu infames aut contumaces.
+\v 7 Decet enim episcopum inculpatum esse, ut Dei dispensatorem, non audacem, non iracundum, non vinolentum, non percussorem, non avarum,
+\v 8 sed hospitalem, virtutis amantem, frugi, iustum, pium, temperantem,
+\v 9 fidi sermonis, qui in docendo adhibetur, defensorem, quo possit et sana doctrina cohortari et contradicentes refellere.
+\v 10 Sunt enim multi refractarii et vaniloqui atque vafri, praesertim circumcisi, quos refutare oportet,
+\v 11 qui totas domos evertunt, docentes illicita, turpis lucri causa.
+\v 12 Dixit eorum \f a \fr 1:12 \ft Epimenides, qui fuit ipse Cretensis.\f*quidam, proprius ipsorum vates: “Cres semper mendax, mala bestia, venter iners est.”
+\v 13 Hoc testimonium verum est; quamobrem argue eos severe, ut sint in fide sani,
+\v 14 non addicti Iudaicis fabulis hominumque praeceptis veritatem aversantium.
+\v 15 \x - \xo 1:15 \xt Rom. 14:20.|link-href="ROM 14:20"\xt*\x*Puris quidem pura sunt omnia, sed pollutis et infidelibus nihil purum; quin polluta est eorum et mens et conscientia.
+\v 16 Deum se scire profitentur, et eundem factis negant, nefarii et contumaces et ad omne bonum opus inepti.
+\c 2
+\cd Personarum et aetatum praescribens officia, iubet ut de moribus doceat ecclesiam; et a fine redemptionis argumentatur, quem dicit esse studium pie et recte vivendi.
+\p
+\v 1 Tu vero loquere quae sanam deceant doctrinam.
+\v 2 Senes ut sint sobrii, graves, frugi, fide, caritate et patientia sani.
+\v 3 Anus item habitu augustae, non calumniatrices, non nimis emancipatae vino, bene institutae,
+\v 4 ut iuvenes feminas doceant suorum virorum ac liberorum amantes esse,
+\v 5 frugi, castas, domi manentes, bonas, suis viris oboedientes, ne divina doctrina male audiat.
+\v 6 Iuniores item exhortare ut sint frugi,
+\v 7 in cunctis te ipsum recte factorum exemplum praestans, in doctrina \f a \fr 2:7 \ft scilicet praestans.\f*integritatem, gravitatem,
+\v 8 \x - \xo 2:8 \xt Ephes. 5:22.|link-href="EPH 5:22"\xt* \xt Coloss. 3:22.|link-href="COL 3:22"\xt* \xt 1 Pet. 2:18.|link-href="1PE 2:18"\xt*\x*orationem sanam et quae damnari nequeat, ut adversarii moveantur, nihil habentes de vobis dicere vitiosum.
+\v 9 Servi suis eris pareant, in omnibus obsequiosi, non responsatores, non furaces,
+\v 10 sed summam fidem bene praestantes, quo servatoris nostri Dei doctrinam cohonestent in omnibus.
+\v 11 Exstitit enim divina beneficentia, cunctis hominibus salutaris,
+\v 12 quae nos erudiat ut, impietati mundanisque cupiditatibus vale dicto, frugaliter et iuste pieque vivamus in hoc saeculo,
+\v 13 exspectantes speratam beatitudinem adventumque gloriosum magni Dei et servatoris nostri Iesu Christi,
+\v 14 qui se ipsum pro nobis dedit, quo nos ab omni scelere vindicaret et sibi peculiarem populum purgaret, recte factorum cupidum.
+\v 15 Haec loquere et exhortare et argue summa cum auctoritate, ita ut nemo te contemnat.
+\c 3
+\esb
+\p Generaliter nunc vult omnes moneri ut placide colant ordinem politicum et memores sint vitae pristinae, ut iustificationem omnem ex gratia esse existiment. Quod si quis contentiosus his reclamet, illum iubet omitti.
+\esbe
+\p
+\v 1 Eos commonefacito ut magistratibus et potestatibus pareant et imperata faciant, ad omne recte factum parati sint,
+\v 2 \x - \xo 3:2 \xt Rom. 13:1.|link-href="ROM 13:1"\xt*\x*nemini maledicant, ne sint contentiosi, sed aequanimes, summam erga omnes homines comitatem exserentes.
+\v 3 Fuimus enim aliquando nos quoque dementes, contumaces, errantes, variis servientes cupiditatibus et voluptatibus, in pravitate invidiaque degentes, odiosi, alii aliis infensi.
+\v 4 Sed postquam benignitas et humanitas exstitit servatoris nostri Dei,
+\v 5 non ob iustitiae opera quae fecerimus nos, sed pro sua misericordia servavit nos, lavacro \f a \fr 3:5 \ft quo renascimur et a Spiritu Sancto renovamur.\f*renascentiae renovationisque Spiritus Sancti,
+\v 6 quo nos large perfudit per Iesum Christum servatorem nostrum,
+\v 7 ut eius beneficio iusti facti, fiamus heredes vitae, quae speratur, aeternae.
+\v 8 Certa res est. Haec te asseverare volo, quo curent recte factis fungi qui Deo confidunt. Haec sunt praeclara et hominibus utilia.
+\v 9 Stultis autem quaestionibus et antiquitatibus et litibus pugnisque legalibus supersedeto; sunt enim inutiles atque futiles.
+\v 10 \f b \fr 3:10 \ft vitiosae sectae addictum.\f*Sectarium hominem post unam atque alteram admonitionem declinato,
+\v 11 sciens eum perversum esse et ita peccare, ut \f c \fr 3:11 \ft sua culpa pereat, qui in errore perstet.\f*ipse a se ipso damnetur.
+\v 12 Cum ad te Artemam aut Tychicum misero, cura ut ad me venias Nicopolim; illic enim hiemare statui.
+\v 13 Zenam legisperitum et Apollo sedulo deducito, ne quid eis desit.
+\v 14 Discant et nostri recte facta obire ad usus necessarios, ne sint infructuosi.
+\v 15 Salutant te mei comites omnes. Saluta eos qui nos amant in fide. Adsit vobis omnibus gratia. Amen.
+\cls Scripta Nicopoli Macedoniae.

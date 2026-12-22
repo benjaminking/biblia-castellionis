@@ -1,0 +1,182 @@
+\id LAM Biblia sacra, Sebastiano Castellione interprete - 1697 edition, transcribed from page images, corrected and standardized
+\usfm 3.0
+\ide UTF-8
+\rem Source: Biblia sacra ex Sebastiani Castellionis interpretatione ... Frankfurt/Leipzig: Fritsch, 1697 (folio); MDZ bsb10212493, images 568, 569, 570, 571.
+\rem Standardized (stage 3) following docs/standardization-policy.md: modern spelling (Oxford Latin Dictionary families, Lewis & Short), i for j, u/v by sound, modern capitals, punctuation and quotation marks; no diacritics or ligatures.
+\h Ieremiae lamentationes
+\toc1 Ieremiae lamentationes
+\toc2 Ieremiae lamentationes
+\toc3 Lam
+\mt1 Ieremiae lamentationes
+\c 1
+\cd Hierosolymam lamentans vates. Urbis et incolarum aerumnae. Peccata tanti mali causa.
+\esb
+\p \f + \fr 1:0 \ft G.L.\f*Postquam actis in captivitatem Israelitis Hierosolyma deserta est, sedit Ieremias vates plorans et hac lamentatione Hierosolymam lamentatus est, maesto animo, suspirans et eiulans his verbis:
+\esbe
+\p
+\v 1 \f + \fr 1:1 \ft Ordine alphabetico incipiunt hi versus in Hebraeo.\f*\qac א\qac* Ergone sola manet urbs tam populosa, est viduae similis gentium numerosissima, dominata provinciis est tributaria?
+\v 2 \x - \xo 1:2 \xt Ierem. 13:17.|link-href="JER 13:17"\xt*\x*\qac ב\qac* Ploratum edit per noctem, manantibus per genas lacrimis, nullo eam ex omnibus eius amicis consolante, omnibus eius necessariis in eam perfidiosis hostibusque factis.
+\v 3 \qac ג\qac* Relegata prae miseria servitutisque magnitudine Iudaea manet inter exteras gentes, nullam inveniens requiem, tot eius infestis eam inter angustias assecutis.
+\v 4 \qac ד\qac* Viae Sionis lugent, nullis ad sollemnia ventitantibus; omnes eius et portae desertae sunt, et sacerdotes gemunt, et virgines anguntur, et ipsa in maerore est.
+\v 5 \qac ה\qac* Eius adversarii superiores sunt; eius hostes feliciter agunt, Iova eam ob eius tot peccata affligente; eius parvuli captivi discedunt ante adversarios.
+\v 6 \qac ו\qac* Migravitque ex puella Sione omnis eius maiestas, dum eius principes, tamquam cervi pabulum non invenientes, abeunt imbelles ante abactores.
+\v 7 \qac ז\qac* Recordatur Hierosolyma suae miseriae querimoniarumque tempore suas praeteritorum temporum tot iucunditates, dum cadit hostili manu eius populus, nullo ei subveniente, eamque spectantes adversarii derident eius sabbata.
+\v 8 \qac ח\qac* Peccatum commisit Hierosolyma, ideoque in vexatione est; eam quicumque honorabant, despectui habent, quippe qui eius obscena videant; atque ipsa se gemebunda \f a \fr 1:8 \ft prae pudore avertit.\f*retrovertit.
+\v 9 \qac ט\qac* Lacinias \f b \fr 1:9 \ft per lutum agitur in exsilium, et ita urgetur a praedonibus ut respiciendi non sit potestas.\f*habet sordibus coinquinatas, immemor eorum quae ei sunt a tergo, descenditque mirabiliter, nullo eam consolante. Respice, Iova, meam miseriam, quoniam superbit hostis.
+\v 10 \qac י\qac* Manum adiecit adversarius ad eius carissima quaeque, adeoque vidit ipsa extraneos ingressos suum sacrarium, quos tu in tuam venire civitatem vetueras.
+\v 11 \qac כ\qac* Cunctus eius populus gemebundi victum requirentes, quae habent carissima, ea ob cibum addicunt, vitae recreandae gratia. Aspice, Iova, et contemplare quam ego sim despecta.
+\v 12 \qac ל\qac* Et vos, o quicumque hac iter habetis, contemplamini et aspicite an sit ullus dolor meo dolori par, quo me affecit afflixitque Iova, tum cum ira incanduit.
+\v 13 \qac מ\qac* Ex sublimi demisit ignem in membra mea, qui ea domet, meque obtenso meis pedibus reti retro egit; me ita vastam reddidit, ut assidue maeream.
+\v 14 \qac נ\qac* Conexum est in eius manu meorum peccatorum iugum, quae conserta meam cervicem superscandunt; deiecit meas vires; tradidit me Dominus in eiusmodi manus unde resurgere nequeam.
+\v 15 \qac ס\qac* Conculcavit generosissimos quosque meorum Dominus in medio mei, indicto adversum me conventu sollemni ad frangendos meos iuvenes; torculari calcavit Dominus virginem puellam Iudaeam.
+\v 16 \x - \xo 1:16 \xt Ierem. 14:17.|link-href="JER 14:17"\xt*\x*\qac ע\qac* His de causis ego ploro, oculis, oculis meis aqua manantibus, quoniam abest mihi consolator qui mihi recreet animum desolatis meis natis, utpote praevalente hoste.
+\v 17 \qac פ\qac* Pandit Sion manus suas, nemine eam consolante; immisit Iova in Iacobidam undique eius adversarios, quos inter Hierosolyma divexatur.
+\v 18 \qac צ\qac* Iustus est Iova, quippe cui ego non morigerata fuerim. Audite quaeso, omnes populi, et meum aspicite dolorem, cuius et virgines et adulescentes in captivitatem abiverint.
+\v 19 \qac ק\qac* Voco meos amicos, at hi me fefellerunt; mei sacerdotes et senatores per urbem exspirarunt, cum sibi cibum quaererent quo suas recrearent animas.
+\v 20 \qac ר\qac* Aspice, o Iova, in quanta sim angustia, quam mihi viscera turbentur et cor in pectore versetur, quoniam fui contumax; ut foris orbat gladius, sic domi mors est.
+\v 21 \qac ש\qac* Cum fama sit me gemere, non est qui me consoletur; omnes hostes mei, meum audientes malum, laetantur, quod tu feceris ut adduceres destinatam a te diem. Sed fiant mei similes.
+\v 22 \qac ת\qac* Veniant eorum tot scelera in tuum conspectum, eosque tracta, ut me, propter mea tot peccata, tractas, quae cum tot gemitibus animo maereo.
+\c 2
+\cd Pseudovates Hierosolymam decipientes. Ad Iovam confugiendum. Pro popularibus ad Iovam precatio.
+\p
+\v 1 \qac א\qac* Ergone atravit iratus Dominus puellam Sionem, deiecit de caelo in terram decus Israelitarum, immemor scamni pedum suorum prae iracundia?
+\v 2 \qac ב\qac* Absorpsit Dominus inclementer omnes Iacobidarum stationes; diruit saeviter puellae Iudaeae munitiones humique stratum profanavit eius regnum atque principes.
+\v 3 \qac ג\qac* Confregit ardens ira omne Israelitarum cornu, \f a \fr 2:3 \ft eis resistendi vim adimens.\f*eorum dexteram in hostis adventu retrahens, exarsitque in Iacobidas ut inflammatus ignis undique consumens.
+\v 4 \qac ד\qac* Intendit arcum suum tamquam hostis, adhibitaque sua quasi hostili dextera, peremit quaeque oculis carissima in puellae Sionis tabernaculo, effusa ignis in morem sua bile.
+\v 5 \qac ה\qac* Praestitit se hostem Dominus; absorpsit Israelitam; absorpsit eius omnes arces, munitiones delevit et puellae Iudaeae maestitiae maerorisque multum conflavit.
+\v 6 \qac ו\qac* Et profligavit tamquam hortensem casam suam, corrupit suas sollemnitates, abolevit in Sione Iova sollemnitates atque sabbata, iraque fervidus et reges et sacerdotes despicatos habuit.
+\v 7 \qac ז\qac* Deseruit Dominus aram suam, sacrarium suum depopulatus est, compegit in hostium manus muros eius arcium, qui hostes in aede Iovae strepitum edunt quasi sollemni die.
+\v 8 \qac ח\qac* Statuit Iova corrumpere moenia puellae Sionis; extendit regulam neque manum ab absumendo avocavit, excisaque lugent propugnacula simul et moenia.
+\v 9 \qac ט\qac* Pessundatae sunt eius portae; perdidit perfregitque eius claustra; eius et rex et principes sunt apud gentem exlegem, ne vatibus quidem oraculum a Iova nanciscentibus.
+\v 10 \qac י\qac* Humi sedent taciti senatores puellae Sionis, imposito capiti pulvere, centonibus amicti; demittunt ad terram caput Hierosolymitanae virgines.
+\v 11 \qac כ\qac* Mihi prae lacrimis oculi consumuntur, viscera turbantur, effunditur ad terram iecur, ob meorum popularium puellae calamitatem, cum infantes et lactentes per urbem vicatim exanimentur.
+\v 12 \qac ל\qac* Matres rogant suas ubi frumentum sit et vinum, cum exanimentur tamquam saucii per urbis vicos, animum suum in maternos sinus effundentes.
+\v 13 \qac מ\qac* Quid ego te moneam? Cui te conferam, o puella Hierosolyma? Cui te comparem consolando, o virgo puella Sion? Cuius calamitas tam ingens est quam mare, quis tibi medeatur?
+\v 14 \qac נ\qac* Vates tui vana tibi futiliaque praedixerunt, culpam tuam non patefacientes, ut tuam cohiberent captivitatem, sed vana tibi profligataque suis oraculis praedicentes.
+\v 15 \qac ס\qac* Explodunt te manibus viatores omnes et sibilantes quassant capita in puellam Hierosolymam: “Haeccine est urbs quae perfectae venustatis, quae totius orbis voluptas dicebatur?”
+\v 16 \qac ע\qac* Os in te diducunt omnes hostes tui et sibilantes dentibus frendent: “Absorpsimus,” inquiunt. “Nimirum haec dies est quam speravimus, nacti sumus, vidimus.”
+\v 17 \x - \xo 2:17 \xt Levit. 26:14.|link-href="LEV 26:14"\xt* \xt Deut. 28:15.|link-href="DEU 28:15"\xt*\x*\qac פ\qac* Fecit Iova quod cogitaverat; repraesentavit quod olim praedicendum curaverat; evertit nihil parcens et de te exhilaravit hostem, evexit adversariorum tuorum cornu.
+\v 18 \x - \xo 2:18 \xt Ierem. 14:17.|link-href="JER 14:17"\xt* \xt Supra 1:16.|link-href="LAM 1:16"\xt*\x*\qac צ\qac* Clamat eorum cor ad Dominum. O mure puellae Sionis, demitte dies noctesque torrentem lacrimarum, nullam tibi dans intermissionem irrequieta oculorum tuorum pupilla.
+\v 19 \qac ק\qac* Surge, vociferare noctu ineuntibus vigiliis; effunde undatim cor tuum in Domini conspectu; attolle ad eum palmas tuas ob parvulorum tuorum vitam, qui fame passim per compita exanimantur.
+\v 20 \qac ר\qac* Aspice, o Iova, et considera ecquem umquam sic tractaveris: ecquando fetus suos, infantes palmares, comederint feminae aut occisi fuerint in Domini sacrario sacerdotes atque vates.
+\v 21 \qac ש\qac* Iacent humi vicatim pueri senesque; meae virgines atque iuvenes occubuere ferro, te irato occidente, mactante nihilque parcente.
+\v 22 \qac ת\qac* Evocasti ad me, quasi die sollemni, terrores undique, neque fuit, irascente Iova, qui evaderet aut superesset; adeo quos ego alui atque auxi, meus confecit hostis.
+\c 3
+\cd Captivorum aerumnosissima condicio. Ad Iovam preces. Iovana clementia. Pravitas, crudelitas hostilis. In hostes imprecationes.
+\p
+\v 1 \qac א\qac* Ego is homo sum qui miseriam sentiam eius saevitiae virga.
+\v 2 \qac א\qac* Agit ducitque me per tenebras, non per lucem.
+\v 3 \qac א\qac* Nimirum in me conversus manum suam vertit assidue.
+\v 4 \qac ב\qac* Tabefacit carnem cutemque meam, ossa mea perfringens.
+\v 5 \qac ב\qac* Obstruxit mihi, felle me et fatigatione circumvallans.\f + \fr 3:5 \fl In beth \fq Felle et fatigatione circumvallans. \ft Fatigatio cum felle non belle coniungitur. Vide num legendum sit ולענה, \fl \+xt Amos 3:6|link-href="AMO 3:6"\+xt*. \ft ut fel cum absinthio coniungatur, duae res amarissimae, ut fit et paulo post hunc locum in zain et \+xt Deut. 29|link-href="DEU 29"\+xt*.\f*
+\v 6 \qac ב\qac* Me in tenebris collocavit ut aeternum mortuos.
+\v 7 \qac ג\qac* Circumsaepivit me, ne exeam, gravesque mihi compedes adhibuit.
+\v 8 \qac ג\qac* Ac licet conquerar et clamem, meas excludit preces.
+\v 9 \qac ג\qac* Obsaepivit meas vias quadrato lapide; meas semitas depravavit.
+\v 10 \qac ד\qac* Ursus insidiator mihi est, leo in latibulis.
+\v 11 \qac ד\qac* Vias meas flexit meque depopulatus desertum reddidit.
+\v 12 \qac ד\qac* Intendit arcum suum et me quasi scopum ad sagittam constituit.
+\v 13 \qac ה\qac* Egit per renes meos \f a \fr 3:13 \ft sagittas.\f*pharetrae suae natos.
+\v 14 \qac ה\qac* Sum omnibus meis popularibus derisioni, cottidiana cantilena.
+\v 15 \qac ה\qac* Me saturavit amaritudine; me absinthio conspersit.
+\v 16 \qac ו\qac* Attrivitque meos dentes calculis; me pulvere adobruit,
+\v 17 \qac ו\qac* Ita ut ego pace destitutus bonum nesciam,
+\v 18 \qac ו\qac* Dicamque meum periisse robur et quam in Iova spem habebam.
+\v 19 \qac ז\qac* Memento meae miseriae et acerbitatis, absinthii et fellis.\f + \fr 3:19 \fl In zain \fq Miseriae et acerbitatis. \ft מרורי legendum videtur, daleth paenultima, qui facilis est lapsus, indiscreta paene litterarum similitudine. Est enim gemina sententia eleganter composita. Alioqui quale esset ‘memento meae miseriae et rebellionis’, cum sit potius Deo obliviscenda rebellio, ut misereatur?\f*
+\v 20 \qac ז\qac* Memoria repeto et animo mecum meditor.
+\v 21 \qac ז\qac* Hoc in mentem revoco ideoque spero:
+\v 22 \qac ח\qac* Iovae clementiam videlicet non esse consumptam, non defecisse misericordiam,
+\v 23 \qac ח\qac* Quae cottidie recens est; tu multa fide praeditus es.
+\v 24 \qac ח\qac* “Mihi cum Iova res est,” inquit animus meus, “ideoque ab eo pendebo.”
+\v 25 \qac ט\qac* Bonus est Iova sperantibus ipsum hominibus, eius studiosis.
+\v 26 \qac ט\qac* Bonum est patienter exspectare Iovae defensionem.
+\v 27 \qac ט\qac* Bonum est homini ferre iugum in pueritia.
+\v 28 \qac י\qac* Solus maneat tacitus, cum iugum subivit.
+\v 29 \qac י\qac* Os suum admoveat humo, si qua sit spes.
+\v 30 \qac י\qac* Praebeat ferienti malam; saturetur ignominia.
+\v 31 \qac כ\qac* Non enim perpetuo deserit Dominus.
+\v 32 \qac כ\qac* Sed idem et affligit et pro sua singulari clementia miseretur.
+\v 33 \qac כ\qac* Non enim libenti animo premit et affligit hominum genus.
+\v 34 \qac ל\qac* Obterere sub pedibus suis omnes terrarum vinctos,
+\v 35 \qac ל\qac* Invertere ius hominis \f b \fr 3:35 \ft in iudicio; nam Deus adest in iudicantibus.\f*in Supremi conspectu,
+\v 36 \qac ל\qac* Circumscribere hominem in sua causa Dominus nescit.
+\v 37 \qac מ\qac* Quisnam est quo dicente fiat aliquid iniussu Domini,
+\v 38 \qac מ\qac* Quin ex ore Supremi malum bonumque prodeat?
+\v 39 \qac מ\qac* Quid mortalis, quid homo ob sui peccati poenam dolet?
+\v 40 \qac נ\qac* Exploremus et perscrutemur mores nostros et ad Iovam revertamur.
+\v 41 \qac נ\qac* Attollamus animos nostros cum palmis ad Deum caelestem.
+\v 42 \qac נ\qac* Nos contumaces peccavimus, id quod tu non ignovisti.
+\v 43 \qac ס\qac* Obvelasti iracunde persequens nos et nihil parcendo interficiens.
+\v 44 \qac ס\qac* Obvelasti te nube, \f c \fr 3:44 \ft ne nostras preces audias.\f*ne transeant preces.
+\v 45 \qac ס\qac* Quisquilias excrementumque fecisti nos inter populos.
+\v 46 \qac ע\qac* Hiant ore in nos omnes hostes nostri.
+\v 47 \qac ע\qac* Formidinem foveamque habemus, vastationem et calamitatem.
+\v 48 \qac ע\qac* Manant aquae rivis oculi mei ob puellae meorum popularium calamitatem.
+\v 49 \qac פ\qac* Fluunt irrequieti mei oculi sine intermissione,
+\v 50 \qac פ\qac* Donec aspiciat videatque Iova de caelo.
+\v 51 \qac פ\qac* Oculi mihi \f d \fr 3:51 \ft maerent.\f*vitam afficiunt propter omnes urbis meae puellas.
+\v 52 \qac צ\qac* Me venati sunt ut aviculam hostes mei immerito.
+\v 53 \qac צ\qac* Detruserunt in barathrum vitam meam meque lapidarunt.
+\v 54 \qac צ\qac* Redundat supra meum caput aqua, ita ut me periisse dicam.
+\v 55 \qac ק\qac* Invoco tuum, o Iova, nomen ex ima specu.
+\v 56 \qac ק\qac* Vocem meam audis; noli tuam aurem meae subducere querelae, quo respirem.
+\v 57 \qac ק\qac* Tu praesens ades quandocumque te invoco, meque timere vetas.
+\v 58 \qac ר\qac* Discutis, Domine, meas lites, meam vitam redimens.
+\v 59 \qac ר\qac* Vides, Iova, quae mihi fiat iniuria; age meam causam.
+\v 60 \qac ר\qac* Vides tantas eorum simultates et conatus adversum me.
+\v 61 \qac ש\qac* Audis eorum convicia, Iova, et tantos contra me conatus,
+\v 62 \qac ש\qac* Orationem adversariorum meorum et cottidianam contra me cogitationem.
+\v 63 \qac ש\qac* Sive sedentes consideres, sive stantes, sum eis cantilena.
+\v 64 \qac ת\qac* Redde eis, Iova, dignum eorum factis praemium.
+\v 65 \qac ת\qac* Obduc eorum animis callum tua in eos diritate.
+\v 66 \qac ת\qac* Infectare eos iracunde et ex rerum natura tolle, Iova.
+\c 4
+\cd Hierosolymae calamitates. Vatum et sacerdotum scelera tanti mali origo. Contra Idumaeos.
+\p
+\v 1 \qac א\qac* Ergone \f a \fr 4:1 \ft pretiosa indigne tractantur.\f*obscuratum est aurum, mutatum obryzum, disiecti passim per compita sacri lapides?
+\v 2 \qac ב\qac* Nati \f b \fr 4:2 \ft superioris versus declaratio.\f*Sionis pretiosi, auro rependendi, qui fit ut pro testaceis urceolis, opere manuum figuli, habeantur?
+\v 3 \qac ג\qac* Etiam dracones prolatis uberibus catulos suos lactant; puella meorum popularium tam crudelis est facta quam sunt silvestres struthiones.
+\v 4 \qac ד\qac* Haeret lactentium lingua palato prae siti; flagitant infantes panem, nec est qui porrigat.
+\v 5 \qac ה\qac* Qui deliciis vescebantur, vicatim pereunt; qui in cocco sunt educati, complectuntur stercora.
+\v 6 \x - \xo 4:6 \xt Gen. 19:24.|link-href="GEN 19:24"\xt*\x*\qac ו\qac* \f c \fr 4:6 \ft graviores culpae dant poenas quam Sodoma, quippe cum illa sine longo obsidionis languore perierit.\f*Maiorque est puellae meorum popularium culpa quam Sodomae peccatum, quae de improviso eversa fuit, nec in ea relanguerunt manus.
+\v 7 \qac ז\qac* Eius Nazaraei, qui fuerant nive puriores, lacte candidiores, corpore gemmis rubicundiores insculptis in sapphiro,
+\v 8 \qac ח\qac* Obscuriorem habent ipsa nigritudine faciem, non agnoscendi per vicos; adhaeret eorum cutis ossibus, aridior ligno.
+\v 9 \qac ט\qac* Melius cum illis actum est qui ferro quam qui fame necati sunt; qui transfossi exspirarunt quam qui terrae frugum penuria.
+\v 10 \qac י\qac* Mites feminae suis manibus suos coxere natos et eis ad cibum usae sunt in calamitate puellae meorum popularium.
+\v 11 \qac כ\qac* Assumpsit Iova bilem suam; effudit ardentem iram suam et igne Sionem incendit, qui eam funditus absumpsit.
+\v 12 \qac ל\qac* Non credidissent terrarum reges aut ulli habitatores orbis ingressurum fuisse adversarium et hostem per portas Hierosolymae,
+\v 13 \qac מ\qac* Ob eius vatum peccata et sacerdotum vitia, qui in eius medio innocentum effudere sanguinem,\f + \fr 4:13 \fl In mem \fq Ob eius et vatum peccata \ft Falsi vates et sacerdotes fuerunt tantae calamitatis auctores, qui Hierosolymis effuderunt innocentum sanguinem; hoc est, falsa vaticinati sunt, quae secutus populus incidit in haec mala. \fl Falsi doctores sunt causa malorum \ft Ibant enim caeci (neque enim Deo afflati) per vicos urbis, ita sanguine illo quem dixi contaminati, ut eorum vestes tangi non possent, quippe adeo sanguine imbutae, ut in eis nihil praeter sanguinem tangi posset; hoc est, erant magnae caedis causa. Repellebant autem alios a se, tamquam sacri profanos (vide \+xt Esa. 65|link-href="ISA 65"\+xt*) et passim iurgabantur vaticinantes.\f*
+\v 14 \qac נ\qac* Vagantes caeci per vicos, ita sanguine contaminati, ut eorum tangi vestimenta non possent.
+\v 15 \x - \xo 4:15 \xt Esa. 65:4.|link-href="ISA 65:4"\xt*\x*\qac ס\qac* “Facessite, polluti,” clamabant illis, “facessite, facessite, nolite tangere.” Adeo iurgantes vagabantur, negantes eos deinceps apud ceteras gentes esse commoraturos.
+\v 16 \qac ע\qac* Eos infensus Iova disiecit, non amplius respecturus eos; nulla neque sacerdotum habita est ratio neque senioribus tributa misericordia.
+\v 17 \qac פ\qac* Cum adhuc \f d \fr 4:17 \ft frustra auxilium ab Aegyptiis intentissime exspectaremus.\f*oculi nobis ad inane auxilium nostrum intabescerent, dum intenti in non defensuram gentem intuemur,
+\v 18 \qac צ\qac* Venati sunt gressus nostros, ut per fora nostra non eamus; advenit finis noster peracto nostro spatio. Qui finis noster ubi venit,
+\v 19 \qac ק\qac* Leviores aeriis aquilis insectatores nostri, per montes nos persecuti, per silvas nobis insidiati sunt.
+\v 20 \qac ר\qac* Narium \f e \fr 4:20 \ft vita nostra. Vide \+xt Esai. 3|link-href="ISA 3"\+xt*.\f*nostrorum spiritus, Iovae unctus, captus est ab illis perniciosis, cuius nos in umbra fore sperabamus, ut apud exteras gentes viveremus.
+\v 21 \qac ש\qac* Laetare suaviter, o puella Idumaea, in Husa terra degens; ad te quoque perveniet poculum, quo tu inebriata nudaberis.
+\v 22 \qac ת\qac* Finita est tua culpa, o puella Sion; non amplius te relegabit. Animadvertet in te tuam culpam, o puella Idumaea, patefactis tuis peccatis.
+\c 5
+\cd Ad Iovam supplex vates. Populi angustiae. Violentia Aegyptiorum et Assyriorum in Iacobeos. Iovana clementia, omnipotentia, ira in sceleratos.
+\p
+\v 1 Memento, o Iova, nostri casus, aspice et vide nostrum opprobrium.
+\v 2 Hereditas nostra ad alienos, domus ad extraneos versae sunt.
+\v 3 Pupilli sumus patre carentes, nostrae matres sunt quales viduae.
+\v 4 Aquas nostras pecunia bibimus; ligna nostra pretio veneunt.
+\v 5 Nobis infestantur cervices; laboramus irrequieti.
+\v 6 Aegyptiis damus Assyriisque manum, ut victum ad satietatem habeamus.
+\v 7 Maiores nostri peccavere, qui iam non sunt, et nos eorum commissa luimus.
+\v 8 Servi nobis imperant, nullo nos ab eorum vindicante manu.
+\v 9 Vitae nostrae periculo victum nostrum importamus propter \f a \fr 5:9 \ft hostes foris grassantes.\f*arma silvarum.
+\v 10 Cutis nobis furno nigrior est prae famis atrocitate.
+\v 11 Mulieres in Sione, virgines in urbibus Iudaeae stuprantur.
+\v 12 Principes manibus illorum suspenduntur, nulla senilium personarum reverentia.
+\v 13 Adulescentes in pistrinum rapiuntur, iuvenes \f b \fr 5:13 \ft lignatores sunt.\f*ligno pessundantur.
+\v 14 Senatores in curiis desunt; adulescentes a suis cessant modulis.
+\v 15 Cessat animorum nostrorum voluptas, versis in luctum saltationibus nostris.
+\v 16 Decidit nostri corona capitis. Hei nobis, quia peccavimus!
+\v 17 Hanc ob rem nobis maeret animus; hanc ob causam nobis caligant oculi.
+\v 18 Montem Sionem, qui vastatus est, pervadunt vulpes.
+\v 19 Tu, Iova, qui permanes aeternus solio perenni, cur nostri perpetuo immemor nos deseris tamdiu?
+\v 20 Reconcilia nos tibi, Iova, et reconciliabimur; instaura tempora nostra, qualia fuere quondam.
+\v 21 Etenim repudiasti nos, saevis in nos vehementius.
+\v 22 Reconcilia nos tibi, Iova, et reconciliabimur; instaura tempora nostra, qualia fuere quondam.

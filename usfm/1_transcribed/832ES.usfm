@@ -1,0 +1,943 @@
+\id 2ES Biblia sacra, Sebastiano Castellione interprete - 1697 edition, transcribed from page images
+\usfm 3.0
+\ide UTF-8
+\rem Source: Biblia sacra ex Sebastiani Castellionis interpretatione ... Frankfurt/Leipzig: Fritsch, 1697 (folio); MDZ bsb10212493, images 658, 659, 660, 661, 662, 663, 664, 665, 666, 667, 668, 669, 670, 671, 672, 673, 674, 675, 676.
+\rem Transcribed by claude-opus-5-5 (effort high, run 'opus') following docs/transcription-policy.md: printed spelling, punctuation, u/v and i/j kept; abbreviations expanded; ligatures, long s and accents levelled.
+\h Esdrae liber IIII
+\toc1 ESDRAE LIBER IV.
+\toc2 Esdrae liber IIII
+\toc3 4 Esd
+\mt1 ESDRAE LIBER IV.
+\is ADMONITIO AD LECTOREM DE IV. LIBRO ESDRAE.
+\ip Hic liber Latine tantum extat, sed ea dictione, ut suspicer, primum ex Hebraeo Graecum, deinde ex Graeco Latinum esse factum, aut certe Graece primum, sed ab Hebraizante scriptum, ut videmus in novo Testamento fieri. Eum nos ex parum Latino latiniorem (ne quem hic sermonis dissimilitudo offenderet, et simul ut alicubi esset clarior) fecimus, et cum caeteris vatibus, quippe vatem, conjunximus, ut omnes in uno corpore habeantur. Vocat autem author ipse hunc librum, secundum. Sed ne quid sit in eo citando molestiae, quoniam quartus dici solet, quartus sane vocetur.
+\is IN LIBRVM IV. ESDRAE ARGVMENTVM.
+\ip Estrae vatis progenies. Populi Jovani facinora. Jovae erga Judaeos beneficia. Esaias et Jeremias mittendi. Vatis cura et angor. Ad Esdram Vriel angelus. Malae mentis origo. Summae diei signa. Israelitarum servitus. Vatis querelae. Supplicii venturi signa. Beatitatis ratio. Viventibus gratiae via patens. Exclamatio ad parentem primum. Servandorum paucitas. Ad Jovam Esdrae precatio pro suis. Beati qui futuri. Jova mundum invisens. Perpauci servandi. Ad Jovam Esdrae querela. Mulier Esdrae visa.
+\ip Mulieris et Esdrae colloquium. Aquilae visum in quiete. Orbis imperia. Ad aquilam leo. Visorum explicationes. In mari visa dormienti tempestas. Captivi Israelitae in Assyriam. Ex rubo vox ad Esdram. Mundi senectus. Ad populum vates. Esdrae dictata. Oracula minacia. In Babylonem, in Asiam, Aegyptum, Syriam. Defendendi a calamitatibus pii.
+\c 1
+\cd Vatis Esdrae genus, tribus, captivitas. Electi populi maleficia. Jovana in Jacobeos merita. Ornatorum beneficiis iniquitas, ruina immittenda.
+\p
+\v 1 LIBER Esdrae vatis secundus, filii Saraei, filii Azaraei, filii Helciae, filii Sadaniae, filii Sadochi, filii Achitobi,
+\v 2 Filii Achiae, filii Phineis, filii Helis, filii Ameriae, filii Asiei, filii Marimothi, filii Arnae, filii Oziae, filii Borithi, filii Abisei, filii Phineis, filii Eleazari,
+\v 3 Filii Aharonis, ex tribu Levitica, qui fuit captivus in Media, regnante Artaxerxe rege Persarum.
+\v 4 Dominus me hujusmodi verbis alloquutus est:
+\v 5 I declaratum meis sua facinora, eorumque natis admissa ab eis in me crimina,
+\v 6 Vt declarent nepotibus, parentum ipsorum peccata in ipsis crevisse: quippe qui obliti mei, diis sacrificaverint alienis.
+\v 7 Quumque ego eos ex Aegyptia terra, domo servitutis, eduxerim, irritaverunt me, et consilia mea spreverunt.
+\v 8 Igitur tu, excussa capitis tui coma, omnia in eos mala conjice, qui legi meae non obediverint, homines indociles.
+\v 9 Quandiu eos sustinebo? quibus tanta beneficia contuli,
+\v 10 Tot reges propter eos everti, Pharaonem Pharaoniosque et omnem ejus exercitum occidi,
+\v 11 Gentes omnes eorum causa perdidi, et in oriente regionum duarum populos, Tyri et Sidonis profligavi, et omnes adversarios eorum interfeci.
+\v 12 Quamobrem tu sic eos alloquere. Haec dicit Dominus.
+\v 13 Nempe ego vos per mare trajeci, et vicos vobis initio munitos praebui: vobis et Mosem ducem, et Aharonem sacerdotem dedi;
+\v 14 Vobis lucem per columnam ignis praestiti, et magna apud vos edidi miracula, et vos mei obliti estis? inquit Dominus.
+\v 15 Haec dicit Dominus omnipotens: Vobis coturnix prodigio fuit, vobis castra ad praesidium dedi, et illic obloquuti estis:
+\v 16 Nec meo nomine de inimicorum vestrorum interitu triumphastis, sed adhuc usque murmurastis.
+\v 17 Vbi sunt quae praestiti vobis beneficia? Nonne quum in desertis esurientes me invocassetis, mecum expostulantes,
+\v 18 Quod vos in solitudinem illam interfectum adduxissem: melius fuisse vobis servire Aegyptiis, quam in solitudine illa mori:
+\v 19 Ego vestros dolens gemitus, vobis manna ad escam dedi, angelorumque panem comedistis?
+\v 20 Nonne quum sitiretis, petram excidi, fluxitque aqua ad saturitatem? Vos contra aestum foliis arborum texi,
+\v 21 Vobis pingues terras divisi: Chananaeos, Pherezaeos, Palaestinos vestra causa exegi: quid faciam vobis amplius? inquit Dominus.
+\v 22 Haec dicit Dominus omnipotens: In desertis quum apud fluvium Maram sitiretis, nominique meo malediceretis,
+\v 23 Non ignem vobis pro maledictis reddidi, sed immisso in aquam ligno, dulce flumen effeci.
+\v 24 Quid tibi faciam Jacobida? non vis obedire Judaee? transferam me ad alias gentes, eisque meum nomen dabo; ut mea jura custodiant.
+\v 25 Quoniam vos me reliquistis, et ego vos relinquam: petentibus vobis a me misericordiam, non miserebor,
+\v 26 Nec invocantes exaudiam, qui manus vestras sanguine maculetis, et pedes impigros habeatis ad homicidia committenda,
+\v 27 Tametsi non tam me reliquistis, quam vosipsos, inquit Dominus.
+\v 28 Haec dicit Dominus omnipotens: Nonne ego vos monui, ut pater filios, ut mater filias, ut nutrix alumnos suos,
+\v 29 Vt vos mihi populus, ego vobis Deus: vos mihi filii, ego vobis pater essem?
+\v 30 Ita vos collegi, ut gallina pullos suos sub alas. Jam quid vobis faciam? Repellam vos ex meo conspectu:
+\v 31 Munus quum mihi afferetis, avertam a vobis vultum. Nam vestros dies festos et novilunia ac circumcisiones repudio,
+\v 32 Qui servos meos vates vobis a me missos cepistis ac interfecistis, eorumque corpora laniastis: quorum quidem sanguinem ulciscar ego, inquit Dominus.
+\v 33 Haec dicit Dominus omnipotens. Vestra domus erit deserta, abjiciam vos ut ventus stipulam:
+\v 34 Neque nati sobolem propagabunt: quoniam contempto meo praecepto, me offenderunt.
+\v 35 Tradam vestras domos venienti populo, qui me non audito, credent: qui, quum ego eis prodigia non exhibuerim, facient quae praecepero.
+\v 36 Quum vates non viderint, sua crimina confitebuntur.
+\v 37 Testor venturi populi gratiam, cujus parvuli exultabunt laetitia, non me corporeis oculis videntes, sed mente credentes quae dixero.
+\v 38 Nunc, frater, aspice, quae gloria, et vide venientem ab oriente populum,
+\v 39 Cui ego dabo ducatum Abrahami, Isaaci, Jacobi, Oseae, Amosi, Michaeae, Joelis, Abdiae, Jonae,
+\v 40 Nahumi, Habacuci, Sophoniae, Aggaei, Zachariae, et Malachiae, qui et nuncius Domini vocatur.
+\c 2
+\cd Ad captivum populum vates missi. Captivorum pertinacia. Contra Assyrium. Vitalis arbor Judaeis promissa. Mittendi Esaias et Jeremias. Electorum liberatio.
+\p
+\v 1 HAEc dicit Dominus: Ego isti populo ex servitute educto, praecepta dedi per servos meos vates, quos audire noluerunt, sed mea consilia repudiarunt.
+\v 2 Mater quae eos genuit, dicit eis: Ite filii, nam ego vidua sum ac derelicta.
+\v 3 Educavi vos cum laetitia, et cum luctu ac moerore amitto, quoniam in Dominum Deum vestrum peccastis, eumque offendistis.
+\v 4 Jam vero quid vobis faciam? Ego vidua sum et derelicta. Ite filii, petite a Domino misericordiam.
+\v 5 Ego vero te, pater, testem voco de matre filiorum, qui foedus meum servare noluerunt,
+\v 6 Vt et eos ignominiae, et eorum matrem direptioni exponas, ne genus eorum propagetur.
+\v 7 Dispergantur per gentes nomina eorum: deleantur de terra, qui sacramentum meum spreverint.
+\v 8 Hei tibi Assyrie, qui improbos abscondis apud te. Gens mala, recordare quid fecerim Sodomae ac Gomorrae,
+\v 9 Quarum terra jacet in bituminosis glebis et aggeribus cinerum. Sic eos afficiam, qui mihi non obtemperaverint, inquit Dominus omnipotens.
+\v 10 Haec dicit Dominus Esdrae: Nuncia populo meo, me eis daturum esse regnum Hierosolymitanum, quod eram daturus Israelitis:
+\v 11 Mihique illorum gloriam vindicaturum, et eis aeterna daturum tabernacula, quae illis paraveram.
+\v 12 Arborem vitalem habebunt odore suaveolenti, neque laborabunt aut fatigabuntur.
+\v 13 Ite, et adipiscemini, optate vobis ad paucos redigi dies, qui in mora sunt: jam paratum est vobis regnum, vigilate,
+\v 14 Testare coelum et terram, me oppressisse malum, et creasse bonum: nam vivo ego, inquit Dominus.
+\v 15 Mater amplectere filios tuos, educa eos cum laetitia, columbae ritu: confirma pedes eorum: nam ego te elegi, inquit Dominus,
+\v 16 Suscitaboque mortuos de locis suis, ac de monumentis educam, quoniam novi meum nomen in Israelitis.
+\v 17 Noli timere, mater filiorum: nam ego te elegi, inquit Dominus.
+\v 18 Mittam tibi auxilio servos meos, Esaiam et Jeremiam, quorum consilio consecravi et paravi tibi arbores duodecim, variis gravatas fructibus:
+\v 19 Et totidem fontes lacte fluentes et melle: et montes immensos septem, habentes rosas et lilia, in quibus gaudio implebo filios tuos.
+\v 20 Viduam absolve, pupillo patrocinare: egenti da, orphanum tuere: pupillo patrocinare, nudum vesti,
+\v 21 Fractum et debilem cura, claudum irridere noli, tutare mancum, et caecum in conspectum meae claritatis admitte:
+\v 22 Senes juvenesque intra muros tuos serva:
+\v 23 Mortuos ubi inveneris, signa, sepulchroque manda, et dabo tibi primam in resurrectione mea sessionem.
+\v 24 Mane, et quiesce, mi populus: adventat enim requies tua.
+\v 25 Nutrix bona, nutri filios tuos: confirma pedes eorum.
+\v 26 Servorum, quos ego tibi dedi, nemo interibit: eos enim ego requiram ex numero tuorum.
+\v 27 Noli fathiscere. Quum enim difficultatis angorisque dies advenerit, plorantibus ac moerentibus aliis, tu hilaris eris et copiosa.
+\v 28 Invidebunt gentes, et nihil adversum te poterunt, inquit Dominus:
+\v 29 Manus meae tegent te, ne tui nati gehennam videant.
+\v 30 Laetare mater cum tuis natis: nam ego te liberabo, inquit Dominus.
+\v 31 Natos tuos dormientes recordare: nam ego eos ex terrae penetralibus educam, et utar erga eos misericordia: quippe qui sim misericors, inquit Dominus omnipotens.
+\v 32 Amplectere natos tuos, donec ego veniam, et eis misericordiam tribuam: nam exuberant fontes mei, neque gratia mea deficiet.
+\v 33 Ego Esdras mandatum accepi a Domino in monte Orebo, ut irem ad Israelitas, ad quos quum venissem, rejecerunt me, Dominique mandatum respuerunt.
+\v 34 Itaque vobis dico, gentes, quae auditis et intelligitis, expectate pastorem vestrum, vobis aeternam requiem daturum. Nam prope adest ille, qui in fine seculi adveniet.
+\v 35 Parati estote ad regni praemia: nam vobis perpetua lux in tenebris in aeternitatem lucebit.
+\v 36 Fugite umbram seculi hujus, percipite gloriae vestrae jucunditatem. Ego servatorem meum palam testor.
+\v 37 Commendatum donum accipite, et laetamini, gratias agentes ei, qui vos ad regna coelestia vocavit.
+\v 38 Surgite, state, et numerum videte signatorum in convivio Domini,
+\v 39 Qui se ab umbra seculi removerunt, et splendidas a Domino vestes acceperunt.
+\v 40 Recipe Sion numerum tuum et conclude candidatos tuos, qui legem Domini obiverunt.
+\v 41 Filiorum tuorum, quos optabas, plenus est numerus. Roga numen Domini, ut sanctus fiat populus tuus, qui vocatus est ab initio.
+\v 42 Ego Esdras vidi in Sione tantam turbam, ut eam numerare non possem, qui omnes carminibus collaudabant Dominum.
+\v 43 Erat autem in eorum medio juvenis procera statura, illos omnes supereminens, qui singulorum capitibus coronas imponebat, ipse caeteris excelsior.
+\v 44 Ego admiratione motus, angelum interrogavi: Qui sunt hi, Domine? inquam.
+\v 45 Et ille respondens: Hi sunt, inquit mihi, qui mortali vestitu deposito, immortalem sumpserunt confessi nomen Dei. Nunc coronantur, et palmas accipiunt.
+\v 46 Tum ego: Ille juvenis quis est, inquam angelo, qui eis coronas imponit, et palmas in manus tradit?
+\v 47 Et ille mihi respondens: Is est Dei filius, inquit, quem in vita confessi sunt. Hic ego eos magnificare coepi, qui fortiter pro nomine Domini stetissent.
+\v 48 Tum angelus: Vade, inquit, nuncia populo meo qualia et quanta Domini Dei miracula videris.
+\c 3
+\cd Esdrae moestitia, querimonia de popularium servitute. Jovae in Hebraeos beneficia per solitudines. David excitatus. Babylonii scelerosi. Pro captivis Esdras.
+\p
+\v 1 ANno ab excidio urbis tricesimo, quum essem in Babylonia, conturbatus sum in cubili meo recumbens: et subeuntibus animum meum cogitationibus,
+\v 2 Quod et Sionis vastitatem, et Babyloniorum abundantiam viderem,
+\v 3 Animo valde vexatus, coepi religiosis verbis Supremum affari hunc in modum.
+\v 4 O Dominator Domine, tu principio jussisti (quum terram, idque solus, condidisses) et imperasti populo,
+\v 5 (Quum quidem Adamo corpus dedisses inanimum, quod et ipsum erat tuarum manuum figmentum: eique spiritum vitalem afflavisses,
+\v 6 Et adeptum coram te vitam in pomarium dextera tua, prius quam tellus extaret, consitum, induxisses,)
+\v 7 Huic inquam, ut praescriptam a te vitae viam amaret, mandavisti: quam quum omisisset, irrogasti protinus mortem tum ei, tum ejus posteritati. Inde natis gentibus, nationibus, populis et cognationibus innumeris,
+\v 8 Quum suam quaeque gens libidinem sequentes, horrenda adversum te, contemptis tuis praeceptis, committerent:
+\v 9 Tu rursus, inducto interea temporis in orbis incolas diluvio, eos perdidisti:
+\v 10 Quodque Adamo morte, idem universis illis accidit eluvione.
+\v 11 Quanquam unum ex eis reliquum fecisti, Noam cum sua familia, ex quo justi omnes orti sunt.
+\v 12 Sed quum multiplicari coepissent habitatores terrarum, natosque et porro populos gentesque multas procreassent, coepere rursus impietate vincere priores.
+\v 13 Eorum tu vitiis offensus, tibi ex eis virum delegisti, Abrahamum nomine,
+\v 14 Quem adeo dilexisti, ut ei soli tuam ostenderes voluntatem:
+\v 15 Statuensque cum eo foedus aeternum, promitteres te semen ejus nunquam derelicturum.
+\v 16 Huic Isaacum, Isaaco Jacobum et Esaum dedisti, Esaoque repudiato Jacobum tibi ascivisti: et eo in numerosam sobolem aucto,
+\v 17 Ejus progeniem ex Aegypto deportatam, ad montem Sinam perduxisti:
+\v 18 Summissisque coelis, terram defixisti, orbem commovisti, concussisti profunda, mundum conturbasti,
+\v 19 Penetravitque splendor tuus quatuor ignis portas, cum terraemotu, vento atque gelu, ut Jacobi semini, ut Israelis posteritati legem traderes diligenter tenendam.
+\v 20 Neque tamen eis malam exemisti mentem, ut tua lex in eis fructum ederet.
+\v 21 Nam ut mala mente praeditus primus Adamus deliquit, et victus est, sic et omnes eo prognati:
+\v 22 Perseditque infirmitas atque lex in hominum animis, pravitate radicis: atque ita remoto bono remansit malum.
+\v 23 Deinde praeterito certo temporis intervallo, suscitasti tibi cultorem nomine Davidem,
+\v 24 Cui mandasti urbem tui nominis extruendam, in qua tibi thus et munera libarentur.
+\v 25 Quod ubi diu factum est, deliquerunt urbis incolae,
+\v 26 Adami totiusque posteritatis ejus facta prorsus imitati: quippe et ipsi prava mente praediti.
+\v 27 Itaque civitatem tuam hostium tuorum manibus addixisti.
+\v 28 Scilicet meliora faciunt Babylonii, ut ideo imperent Sioni?
+\v 29 Equidem quum huc profectus tam innumera vidissem scelera (nam equidem improbos multos hunc jam trigesimum annum animadverto ) animo sum attonitus,
+\v 30 Quod viderem ut eos peccantes feras, et impie agentibus ignoscens, populum tuum perdideris, conservatis tuis hostibus:
+\v 31 Neque tu cur ista fiant significasti, neque mihi venit in mentem, quomodo debeat haec expediri ratio.
+\v 32 Nunquid meliora facit Babylon, quam Sion? an te gens agnoscit alia praeter Israelitas?
+\v 33 Aut quae nationes tuis credunt oraculis, ut Jacobei? Illarum quidem operaeprecium non apparet, neque labor fructum edidit.
+\v 34 Peragrans enim gentes, animadverti abundantes illas quidem, sed tuorum mandatorum immemores.
+\v 35 Quod si vitia nostra in statera ponderes, et reliquorum orbis incolarum, nusquam nisi in Israelitis tuum invenietur nomen.
+\v 36 Quando autem non peccaverunt adversum te, qui terras inhabitant? aut quae adeo gens tua mandata servavit?
+\v 37 Horum quidem certos tuis obsequutos mandatis invenies: at externorum non invenies.
+\c 4
+\cd Vriel angelus ad Esdram. Tres aperiendae similitudines. Vatis et angeli disceptationes de mortalium conditione ac Jovana providentia.
+\p
+\v 1 TVm missus ad me angelus nomine Vriel, mihi respondit in hunc modum:
+\v 2 Excedit tibi mens in hac vita, dum Supremi rationem comprehendere conaris. Ita est, inquam, mi Domine.
+\v 3 Et ille: Ad tres rationes, inquit, tibi ostendendas et tres similitudines proponendas ego missus sum:
+\v 4 Ex quibus si tu mihi unam explanaveris, ego tibi rationem demonstrabo, quam videre cupis, et te docebo unde sit mala mens.
+\v 5 Et ego: Loquere, mi Domine. Tum ille: I, inquit, examina mihi pondus ignis, aut venti metire flatum, aut praeteritam diem revoca.
+\v 6 At ego respondens illi: Quis mortalium facere possit haec, quae tu a me postulas?
+\v 7 Et ille: Si te, inquit, interrogarem, quot sint habitationes in medio mari, quot fontes in ortu profundi, quot venae super liquidum, aut qui paradisi sint termini:
+\v 8 Diceres mihi fortassis, te in profundum non descendisse, nec in orcum adhuc, nec in coelum unquam ascendisse.
+\v 9 Nunc autem te interrogavi tantum de igne, et vento, et die quem praeteriisti, a quibus abesse non potes, et tamen de eis mihi non respondisti.
+\v 10 Tu quae tua sunt, inquit, et tecum adolescunt, cognoscere non potes:
+\v 11 Et poterit scilicet vas istud capere Supremi rationem: aut jam exterius corrupta vita, intelligere corruptionem mihi perspicuam?
+\v 12 At ego: Praestaret, inquam, nos non esse, quam esse, et in sceleribus vivere ac pati, nec scire quamobrem.
+\v 13 Tum ille mihi respondens: Contuli me, inquit, ad terrestrium arborum sylvam, quae ita statuebant:
+\v 14 Agite, eamus illatum mari bellum, ut nobis cedat, et faciamus nobis alias sylvas.
+\v 15 Similiter et ipsi maris fluctus in hunc modum deliberabant: Agite, ascendamus, terrestresque sylvas debellemus, ut et ibi nobis regionem conficiamus aliam.
+\v 16 Sed et sylvae conatus fuit irritus: venit enim ignis qui eam consumpsit:
+\v 17 Itidem et conatus fluctuum maris: obstitit enim arena, quae eos prohibuit.
+\v 18 Quod si eorum judex esses, utrum tandem absolveres aut damnares?
+\v 19 Cui ego respondens: Vtique vanum consilium inierunt, inquam: nam et terra sylvis data est, et mari locus, qui fluctus ejus ferat.
+\v 20 Tum ille mihi: Bene, inquit, judicasti: sed cur non de temetipso judicas?
+\v 21 Quemadmodum enim terra sylvis data est, et mare fluctibus suis, sic terrae incolae duntaxat terrestria possunt intelligere: et coelites, quae sunt in coeli sublimitate.
+\v 22 At ego: Precor te, Domine, inquam, ut mihi detur sensus ad intelligendum.
+\v 23 Non enim volui interrogare de superioribus istis, sed de his quae quotidie versantur in nobis, cur Israelita sit gentium probris expositus? cur dilectus tibi populus, deditus sit impiis nationibus? et nostra lex patria ad interitum redacta, scriptaeque institutiones nusquam sint,
+\v 24 Et nos ex hoc seculo locustarum more emigremus, vitam degentes stupentem ac pavidam: nec digni habeamur, qui misericordiam consequamur?
+\v 25 Quid vero faciet ille de suo nomine, a quo nos nuncupamur? Haec sunt de quibus interrogavi.
+\v 26 Tum ille mihi respondit hujusmodi verbis: Quo plura scrutaberis, eo magis mirabere, nam festinat praeterire seculum,
+\v 27 Nec capere sustinet, quae in futura tempora justis promissa sunt: quoniam plenum injustitia est seculum hoc, et infirmitatibus.
+\v 28 Quae autem interrogas, dicam: Seminatum est malum, necdum venit ejus interitus.
+\v 29 Quod nisi eversum fuerit quod seminatum est, et abierit locus ubi seminatum est malum, non veniet ubi seminatum est bonum.
+\v 30 Nam mali seminis granum seminatum est in Adami corde, principio: quod quantum impietatis et hactenus generavit, et donec veniat tritura, generabit?
+\v 31 Aestima autem apud te granum mali seminis, quantum impietatis fructum generaverit?
+\v 32 Quumque innumerabiles spicae resecandae sint, quam magna tandem facienda sit tritura?
+\v 33 Et ego: Quomodo, inquam, et quando haec? cur et pauci et mali sunt anni nostri?
+\v 34 Ne conare supra Supremum, inquit ille mihi respondens, frustra enim eum superare niteris, et modum excedis.
+\v 35 Nimirum haec eadem sciscitatae sunt animae justorum, in penetralibus suis, dicentes: Quousque ita sperabimus? aut quando nobis continget fructus metendae mercedis nostrae?
+\v 36 Ad quae respondit Jeremiel, angelorum primarius, his verbis: Quum impletus fuerit numerus seminum in vobis:
+\v 37 Nam ipse statera ponderavit aevum, et mensura tempora mensus est, et numero tempora numeravit, non commovenda aut labefactanda, donec impleatur praedicta mensura.
+\v 38 At ego: O dominator Domine, inquam, atqui nos omnes pleni sumus impietate,
+\v 39 Vt forte propter nos non sint perficiendae justorum messes, propter peccata incolarum terrae.
+\v 40 Tum ille mihi respondens: I, inquit, interroga praegnantem, an peractis ejus novem mensibus, possit adhuc uterus in se retinere partum?
+\v 41 Non potest, inquam ego, Domine. Et ille: Apud inferos, inquit, animarum promptuaria sunt vulvae similia.
+\v 42 Quemadmodum enim festinat illa pariens effugere partus necessitatem, sic et illa festinant reddere quae commendata sunt.
+\v 43 Ab initio tibi demonstrabuntur quae videre cupis.
+\v 44 Hic ego: Si quid apud te gratia valeo, inquam, et si fieri potest, et ego sum idoneus,
+\v 45 Demonstra mihi utrum plus quam praeterierit sit futurum: an plura praeterierint, quam sint futura.
+\v 46 Quid praeterierit, scio: quid autem futurum sit, ignoro.
+\v 47 Atque ille: Consiste, inquit mihi, ad dexteram, et ego tibi rem istam similitudine interpretans, demonstrabo.
+\v 48 Tum ego consistens, aspexi fornacem ardentem praeter me transeuntem: quumque praeteriisset flamma, vidi superesse fumum.
+\v 49 Postea transiit praeter me nubes aquae plena, quae multo impetu pluviam demisit: quo pluviae impetu praeterito, superaverunt in ea guttae.
+\v 50 Tum ille mihi: Sic tecum cogita, inquit: quanto et pluvia guttas, et ignis fumum superat, tanto majorem esse modum qui praeteriit.
+\v 51 Superantibus autem guttis atque fumo, sic oravi: Censes me ad illa tempora victurum? aut quid illis temporibus futurum est?
+\v 52 Et ille mihi respondens: Signa quidem eorum, inquit, de quibus tu me interrogas, ex parte possum tibi dicere: sed de vita tua tibi dicere missus non sum, neque scio.
+\c 5
+\cd Summae diei signa. Tuba tertia. Portenta futura. Apprehendens vatem angelus. Vatis jejunium, ejulatus, querela pro suis popularibus. Ad Esdram Deus. Non omnes una felices.
+\p
+\v 1 QVod autem ad signa attinet, tempus erit quum terrae incolis multum imponetur tributum, et abdita veritatis via, sterilis erit a fide regio,
+\v 2 Eritque major injustitia, quam vel ista, quam tu ipse vides, vel quam olim audivisti:
+\v 3 Vel quam nunc tuis imprimens vestigiis vides regnare regionem, ea cernetur deserta.
+\v 4 Quod si tibi dederit Supremus vivere, videbis post tertiam tubam, quum relucescet subito sol noctu, et luna ter in die,
+\v 5 Et stillabit ex ligno sanguis, et lapis sonitum reddet, et populi commovebuntur:
+\v 6 Regnabitque, quem non sperant incolae terrae, et volucres commigrabunt,
+\v 7 Et Sodomiticus lacus pisces ejiciet, sonitumque noctu edet multis incognitum, quem ejus sonitum audiant omnes.
+\v 8 Labes fient multis locis, ignis frequenter existet, ferae alio migrabunt, menstruales mulieres parient monstra,
+\v 9 In dulcibus aquis invenientur salsae, et amici omnes invicem oppugnabunt. Tunc et sensus abdentur, et intellectus secedet in penetrale suum,
+\v 10 Atque a multis quaesitus non invenietur: eritque tam multa in terris injustitia, ac incontinentia,
+\v 11 Vt alia regio aliam interroget, num in ea versetur justitia justum faciens, idque illa neget.
+\v 12 Atque illo tempore quod sperabunt homines, non impetrabunt: laborabunt, nec succedent eorum actiones.
+\v 13 Haec tibi signa dicere, permissum est mihi. Quod si oraveris iterum, et ploraveris, sicut et nunc, ac septem dies jejunaveris, audies rursum his majora.
+\v 14 Hic quum ego expergefactus, et corpore vehementer horrerem, et animo ita laborarem, ut deficerem, venit,
+\v 15 Meque prehensum angelus, qui mecum loquebatur, confirmavit, et in pedes statuit.
+\v 16 Secunda autem nocte venit ad me Salathiel dux populi: et, Vbi eras? inquit: cur tristi vultu es?
+\v 17 An nescis tibi creditos esse Israelitas in eorum exilii regione?
+\v 18 Age igitur, sume cibum, neve nos derelinquas, ut suum gregem pastor inferorum luporum potestati.
+\v 19 At ego: Discede a me, inquam ei, neve ad me accede. Hoc ille audito, discessit a me:
+\v 20 Et ego dies septem ejulans ploransque, jejunavi, sicut mihi mandaverat Vriel angelus.
+\v 21 Deinde exactis septem diebus, quum iterum mihi perquam molestae essent mentis cogitationes, rediit animo meo intelligendi aviditas:
+\v 22 Iterumque coepi apud Supremum verba facere hunc in modum:
+\v 23 Dominator Domine, tu ex omnibus terrarum sylvis, atque arboribus unam tibi vineam:
+\v 24 Ex omnibus terris, unam vallem: ex omnibus orbis floribus, unum lilium delegisti:
+\v 25 Ex omnibus maris undis, unum tibi rivum replevisti, ex omnibus aedificatis urbibus, Sionem tibi consecrasti:
+\v 26 Ex omnibus creatis volucribus, unam tibi nominasti columbam: ex omnibus conditis pecudibus, unam tibi ovem prospexisti:
+\v 27 Ex omni populorum multitudine, unum tibi populum quaesivisti, et omnium probatissimam legem huic tibi tam charo populo tradidisti.
+\v 28 Nunc Domine, cur unum pluribus addixisti? et stirpem unam aliis obruisti? unicumque tuum inter multos disperdidisti,
+\v 29 Ab eis conculcatum, qui tuis promissis adversantes, oraculis tuis non credunt?
+\v 30 Quod si odio tuum prosequeris populum, debet tuis manibus castigari.
+\v 31 Haec quum ego verba loquutus essem, missus ad me angelus, qui me prius superiore nocte convenerat,
+\v 32 Sic mecum loquutus est: Audi me, et instruam te: intende mihi, et apud te plura dicam.
+\v 33 Cui ego: Loquere, inquam, mi Domine. Et ille: Valde tu quidem mente anxius es Israelitarum causa: num tu eos plus amas, quam qui eos fecit?
+\v 34 Nequaquam Domine, inquam ego: sed prae dolore loquutus sum. Torquet enim me continua cupiditas conantem Supremi rationem comprehendere, ejusque judicii partem pervestigare.
+\v 35 At ille: Non potes. Cur, inquam ego, Domine? Quorsum natus sum? aut cur mihi non fuit uterus meae matris sepulchrum? ut Jacobidarum et generis Israelitici labores ac aerumnas non viderem.
+\v 36 Et ille: Enarra mihi, inquit, quae nondum evenerunt, aut dispersas guttas collige, aut fac aridos flores revirescere,
+\v 37 Aut clausas cellas aperi, et inclusos in eis flatus produc: demonstra mihi vocis imaginem, et ostendam tibi quod rogas, et cognoscere laboras.
+\v 38 At ego: O Dominator Domine, inquam, quis vero est qui possit ista scire, nisi qui cum hominibus non habitet?
+\v 39 Nedum ut insipiens ego possim de iis, de quibus tu me interrogasti, dicere.
+\v 40 Tum ille: Quomodo nullum eorum quae dicta sunt, praestare potes: sic judicium meum, aut ultimum, quod meis promisi, beneficium, pervestigare non potes.
+\v 41 Cui ego: Sed si tu Domine, iis adfuturus es, qui ad extremum erunt, quid fiet iis qui ante me fuerunt? aut nobis, aut post nos futuris?\f + \fr 5:41 \fq Sed si tu Domine iis adfuturus es. \ft Si eos servabis, qui tum erunt, quum veniet ultimi judicii dies, non videris servaturus eos qui ante perierint.\f*
+\v 42 At ille: Circulo simile dico judicium meum, inquit, nec posteriores tardius, nec priores citius.
+\v 43 Tum ego: Non poteras simul et eos qui fuerunt, et qui sunt, et qui futuri sunt, facere, ut citius judicium tuum exhiberes?
+\v 44 Et ille mihi respondens: Neque creata res, inquit, creatori potest praecurrere, neque mundus eos qui in eo creandi sunt, simul capere.
+\v 45 Et ego: Quemadmodum, ut tute mihi dixisti, creatam rerum naturam simul in vitam produxisti, idque sustinebat natura rerum: ita et nunc posset praesentes simul ferre.
+\v 46 At ille: interroga (inquit mihi) mulieris uterum, quum parit, cur id spacio temporis faciat: et ab eo roga, ut decem simul edat.
+\v 47 Non potest sane, inquam ego, sed temporis intervallo.
+\v 48 Et ille: Ego quoque, inquit, uterum terrae, iis qui in ea seminati sunt, tribui ad certum tempus.
+\v 49 Vt enim infans non parit senilia, sic ego disposui a me creatum aevum.
+\v 50 Tum ego interrogans: Postquam mihi jam aperuisti viam, inquam, pergam apud te loqui. Mater nostra quam mihi dixisti, estne juvenis adhuc? an jam senectuti propinquat?
+\v 51 Et ille mihi respondens: interroga genitricem, inquit, ut tibi dicat,
+\v 52 Cur quos nunc parit, non sint eis pares, qui ante te nati sunt, sed statura minores? et dicet illa tibi, alios vigente juventute natos esse, alios sub tempus senectutis, utero deficiente.
+\v 53 Considera ergo tu quoque, et vos, iis qui ante vos fuerunt, esse statura minores:
+\v 54 Et eos qui post vos futuri sunt, fore vobis minores: quoniam senescit jam rerum natura, juvenilemque virtutem amittit.
+\v 55 Et ego: Quaeso Domine, si quid apud te autoritatis habe, odemonstra mihi, per quem creatam a te rerum naturam cures.
+\c 6
+\cd Jovae aeternitas, omnipotentia. Ad Jovam Esdras varia quaerens. Signa reliqua sciscens vates. Aerumnarum signa. Calamitates orbis. Esdrae probitas, et apud Jovam gratia.
+\p
+\v 1 ET ille mihi: Ab orbis terrarum primordio, inquit, antequam starent mundi termini, antequam spirarent concursus ventorum,
+\v 2 Antequam streperent tonitruum sonitus, antequam fulgurum splendores coruscarent, antequam firmarentur fundamenta paradisi,
+\v 3 Antequam decori flores apparerent, antequam mobiles confirmarentur virtutes, antequam innumera colligerentur agmina angelorum,
+\v 4 Antequam extolleretur sublimitas aeris, antequam liquidi dimensiones nominarentur, antequam aestuarent in Sione camini,
+\v 5 Antequam pervestigarentur praesentes anni, antequam degenerarent eorum mores qui nunc peccant, et consignati essent qui fidem congererent,
+\v 6 Haec ego tunc excogitavi: factaque sunt per me solum, non per alium: per eundem me, non per alium, finienda.
+\v 7 Tum ego subjeci: Quae erit temporum divisio, aut quando prioris finis, et sequentis initium?
+\v 8 Et ille: Ab Abrahamo, inquit, usque ad Isaacum, ex quo quum nati sunt Jacobus et Esaus, tenebat Jacobi manus in initio calcem Esai:
+\v 9 Nam hujus aevi finis est Esaus, et sequentis principium Jacobus,
+\v 10 Hominis manus inter calcem et manum: aliud noli quaerere Esdra:
+\v 11 At ego rursum: O dominator Domine, inquam, si quid apud te gratia valeo,
+\v 12 Oro ut mihi finem signorum tuorum demonstres, quorum partem mihi superiore nocte demonstrasti.
+\v 13 Tum ille mihi respondens: Surge, inquit, in pedes tuos, et audi plenissimae vocis sonitum.
+\v 14 Erit autem quidam quasi terrae motus, nec tamen commovebitur locus in quo tu stabis.
+\v 15 Ideo eo loquente, ne expavescito: nam de fine sermo, et de terrae fundamento intelligitur.
+\v 16 Itaque quum fit de eis sermo, tremiscit et commovetur. Scit enim haec tandem esse mutanda.
+\v 17 His auditis, quum in pedes assurrexissem, audivi loquentem vocem, sono qualis est multitudinis aquae, et ita dicentem:
+\v 18 Adveniunt tempora: quibus ego adventabo, ut terrae habitatores invisam.
+\v 19 Quum autem animadvertere incipiam in eos, qui injuste nocuerint injustitia sua,
+\v 20 Peracta Sionis calamitate, aevo quod verget ad interitum consignato, haec signa edam: Libri in coeli conspectu aperientur, spectantibus universis,
+\v 21 Et infantes anniculi suis loquentur vocibus, et praegnantes immaturos parient infantes trimestres et quadrimestres, qui reviviscent ac suscitabuntur,
+\v 22 Subitoque culta loca cernentur inculta, plenaeque cellae repente existent vacuae,
+\v 23 Et tuba cum ejusmodi sonitu canet, ut ea audita omnes protinus expavescant.
+\v 24 Atque illo tempore amici amicos hostiliter oppugnabunt, expavescente simul terra, et cessabunt venae fontium, et per tres horas non fluent:
+\v 25 Ac quisquis haec omnia, quae tibi praedixi, evaserit, salvus erit: meamque salutem, et vestri aevi finem videbit.
+\v 26 Videbunt autem excepti homines, qui ex quo nati sunt, mortem non senserint, et incolarum mutata mens in alium sensum convertetur.
+\v 27 Delebitur enim malum, et extinguetur dolus:
+\v 28 Florebit autem fides, vincetur perfidia, et ostendetur veritas, quae tandiu fructu caruerit.
+\v 29 Haec illo mecum loquente, ego paulatim intuebar in eum, ante quem stabam,
+\v 30 Atque ille mihi: Ego veni tibi ostensum, inquit, tempus venturae noctis.
+\v 31 Quod si iterum et oraveris, et septem diebus jejunaveris, ego his majora tibi rursus exponam, quae interim audivero.
+\v 32 Audita est enim vox tua Supremo: nam vidit ille potens tuam probitatem, et qua a pueris pudicitia sis praeditus, perspicit:
+\v 33 Ideoque me misit, ut tibi demonstrarem haec omnia: teque monerem, ut confidas intrepide,
+\v 34 Neve temere ita superiora tempora cogitare coneris, ut ultimorum temporum rationem non habeas.
+\v 35 Postea iterum flevi: itidemque jejunavi septem dies, ut tres septenarios, qui mihi dicti erant, peragerem.
+\v 36 Octava autem nocte rursum mente perturbatus, coepi apud Supremum loqui,
+\v 37 Quippe animo valde inflammato, anxiaque mente, atque ita loquutus sum:
+\v 38 O Domine, tu principio creandae rerum naturae primo die coelum terramque fieri jussisti: estque ad dictum tuum opus perfectum.
+\v 39 Quumque spiritus esset, et tenebrae circumfusae, silentiumque, nondum vocis humanae sono abs te profecto,
+\v 40 Jussisti de tuis cellis lucidum prodire lumen, quo tuum appareret opus.
+\v 41 Secundo autem die aeris auram creasti, eique imperasti, ut aquas interjecta sic divideret, ut earum pars sursum emicaret, pars infra maneret.
+\v 42 Die tertio aquas in septimam terrae partem confluere imperasti, siccatasque partes sex reservasti, ut ex his essent quae tibi ministrarent, sata divinitus et culta.
+\v 43 Nam simulac verbum tuum fuerat prolatum, fiebat opus.
+\v 44 Extitit enim subito immensa frugum copia, et oblectamenta gustatus multiformia, floresque colore immutabili, et fragrantes incredibiliter odores. Atque haec die tertio facta sunt.
+\v 45 Quarto die solis splendorem, lunae lumen, stellarum ordinem fieri jussisti:
+\v 46 Eisque ut homini creando servirent, imperasti.
+\v 47 Quinto die jussisti parti septimae, ubi erat aquae affluentia, ut animantes, volucres, piscesque procrearet: id quod factum est:
+\v 48 Ediditque aqua stupida et inanima, nutu divino jussas animantes, ut inde miracula tua praedicent nationes.\f + \fr 6:48 \fq Ediditque aqua stupida. \ft In latino est, Muta: sed translatum videtur a κωφὸν, quod et surdum et mutum et stupidum significat.\f*
+\v 49 Ac tum quidem duo reservasti animantia, quorum unum Behemoth, alterum Leviathanem nomine dixisti.
+\v 50 Et alterum ab altero separasti, quod ea non poterat septima pars, quo se aqua collegerat, capere.
+\v 51 Et Behemotho quidem partem unam, quae tertio die aruit, habitandam dedisti, ubi mille montes sunt.
+\v 52 Leviathani autem septimam dedisti partem humidam, eumque reservasti, a quibus et quando voles devorandum.
+\v 53 Sexto die terrae imperasti, ut pecora, ut feras, ut serpentes coram te procrearet:
+\v 54 Et insuper Adamum, quem tuis omnibus operibus dominum praefecisti, a quo tum caeteri omnes, tum delectus a te populus genus ducimus.
+\v 55 Haec autem omnia dixi apud te Domine, qui propter nos creasti mundum:
+\v 56 Reliquas autem gentes Adamo prognatas adeo pro nihilo ducis, ut earum salivae similium, multitudinem cum gutta, quae de vase destillat, compares.
+\v 57 Atqui Domine, gentes istae, quae pro nihilo habentur, fecerunt ut nobis imperarent, nosque conficerent:
+\v 58 Quum nos tuus populus, quem primogenitum, quem unigenitum, quem delicias tuas vocasti, simus eorum manibus addicti.
+\v 59 Quod si propter nos creatus est mundus, cur non cum mundanis habemus possessionem? Quousque duratura sunt haec?
+\c 7
+\cd Ad Esdram iterum angelus Vriel. Angustus felicitatis aditus. Israelitarum favor apud Jovam. Peccans Adamus. Inania inanibus et contra. Quamdiu felicitatis facultas. Ad Adamum exclamatio. Jovana benignitas in sontes.
+\p
+\v 1 HIs dictis quum finem fecissem, missus ad me angelus idem, qui prioribus noctibus fuerat missus,
+\v 2 Ita mihi dixit: Surge Esdra, et audi verba quae ego tibi loquutum venio.
+\v 3 Et ego: Loquere mi Deus, inquam. Atque ille: Mare positum est, inquit, in adeo spacioso loco, ut sit altum et immensum:
+\v 4 Sed aditu in loco ita angusto posito, ut sit fluminibus similis.
+\v 5 Si quis igitur id mare ingredi, et id videre, aut in potestatem suam velit redigere, quomodo, nisi transierit angustias, poterit in apertum aequor venire?
+\v 6 Item aliud: Vrbs est in campestri loco aedificata ac posita, eaque omnium bonorum plena,
+\v 7 Introitu angusto et in praecipiti posito, ut sit ad dexteram ignis, ad sinistram alta aqua,
+\v 8 Interjecta inter ignem et aquam semita, vix quae hominis vestigium capiat.
+\v 9 Si cui igitur haereditate data sit haec urbs, si is oppositum periculum nunquam pertransierit, poteritne adipisci haereditatem suam?
+\v 10 Ita est, inquam, Domine. Et ille: Talis est, inquit, et Israelitarum conditio.
+\v 11 Quum enim propter eos creavissem mundum, et Adamus contra instituta mea fecisset, vindicatum est in id facinus:
+\v 12 Factique sunt hujus vitae aditus angusti, cruciabiles et laboriosi: iique pauci ac mali, et periculorum pleni, et labori vehementer obnoxii:
+\v 13 Quum sint majoris aevi introitus spaciosi, tuti, et fructum immortalitatis afferentes.
+\v 14 Quod nisi, qui vivunt, per angusta haec et vana fuerint ingressi, non poterunt assequi quae sunt reposita.
+\v 15 Nunc ergo cur conturbaris aut commoveris tu, quum sis interiturus ac mortalis?
+\v 16 Cur non futura potius, quam praesentia, mente agitas?
+\v 17 Et ego respondens: O dominator Domine, inquam, si tu lege tua statuisti, ut haec justi possideant, impii autem pereant,
+\v 18 Quum justi angusta ferant, sperantes ampla: qui fit, ut qui agunt impie, ii et angusta patiantur, neque ampla illa visuri sint?
+\v 19 Et ille: Nullus est, inquit, judex supremo Deo prudentior.
+\v 20 Pereunt enim in praesentia multi, quia negligitur proposita Dei lex.
+\v 21 Etenim praeceptum dat Deus venientibus, quandocunque venerint, quid faciendo, et quid observando vitam adepturi sint et poenas evitaturi.
+\v 22 At hi non obtemperant, sed ei contraveniunt:
+\v 23 Et vanis utentes cogitationibus, proponunt sibi fraudes scelerum.
+\v 24 Supremum esse negant, ejus rationes ignorant, legem spernunt, repudiant promissa, sententiis ejus fidem non habent, nec praescripta ab eo opera praestant.
+\v 25 Quapropter, o Esdra, inania inanibus et plena plenis.
+\v 26 Scito futurum esse, ut veniant signa, quae ego tibi praedixi, appareatque sponsa: et existens ostendatur, quae nunc subducitur, terra:
+\v 27 Ac quisquis ex praedictis malis evaserit, videat miracula mea.
+\v 28 Patefiet enim filius meus Jesus cum suis comitibus et laetabuntur qui reliqui fuerint annis quadringentis.
+\v 29 Post eos annos morietur filius meus Christus, et omnes spiritu praediti homines,
+\v 30 Et convertetur orbis in antiquum silentium, diebus septem, sicut in prioribus poenis, ita ut nemo supersit.
+\v 31 Peractis autem septem diebus, excitabitur quod nondum vigilat seculum, et morietur corruptum:
+\v 32 Terraque reddet quae in ea dormient, et humus qui in eo silentio habitabunt, et cellae depositas apud se reddent animas,
+\v 33 Et aderit Supremus pro tribunali: praeteritisque miseriis peribit patientia.
+\v 34 Jus autem solum remanebit, veritas stabit, fides convalescet,
+\v 35 Praemium subsequetur, merces exhibebitur, vigilabunt virtutes, et vitia dominatum amittent.
+\v 36 Et ego: Primus Abrahamus, inquam, oravit pro Sodomitis, et Moses pro patribus qui in desertis peccaverant:
+\v 37 Et ejus posteri pro Israelitis, Achazi et Samuelis tempore:
+\v 38 Et David propter cladem, et Salomo pro venturis in fanum:
+\v 39 Et Elias pro iis qui pluviam obtinuerunt, et pro mortuo ut revivisceret:
+\v 40 Et Ezechias pro populo, tempore Sennacheribi: denique multi pro multis.
+\v 41 Quod si nunc, quum perversitas increvit, auctaque est injustitia, orent justi pro impiis, cur nunc quoque non fiat idem?
+\v 42 At ille mihi respondens: Praesens, inquit, seculum non est finis: autoritas in eo frequenter locum habet, propterea orarunt illi pro infirmis.
+\v 43 Sed judicii dies erit hujus temporis finis, et futurae immortalitatis initium, quum praeterierit perversitas,
+\v 44 Perierit intemperantia, excisa fuerit diffidentia, creverit autem justitia, orta veritate.
+\v 45 Tunc enim nemo vel perditum servare, vel deprimere victorem poterit.
+\v 46 Tunc ego subjeci: Hoc idipsum est, inquam, quod primum et postremum dico, videlicet praestitisse, non dare terram Adamo: aut quum jam dedisset, a peccando eum cohibere.
+\v 47 Quid enim prodest hominibus, et hanc vitam agere misere, et mortuos expectare supplicium?
+\v 48 O Adame, quid fecisti? Quod enim tu peccasti, non tuus unius casus fuit, sed et noster, qui ex te orti sumus.
+\v 49 Quid enim prodest nobis promissum esse tempus immortale, si nos agimus opera mortalia?
+\v 50 Aut propositam nobis esse spem perennitatis, si nos pessimi vani sumus?
+\v 51 Aut designatas nobis incolumes, et tutas habitationes, si nos male nos gerimus?
+\v 52 Aut repositam esse Supremi gloriam ad eos protegendos, qui patienter se gesserint, si nos pessimis sumus moribus?
+\v 53 Aut exhibendum esse Paradisum, cujus fructus incorruptus perseverat, in quo est securitas ac remedium:
+\v 54 Si nos eo non ingrediemur, quippe in injucundis versaturi locis?
+\v 55 Aut stellis splendidiores fore facies eorum, qui abstinentia fuerint usi, si nostrae facies erunt tenebris nigriores:
+\v 56 Quippe qui non cogitemus viventes, quum crimina committimus, post mortem nos esse daturos poenas?
+\v 57 Tum ille mihi respondens: Haec est, inquit, certaminis ratio, quod homini in terris nato certandum est,
+\v 58 Vt si victus fuerit, patiatur quod tu dixisti: sin vicerit, assequatur quod dico ego.
+\v 59 Nam haec est vita, de qua Moses quum viveret, loquebatur, populum his verbis alloquens: Elige tibi vitam, ut vivas.
+\v 60 Sed illi nec ei, nec ejus successoribus vatibus crediderunt: sed nec mihi qui eos monui,
+\v 61 Non tam perniciosos eis esse tristes casus, quanto gaudio fruituri sunt quibus persuasa salus est.
+\v 62 Tum ego. Scio Domine, inquam, Supremum ex eo misericordem vocari,
+\v 63 Quod et eorum qui nondum in hanc vitam venerunt, et eorum qui in ejus lege versantur, miseretur.
+\v 64 Item facilis est, qui facilitate utatur in eos qui peccant, tanquam in sua opera:
+\v 65 Et munificus, qui largiri velit quantum res postulat:
+\v 66 Et multae beneficentiae, qui tam multiplicia conferat beneficia, tum in eos qui nunc sunt, tum in eos qui fuerunt aut futuri sunt.
+\v 67 Nisi enim multa fuerit usus beneficentia, non reviviscet mundus cum his qui eum possessuri sunt.
+\v 68 Condonat item: nisi enim pro sua bonitate condonaret, ut qui culpam commiserunt, suis criminibus leventur, non posset vel decies millesima pars hominum reviviscere:
+\v 69 Et nisi judex sermone suo curatis ignosceret, ac tot crimina deleret,
+\v 70 Fortassis ex innumerabili multitudine vix superessent perpauci.
+\c 8
+\cd Ad Jovam Esdras veniam deprecans. Jovana in hominem providentia, cum, clementia. Pro suis popularibus deprecans Esdras. Mortales omnes in Deum peccantes. Indicta signa, non tempora.
+\p
+\v 1 TVm ille rursum mihi: Hoc aevum, inquit, fecit Supremus propter multos, futurum autem propter paucos.
+\v 2 Dicam autem apud te similitudinem, Esdra. Quemadmodum si terram interroges, dicet tibi se multum terrae praebere, unde fiant fictilia: sed paululum pulveris, unde fiat aurum: sic se habet praesentis aevi negocium,
+\v 3 Multis quidem creatis, sed paucis servandis.
+\v 4 At ego: Hauri ergo, o anima mea, sensum, et vora prudentiam,\f + \fr 8:4 \fq Hauri ergo, o anima mea \ft Si pauci servandi sunt, ego in paucis non ero, quippe non justus. Itaque mihi in hac vita discendum est: nam de futura actum est.\f*
+\v 5 Postquam audiendi ac vaticinandi cupiditate venisti: nec enim tibi datum est amplius, quam vivendi spacium.
+\v 6 O Domine, nisi mihi permittas ut te oremus, nostrisque cordibus et sensibus semen ac cultum, unde fructus existat, adhibeas: unde nam possit quisquam corruptus vivere, qui hominis locum sustineat?\f + \fr 8:6 \fq Nisi mihi permittas. \ft Nisi tu nos bonos reddas, non potest hominum quisquam servari, quum sint omnes sontes.\f*
+\v 7 Nam et tu solus es, et nos unum sumus manuum tuarum opificium, ut dixisti:
+\v 8 Quumque jam in utero formatum corpus est, eique membra praestitisti, conservatur igni et aqua tuum opificium, et novem mensibus patitur res a te formata, id quod a te in ea creatum est.
+\v 9 Et quod servat autem, et quod servatur utrumque servatur: servatusque porro uterus, tandem reddit quae in eo adoleverunt.
+\v 10 Curas enim tu ex ipsis membris, hoc est mammis, praebendum lac subrumi foetui,
+\v 11 Vt quod formatum est, nutriatur aliquandiu, ut eum postea tua benignitate componas.
+\v 12 Eum tua justitia enutris, lege erudis, judicio corrigis, et tanquam rem a te creatam necas,
+\v 13 Eundemque ut opus tuum revocas in vitam.
+\v 14 Quod si perdis eum, qui tantis laboribus est conformatus, facile est tuo jussu perfici, ut et id quod factum est, servetur.
+\v 15 Quamobrem, Domine, dicam non de cunctis hominibus (nam de caeteris tu potius videris)
+\v 16 Sed de populo tuo, cujus vicem ego doleo: de haereditate tua, propter quam lugeo: de Israelitis, de Jacobeis, quorum vicem doleo, ac aegre fero.
+\v 17 Ingrediar, inquam, te tum pro me, tum pro iis orare, quoniam video lapsus nostros, qui inhabitamus terram.
+\v 18 Audivi autem, quam celeriter venturus sit judex futurus:
+\v 19 Quapropter audi vocem meam, et attende sermonem meum, dum loquor apud te.
+\p
+\v 20 Sequitur oratio Esdrae priusquam animo excederet: Domine, inquam, qui sempiternus permanes, cujus oculi in sublime per aerem elati sunt,
+\v 21 Cujus solium inaestimabile, gloria incomprehensibilis est: cui angelorum trepidus astat exercitus,
+\v 22 Quorum cura circa ventum ignemque versatur: cujus oratio vera, et dicta constantia sunt: cujus jussum potens, et institutum terribile:
+\v 23 Cujus aspectus undas exiccat, et indignatio liquefacit montes, et certa fides est:
+\v 24 Exaudi tui cultoris orationem, ausculta figmenti tui preces,
+\v 25 Qui donec vivam loquar, donec sentiam fabor.
+\v 26 Ne specta tui delicta populi, sed eos qui tibi vere serviunt.
+\v 27 Ne intende in impia gentium studia: sed qui oracula tua inter dolores tuentur.
+\v 28 Ne eorum rationem habe, qui se erga te gerunt perfide: sed eos recordare, qui tenent ad arbitrium tuum religionem.
+\v 29 Noli eos perdere, qui brutis sunt moribus, sed eos respice qui legem tuam praeclare docent.
+\v 30 Ne eis succense qui bestiis pejores habentur: sed eos dilige, qui semper tuae justitiae confidunt, et gloriae.
+\v 31 Nam nos quidem majoresque nostri, ejusmodi laboramus morbis, ut tu propter nos nocentes sis appellandus misericors.
+\v 32 Si enim volueris misereri nostri, fiet ut vocere misericors, nobis quidem justitiae opera non habentibus.
+\v 33 Nam justi quidem, quibus sunt opera multa reposita, ex suis ipsorum operibus mercedem accipient.
+\v 34 Quid est enim homo, ut ei succenseas? quid est mortale genus, ut te ei tam acerbum praebeas?
+\v 35 Certe enim nemo nascitur, qui non impie agat: nemo extat, qui non delinquat.
+\v 36 Enimvero hoc ipso praedicabitur justitia bonitasque tua, Domine, si eorum misertus fueris, qui recte factorum facultatem non habent.
+\v 37 Tum ille mihi respondens: Recte nonnulla loquutus es, inquit: et ut habent verba tua, sic fiet.
+\v 38 Nec enim vere animadvertam in nocentum mores ante mortem, ante judicium, ante exitium:
+\v 39 Sed me justorum moribus oblectabo, memor et peregrinos esse, et conservandos, ac remunerandos.
+\v 40 Vt ergo dixi, sic se res habet.
+\v 41 Vt enim agricola spargit ille quidem in terra multa semina, pangitque frequentes plantas, sed non suo tempore omnia sata evadunt, nec omnia plantata radicantur: sic et in orbe sati non omnes servabuntur.
+\v 42 Tum ego sic subjeci: Si placet, ego loquar.
+\v 43 Quemadmodum semen agricolae, nisi enatum fuerit, aut tempestive tuam acceperit pluviam, aut si pluviae multitudine fuerit corruptum, perit:
+\v 44 Sic etiam homini accidit, qui manibus tuis formatus est, et cujus tu exemplum nominatus: siquidem et tu ei assimilaris, propter quem omnia formasti, et ipsum cum agricolae semine comparas.\f + \fr 8:44 \fq Ei assimilaris. \ft Comparas te cum homine agricola, qui homines seras, sicut agricola semen.\f*
+\v 45 Ne saevi in nos sed parce tuis, et haereditatis tuae miserere, tu qui es erga opificium tuum misericors.
+\v 46 At ille mihi respondens: Alia, inquit, in praesentia agenda sunt, alia in futurum.\f + \fr 8:46 \fq Alia in praesentia agenda sunt. \ft Miserebor quidem, ut tu postulas, sed nondum tempus est. Et suo quidque tempore agendum est.\f*
+\v 47 Multum sane ab eo abes, ut possis plus opificium meum diligere, quam ego. Et ad te quidem frequenter accedo, sed ad injustos nunquam.
+\v 48 Ideo autem in precio es apud Supremum, quoniam tu te, sicuti decet, summittis, nec eum te judicas, ut inter justos magnopere glorieris.
+\v 49 Itaque multis et miseris afficientur calamitatibus, qui postremi in orbe degent, quod se superbissime gesserint.
+\v 50 Tu autem disce tibi, tuique similium gloriae studeto.
+\v 51 Vobis enim apertus est paradisus, plantata vitalis arbor, praeparatum futurum tempus, praeparata abundantia, aedificata urbs, explorata requies, perfecta bonitas, perfecta sapientia.
+\v 52 Vobis nihil rei est cum radice mali: vobis detracta est infirmitas atque tabes, et in orci oblivionem fugit interitus:
+\v 53 Ac praeteritis doloribus, exhibetur ad extremum thesaurus immortalitatis.
+\v 54 Ne pergas igitur sciscitari de eorum multitudine, qui perituri sunt.
+\v 55 Nam et ipsi libertatem adepti, Supremum spernunt ejus legem contemnentes, et vias relinquentes.
+\v 56 Accedit eo, quod ejus justos opprimunt,
+\v 57 Animo negantes esse Deum, idque quum se morituros sciant.
+\v 58 Vt enim vos excipient, quae supra dicta sunt: sic eos sitis et cruciatus, quae praeparata sunt. Non enim voluit hominem perire:
+\v 59 Sed ipsi creati, creatoris sui nomen coinquinant, ingrati in autorem vitae suae.
+\v 60 Quapropter judicium meum jam propinquat:
+\v 61 Id quod non cuivis, sed tibi, paucisque tui similibus, demonstravi.
+\v 62 Tum ego: Tu quidem nunc, Domine, inquam, mihi signa multa demonstrasti, quae ad extremum editurus es: sed quo tempore, non demonstrasti.
+\c 9
+\cd Invisurus universum Deus. Cruciandi impii rationes latentes. Pauci felicitandi. Floribus vescens vates. Ad Jovam Esdras. Plorans mulier. Filius exoptatus mortuus.
+\p
+\v 1 TVm ille mihi respondens: Metire tempus per semetipsum, inquit, et quum videris aliquam praedictorum signorum partem praeteriisse,
+\v 2 Tum intelliges id esse tempus, quo invisurus est Supremus orbem a se factum.
+\v 3 Quumque extiterint in orbe terrae motus, et populorum turbatio,
+\v 4 Tunc intelliges de iis loquutum fuisse Supremum a temporibus quae jam olim ante te fuerunt.
+\v 5 Sicut enim quicquid in orbe fit, id et initium habet et exitum, eumque manifestum:
+\v 6 Sic et Supremi tempora initia habent prodigiis praeclarisque factis manifesta, et exitus actione ac signis.
+\v 7 Quisquis autem evaserit, suisque factis ac fide, qua credideritis, potuerit effugere,
+\v 8 Is ex supradictis periculis supererit, et meam salutem videbit in terra finibusque meis, qui me ceu sacrum a mundo secreverim.
+\v 9 Ac tum miseri erunt, qui nunc abutuntur meis institutis, et in tormentis agent, qui ea contemptim rejiciunt.
+\v 10 Nam qui me non agnoverint, viventes beneficia consequuti,
+\v 11 Et qui legem meam fastidierint, quum adhuc libertatem haberent, quumque esset adhuc eis apertus poenitentiae locus, non attenderint, sed spreverint,
+\v 12 Iis erit post mortem in cruciatu cognoscendum.
+\v 13 Porro tu noli curiosius quaerere, quomodo cruciandi sint impii:
+\v 14 Sed quaere, quomodo justi servandi sint, et quorum sit seculum, et propter quos seculum, aut quando.
+\v 15 At ego: Jamdudum dixi, inquam, et nunc dico, posthac dicturus idem, plures esse perituros, quam servandos:
+\v 16 Quemadmodum plus est fluctus, quam gutta. Et ille:
+\v 17 Qualis ager, inquit, mihi talia et semina: et quales flores, tales et colores:
+\v 18 Et qualis opifex, tale et opificium: et qualis agricola, talis cultura, quoniam tempus erat seculi.
+\v 19 Ergo quum his qui nunc sunt, ante conditum mundum pararem, in quo habitarent, nemo mihi contradicebat:
+\v 20 Tunc enim quisque, at nunc creatorum in hoc condito mundo, seminario perpetuo, et lege inexplicabili, corrupti sunt mores.\f + \fr 9:20 \fq Tunc enim quisque. \ft Videtur hoc velle dicere, Tunc omnia parebant: ut sit masculinum pro neutro, ab Hebraeo Chol.\f*
+\v 21 Igitur mundum considerans, animadverti periculum esse ab exortis in eo moribus: quo viso, multum ei peperci, mihique acinum ex uva, et plantarium ex tam copioso genere servavi.
+\v 22 Pereat ergo multitudo, quae frustra nata est: et servetur meus acinus, atque plantarium, quod multo cum labore feci.
+\v 23 Tu vero si porro septem alios dies transegeris, (non jejunabis autem in eis,
+\v 24 Sed in floridum profectus campum, ubi nulla domus aedificata sit, vesceris duntaxat campi floribus, neque carnem gustabis, neque bibes vinum, sed tantum floribus uteris,
+\v 25 Supremum sine intermissione precans) veniam eo, colloquarque tecum.
+\v 26 Igitur profectus ego, ut ille mihi dixerat, in campum qui vocatur Ardath, mansi ibi in floribus, vescens herbis terrestribus, quarum cibus mihi saturitatem attulit.
+\v 27 Exactis autem diebus septem, quum mihi in gramine recubanti, mens iterum, ut antea, turbaretur,
+\v 28 Coepi aperto ore apud Supremum sic verba facere:
+\v 29 O Domine, tu te nobis ostendens, apparuisti majoribus nostris in inaccessa infructuosaque solitudine, quum ex Aegypto emigrassent:
+\v 30 Eosque Israelitas, Jacobi progeniem, monuisti, ut te audirent, tuaque dicta attenderent:
+\v 31 Te enim legem tuam in eis seminaturum esse, quae fructum in eis ederet, ex quo gloriam essent adepturi sempiternam.
+\v 32 Verum majores nostri acceptam legem non exequuti sunt, nec tua jura conservarunt, itaque non comparuit fructus legis: nec enim poterat, quippe tuus.
+\v 33 Nam qui acceperunt, perierunt, qui non custodierint quod fuerat in eis seminatum.
+\v 34 Solet autem fieri, ut quum acceperit terra semen, vel navem mare, vel vas aliquod cibum aut potionem,
+\v 35 Eo pereunte in quo seminatum est, aut in quod aliquid immissum est, pereat simul id quod seminatum aut immissum ac positum est, nec apud nos remaneant, quae illis capiebantur. Sed in nobis non ita fit.
+\v 36 Siquidem nos qui legem accepimus peccando periimus, nostrumque cor, quod eam accepit:
+\v 37 At lex non periit, sed vim suam retinuit.
+\v 38 Haec cum animo sermocinans, oculos retro vertissem, vidi in dextera parte mulierem, quae magna voce lugens, plorabat cum gravi animi dolore, discissis vestimentis, pulvere consperso capite.
+\v 39 Itaque omissis, quibus intentus eram, cogitationibus, conversus ad eam dixi:
+\v 40 Quid fles? aut quid animo doles?
+\v 41 Et illa: Sine me, mi Domine, inquit, deflere meipsam, et dolori indulgere: nam vehementi animi moerore graviter angor.
+\v 42 Cui ego: Quid tibi accidit, inquam? dic mihi.
+\v 43 Et illa: Sterilis fueram, inquit, Domine, neque pepereram, habens maritum per annos triginta:
+\v 44 Quibus triginta annis quum Supremum per singulas horas atque dies, interdiu noctuque comprecata forem,
+\v 45 Accidit post annos triginta, ut me Deus exaudiverit, meamque miseriam et calamitatem respiciens, mihi filium dederit: quo quidem valde delectati sumus ego virque meus, et omnes cives mei, numenque multum celebravimus.
+\v 46 Eum ego multo cum labore nutrivi:
+\v 47 Quumque adolevisset, et eo venisset, ut ducturus esset uxorem, egi convivii diem.
+\c 10
+\esb
+\p Filii lugentis mulieris mors. Matris moeror ac luctus. Vatis ad lugentem increpatio, consilium fidele. Lugentis fulgor vati formidabilis. Mulier non visa. Vrbs inde surgens. Ad vatem perterritum Angelus. Mulier Sionem referens. Consolatus Esdram Vriel.
+\esbe
+\p
+\v 1 SEd accidit, ut ingressus in thalamum suum filius meus, caderet, ac moreretur, quum quidem omnes evertissemus lumina.
+\v 2 Deinde quum omnes mei cives ad me consolandam surrexissent, quievi usque ad sequentis diei noctem.
+\v 3 Et postquam omnes consolandi mei, ut quiescerem, finem fecerunt, surrexi noctu, et aufugi, venique ut vides, in hunc campum,
+\v 4 Et cogito jam non reverti in urbem, sed hic permanere, et neque cibum neque potionem capere, sed sine intermissione lugere ac jejunare, donec moriar.
+\v 5 Tum ego omissis, in quibus eram sermonibus, ei cum iracundia respondi his verbis:
+\v 6 O omnium mulierum stultissima, non vides luctum nostrum, et quae nobis contingunt?
+\v 7 Nam Sion mater nostra, omni moerore et miseria afflicta, luget gravissime.
+\v 8 Et nunc quum moesti lugeamus omnes, quippe omnes tristia patientes, tu unum filium moeres?
+\v 9 Interroga enim terram, et dicet tibi, se eam esse, quae debeat lugere casum tam multorum in ea nascentium.
+\v 10 Quum enim ex ipsa ab initio nati sint omnes, et alii porro orituri, abeunt pene omnes in interitum, exitiumque fit eorum tantae multitudinis.
+\v 11 Vtram igitur par est lugere magis? hancne quae tantam multitudinem amittit? an te, quae unius causa doles?
+\v 12 Quod si mihi dices: At non est planctus meus terrae similis: nam ego ventris mei foetum perdidi, quem cum aerumnis ac doloribus genitum pepereram,
+\v 13 Quum terrae (ut est terrae natura) multitudo praesens, ut fit, abeat:
+\v 14 Respondebo, sicut tu cum labore peperisti, sic et terram dare fructum suum homini, ei qui eam ab initio excoluit.
+\v 15 Quamobrem comprime apud temetipsam dolorem tuum, et fortiter fer qui tibi contigerunt casus.
+\v 16 Si enim Dei decretum approbaveris, ejusque consilium tempestive admiseris, ex eo laudem invenies.
+\v 17 Quapropter in urbem ad virum tuum te confer.
+\v 18 At illa: Non faciam, inquit, nec in urbem me recipiam, sed hic moriar.
+\v 19 Tum ego pluribus cum ea agere pergens:
+\v 20 Noli istud facere, inquam, sed obsequere suadenti. Quot enim casus Sionis? consoletur te dolor Hierosolymae.
+\v 21 Vides enim nostrum fanum in vastitatem redactum, eversam aram, templum dirutum,
+\v 22 Oppressos cantus, tacere carmina, periisse laetitiam, candelabri lumen extinctum, direptam arcam oracularem, sacrarium pollutum, pene profanatum nomen a quo nuncupamur, nostros liberos contumelia affectos, sacerdotes crematos, Levitas abactos in captivitatem, stupratas virgines, violatas uxores, justos raptos, parvulos perditos, juvenes servire, milites debilitatos,
+\v 23 Et quod est omnium maximum, insigne Sionis, quae sua gloria privata est, quippe quae sit in hostium nostrorum manus tradita.
+\v 24 Quamobrem tu excute tantum istum moerorem, et tot dolores depone, ut tibi reconcilietur numen, ac requiem et laxamentum laborum afferat Supremus.
+\v 25 Haec me ei dicente, accidit ut subito fulgeret ejus facies atque species, aspectusque coruscus fieret, adeo ut ad eam valde expavescerem.
+\v 26 Ac dum quidnam id esset cogito, ecce tantum illa repente tantique terroris sonitum voce emisit, ut eo mulieris sono terra commoveretur.
+\v 27 Deinde aspicienti mihi, mulier nusquam comparebat, sed urbs construebatur, apparebatque magnorum fundamentorum locus. Itaque territus magna voce exclamavi:
+\v 28 Vbi est, inquam, Vriel angelus, qui primum ad me venit? nam is me in hunc tantum mentis excessum adduxit, ubi ad extremum mihi periit res, et preces turpiter ceciderunt.
+\v 29 Haec loquente me, supervenit ille mihi,
+\v 30 Quem quum ceu mortuum, jacentem, et exanimatum vidisset, prehensum dextera mea confirmavit, et in pedes erectum, sic alloquutus est:
+\v 31 Quid tibi est? cur mente animique sensu turbatus es? quid conturbaris? Cui ego:
+\v 32 Quoniam tu me dereliquisti, qui quidem tua dicta exequutus sum, profectus in campum ubi vidi quod me non posse enarrare video.
+\v 33 Et ille: Sta viriliter, inquit mihi, et ego te commonebo. Cui ego:
+\v 34 Loquere tu mecum, mi Domine: noli me derelinquere, ne frustra moriar:
+\v 35 Nam et vidi quae nesciebam, et audio quae nescio,
+\v 36 Nisi forte fallitur meus sensus, animusque somniat.
+\v 37 Quapropter oro te, ut mihi tuo declares hunc mentis excessum. Tum ille mihi respondens:
+\v 38 Audi me, inquit, dum te doceo, et de eis quae times, dissero: nam tibi Supremus multa patefacit arcana.
+\v 39 Vidit rectum institutum tuum, qui propter populares tuos sine intermissione moereres, et Sionis vicem tantopere doleres.
+\v 40 Haec est ergo visionis interpretatio, quae tibi paulo ante apparuit.
+\v 41 Quam vidisti lugentem, conatus es consolari:
+\v 42 At nunc jam mulieris speciem non vides, sed visa tibi est urbs aedificari.
+\v 43 Quod autem tibi casum filii sui narrabat, haec est explicatio.
+\v 44 Haec mulier, quam tu vidisti, Sion est. Quod autem tibi dixit ea, quam modo ut urbem construi cernebas,
+\v 45 Quod inquam tibi dixit, se annos triginta fuisse sterilem: id eo pertinet, quod fuerunt, scilicet anni triginta, quum in ea nondum fieret res divina.
+\v 46 Quibus annis triginta exactis, construxit urbem Solomo, remque divinam fecit: tunc fuit, quum peperit sterilis filium.
+\v 47 Quod autem tibi dixit, eum se laboriose nutrivisse, ea est habitatio Hierosolymis.
+\v 48 Rursumque quod tibi dixit, filium suum ingressum thalamum suum, fortuito casu lapsum interiisse, ea est quae contigit ruina Hierosolymae.
+\v 49 Quod autem illius formam vidisti, et quoniam filium lugeret, eam consolari conatus es, denique de iis quae contigerunt, haec tibi sunt aperienda.
+\v 50 Videns scilicet Supremus, te propter eam animo moerere, totoque pectore angi, ostendit tibi ejus gloriae claritatem, decorisque pulchritudinem.
+\v 51 Nam ideo te in campo manere jussi, ubi nullum esset domus aedificium.
+\v 52 Sciebam enim Supremum haec tibi ostensurum esse:
+\v 53 Propterea jussi, ut venires in agrum, ubi nullum esset aedificii fundamentum.
+\v 54 Nec enim poterat opus humani aedificii eo sustineri loco, ubi Supremi urbs demonstranda foret.
+\v 55 Quocirca noli timere, aut animo expavescere: sed ingressus vide aedificii splendorem ac magnitudinem, quantum tibi licet oculorum acie videre:
+\v 56 Postea audies quantum aurium tuarum auditu tibi audire fas est.
+\v 57 Nam tu in primis beatus es, et homo paucorum apud Supremum vocaris.
+\v 58 Manebis autem hic crastina nocte,
+\v 59 Et tibi objiciet Supremus summarum rerum visa, quas faciet Supremus terrae incolis, postremis temporibus.
+\v 60 Itaque ego noctem illam, et sequentem dormivi, sicut ille mihi mandaverat.
+\c 11
+\cd Visio aquilae ex mari, alae, capita, pennae contrariae. Aquilae verba. Regna pennarum diversa. Capitum duorum concretio, Leo rugiens e sylva ad aquilam. Aquilae tandem excidium.
+\p
+\v 1 VIsus sum autem mihi videre in somnis ascendentem ex mari aquilam, duodecim habentem pennatas alas, et tria capita:
+\v 2 Quam videbam in totum orbem alas suas expandere, et omnes coeli ventos confertim in eam flare.
+\v 3 Deinde vidi de pennis ejus nascentes contrarias pennas, quae in minutas exiguasque pennulas evadebant.
+\v 4 Et ejus quidem capita quiescebant, medio capite caeteris majore, quod tamen cum eis quiescebat.\f + \fr 11:4 \fq Quod tamen cum eis quiescebat. \ft Legitur, Sed et ipsa. Qui error ex eo videtur manare, quod in Graeco sermone caput est foeminini generis, κεφαλή.\f*
+\v 5 Eam aquilam vidi suis volare pennis, et in orbe regnare in ejus habitatores:
+\v 6 Eique omnia sub coelo ita esse subjecta, ut nemo eorum, quicunque sunt in terris creati, ei contra veniret.
+\v 7 Deinde vidente me, constitit in ungues suos aquila, emisitque pennis suis vocem, dicens:
+\v 8 Nolite omnes simul vigilare: dormite suo quisque loco, et suo quisque tempore vigilate,
+\v 9 Capita autem serventur ad extremum.
+\v 10 Animadverti autem vocem, non ex ejus capitibus exire, sed ex medio corpore:
+\v 11 Numeransque contrarias ejus pennas, deprehendi octo:
+\v 12 Deinde vidi surgere a dextera parte unam pennam, quae toto orbe regnavit.
+\v 13 Quumque regnaret, venit ei finis, ita ut ejus vestigium nusquam appareret.
+\v 14 Deinde extitit altera, quae regnavit, et ea quidem multo tempore tenuit.
+\v 15 Quumque regnasset, ejus finis venit, ita ut nusquam esset, quemadmodum prior.
+\v 16 Est autem ad eam emissa vox dicens: Audi tu, quae tandiu tenuisti orbem: haec ego tibi nuncio, antequam incipias nusquam esse.
+\v 17 Nemo post te non modo tempus tuum, sed ne dimidium quidem tenebit.
+\v 18 Deinde extitit tertia, quae postquam principatum, sicut et priores, tenuit, ipsa quoque evanuit.
+\v 19 Atque idem contingebat omnibus aliis singulatim, ut principatum gererent, rursumque abolescerent.
+\v 20 Deinde spectante me per intervalla temporis, pennae sequentes erigebantur a dextera parte, ut tenerent et ipsae principatum, et ex his erant quae tenerent, sed quae statim evanescerent:
+\v 21 Nonnullae etiam earum erigebantur, sed principatum non obtinebant.
+\v 22 Postea animadverti nusquam extare duodecim pennas, et duas pennulas,
+\v 23 Et nihil in aquilae corpore superesse, nisi duo quiescentia capita, et sex pennulas.
+\v 24 Deinde ex sex pennulis vidi recedere duas, et sub capite, quod erat ad dexteram partem manere, quatuor in loco suo manentibus.
+\v 25 Deinde vidi quum subalares erigere se, et principatum occupare conarentur,
+\v 26 Quarum una erecta quidem est, sed statim evanuit:
+\v 27 Itemque sequentes velocius, quam priores, evanuerunt.
+\v 28 Deinde vidi duas quae supererant, ipsas quoque inter sese regnare conantes,
+\v 29 Quod conantibus eis, interea unum quiescentium capitum, quod erat medium, expergefiebat:
+\v 30 Erat autem hoc duorum capitum majus.
+\v 31 Tum animadverti duo capita secum coalescere: conversumque caput cum comitibus suis, comedit subalares duas, quae regnum affectabant.
+\v 32 Hoc autem caput totum orbem perterruit, et in eo orbis incolis multa cum vexatione imperavit, et potentatum tenuit orbis terrarum supra omnes alas quae fuerant.
+\v 33 Postea vidi medium quoque caput, ut et alas, subito evanescere,
+\v 34 Superantibus duobus capitibus, quae et ipsa similiter in orbem, et orbis incolas, regnum tenuerunt.
+\v 35 Deinde animadverti a dexterae partis capite laevum devorari,
+\v 36 Et vocem audivi dicentem mihi: Prospice in adversum, et quod vides, considera.
+\v 37 Vidi autem quendam quasi concitatum ex sylva leonem rugientem, qui humana voce sic affabatur aquilam.
+\v 38 Audi tu, dum ego te ex Supremi mandato alloquor.
+\v 39 Tu nimirum id es, quod de quatuor animalibus (quibus regnum in meum orbem tribui, ut per ea veniret finis eorum temporum) superasti,
+\v 40 Et quartum exortum, omnia superiora animalia devicisti, et orbis seculum potentatu, magno cum terrore tenuisti,
+\v 41 Totumque orbem cum gravissima vexatione tenuisti, ac tanto tempore orbem terrarum fraudulenter inhabitasti, hominesque non ex aequo rexisti.
+\v 42 Nam mansuetos vexasti, quiescentes laesisti, dilexisti mendaces, destruxisti habitationes hominum frugi, et eorum muros dejecisti, qui tibi non nocebant.
+\v 43 Itaque contumelia superbiaque tua ad supremum numen pervenit,
+\v 44 Aspexitque Supremus superba tempora, quae ecce finita sunt, completaque tua scelera.
+\v 45 Propterea peri tu, aquila, cum tuis horribilibus alis, pessimis pennulis, malis capitibus, deterrimis unguibus,
+\v 46 Denique cum toto isto corpore nequam, ut recreetur totus orbis, et a tua vi liber, eo evadat, ut aequitatem misericordiamque speret sui conditoris.
+\c 12
+\esb
+\p Caput evanescens aquilae. Conflagrans ales. Vatis trepidatio. Ad Jovam supplex vates. Visionis explicatio. Regna XII. Arcana solus audiens Esdras. Conscribenda, et docenda cuncta. Ad Esdram populares. Consolatus populum Esdras. Septem dierum pastus ex floribus.
+\esbe
+\p
+\v 1 INterea leone aquilam his verbis alloquente, animadverti reliquum caput evanescere:
+\v 2 Necnon quatuor alas illas, quae ad illud transierant, et ad regnandum surrexerant, quarum fuerat exile regnum, tumultusque plenum.
+\v 3 Eas, inquam, petire vidi, et totum corpus aquilae conflagrare, orbe vehementer expavescente. Hic ego prae turbatione, et mentis excessu, gravique timore expergefactus, sic cum animo meo loquutus sum:
+\v 4 En tu mihi hujus rei causa es, qui Supremi scrutere rationes.
+\v 5 Quum igitur adeo fatigatus animo, et mente invalidus sim, ut prae tanto metu, quo sum hac nocte perculsus, ne paululum quidem virtutis in me sit,
+\v 6 Orabo Supremum, ut me confirmet ad extremum.
+\v 7 Dominator Domine, inquam, si apud te gratia valeo, si apud te cum primis justus habeor, aut certe si in conspectum tuum meae perveniunt preces,
+\v 8 Confirma me, mihique tuo visum hoc horribile interpretando enuclea, ut plenissime consoleris animum meum:
+\v 9 Quandoquidem me dignum habuisti, cui postrema temporum ostenderes.
+\v 10 Tum ille: Haec est, inquit, hujus visi interpretatio.
+\v 11 Quam vidisti ex mari ascendentem aquilam, id visum est quod Danieli fratri tuo per visum ostensum est,
+\v 12 Sed non etiam declaratum: ideo ego tibi nunc interpretabor.
+\v 13 Futurum est ut existat in orbe regnum, cujus terror erit omnibus id antegressis regnis acrior.
+\v 14 In eo regnabunt duodecim reges singulatim,
+\v 15 Quorum secundus regnum adeptus, diutius tenebit, quam quisquam ex duodecim.
+\v 16 Haec est interpretatio, duodecim alarum, quas vidisti.
+\v 17 Quam autem vocem loquentem audisti, non ex ejus capitibus, sed ex medio corporis exeuntem,
+\v 18 Haec fore significat, ut post illius regni tempus, nascantur non mediocres contentiones, adeo ut propemodum cadat, neque tamen tum cadat, sed in pristinum restituatur statum.
+\v 19 Quod autem vidisti subalares octo cohaerentes ejus alis, significat fore,
+\v 20 Vt existant in eo reges octo, quorum erunt tempora brevia, et anni citati.
+\v 21 Et eorum duo quidem peribunt, ac propinquante medio tempore, quatuor servabuntur ad tempus instante jam ejus finis tempore: duo autem ad extremum servabuntur.
+\v 22 Quod autem vidisti tria capita quiescentia, haec est significatio.
+\v 23 Sub ejus extremum suscitabit Supremus tria regna, et revocabit in ea multa,
+\v 24 Quae quidem orbi et orbis incolis majore cum vexatione imperabunt, quam quisquam superiorum: ideoque aquilae capita vocantur,
+\v 25 Quoniam ejus scelera instaurabunt, eique extremam manum imponent.
+\v 26 Quod autem vidisti caput majus evanescere, significat eorum unum in lecto suo illum quidem, sed cum cruciatu moriturum:
+\v 27 Nam duo superstites gladio conficientur.
+\v 28 Alter enim gladio socium conficiet, casurus et ipse tandem gladio.
+\v 29 Quod autem vidisti duas subalares ad dexterae partis caput transeuntes,
+\v 30 Haec est interpretatio. Hi sunt quos in finem ejus reservat Supremus, hoc est regnum exile, et turbarum plenum.
+\v 31 Quem vidisti autem leonem ex sylva experrectum ac rugientem, et cum aquila loquentem, eamque et ejus flagitia omni oratione sua, sicut audivisti, arguentem:
+\v 32 Hic est ventus, quem Supremus adversus eos, et eorum scelera, reservat ad extremum, qui eos coarguet, eorumque nequitiam coram convincet.
+\v 33 Sistet enim eos judicio vivos, et quum coarguerit, puniet.
+\v 34 Nam meorum quidem reliquos per aerumnas liberabit, qui meis in finibus evaserint, et eos oblectabit, donec ultima judicii dies veniat, de qua tibi loquutus sum principio.
+\v 35 Hoc est somnium quo tu usus es, et haec ejus notiones.
+\v 36 Ac tu quidem solus dignus habitus es, qui hoc Supremi arcanum scires.
+\v 37 Igitur haec, quae vidisti, omnia in libro scribe, et in abdito loco repone,
+\v 38 Eaque doceto popularium tuorum sapientes, quorum mentes scis haec arcana capere, ac custodire posse.
+\v 39 Tu autem dura hic adhuc dies alios septem, ut tibi ostendatur, quicquid Supremo visum fuerit. His ille dictis discessit a me.
+\v 40 Interea quum audivisset omnis populus, exactis septem diebus, me tamen in urbem non revertisse, coierunt ab infimis ad summos universi, et me aggressi, hujusmodi verbis alloquuti sunt.
+\v 41 Quid in te peccavimus? aut qua te affecimus injuria? ut nobis derelictis, maneres in hoc loco?
+\v 42 Nam tu solus nobis ex omni populo superes, quasi quaedam uva ex vinea, aut lucerna in obscuro loco, aut portus ac navis elapsa ex tempestate.
+\v 43 Parumne sunt nobis quae contigere mala?
+\v 44 Quod si tu nos derelinquis, quanto nobis melius esset in Sionis incendio conflagrasse?
+\v 45 Nec enim meliores sumus iis, qui ibi sunt mortui. Haec quum illi magna voce plorantes dicerent, ego respondi in hanc sententiam:
+\v 46 Bono este animo, Israelitae, et nolite moerere, Jacobi posteri.
+\v 47 Habet enim in memoria vos Supremus, neque vestri oblitum est numen in rebus adversis.
+\v 48 Nec ego vero dereliqui vos, aut a vobis discessi: sed in hunc locum veni, ut pro vastata Sione precarer, et misericordiam orarem vestro fano afflicto.
+\v 49 Quocirca redite domum: ego veniam ad vos post hosce dies.
+\v 50 Ita populus, sicuti jussi, profectus est in urbem.
+\v 51 Ego in campo, sicut ille mihi mandaverat, mansi septem dies, per quos dies floribus tantum terrestribus, et herbarum victu usus sum.
+\c 13
+\cd E mari ventus vehemens. Orbis totus contra hominem unum non ferro, sed spiritu pugnantem. Visionis explanatio. Tridui mora in campo.
+\p
+\v 1 TRansactis autem septem diebus, visus sum mihi per nocturnum somnium videre exurgentem ex mari ventum,
+\v 2 Qui ejus fluctus omnes conturbaret:
+\v 3 Deinde convalescentem illum hominem cum copiis coelestibus, ita ut quocunque vultum suum aspiciendi gratia converteret, tremerent quaecunque sub eo cernerentur:
+\v 4 Et quocunque ferretur ex ejus ore vox, arderent quicunque ejus audirent sonitus, quemadmodum pervastatur incendio grassante terra.
+\v 5 Deinde animadverti innumerabilem hominum multitudinem, a quatuor coeli plagis coire ad oppugnandum hominem, qui ex mari extiterat,
+\v 6 Quem quidem vidi in magnum montem, quem ipse sibi exciderat, evolare,
+\v 7 Qui mons, ex qua regione aut loco excisus esset quum videre studerem, non potui:
+\v 8 Postea vidi omnes, qui ad eum oppugnandum convenerant, pertimescentes illos quidem, sed tamen audentes pugnare.
+\v 9 Ad ille ut vidit venientis impetum multitudinis, non extulit manum suam, nec ense usus est, aut ullo belli telo,
+\v 10 Sed (ut vidi) duntaxat misit ex ore suo quendam quasi flatum ignis, ex labiis suis flammantem spiritum, et ex lingua scintillas ac procellas ejaculans,
+\v 11 Quae omnia commixta simul, scilicet flatus ignis, flammeus spiritus, et procellarum vis, irruerunt cum impetu in multitudinem, quae erat parata pugnare, et omnes ita cremati sunt, ut subito ex innumerabili multitudine nihil extaret, praeter pulverem tantum, nidoremque fumi: quo viso equidem extimui.
+\v 12 Deinde vidi ipsum hominem de monte descendentem, et vocantem ad se multitudinem aliam pacatam:
+\v 13 Ad quem accedebant homines multi, partim vultu hilari, partim moesto, nonnulli vincti, alii nonnullos obvios adducentes. Tum ego prae tanto pavore aeger, expergefactus, sic loquutus sum:
+\v 14 Tu qui principio mihi tuo haec miracula demonstrasti, meque dignum habuisti cujus preces admitteres,
+\v 15 Nunc quoque mihi somnium hoc interpretatione explana.
+\v 16 Quantum enim animo conjicio, miseri futuri sunt qui erunt illo tempore superstites: sed multo miseriores, qui non erunt:
+\v 17 Nam qui superstites non erunt, dolebunt.
+\v 18 Intelligo nunc quae in postrema tempora immineant, et quae sint vel illis, vel superstitibus eventura.
+\v 19 Sunt enim in magna pericula multasque res adversas venturi, sicut ostendunt haec somnia.
+\v 20 Attamen tolerabilius est periclitantem eo venire, ut nunc videam quae futura sint in posterum, quam veluti quandam in mundo nubem transire,
+\v 21 Tum ille mihi sic respondit: Et visionis interpretationem tibi dicam, et quae postulas aperiam.
+\v 22 Quod de superstitibus dixisti, sic est interpretandum.
+\v 23 Qui periculum illo tempore pertulerit, is se servaverit: qui in periculum inciderint, hi sunt qui opera fidemque praestant Omnipotenti.
+\v 24 Itaque scito beatiores fore superstites, quam mortuos.
+\v 25 Hae sunt visionis sententiae:
+\v 26 Quod vidisti virum ex meditullio maris ascendentem, hic est quem multis temporibus reservat Supremus, qui per semetipsum liberabit opificium suum, Idemque componet superstites.
+\v 27 Quod autem vidisti ex ejus ore prodire quendam quasi spiritum, ignemque et procellam:
+\v 28 Quodque nec ensem, nec ullum bellicum tenebat telum, sed impetu suo multitudinem perdidit, quae eum venerat oppugnatum, sic est interpretandum.
+\v 29 Erit tempus illud, quum degentes in terris curabit liberandos Supremus,
+\v 30 Incolisque terrae mentes attonitas suo reddet adventu.
+\v 31 Conabuntur autem alii alios expugnare, civitas civitatem, regio regionem, gens adversa genti, regnumque regno.
+\v 32 Quum autem haec fient, et contigerint signa, quae ego tibi superius ostendi, tunc patefiet filius meus, quem vidisti ut virum ascendentem.
+\v 33 Cujus audita voce, gentes omnes, omisso suo quique in patria bello, quod inter sese gerent,
+\v 34 Convenient eodem, multitudine innumerabili, sicut ad eum oppugnandum venturi.
+\v 35 At ipse in Sionis montis cacumine stabit.
+\v 36 Sion autem veniet, et omnibus ostendetur parata ac constructa, sicut excisum sine manibus montem vidisti.
+\v 37 Ipse vero filius meus, mores et scelera coarguet eorum hominum, qui propter ingenii sui pravitatem venient in tempestatem,
+\v 38 Et cruciamenta flammarum similia, quibus cruciandi sunt, eosque nullo negocio per legem perdet, igni consimilem.
+\v 39 Quod autem vidisti colligentem ad se aliam pacatam multitudinem,
+\v 40 Hae sunt decem tribus, ex patria sua relegatae, Oseae regis tempore, quem captivum abduxit Salmanasar Assyriae rex, qui illos flumen traductos in alienam terram transtulit.
+\v 41 Illi vero consilium ceperunt, relicto gentium vulgo, in ulteriorem et nunquam humano generi habitatam regionem proficisci,
+\v 42 Et vel ibi exequi jura sua, quae in patria non fuerant exequuti.
+\v 43 Ingressi sunt autem per angustos aditus fluminis Euphratis.
+\v 44 Nam tum Supremus edens eis miracula, fluminis venas cohibuit, donec transiissent.
+\v 45 Fuit autem per eam regionem (quae vocatur Arsareth) faciendum longum iter unius anni et dimidii.
+\v 46 Tunc ibi consederunt usque ad tempus ultimum: unde quum erunt item redituri,
+\v 47 Sistet iterum Supremus venas fluminis, ut transire possint: hinc est, quod pacatam multitudinem vidisti.
+\v 48 Caeterum qui tuorum popularium supersunt, hi sunt, qui inveniuntur intra fines meos.
+\v 49 Fiet igitur, ut quum ille perdendam curabit earum quae coiverint gentium multitudinem, protegat eos qui ex populo supererunt,
+\v 50 Ac tum eis quamplurima portenta ostendat.
+\v 51 Tum ego: Dominator Domine, inquam, hoc mihi ostende, cur virum viderim ex medio maris ascendentem.
+\v 52 Et ille: quemadmodum quid sit in fundo maris, rimari aut scire non possis: ita non poterit quisquam in terra videre filium meum, aut ejus comites, nisi suo tempore.
+\v 53 Haec est interpretatio somnii quod vidisti, de quo solus hic perspicue doctus es.
+\v 54 Etenim quoniam omissa lege tua, meae vacasti ac studuisti,
+\v 55 Et vita sapienter instituta, scientiam matrem vocasti tuam,
+\v 56 Propterea ostendi tibi reposita apud Supremum praemia. Caeterum post alios tres dies tibi alia proloquar, graviaque ac mirabilia exponam.
+\v 57 Tum ego digressus, recepi me in campum, celebrans laudansque magnopere Supremum, de miraculis, quae suo tempore faceret,
+\v 58 Quique et tempus, et temporum casus gubernaret: ibique mansi triduum,
+\c 14
+\cd Ex rubo verba ad Esdram. Seculi senectus. Quae vati curanda. Spiritum ad scribendum petens Esdras. Ad populares Esdrae concio. Dictata per Esdram divina. Proferendi, et occultandi libri.
+\p
+\v 1 TErtio autem die quum sederem sub quercu, ecce ad me perlata vox est ex rubo, his verbis: Esdra, Esdra. Et ego:
+\v 2 Quid vis, Domine? simulque in pedes surrexi. Atque ille:
+\v 3 Apparui in rubo, inquit, et Mosem alloquutus sum, quum mei servirent in Aegypto:
+\v 4 Eoque misso, meos ex Aegypto eduxi: et eum adductum in montem Sinam, multos dies apud me detinui,
+\v 5 Eique multa narravi mirabilia, et temporum arcana ac finem ostendi,
+\v 6 Praecepique quas res palam faceret, quas contra celaret.
+\v 7 Nunc te moneo,
+\v 8 Vt quae signa ego demonstravi, quae tu somnia vidisti, quasque audiisti interpretationes, in mente reponas tua.
+\v 9 Nam tu ex omnibus exceptus versabere reliquus cum consilio meo, una cum tui similibus, donec tempora finiantur.
+\v 10 Excessit enim seculum ex juventute, vergentibus ad senectutem temporibus.
+\v 11 Nam in duodecim partes divisum est seculum, quarum decem et dimidia transierunt:
+\v 12 Superest autem, quantum ejus est post dimidium decimae partis.
+\v 13 Quamobrem compone domum tuam, castiga populares tuos, eorum inopes consolare, et jam vitiis renuncia:
+\v 14 Omitte mortales cogitationes, abjice humana negocia, infirmam naturam tandem exue, et molestissimis tibi cogitationibus seorsum positis, propera ex istis migrare temporibus.
+\v 15 Non quae jam contigisse mala vides, his rursum deteriora fient:
+\v 16 Quo magis enim senio elanguescet seculum, eo plura incolis accident mala:
+\v 17 Quippe longius recedente vero, et accedente falso. Jamjam enim futurum est, quod tu per visum vidisti.
+\v 18 At ego respondens: Tuo quidem arbitratu, Domine inquam.
+\v 19 Veruntamen ut ego vadam sicut tu mihi praecepisti, et praesentem populum castigem, qui posthac nascentur quis commonebit?
+\v 20 Ergo mundus, et qui in eo degunt, versantur in tenebris sine lumine:
+\v 21 Nam tua lex incensa est, ideoque nemo scit quae a te vel facta vel futura sint opera.
+\v 22 Quod si quid autoritate apud te valeo, affla me sancto spiritu ut scribam quicquid in mundo factum est a principio, quae erant in lege tua scripta, ut possint homines invenire viam: et qui in posterum vivere volent, vivant.
+\v 23 Tum ille mihi respondens: I, inquit, convocatum populum, et eis interdicito, ne te quaerant per dies quadraginta.
+\v 24 Deinde comparatis multis buxeis tabulis, adhibitis Sarea, Dabria, Selemia, Echano, et Asiele. qui quinque celeriter scribendi periti sunt, huc redito:
+\v 25 Ego in tua mente ingenii lumen accendam, quod non extinguetur, quin absoluta fuerint quae scribere coeperis:
+\v 26 Quibus perfectis, alia palam facies, alia sapientibus occulte trades. Incipies autem cras hac hora scribere.
+\v 27 Igitur digressus ego, sicut ille mihi praeceperat, convocato omni populo, hanc orationem habui.
+\v 28 Audite Israelitae haec verba:
+\v 29 Peregrinati olim majores nostri in AEgypto, et inde liberati,
+\v 30 Quum vitalem accepissent legem, eam non sunt exequuti, eandemque vos quoque post eos violastis.
+\v 31 Quumque vobis regio et Sionia terra sorte data foret, et majores vestri, et vos crimen commisistis, nec praeceptas vobis a Supremo rationes obiistis.
+\v 32 Itaque ille justus judex quum sit, abstulit a vobis aliquando quod donaverat.
+\v 33 Nunc (quandoquidem vos una cum vestris consanguineis hic adestis)
+\v 34 Si affectionibus vestris imperaveritis, et animo bene morati fueritis, et vivi salvi eritis, et post mortem misericordiam consequemini.
+\v 35 Futurum est enim post mortem judicium, quum reviviscemus, quum quidem et justorum apparebunt nomina, et impiorum facta ostendentur.
+\v 36 Nunc igitur ad me nemo accedat, aut me quaerat per dies quadraginta.
+\v 37 Igitur assumptis quinque viris, sicut ille mihi mandaverat, profectus sum in campum, ibique mansimus.
+\v 38 Vbi postera dies advenit, ecce vox vocavit me dicens: Esdra, aperi os tuum, et bibe quod ego tibi propino.
+\v 39 Quumque ego os aperuissem, ecce mihi poculum plenum porrigebatur, plenum quasi aqua, colore ignis simili:
+\v 40 Quod ubi accepi atque bibi, cor mihi vexabatur ingenio, inque pectore mihi crescebat sapientia, animi mei durante memoria,
+\v 41 Ita, ut apertum os meum, non sit clausum deinceps,
+\v 42 Supremo quinque viris ingenium dante, et illis dictatas lymphationes nocturnas, quas nesciebant, scribentibus.
+\v 43 Sumebant autem cibum noctu, me et interdiu loquente, et noctu sine intermissione.
+\v 44 Scripti sunt autem per quadraginta dies libri quatuor et ducenti:
+\v 45 Quibus quadraginta diebus peractis,
+\v 46 Loquutus est supremus his verbis. Quae prima scripsisti, in propatulo propone, et dignis et indignis legenda:
+\v 47 Sed ultimos septuaginta servabis, quos doctis popularium tuorum tradas.
+\v 48 In his enim ingenii vena, sapientiae fons, et scientiae flumen inest. Atque ego ita feci.
+\c 15
+\cd Calamitates a Deo inferendae. Pro captivis in Aegyptum comminationes contra Assyrios. Babylon obterenda, Asia vastanda.
+\p
+\v 1 ELoquere autem, audiente populo meo, fatidica verba, quae tibi in os suggeram, inquit Dominus:
+\v 2 Et facito, ut in charta scribantur: sunt enim certa atque vera.
+\v 3 Ne timueris contrarios tibi conatus, neve te turbet contradicentium incredulitas:
+\v 4 Nam omnis incredulus in incredulitate sua morietur.
+\v 5 Ego inducam (inquit Dominus) in orbem terrarum, mala, gladios, famem, mortem, interitum:
+\v 6 Quoniam totum orbem plane polluerunt vitia, perductis ad summum nefariis hominum factis.
+\v 7 Quapropter jam non connivebo ad eorum scelera, inquit Dominus, quae irreligiose perpetrant,
+\v 8 Nec ea sustinebo quae agunt improbe, quum innoxius insonsque sanguis ad me conqueratur, animaeque justorum vociferentur assidue.
+\v 9 Vlciscar eos, inquit Dominus, et omnis innoxii sanguinis poenas ab illis repetam.
+\v 10 En meus populus ovium ritu ducitur ad caedem: enimvero non patiar eum habitare in Aegypto,
+\v 11 Sed potenti manu, sublimique brachio educam, omnemque illam regionem, ut olim, clade affectam depopulabor.
+\v 12 Lugebit Aegyptus, et ejus fundamenta, clade et supplicio affecta, quod ei Deus irrogabit.
+\v 13 Lugebunt cultores ejus agricolae, quippe consumptis eorum frugibus uredine, grandine, ac horribili sideratione.
+\v 14 Vae orbi et ejus incolis,
+\v 15 Quibus imminent arma et calamitas, consurgentque bello gentes aliae in alias, habentes in manibus tela,
+\v 16 Et instabilitate laborantes homines, alii alios invadent, non curantes regem suum, principesque actionum suarum rationem sua potentia mentientur,
+\v 17 Eousque, ut si quis in urbem ire cupiat, non possit.
+\v 18 Nam illorum superbia civitates turbabuntur, domus evertentur, formidabunt homines,
+\v 19 Non miserebitur alter alterius, armis domos abolendo, et direptis facultatibus magnam penuriam panis, et calamitatem afferendo.
+\v 20 Ego terrendos a me (inquit Deus) reges orbis, quotquot sunt, ab oriente, ab austro, ab Euro, et a Libano, convocabo, ut in eos regerantur, eisque reddantur quae illis intulerint:
+\v 21 Ac qualia hactenus electis meis faciunt, talia eis faciam, ac penitus rependam. Haec dicit Dominus Deus:
+\v 22 Non parcet mea dextera sontibus, nec abstinebit meus gladius ab eis qui terram innoxio sanguine respergunt.
+\v 23 Profectus ab ejus ira ignis, terram funditus consumet, et fontes straminis modo concremabit.
+\v 24 Vae peccantibus, et mea praecepta non exequentibus, inquit Dominus:
+\v 25 Non parcam illis. Abstinete filii a violentia, nolite meum contaminare fanum:
+\v 26 Novit enim Dominus omnes qui in se delinquunt, ideoque eos neci ac caedi addicit.
+\v 27 Jam enim invadent orbem terrarum mala, in quibus haerebitis: nec enim liberabit vos Deus, qui in eum peccaveritis.
+\v 28 Ecce species horribilis, cujus facies est ab oriente:
+\v 29 Prodeunt Arabicorum draconum nationes multis cum curribus, quorum numerus fertur more venti per terram, ut jam metu trepident omnes qui illos audiunt.
+\v 30 Carmonii ira furentes, egressique ut apri ex sylva, invadent magna vi, et cum illis praelio congressi, vastabunt Assyriae terrae partem.
+\v 31 Deinde memores naturae suae dracones, vincent, et se magna virtute conspirantes, ad persequendos illos convertent:
+\v 32 Ita ut illi horum virtute perturbati, ac perdomiti, pedes in fugam convertant,
+\v 33 Et eos ab Assyriorum finibus subsessor obsideat, unumque eorum conficiat, ita ut eorum exercitus timore ac tremore corripiatur, sitque adversus eorum reges contentio.
+\v 34 Ecce nubes ab oriente, et a septentrione, ad meridiem facie perhorrida, plena irae ac procellae,
+\v 35 Quae nubes inter sese collisae, frequentia sidera ad terram deturbabunt, eorumque stellam, adeo ut in pugna pertingat sanguis ad ventrem,
+\v 36 Et hominum tabum ad cingulam cameli, multusque sit in orbe timor atque tremor,
+\v 37 Horrentibus qui supplicium illud videbunt, et terrore perculsis.
+\v 38 Postea movebuntur frequentes a meridie ac septentrione nimbi, et partim ab occidente:
+\v 39 Victoresque ab oriente venti, nubem illam ira concitatam discutient, et sidus orientali occidentalique vento terrori futurum superabitur,
+\v 40 Et evectae ingentes validaeque nubes, plenae irae, et sidus, ut totum orbem et ejus habitatores perterreant, omnem altum eminentemque locum perfundent, terribili sideratione:
+\v 41 Igni, grandine, volantibus gladiis, et tanta aqua, ut prae ejus abundantia campi, alveique compleantur omnes.
+\v 42 Dejicient eorum urbes, muros, montes, colles, sylvarum arbores, pratorum foenum ac frumenta.
+\v 43 Ac constanter ad Babylonem usque progressae, eam obterent, et aggressae, obsidebunt:
+\v 44 Ac tanta sideratione atque ira perfundent, ut feratur pulvis et fumus in coelum, et eam omnes finitimi lugeant,
+\v 45 Quique remanserint in ea, serviant eversoribus.
+\v 46 Et tu Asia, Babylonis spei socia, et ejus personae gloria,
+\v 47 Vae tibi misera, quae similis istius, filias tuas meretricie ornas, ut amatoribus tuis gloriosa placeas, qui tecum semper scortari cupiunt,
+\v 48 Imitata odiosae illius omnia opera atque mores,
+\v 49 Propterea, inquit Deus, immittam tibi mala, viduitatem, paupertatem, famem, arma, pestem, ita ut tuae domus violentia ac caede devastentur,
+\v 50 Tuaeque virtutis gloria more floris arescat, exorto qui in te emissus fuerit ardore.
+\v 51 Aegrotabis ut inops, a mulieribus vulnerata ac mulctata, ita ut te recreare nequeant potentes et amatores.
+\v 52 Non equidem sic in te animatus essem, inquit Dominus,
+\v 53 Nisi electos meos omni tempore alto manuum ictu occideres:
+\v 54 Et eorum caede ebria diceres tibi exornandam esse vultus tui speciem.
+\v 55 Meretricatus tui mercedem habes in sinu, ideoque poenas dabis.
+\v 56 Vt tu meos electos (inquit Dominus) sic Deus te tractabit, ac in tantum mali adducet,
+\v 57 Vt tui nati fame intereant, et tu armis cadas, et tuae excidantur urbes, tuique omnes sub dio cadant armis:
+\v 58 Et qui erunt in montibus, fame pereant, et suas ipsorum carnes comedant, sanguinemque bibant, prae fame panis, et aquae siti.
+\v 59 Infelix tu, maria permeabis, rursumque patiere mala,
+\v 60 Atque illi in transitu civitatem occisam allident, et nonnullam terrae tuae portionem obterent,
+\v 61 Et tuae gloriae partem abolebunt, rursum ad eversam Babylonem reversi.
+\v 62 Et tu diruta, eris illis pro stipula, et ipsi tibi ignis erunt, teque conficient, et urbes tuas, terram, montes, omnes sylvas et fructiferas arbores igni comburent:
+\v 63 Tuos natos captivos abducent, censum tuum praedae habebunt, tuique vultus gloriam delebunt.
+\c 16
+\cd Minacia verba in Babylonem, Asiam, Aegyptum, Syriam. Miserabilis hominum futura paucitas. Venturus Diaboli domator. Omnia providens Jova. Probandi electi quasi per ignem. Ex peccatis miseria.
+\p
+\v 1 HEi tibi Babylon, et Asia: hei tibi Aegypte, et Syria:
+\v 2 Amicite vos centonibus, et ciliciis, et vestros lamentamini natos, et dolete: nam vobis imminet calamitas.
+\v 3 Immittuntur in vos arma, quae quis avertat?
+\v 4 Immittitur in vos ignis, quem quis extinguat?
+\v 5 Immittuntur in vos mala, quae quis repellat?
+\v 6 Quis leonem repellat esurientem in sylva? aut ignem extinguat in stipulis, ubi semel exarserit?
+\v 7 Quis sagittam repellat a forti sagittario missam?
+\v 8 Domino forti immittente mala, quis repellat?
+\v 9 Exortum ex ejus iracundia incendium quis restinguat?
+\v 10 Quis eo coruscante non timeat? tonante quis non paveat?
+\v 11 Domino comitante, quis non funditus ad ipsius aspectum dispereat?
+\v 12 Terra tremit a fundamentis, mare fluctus ciet ab imo: ejus et fluctus disturbantur et pisces, ad Domini aspectum, virtutisque gloriam.
+\v 13 Nam ejus dextera fortis est, quae tendit arcum: sagittae acutae, quae ab eo jaciuntur, non defecturae, quum in terrae fines mitti coeperint.
+\v 14 En emittuntur non revocanda mala, quin terram invadant.
+\v 15 Ignis accenditur non extinguendus, quin terrae fundamenta consumat.
+\v 16 Quemadmodum non redit sagitta a valido missa sagittario, sic non revocabuntur missa in terram mala.
+\v 17 Hei mihi, hei mihi, quis me temporibus illis defendet?
+\v 18 Ingruunt multi dolores et gemitus: ingruit multa fames et interitus: ingruunt bella potestatibus formidanda: ingruunt mala quibus omnes trepident,
+\v 19 In quibus malis quid faciam quum advenerint?
+\v 20 Immittetur fames, clades, calamitas, angustia, quae flagella sint ad vitae correctionem:
+\v 21 Neque tamen se a suis criminibus avocabunt, nec erunt unquam flagellorum memores.
+\v 22 Tum quum erit tanta annonae vilitas in terris, ut sibi putent homines partam salutem, pullulabunt in orbe mala,
+\v 23 Arma, fames, et ingens perturbatio, adeo ut multi ex orbis incolis fame intereant, et caeteros qui ex fame superaverint, perdant arma,
+\v 24 Stratis stercorum modo mortuis, nullo eos consolante.
+\v 25 Derelinquetur enim terra deserta, et ejus urbes evertentur, nullo relicto qui terram colat aut conserat.
+\v 26 Arbores fructus edent, quos nemo legat:
+\v 27 Vva matura fiet, quam nemo calcet:
+\v 28 Tanta erit locorum solitudo, eousque, ut hominem homo videre cupiat, aut ejus audire vocem.
+\v 29 Supererunt enim tantum ex singulis urbibus deni, et ex pagis bini, qui se in densis nemoribus, et rupium antris abdiderint.
+\v 30 Ac quemadmodum reliquae fiunt in oliveto et singulis arboribus, ternae aut quaternae olivae,
+\v 31 Aut sicut in vindemianda vinea racemi relinquuntur ab his qui diligenter vineam scrutantur:
+\v 32 Sic reliqui fient illa tempestate tres aut quatuor, ab iis qui ferro eorum domos rimabuntur.
+\v 33 Itaque supererit deserta tellus: ejus et agri squalebunt, et viae semitaeque omnes germinabunt spinas, quod in ea non obversabuntur homines.
+\v 34 Lugebunt sponsis carentes virgines, lugebunt viris carentes foeminae, lugebunt earum filiae auxilio destitutae:
+\v 35 Illarum et sponsis bello absumptis, et viris fame confectis,
+\v 36 Audite vero et cognoscite haec, cultores Domini:
+\v 37 Ecce dicta Domini: haec accipite, ne Domini dictis non credatis,
+\v 38 Qui dicit instare mala sine dubio.
+\v 39 Quemadmodum quum praegnans filium nono mense paritura est, instante hora partus, ante duas aut tres horas, ejus ventrem circumveniunt dolores: prodeunte autem infante de ventre, nullum punctum temporis intermittunt:
+\v 40 Ita non cunctabuntur in terras prodire mala, quibus gemat mundus, dolore circunsessus.
+\v 41 Audite orationem, mea plebs, parate vos ad pugnam, et in malis estote perinde ac advenae terrae.
+\v 42 Qui vendit, perinde esto ac fugiturus; qui emit, perinde ac perditurus.
+\v 43 Qui mercatur, perinde ac fructum non capturus: qui aedificat, perinde ac non habitaturus.
+\v 44 Qui serit, perinde ac non messurus: qui vineam putat, quasi non vindemiaturus.
+\v 45 Qui matrimonia contrahunt, perinde ac non genituri liberos: et coelibes, perinde ac vidui.
+\v 46 Nam qui laborant, frustra laborant:
+\v 47 Eorum enim fruges metent alienigenae, facultates rapient, domos evertent, filios captivos abigent, ut ad captivitatem atque famem liberos gignant.
+\v 48 Tum qui rapina negociantur, quo prolixius urbes, domos, possessiones, personas suas exornant,
+\v 49 Eo magis in eos saeviam, ob ipsorum peccata, inquit Dominus.
+\v 50 Quomodo animata est in meretricem mulier honesta, et probitate praestans:\f + \fr 16:50 \fq Quomodo animata est. \ft Sic in Latino legitur, Zelatur fornicaria mulierem idoneam. Sed videtur legendum, Zelatur fornicariam mulier idonea: ut vitium quod sese exornat, comparetur cum meretrice fucata. Aut si vera est lectio, fefellit interpretem vel Graecum vel Latinum Hebraeus sermo, in quo nullum est casuum discrimen,\f*
+\v 51 Sic animata erit virtus in vitium, quod seipsum exornat, idque coram accusabit, quum venerit qui omnium in terris peccatorum inventorem coerceat.
+\v 52 Quocirca nolite eam, aut ejus opera imitari,
+\v 53 Nam brevi futurum est, ut sublatis ex orbe vitiis, regnet in vobis justitia.
+\v 54 Ne neget nocens se peccasse: nam carbonibus ignitis flagrabit ejus caput, qui se in dominum Deum ejusque gloriam peccasse negaverit,
+\v 55 Siquidem novit Dominus omnia hominum opera, studia, cogitationes atque mentes:
+\v 56 Quippe quo jubente facta terra est, eodem jubente factum coelum est,
+\v 57 Ejusque mandato fixae sunt stellae, quarum ipse numerum novit.
+\v 58 Qui profunda, eorumque cellas habet exploratas: qui mare, et ejus capacitatem mensus est:
+\v 59 Qui mare in mediis conclusit aquis, et terram super aquas mandato suo suspendit:
+\v 60 Qui coelum quasi cameram extendit, idque supra aquas fixit:
+\v 61 Qui statuit in saltibus fontes aquarum, et in montium verticibus lacus, emittendis ex edita rupe fluminibus ad irrigandam terram:
+\v 62 Qui finxit hominem, ejusque cor in medio corpore posuit,
+\v 63 Eique spiritum, vitam, ingenium, et omnipotentis Dei afflatum injecit, qui omnia fecit, omnia rimatur in terrae latebris abstrusa:
+\v 64 Hic vestros mores novit, et quae cum animis vestris cogitatis: peccantes, et volentes occultare peccata vestra.
+\v 65 Quamobrem Dominus omnia opera vestra rimatus, traducet vos omnes,
+\v 66 Vosque pudebit, proditis vestris peccatis coram hominibus, quum quidem ipsa crimina accusatores aderunt in illa die.
+\v 67 Quid agetis, aut quomodo peccata vestra coram Deo, ejusque angelis, abdetis?
+\v 68 Quum judex sit Deus, eum timete, desistite a peccatis vestris, vestraque crimina oblivione sempiterna dediscite, et Deus vos ex omnibus rebus adversis eripiet ac liberabit.
+\v 69 Nam excandescet in vos permultorum ardor, qui raptos quosdam vestrum, deastris ad cibum mactabunt:
+\v 70 Quibus qui consenserint, eis erunt derisui ac ostentui, ab eisque conculcabuntur.
+\v 71 Nam per loca et finitimas urbes multum infestabuntur reverentes Domini,
+\v 72 Illis tanquam insanis nemini parcentibus, diripiendo ac depopulando, qui adhuc Dominum reverebuntur:
+\v 73 Quorum et facultates vastabunt ac diripient, et ipsos ex ipsorum domibus ejicient.
+\v 74 Tunc patebit electorum meorum probatio, ut aurum quod probatur igni.
+\v 75 Audite, mihi dilecti, inquit Dominus: quum aderunt calamitosa tempora, defendam vos ab eis.
+\v 76 Ne timueritis, neve haesitaveritis: nam Deus est dux vester,
+\v 77 Et eorum qui mandata praeceptaque mea exequuntur: inquit Dominus Deus. Ne vos praegravent peccata vestra, neve exuperent vestra crimina.
+\v 78 Vae qui peccatis suis obruti, et criminibus cooperti sunt,
+\v 79 Quemadmodum obruitur ager sylva, et spinis obducta ejus semita, invia fit hominibus: atque ita interclusa, igni consumenda destinatur.

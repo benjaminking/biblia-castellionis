@@ -1,0 +1,319 @@
+\id 2CO Biblia sacra, Sebastiano Castellione interprete - 1697 edition, transcribed from page images, corrected and standardized
+\usfm 3.0
+\ide UTF-8
+\rem Source: Biblia sacra ex Sebastiani Castellionis interpretatione ... Frankfurt/Leipzig: Fritsch, 1697 (folio); MDZ bsb10212493, images 953, 954, 955, 956, 957, 958, 959, 960, 961.
+\rem Standardized (stage 3) following docs/standardization-policy.md: modern spelling (Oxford Latin Dictionary families, Lewis & Short), i for j, u/v by sound, modern capitals, punctuation and quotation marks; no diacritics or ligatures.
+\h Pauli epistula II ad Corinthios
+\toc1 Pauli apostoli epistula secunda ad Corinthios
+\toc2 Pauli epistula II ad Corinthios
+\toc3 2 Cor
+\mt1 Pauli apostoli epistula secunda ad Corinthios
+\is Argumentum Athanasii in posteriorem ad Corinthios
+\ip Ad eosdem et hanc scripsit e Macedonia. Est autem illius argumentum tale. Priore accepta epistula Corinthii compuncti super peccato eius qui novercam suam duxerat contristatique fuerant eius gratia, quod tale peccatum susque deque aestimaverant; deinde seducti fuerant ab illis qui sectis occasionem dederant, ita ut litterae legis servandae studerent et gratiam Christi non ita magnifaciendam iudicarent atque eos qui in faciem sese iactabant plus aequo attenderent. De collecta vero in usus sanctorum facienda erant qui recte sentirent. Ad ista igitur rescribit apostolus, et primum quidem laudat eos, quod eiecissent eum qui deliquerat, deinde petentibus ipsis annuit et resipiscentem recipi iubet. Docet etiam hac epistula de lege, discriminans illius litteram et ostendens non esse litteram legis solam accipiendam, sed in littera sensum eruendum, eo quod non verba tantum sit lex, sed in verbis lateat sensus spiritus. Deinde quod veniente Christo nova creatura facta sit, nec oporteat in vetustate vivere, sed in omnibus veluti nova creatura renovari et desinere posthac circumcisionem. Laudat eos etiam ministerii gratia et adhortatur ut ea in re crescant. Post ista reprehendit eos qui in faciem gloriabantur, ac recenset quaecumque passus erat propter Dominum, et visiones quas viderat exponit, et quomodo in Paradisum ac tertium caelum raptus sit. Tandem, postquam illis denuntiavit ne peccent, sed, si quid peccarint, resipiscant, cum gratiarum actione terminat epistulam.
+\c 1
+\cd A laude afflictionum auspicatur, exponens quid in Asia pertulerit et quam dexter affulserit Deus. Addit nulla levitate id factum esse quod non venerit, uti fuerat pollicitus.
+\p
+\v 1 Paulus, Iesu Christi apostolus per Dei voluntatem, et Timotheus frater, ecclesiae Dei, quae Corinthi est, necnon sanctis omnibus in tota Achaia degentibus,
+\v 2 gratiam et pacem a Deo Patre nostro et Domino Iesu Christo.
+\v 3 Collaudandus Deus et Pater Domini nostri Iesu Christi, misericordiae Pater et omnis consolationis Deus,
+\v 4 qui nos consolatur in omni calamitate nostra, quo possimus eos qui sunt in quacumque calamitate consolari ea consolatione qua confirmamur ipsi a Deo.
+\v 5 Quanto enim maioribus propter Christum malis afficimur, tanto per Christum maior est nostra consolatio.
+\v 6 Nam sive affligimur, id fit pro vestra consolatione atque salute, quae agitur in tolerandis iisdem malis quae nos quoque patimur; sive confirmamur, id fit pro vestra consolatione et salute.
+\v 7 Ac firmam de vobis spem habemus, scientes quemadmodum adversorum participes estis, sic fore etiam consolationis.
+\v 8 Nolumus enim vos ignorare, fratres, quanta afflictione et quam omnino viribus nostris maiore pressi fuerimus in Asia, usque adeo ut etiam de vita dubitaremus.
+\v 9 Verum ideo \f a \fr 1:9 \ft in extremo vitae periculo fuimus.\f*de nobis latam mortis sententiam sensimus, ne ipsi nobis confideremus, sed Deo mortuorum suscitatori,
+\v 10 qui nos a tanta morte et defenderit et defendat, quem speramus etiam deinceps defensurum esse,
+\v 11 vobis quoque nos supplicatione adiuvantibus, ut a multis personis agantur ingentes Deo gratiae ob collatum in nos beneficium vestra causa.\f + \fr 1:11 \fl ὧν \fq Ut a multis personis. \ft ἐκ pro ὑπὸ positum est, sicut capite sequenti ὁ λυπούμενος ἐξ ἐμοῦ pro ὑπ' ἐμοῦ; ὑπὲρ ὑμῶν autem in secunda persona legendum est in secundo loco, ut habent nonnulla exemplaria, ut respondeat verbo συνυπουργούντων, ut sit ‘Beneficium vestra opera atque causa collatum’.\f*
+\v 12 Nam haec nostra gloriatio est, nostrae conscientiae testimonium: quod cum divina simplicitate ac sinceritate, non cum humana sapientia, sed cum divina gratia, versati sumus cum in reliquo orbe, tum potissimum apud vos.
+\v 13 Non enim alia vobis scribimus quam quae legitis aut etiam recognoscitis, et, ut spero, ad extremum recognoscetis,
+\v 14 quemadmodum nos aliquatenus recognovistis, quod nos \f b \fr 1:14 \ft Ii sumus de quibus gloriemini vos.\f*vestra sumus gloriatio, sicut et vos nostra ad diem Domini Iesu.
+\v 15 Atque hac fiducia volebam prius ad vos venire, ut alterum beneficium acciperetis.
+\v 16 Et istac in Macedoniam transire rursumque ex Macedonia ad vos venire et a vobis in Iudaeam deduci.
+\v 17 Hoc igitur deliberans, numquid levitate usus sum? Aut quae delibero, humano more delibero, ut sit apud me ‘etiam, etiam’ et ‘non, non’?\f + \fr 1:17 \fl Hominum deliberationes \fq Hoc igitur deliberans, numquid levitate usus sum, etc. \ft Levitatis est certo aliquid promittere quod fortasse praestiturus non sis. Si ego me certo ad vos venturum promisissem, levis essem, cum non venerim. Nunc non certo promisi; dixi enim venturum me, si Deus voluerit (sic enim scripsit superiore epistula, capite quarto et ultimo), quae exceptio me a levitatis et inconstantiae crimine vindicat. Non enim ita delibero ut solent homines, suae fragilitatis immemores: ut ‘Etiam’ sit apud me ‘Etiam’, et ‘Non’, ‘Non’, hoc est, ut, cum aliquid me facturum dico, id certo affirmem, quasi omnino facturus, aut, cum nego, id certo negem, quasi omnino non facturus. Nam apud me fit aliquando ut ‘Etiam’ sit ‘Non’, et ‘Non’ sit ‘etiam’: ut, quod dixi venturum me ad vos, id erat ‘Etiam’, at idem nunc factum est ‘Non’, quoniam non veni; non enim permisit Deus, penes quem sunt actiones nostrae, ut nihil ipsi de nobis certo affirmare aut negare possimus. Non enim certae sunt nostrae promissiones, quemadmodum Dei. Nos homunciones impedimur; Deus non potest impediri, sed quod semel promisit, id fideliter praestat. Itaque quae nos de Christo vos docuimus, non ita docuimus, ut modo affirmaremus, modo negaremus, sed idem semper et constanter de Christo affirmavimus, quippe cum non nostra, sed Dei promissa forent, qui quae de Christo promisit, certo et nulla cum condicione aut exceptione promisit. Nec mirum; est enim Deus, qui impediri non potest; itaque eius promissa nobis certa sunt, eius afflatus pignore confirmatis. At ego homo sum; quod si ad vos non veni, non certo promiseram, et non veniendi iusta causa fuit. Id enim feci, ut vobis parcerem. Nam si venissem, cum virga venissem (ut in priore epistula minatus sum), hoc est, vos gravius propter illud incesti flagitium castigassem. Dicet quis: “Ergone nos tam parvae fiduciae et constantiae esse putas, ut tuam praesentis castigationem ferre nequeamus?” Ego vero non puto. Scio enim vos in fiducia constantes esse; nec eam vobis derogo, sed gaudii vestri rationem habeo. Nam si vos praesens castigassem, ea res vobis (ut de me taceam) dolorem fecisset, qui dolor nunc aberit. \fl κυριεύειν \ft κυριεύειν autem, quod ‘derogare’ vertimus, est non solum ‘dominum esse’, sed etiam ‘dominum fieri’ et ‘potiri’, sicut ante de βασιλεύειν scripsimus, ut sit κυριεύειν τῆς πίστεως ‘dominum se facere fiduciae alterius’, hoc est, alteri fiduciam et robur detrahere et esse negare.\f*
+\v 18 Fidelis est Deus, quod nostra ad vos oratio non fuit ‘etiam et non’.
+\v 19 Nam Dei Filius Iesus Christus, qui apud vos per nos praedicatus est, per me et Sylvanum et Timotheum, non fuit ‘etiam et non’, sed in eo fuit ‘etiam’.
+\v 20 Omnes enim Dei promissiones tales sunt, ut in eo sit ‘etiam’ et in eo sit ‘ita’, quae res Deo sit gloriae per nos.
+\v 21 Ac qui nos vobiscum confirmat in Christum et qui nos unxit, Deus est, is qui nos consignavit et Spiritus arrabonem nostris animis indidit.
+\v 22 Ego vero animi mei testem appello Deum me parcendi vobis causa nondum Corinthum venisse.
+\v 23 Non quod vobis fiduciam derogemus, sed consulimus vestro gaudio; nam fiducia statis.
+\c 2
+\esb
+\p Excusans se quod non venerit, clam illos taxat et communem sympathiam ostendit, ut nequeat nisi ipsis hilaribus gaudere. Moecho quem Satanae tradi praeceperat, resipiscenti veniam dari obsecrat et profectionis suae in Macedoniam meminit.
+\esbe
+\p
+\v 1 Sed hoc ego apud me decrevi: non vos rursum visere cum dolore.
+\v 2 Nam si ego vos contristo, ecquis est qui me oblectet, nisi is qui a me contristetur?
+\v 3 Atque id ipsum vobis ideo scripsi, ne, si venissem, dolore afficerer ab eis per quos gaudere debeo, persuasum habens de vobis omnibus \f a \fr 2:3 \ft Vos omnes gaudente me gaudere.\f*meum gaudium omnium esse vestrum.
+\v 4 Nam multa cum animi angustia atque angore vobis scripsi, multis cum lacrimis, non quo doleretis, sed amorem ut cognosceretis, quo vos singulariter prosequimur.
+\v 5 Quod si quis contristavit, non me contristavit nisi aliquatenus, ne vos omnes onerem.\f + \fr 2:5 \fq Non me contristavit nisi aliquatenus, ne vos omnes onerem. \ft Hoc est, non solum mihi dolorem fecit, sed etiam vobis. Quod si dicerem me solum id flagitium doluisse, onerarem et crimine gravarem vos omnes, quasi non et ipsi dolueritis eius flagitio, id quod esset in vobis vitiosum.\f*
+\v 6 Satis est illi ea castigatio plurium,
+\v 7 ut contra potius condonetis ac consolemini, ne forte immodico maerore conficiatur.
+\v 8 Quamobrem hortor vos ut caritatem in eum exseratis.
+\v 9 Nam ideo scripsi, ut vestri periculum facerem an sitis ad omnia morigeri.
+\v 10 Cui autem vos condonatis, ego quoque condono. Etenim ego si quid ei condonavi cui condonavi, id feci propter vos \f b \fr 2:10 \ft ut vicarius.\f*in persona Christi,\f + \fr 2:10 \fl In persona Christi \fq Id feci propter vos in persona Christi, etc. \ft Hoc est, ut Christi personam gerens eiusque vicarius, qui docuit quidquid nos in terris solverimus, id fore solutum in caelo. Quod si id faceremus in nostra persona, hoc est, nostra auctoritate atque nomine, circumveniret nos Satan et in peccatum coniceret; peccaremus enim, si quod Dei est (videlicet peccata alteri condonare), id nobis usurparemus. πρόσωπον autem pro ‘persona’ dici, si quis dubitat, inveniet et alibi et ad Galatas secundo.\f*
+\v 11 ne circumveniamur a Satana. Nec enim eius conatus ignoramus.
+\v 12 Cum autem in Troadem ob Christi evangelium venissem et esset mihi in Domini negotio aperta ianua,
+\v 13 nullam animi requietem habui, quod Titum fratrem meum non invenissem. Itaque illis valedicto profectus sum in Macedoniam.
+\v 14 Deo vero gratia, qui semper facit ut in Christi negotio triumphemus, eiusque cognitionis odorem per nos divulgat omnibus in locis.
+\v 15 Siquidem Christi suavis odor sumus Deo in iis qui servantur et in iis qui pereunt.
+\v 16 Quorum his sumus mortalis odor ad mortem, illis vitalis odor ad vitam. Ad quae quisnam sit idoneus?
+\v 17 Nec enim sumus ut multi qui divinam doctrinam cauponantur, sed ut ex sinceritate, sed ut ex Deo, in Dei conspectu, in Christi negotio loquimur.\f + \fr 2:17 \fq Nec enim sumus ut multi, etc. \ft Quoniam dixerat suum officium eiusmodi esse, ut nemo ad id esse posset idoneus, posset aliquis ita obicere: “Quasi vero difficile sit istud facere quod tu facis, hoc est, Christum docere.” “Fateor,” inquit Paulus, “de Christo garrire et eum perfunctorie docere ac quaestui habere non esse difficile; atque id faciunt multi. Sed id sincere divinitus facere et suum munus Deo probare (id quod nos facimus), hoc vero est omnium maxime arduum et humanis viribus maius.”\f*
+\c 3
+\esb
+\p Dicit se satis habiturum commendationis, quamdiu permanserint in fide, se ministrum non litterae, sed Spiritus. Discrimen legis et evangelii exponit, quod illius claritas magis perstringat oculos quam illuminet, huius vero lux conspicuam Dei faciem exhibeat.
+\esbe
+\p
+\v 1 Ingredimur rursum nos ipsos commendare? An vero nihil egemus (ut quidam) commendaticiis vel ad vos vel a vobis epistulis?
+\v 2 Epistula nostra vos estis, inscripta nostris animis, cognoscenda legendaque cunctis hominibus.
+\v 3 Estque perspicuum vos esse Christi epistulam, a nobis administratam, non atramento, sed viventis Dei Spiritu descriptam, non in lapideis, sed in carneis animi tabulis.
+\v 4 In ea autem apud Deum persuasione sumus per Christum,
+\v 5 \x - \xo 3:5 \xt Heb. 4:15.|link-href="HEB 4:15"\xt*\x*non quia per nos ipsos simus idonei qui aliquid, ut per nos ipsos, vel cogitemus, sed quod idonei sumus, id a Deo est,
+\v 6 qui nos idoneos reddidit novi foederis ministros, non litterae, sed Spiritus; nam littera perimit, at Spiritus vivificat.
+\v 7 \x - \xo 3:7 \xt Exod. 34:34.|link-href="EXO 34:34"\xt*\x*Quod si mortis ministerium in litteris impressum in lapidibus, tamen tanti fuit splendoris, ut non possent Israelitae in Mosis vultum intueri propter eius vultus splendorem periturum,
+\v 8 nonne magis Spiritus ministerium erit cum splendore coniunctum?
+\v 9 Si enim damnationis ministerium splendidum est, multo magis excellit splendore ministerium iustitiae.
+\v 10 Etenim \f a \fr 3:10 \ft legis splendor nullus est, si cum evangelio comparetur.\f*ne splendidum quidem fuit id quod splendidum fuit, si cum superante splendore conferatur.
+\v 11 Si enim quod perit, tamen cum splendore coniunctum est, multo magis quod manet, est cum splendore.
+\v 12 Habentes igitur huiusmodi spem, magna perspicuitate utimur,
+\v 13 \x - \xo 3:13 \xt Exod. 34:34.|link-href="EXO 34:34"\xt*\x*non ut Moses vultui suo velamen obtendebat, ne Israelitae in rei periturae finem intuerentur, sed mentes haberent torpentes.
+\v 14 Nam ad hunc usque diem idem velamen in veteris lectione foederis manet, neque detegitur id in Christo aboleri.
+\v 15 Quin ad hodiernum usque diem, dum legitur Moses, velamine tecti sunt eorum animi.
+\v 16 Quandocumque autem revertitur ad Dominum, detrahitur velamen.
+\v 17 \x - \xo 3:17 \xt Iohan. 4:24.|link-href="JHN 4:24"\xt*\x*Dominus autem Spiritus est; ubi vero Domini Spiritus est, ibi est libertas.
+\v 18 Nos vero omnes detecta facie splendorem Domini speculantes, in eandem transformamur imaginem, splendore perpetuando, tamquam a Domini Spiritu.
+\c 4
+\esb
+\p Recenset se adeo laborasse in praedicando evangelio, ut a Satana excaecati sint qui illius splendorem non cernant, prolatum in testaceis vasculis, tot aerumnis obnoxiis; itaque suo exemplo ad fortitudinem eos hortatur, ex contemptu praesentis vitae.
+\esbe
+\p
+\v 1 Propterea habentes hanc administrationem (quae divina est in nos clementia) non defetiscimur.
+\v 2 Quin turpi occultatione repudiata non nos callide gerimus neque divinam doctrinam fallaciter tractamus, sed veritatis declaratione nos ipsos apud omnem hominum conscientiam in Dei conspectu commendamus.
+\v 3 Quod si tectum est nostrum evangelium, tectum est pereuntibus,
+\v 4 \x - \xo 4:4 \xt Gen. 1:6.|link-href="GEN 1:6"\xt* \xt Coloss. 1.|link-href="COL 1"\xt* \xt Phil. 2.|link-href="PHP 2"\xt* \xt Hebr. 1.|link-href="HEB 1"\xt*\x*quorum videlicet infidentium mentes caecavit \f a \fr 4:4 \ft diabolus.\f*huius saeculi deus, ne collustret eos claritas gloriosi Christi evangelii, qui est imago Dei inaspectabilis.
+\v 5 Non enim nos ipsos praedicamus, sed Christum Iesum Dominum, nos autem vestros servos per Iesum.
+\v 6 Nam Deus qui lucem ex tenebris lucere iussit, is est qui nostris illuxit animis ad claritatem cognitionis gloriae Dei in Iesu Christi persona.
+\v 7 Habemus autem thesaurum hunc in testaceis vasis, ut tam excellens potentia sit Dei, non ex nobis,
+\v 8 qui in omnibus premimur quidem, sed non opprimimur; aestuamus, sed non exaestuamus;
+\v 9 vexamur, sed non deserimur; deicimur, sed non perimus;
+\v 10 semper Domini Iesu occisionem in corpore circumferentes, ut etiam Iesu vita in nostro corpore repraesentetur.
+\v 11 Semper enim nos viventes morti dedimur propter Iesum, ut et vita Iesu repraesentetur in nostra mortali carne.
+\v 12 Itaque in nobis mors, in vobis vita viget.
+\v 13 \x - \xo 4:13 \xt Psal. 116:10.|link-href="PSA 116:10"\xt*\x*Ac eodem fiduciae spiritu praediti, ut fert scriptum illud: “Credidi, ideoque locutus sum,” nos quoque credimus, ideoque loquimur,
+\v 14 scientes futurum esse ut qui Dominum Iesum suscitavit, idem nos quoque per Iesum suscitet ac vobiscum sistat.
+\v 15 Omnia enim propter vos fiunt, ut tam largum beneficium per multorum gratiarum actionem redundet ad Dei gloriam.
+\v 16 Hanc ob causam non defetiscimur, quin, etiamsi exterior noster homo corrumpatur, at interior quidem renovatur indies.
+\v 17 Brevis enim levisque nostra calamitas, incredibile dictu quam sempiternam quamque gravem nobis gloriam pariat,
+\v 18 non spectantibus ea quae cernuntur, sed quae non cernuntur. Nam quae cernuntur, temporaria sunt; quae vero non cernuntur, sempiterna.
+\c 5
+\esb
+\p Perstat in eodem argumento, de certa spe salutis per fidem. Non ut se iactet, cum Deum et ipsius ecclesiam prae oculis habeat et nihili aestimet omnia praeter vitae novitatem in Christo.
+\esbe
+\p
+\v 1 Scimus enim, si terrestris nostrae domus tabernaculum dissolutum fuerit, aedificium habituros esse nos a Deo, domum nullis manibus factam, sempiternam in caelis.
+\v 2 Etenim in hoc gemimus, domicilium nostrum caeleste superinduere cupientes,\f + \fr 5:2 \fl Superinduere \fq Domicilium nostrum caeleste superinduere cupientes, etc. \ft Hoc est, caeleste corpus, quod habituri sumus in altera vita. Id corpus cupimus superinduere, si modo induti, non nudi, reperiemur, hoc est, si in Christi adventu erimus adhuc in vita, necdum nudi et hoc corpore exuti. Nam nollemus exui hoc corpore, si fieri posset, hoc est, nollemus mori, sed vellemus adventu Christi subito confecta mortalitate mutari et immortalitatem superindui. Loquitur autem Paulus de cunctis Christianis, qui immortalitatem optantes a morte natura abhorrent et cuperent, si fieri posset, eorum esse de quibus superiore epistula dictum est non omnes obdormituros esse.\f*
+\v 3 \x - \xo 5:3 \xt Apoc. 16:15.|link-href="REV 16:15"\xt*\x*si modo induti, non nudi, reperiemur.
+\v 4 Nam qui sumus in tabernaculo, gemimus onerati, quandoquidem nollemus exui, sed superindui, ut mortalitas conficiatur a vita.
+\v 5 \x - \xo 5:5 \xt Rom. 8:6.|link-href="ROM 8:6"\xt*\x*Qui vero nos ad hoc ipsum fecit, Deus est, is qui nobis Spiritus arrabonem dedit.
+\v 6 Itaque semper confidimus, et, cum sciamus nos in corpore peregrinantes a Domino peregrinos abesse
+\v 7 (nam in rei \f a \fr 5:7 \ft certa spe.\f*fiducia, non in ipsa re versamur),\f + \fr 5:7 \fl εἶδος \fq Non in ipsa re versamur. \ft τὸ εἶδος dixit, τὸ εἰδόμενον καὶ παρὸν, sicut Latini iurisconsulti ‘speciem’ vocant rem ipsam quae accidit. Sic שביה Esaiae primo et תמונה \+xt Exod. 20|link-href="EXO 20"\+xt*, ut ibi annotavimus. Isocrates in Helenae laudatione ἰδέαν vocat, de pulchritudine loquens his verbis: τῶν γὰρ κάλλους ἀπεστερημένων οὐδὲν εὑρήσομεν ἀγαπώμενον, ἀλλὰ πάντα καταφρονούμενα, πλὴν ὅσα τῆς ἰδέας ταύτης κεκοινώνηκε. ‘At eorum quae pulchritudine carent, nihil amari comperiemus, sed omnia contemni, nisi quae hanc speciem habeant’, hoc est, hanc rem. Idem paulo post eodem modo usus est. In Epistula ad Hebraeos, capite decimo, vocatur εἰκών. Non dissimile est quod Marci decimo scriptum est: οἱ δοκοῦντες ἄρχειν, ‘qui videntur imperare’, hoc est, quos videmus imperare, qui imperant.\f*
+\v 8 confidimus et mallemus a corpore abesse et apud Dominum adesse.
+\v 9 Proinde operam damus ut, sive adsumus sive absumus, ei simus accepti.
+\v 10 \x - \xo 5:10 \xt Rom. 14:5.|link-href="ROM 14:5"\xt*\x*Nam nobis omnibus comparendum est ante Christi tribunal, ut ferat quisque praemium eius quod in corpore fecerit, vel boni vel mali.
+\v 11 Scientes igitur Dominum esse metuendum, utut hominibus persuademus, Deo quidem perspicui sumus; quamquam spero nos etiam in vestris animis esse perspicuos.
+\v 12 Non enim rursum nos ipsos vobis commendamus, sed occasionem vobis damus de nobis gloriandi, ut muniti sitis adversus eos qui specie, non animo gloriantur.
+\v 13 Nam sive insanimus, Deo insanimus; sive sani sumus, vobis sumus.
+\v 14 Amor enim Christi tenet nos, ita iudicantes: si unus pro omnibus mortuus est, ergo omnes esse mortuos,
+\v 15 ideoque pro omnibus esse mortuum, ut vivi non iam sibi ipsis vivant, sed ei qui pro eis et mortuus est et revixit.
+\v 16 \x - \xo 5:16 \xt Esa. 43:19.|link-href="ISA 43:19"\xt* \xt Apoc. 21:8.|link-href="REV 21:8"\xt*\x*Itaque nos deinceps neminem novimus secundum carnem. Quod si Christum secundum carnem cognovimus, at nunc iam non novimus.
+\v 17 Proinde si quis in Christo est, is nova creatura est. Vetera praeterierunt, ecce nova facta sunt omnia.
+\v 18 Omnia autem a Deo, qui nos sibi reconciliavit per Iesum Christum nobisque reconciliationis administrationem dedit,
+\v 19 \f b \fr 5:19 \ft per Christum, in quo erat, dedit nobis reconciliationis administrationem.\f*quippe cum Deus esset in Christo, mundum sibi reconcilians, \f c \fr 5:19 \ft Mundanis, hoc est, hominibus.\f*eis non imputans ipsorum peccata nobisque \f d \fr 5:19 \ft Evangelium.\f*reconciliationis orationem mandaverit.
+\v 20 Itaque cum pro Christo legatione fungamur, ut Deo per nos adhortante, quaesumus pro Christo: reconciliamini Deo,
+\v 21 qui peccati ignarum pro nobis peccatum effecerit, ut in eo nos fieremus iustitia Dei.
+\c 6
+\cd Ut vitam Christo dignam vivant hortatur, ne afflictionibus deiciantur nec gloria insolescant, pollutiones fugiant, cum sint viva viventis Dei templa.
+\p
+\v 1 Nos vero, ad hanc rem adiutores, hortamur vos ut detis operam ne Dei beneficium incassum acceperitis.
+\v 2 \x - \xo 6:2 \xt Esa. 49:8.|link-href="ISA 49:8"\xt*\x*Dicit enim: “Te accepto tempore exaudivi, tibi die salutis subveni.” Adest nunc tempus acceptum, adest nunc dies salutis.
+\v 3 Nos nullam usquam offensionem afferimus, ne taxetur ministerium,
+\v 4 \x - \xo 6:4 \xt Infra 11:10.|link-href="2CO 11:10"\xt*\x*sed omnibus in rebus nos ipsos ut Dei ministri commendamus, in multa patientia, in calamitatibus, in rebus adversis, in angustiis,
+\v 5 in plagis, in custodiis, in agitationibus, in laboribus,
+\v 6 in vigiliis, in ieiuniis, in castitate, in scientia, in clementia, in benignitate, in Spiritu Sancto, in caritate genuina,
+\v 7 in veritatis oratione, in Dei potentia armis iustitiae dextris et sinistris,
+\v 8 per gloriam et dedecus, per maledicta et benedicta,
+\v 9 quasi fallaces, et tamen veraces; quasi ignoti, et tamen noti; quasi morientes, cum tamen vivamus; quasi qui castigemur, neque tamen necemur;
+\v 10 quasi dolentes, et tamen semper gaudentes; quasi pauperes, cum multos locupletemus; quasi nihil habentes, et tamen omnia tenentes.
+\v 11 Os nostrum ad vos apertum est, Corinthii; animus noster largus est.
+\v 12 Si vos estis angusti, non erga nos estis angusti, sed erga hominem cui estis intimi.\f + \fr 6:12 \fq Vos non erga nos, sed erga hominem cui estis intimi, estis angusti. \ft Ego vobis large meum animum aperio officiumque praesto. Quod si vos vestrum officium anguste et parce praestatis, id non mihi, hoc est, non Paulo facitis, sed vestri amantissimo et plane vestro patri. Proinde videte ut mihi vestro patri officiose et liberaliter pareatis, quemadmodum ego vobis, ut filiis, officiose ac liberaliter praecepta do. Quod vertimus ‘Erga hominem cui estis intimi’, ad verbum sic legitur: ‘Erga vestra viscera’; qui Hebraismus sic explicandus ac invertendus est: ‘Erga nos, quorum vos estis viscera’, hoc est, cui vos estis carissimi et qui estis in animis nostris, ut dicit \+xt capite 7|link-href="2CO 7"\+xt* ad hunc locum alludens.\f*
+\v 13 Ego vero, ut a filiis, vicem reposco: largi estote vos quoque.
+\v 14 Ne este infidentium socii iugales. Quod est enim iustitiae cum improbitate consortium? Quae luci communitas cum tenebris?
+\v 15 Quae Christo cum Beliale concordia? Aut quod fidenti cum infidente commercium?
+\v 16 \x - \xo 6:16 \xt 1 Cor. 3:13.|link-href="1CO 3:13"\xt* \xt 6:19.|link-href="1CO 6:19"\xt* \xt Levit. 26:11.|link-href="LEV 26:11"\xt* \xt Esa. 52:11.|link-href="ISA 52:11"\xt*\x*Quae Dei templo cum deastris convenientia? Vos enim viventis Dei templum estis, quemadmodum dixit Deus: “Habitabo ac versabor apud eos, eroque eorum Deus, et ipsi mihi populus erunt.
+\v 17 Quapropter exite ex medio eorum ac separamini,” inquit Dominus, “neve impurum tangite; et ego vos accipiam,
+\v 18 vobisque Pater ero, et vos mihi eritis filii ac filiae,” inquit Dominus omnipotens.
+\c 7
+\cd Ne nimium teneros animos urgendo prosternat, probabile reddit quod omnia dixerit ex ingenti erga illos dilectione; itaque sibi non displicere quod maerore eos affecerit et adduxerit ad paenitentiam non paenitendam.
+\p
+\v 1 Haec igitur habentes promissa, carissimi, purgemus nos ipsos ab omni et corporis et animi labe, sanctimonia perfungentes cum Dei metu.
+\v 2 Admittite nos: nemini iniuriam fecimus, neminem corrupimus, neminem circumscripsimus.
+\v 3 Non equidem vestri damnandi causa dico, quippe qui ante dixerim vos in nostris animis esse ad simul vel moriendum vel vivendum.
+\v 4 Multa mihi apud vos loquendi libertas est; multa mihi de vobis est gloriatio; plenus sum consolationis; circumfluo laetitia in omni calamitate nostra.
+\v 5 Etenim, cum venissemus in Macedoniam nec ullam quietem haberet nostra caro, sed in omnibus premeremur, extrinsecus proeliis, intrinsecus timoribus,
+\v 6 tamen humilium consolator Deus nos adventu Titi consolatus est.
+\v 7 Neque solum eius adventu, sed etiam solacio quo de vobis affectus est, exponens nobis vestrum nostri desiderium, complorationem atque studium, ita ut magis laetatus sim,
+\v 8 adeo ut, etiamsi vos per epistulam dolore affecerim, non me paeniteat, etiamsi paenituisset. Video enim, si epistula illa brevem quidem, sed tamen dolorem vobis fecit,
+\v 9 non vos doluisse solum, sed (id quod gaudeo) ad vitae correctionem doluisse. Doluistis enim secundum Deum, ita ut nullo per nos incommodo sitis affecti.
+\v 10 \x - \xo 7:10 \xt 1 Pet. 2:19.|link-href="1PE 2:19"\xt*\x*Divinus enim dolor, vitae correctionem, ad numquam paenitendam salutem efficit. At mundanus dolor mortem parit.
+\v 11 Ecce enim vel hoc ipsum, quod secundum Deum doluistis, quantam vobis peperit diligentiam, immo defensionem, immo indignationem, immo metum, immo desiderium, immo studium, immo vindictam? Quibus omnibus vestram in eo facinore innocentiam probastis.
+\v 12 Itaque si vobis scripsi, id non eius qui fecit nec eius qui passus est iniuriam causa factum est, sed ut vestrum nostri studium apud vos patefieret in Dei conspectu.
+\v 13 Propterea orto a vobis solacio confirmati sumus, sed longe maximam cepimus ex Titi laetitia voluptatem, quod eius animus a vobis omnibus recreatus sit.
+\v 14 Nam si quid apud eum de vobis gloriatus eram, non me puduit; quin, ut omnia vere vobis elocuti sumus, sic nostra de vobis apud Titum gloriatio vera fuit.
+\v 15 Atque ipse vos singulari caritate prosequitur, recolens vestram omnium oboedientiam, ut se cum metu ac tremore acceperitis.
+\v 16 Gaudeo posse me omnibus in rebus vobis confidere.
+\c 8
+\cd Macedonum atque adeo ipsius Christi exemplo, ut liberales sint in sanctos hortatur; Titum et alium fratrem hac de causa ad ipsos profectos dicit.
+\p
+\v 1 Certiores autem vos facimus, fratres, de Dei beneficio in ecclesias Macedoniae collato,
+\v 2 quod in tanta, qua explorati sunt, calamitate, eorum singularis alacritas penitissimaque paupertas tantum effecit, ut appareret eorum opulenta simplicitas,
+\v 3 qui pro viribus (hoc testor) atque etiam supra vires ultro
+\v 4 nos multis cum precibus oraverint ut beneficium et commune in sanctos officium reciperemus.
+\v 5 Neque id quemadmodum speraveramus; quin se ipsos addixerunt, primum Domino, deinde nobis, Dei voluntate,
+\v 6 ut nos Titum hortati sumus, quo ille, quemadmodum iam coepit, sic absolvat hoc etiam erga vos beneficium,\f + \fr 8:6 \fq Ut nos Titum hortati sumus. \ft scilicet ut vos moneat urgeatque, quo Deus pro sua benignitate vobis eam det mentem ut, quod iam facere coepistis, id perficiatis, videlicet de benignitate in egentes.\f*
+\v 7 utque, quemadmodum omnibus in rebus excellitis, fide et oratione et scientia et omni studio et isto erga nos amore, sic in hoc quoque beneficio excellatis.
+\v 8 Non per praeceptum dico, sed ut per aliorum studium vestrae quoque caritatis germanitatem explorem.
+\v 9 Cognoscitis enim Domini nostri Iesu Christi beneficium, qui propter vos pauper fuerit, cum dives esset, ut vos eius paupertate ditaremini.
+\v 10 Atque in hoc consilium do; hoc enim e re vestra est, qui iam ab anno superiore non solum facere, sed etiam velle coeperitis.\f + \fr 8:10 \fq Non solum facere, sed etiam velle. \ft Non rerum magnitudinem inter se comparat; alioquin diceret ‘Non solum velle, sed etiam facere’, cum facere plus sit quam velle. Sed res inter sese coniungit, ut sit ‘Non solum facere, sed etiam velle’ idem quod ‘Et facere et velle’, ut utrumque ab anno superiore coeperit. Eodem modo locutus est ad \+xt Rom. 1|link-href="ROM 1"\+xt* ‘Non solum ea faciunt, verum etiam facientibus consentiunt’, hoc est, et faciunt et consentiunt.\f*
+\v 11 Nunc igitur etiam rei confectionem absolvite, ut, quomodo est voluntatis alacritas, ita sit etiam ex facultate perfectio.
+\v 12 Nam si iam adest alacritas, prout habet quis, ita acceptus est, non prout non habet.
+\v 13 Non enim aliis laxitatem, vobis angustiam esse oportet,\f + \fr 8:13 \fl ἵνα pro δεῖ \fq Non enim aliis laxitatem, vobis angustiam esse oportet. \ft ἵνα pro δεῖ aliquando ponitur, ut \+xt Iohan. 13|link-href="JHN 13"\+xt* ἐγὼ οἶδα οὓς ἐξελεξάμην· ἀλλ' ἵνα ἡ γραφὴ πληρωθῇ, hoc est, ἀλλὰ πληρωθῆναι δεῖ. Et idem in \+xt Epistula 1 cap. 2|link-href="1JN 2"\+xt* ἀλλ' ἵνα φανερωθῶσιν, quod Hebraico more dicitur, ut \+xt Ierem. 3|link-href="JER 3"\+xt* לאמר, hoc est, ἵνα λέγηται, pro λεκτέον, hoc est, quaeritur aut respondeatur.\f*
+\v 14 sed ex aequalitate, ad praesens tempus, abundantia vestra illorum egestati subveniri, ut illorum abundantia vestram vicissim egestatem suppleat, quo fiat aequalitas.
+\v 15 \x - \xo 8:15 \xt Exod. 16:18.|link-href="EXO 16:18"\xt*\x*Quemadmodum scriptum exstat: “Neque qui plus collegerat, plus habebat, neque qui minus collegerat, minus habebat.”
+\v 16 Est autem Deo gratia, qui idem vestri studium iniecerit in animum Titi,
+\v 17 qui adhortationem ita admiserit, ut diligentior sua sponte profectus sit ad vos.
+\v 18 Misimus autem una cum eo fratrem, qui praeterquam quod in re evangelica per omnes laudatur ecclesias,
+\v 19 etiam ecclesiarum suffragio creatus est nostri socius itineris in hoc beneficio a nobis administrando, ad Domini gloriam alacritatemque vestram,
+\v 20 hoc caventes: ne quis nos in hac a nobis administranda liberalitate carpat,
+\v 21 prospicientes ut non solum in Domini, verum etiam in hominum conspectu honeste se res habeat.
+\v 22 Misimus autem una cum eis fratrem nostrum, quem saepe cum multis in rebus diligentem experti sumus, tum nunc longe diligentiorem; tanta est de vobis confidentia.
+\v 23 Quod sive Titus spectetur, socius meus est et ad vos collega; sive fratres nostri, apostoli sunt ecclesiarum, gloria Christi.
+\v 24 Quapropter et amoris vestri et nostrae de vobis gloriationis specimen datote erga eos et in ecclesiarum conspectu.
+\c 9
+\cd Cur de eorum voluntate bene sentiens, illis tamen adhortandis sedulo incumbat, rationem adducit et sementi eleemosynas comparat, quam Deus rependit magno faenore.
+\p
+\v 1 Nam de officio erga sanctos ad vos scribere mihi supervacaneum est.
+\v 2 Novi enim alacritatem vestram, de qua vestro nomine glorior apud Macedones, Achaiam ab anno superiore paratam esse. Quae vestri aemulatio plerosque excitavit.
+\v 3 Ideo autem fratres misi, ne nostra de vobis gloriatio vana sit in hac parte, ut (quemadmodum dicebam) sitis parati,
+\v 4 ne, si mecum venerint Macedones et vos offenderint imparatos, pudeat nos (ne dicamus vos) in hoc gloriationis argumento.
+\v 5 Itaque necessarium putavi fratres hortari ut ad vos praeirent et iam divulgatam vestram liberalitatem ita praepararent, ut parata foret, sic tamen ut liberalitas, non ut profusio.
+\v 6 Ceterum et qui parce seret, parce etiam metet, et qui large seret, large etiam metet.
+\v 7 Prout quisque animo destinavit, non aegre aut invitus; hilarem enim datorem amat Deus.
+\v 8 \x - \xo 9:8 \xt Eccles. 35:11.|link-href="SIR 35:11"\xt*\x*Potest autem Deus adeo vos omni beneficio cumulare, ut omnibus in rebus omnino quod satis sit habentes, abundetis ad omnia recte facta,
+\v 9 \x - \xo 9:9 \xt Psal. 112:9.|link-href="PSA 112:9"\xt*\x*quemadmodum scriptum exstat: “Cum dispergat et pauperibus largiatur, eius liberalitas manet aeterna.”
+\v 10 Qui vero serenti et semen et panem ad victum suppeditat, is vobis semen suppeditet multiplicetque ac vestrae liberalitatis proventus sic augeat,
+\v 11 ut omnibus summa cum simplicitate circumfluatis, quae efficiat per nos ut agantur gratiae Deo.
+\v 12 Siquidem huius muneris officium eiusmodi est, ut non solum sanctorum egestates suppleat, verum insuper hoc tam probando officio in causa sit ut multi Deo gratias agant,
+\v 13 Deum collaudantes, tum ob vestram, qui in Christi evangelium concordes sitis, oboedientiam et simplicem in eos inque omnes largitatem,
+\v 14 tum ob eorum vota de vobis, qui propter singularem Dei in vos favorem vestri sint cupidi.
+\v 15 Gratia Deo de eius dono ineffabili.
+\c 10
+\cd Qua fiducia, quibus armis, qua vindicta sit instructus adversus improborum calumnias ostendit seque praesentem non minus virtutis habere in operibus quam absens gravitatis in verbis.
+\p
+\v 1 Ille ego Paulus vos exhortor per Christi lenitatem ac mansuetudinem, qui praesens quidem apud vos humilis, absens vero \f a \fr 10:1 \ft Esse videor.\f*sum in vos confidens.
+\v 2 Rogo autem ut \f b \fr 10:2 \ft Ita vos geratis, ut mihi necesse non sit asperius quosdam tractare.\f*detis operam ne mihi praesenti sit audendum confidentia qua audere cogito in quosdam, qui nos perinde habent ac si secundum carnem gradiamur.
+\v 3 Nam in carne gradientes, non secundum carnem militamus.
+\v 4 Arma enim militiae nostrae non carnalia sunt, sed divinipotentia, ad munitionum demolitionem.\f + \fr 10:4 \fl Arma Christianorum \fq Arma enim militiae nostrae non carnalia sunt, sed divinipotentia. \ft Pauli militia erat oppugnare et deturbare cogitationes hominum, hoc est, tanta virtute loqui et docere, ut hominum animi, rei veritate victi, cogerentur ita cogitare: “Vera dicit, et quae refelli nequeant.” Ad eam spiritualem pugnam utebatur telis non carnalibus, sed spiritualibus. Ut enim insanus sit, si quis gladium aut missile velit vincere cogitatione, sic insanus sit, si quis cogitationem velit vincere gladio. Atqui Christiani praeconis virtus posita est in vincenda cogitatione; ex quo consequitur eum non posse uti nisi iis telis quibus vinci possint cogitationes hominum. Exemplum habemus insigne in Nerone. Is Graeciam peragrans edebat obibatque ipsemet certamina musicae. \fl De quo Tacitus lib. 14 pag. 203 \ft Si alios musicos vincebat, coronabatur; hoc erat legitimum certamen. Sin ab eis vincebatur, curabat ut interficerentur; hoc vero non erat musicum vincere, sed hominem occidere. Qua inepta iniquitate illud consequebatur, ut hominum ficta voce tamquam victor in praesentia laudaretur et ceteri musici deinceps data opera male canerent, ne eum offenderent; cogitationes quidem hominum (quamvis princeps esset omnium potentissimus) non vincebat, quin eum pro insano et illi tunc haberent et nos nunc habeamus. At ceteri musici, qui eum artis peritia superabant, vincebant non solum aliorum, sed etiam ipsius Neronis cogitationem, ut ita eius animus, quamvis invitus, loqueretur: “Hi melius canunt quam ego.” Similiter accidit et in religione. Disputatur de multis rebus: si quem verbis vincimus, coronamur, et hoc est legitimum certamen. Si quis a nobis vinci non potest, haereticus appellatur et interficitur; hoc vero non est haereticum vincere, sed hominem occidere. Qua inepta iniquitate illud consequimur, ut in praesentia ficta hominum voce victores pronuntiemur et ceteri deinceps minus bene dicant quam possent, ne pereant; cogitationes quidem hominum (quamvis potentes simus) non vincimus, quin nos pro insanis et nunc qui caeci non sunt habeant et posteri habituri sint, atque ita de nobis iudicaturi, ut nos nunc de Nerone et ceteris Christianorum persecutoribus iudicamus. Nihil enim tam tectum est quod non sit detegendum. Promisit Deus oboedientibus virtutem tantam, ut unus centum, et centum decem milia fugare possint. Sic pugnavit Paulus, qui unus poterat divinis illis suis armis deturbare non centum, sed omnium hominum cogitationes. At nunc centeni singulos interficimus et Christum carnalibus armis defendimus, ut intellegatur nos carere spiritualibus et Christum habere carnalem. Si enim apostoli, qui nobis ecclesiam plantarunt, contenti fuerunt armis spiritualibus, apparet eos qui carnalia adhibent non satis confidere spiritualibus, quibus tamen confiderent, si ea haberent, quippe quae sint omnipotentia, ut apparebit in adventu Domini, qui Antichristum, hoc est Christi hostem summum, non aliis armis debellabit quam spiritu oris sui. Scriptum est \+xt Exod. 35|link-href="EXO 35"\+xt* tabernaculum factum esse ex populi donis ultro oblatis, nemine coacto; quod idem de ecclesia intellegendum est, ut patet in \+xt Psalm. 110|link-href="PSA 110"\+xt*, in quo dicuntur Christi copiae esse voluntariae, itemque in lege, in qua iubetur ut timidi discedant, ne in acie ceterorum animos emolliant. Sic est gerendum bellum Christi militibus voluntariis et solo Dei verbo coactis. Aliter qui militant, alii quam Christo militant. Itaque ostendit eventus moresque nostri quis sit fructus coactae militiae.\f*
+\v 5 Quibus armis cogitationes deturbamus et omnem sublimitatem elatam contra Dei cognitionem, omnemque mentem ad oboediendum Christo cogimus.
+\v 6 Et omnem ulcisci contumaciam sumus parati, cum completa fuerit vestra oboedientia.
+\v 7 Rerum speciem spectatis? Si quis sibi persuasit se esse Christi, hoc rursum per sese cogitet: ut ipse Christi est, sic nos quoque esse Christi.
+\v 8 Etsi enim paulo amplius de potestate nostra glorier, quam nobis Dominus ad vos instruendos non destruendos dedit, non me pudebit,
+\v 9 ne videar vos per epistulas terrere conari,
+\v 10 quod “Epistulae quidem,” inquit, “graves fortesque sunt, at corporis praesentia imbecilla oratioque abiecta est.”
+\v 11 Hoc cogitet ille: quales oratione per epistulas sumus absentes, tales re etiam praesentes esse.
+\v 12 \f c \fr 10:12 \ft Indigni sunt illi cum quibus nos comparemus.\f*Nec enim ausimus comparare aut conferre nos cum quibusdam qui sese commendant illi quidem, sed ipsos se in se ipsis metiri seque sibi comparare non intellegunt.
+\v 13 Nos vero non immodice gloriabimur, sed ex modo regulae quem Deus nobis eum tribuit, ut etiam ad vos usque pertingamus.
+\v 14 Non enim, quasi ad vos non pertingamus, nos nimis extendimus; nam ad vos etiam pervenimus evangelio Christi, non supra modum gloriantes in alienis laboribus,
+\v 15 spem habentes fore ut, crescente in vobis vestra fide, usque adeo amplificemur ex nostra norma,
+\v 16 ut ultra vestros fines doceamus evangelium, non aliena norma, de eis quae sunt in promptu, gloriando.
+\v 17 Qui vero gloriatur, in Domino glorietur.
+\v 18 \x - \xo 10:18 \xt Ier. 9:24.|link-href="JER 9:24"\xt* \xt 1 Cor. 1:31.|link-href="1CO 1:31"\xt*\x*Non enim qui se ipsum commendat, probandus est, sed quem Dominus commendat.
+\c 11
+\esb
+\p Ingenti se erga Corinthios amore cogi testatur ut laudes suas depraedicet. Gratuitam illis suam operam impendisse, ne qua in re superiores essent pseudapostoli, quos longe antecellere recenset in iis quae verae sunt laudis.
+\esbe
+\p
+\v 1 Utinam paululum aliquid meae stultitiae ferretis! Et vero ferte me.\f + \fr 11:1 \fq Utinam paululum aliquid stultitiae meae ferretis. \ft μικρόν τι ἀφροσύνης recte in quibusdam legitur, et ita legit vetus interpres. Stultitiam suam vocat gloriationem, quam ab eis ferri optat; deinde, quod plus est, ut ferant petit. Itaque ἀνέχεσθε imperativi modi est. Deinde causam reddit cur ferre debeant: “Quoniam vobis,” inquit, “obtrecto,” hoc est, de vobis sum zelotypus, “sed divina obtrectatione; despondi enim vos Christo.” Sic enim recte vertitur ἡρμοσάμην a vetere interprete, ut et sententia postulat (hic enim agitur de Christi et ecclesiae coniugio) et verbi ἁρμόζεσθαι natura patitur; nam eo sic usus est Plutarchus.\f*
+\v 2 Vobis enim obtrecto divina obtrectatione, quippe quos uni viro desponderim, virginem castam Christo tradendam.
+\v 3 \x - \xo 11:3 \xt Genes. 3:4.|link-href="GEN 3:4"\xt*\x*Sed vereor ne forte, ut serpens Evam sua astutia decepit, sic vestrae mentes a simplicitate, quae esse debet in Christianis, corruptae deflectant.\f + \fr 11:3 \fq A simplicitate corruptae deflectant. \ft φθαρῇ ἀπὸ τῆς ἁπλότητος. Brevis et obscura oratio, in qua verbum φθαρῇ per duo verba, ut nos fecimus, declarandum est, id quod aliquando in sacris litteris fieri animadverti, ut \+xt Genes. 45|link-href="GEN 45"\+xt* ‘Ego sum Iosephus frater vester, quem vendidistis in Aegyptum’, et \+xt Actor. 7|link-href="ACT 7"\+xt* τὸν ἰωσὴφ ἀπέδοντο εἰς αἴγυπτον, ‘Iosephum vendiderunt in Aegyptum’, hoc est, vendiderunt, isque ab eis venditus, ductus est in Aegyptum.\f*
+\v 4 Quod si veniret qui alium Iesum praedicaret quam quem nos praedicavimus, aut si alium spiritum acciperetis quam quem accepistis, aut aliud evangelium quam quod admisistis, recte illum ferretis.
+\v 5 Ego vero me existimo nihilo inferiorem fuisse vel summis apostolis.
+\v 6 Quod si oratione imperitus sum, at non scientia; quin in omnibus omnino apud vos rebus patuimus.
+\v 7 An peccatum admisi, me ipsum demittens, ut vos extolleremini, quod vos gratis divinum evangelium docui?
+\v 8 Alias ecclesias diripui, accipiendo ad vobis inserviendum stipendio.
+\v 9 Et praesens apud vos et egens neminem tamen exsuxi. Nam egestati meae subvenere fratres qui ex Macedonia venerant; itaque omnibus in rebus ne vobis oneri essem, et cavi et cavebo.
+\v 10 Hoc per Christum vere confirmo: non me commissurum esse ut hac gloriatione excludar in Achaiae tractibus.
+\v 11 Quamobrem? An quia non amo vos? Scit Deus.
+\v 12 Ac quod facio facturusque sum, id facio, ut occasionem iis adimam qui occasionem captant, quo sibi in quo glorientur suppetat, quemadmodum et nobis.\f + \fr 11:12 \fq Quo sibi in quo glorientur suppetat, etc. \ft “Simulatores illi,” inquit, “quaerunt occasionem gloriandi, ut nos gloriamur. Quod si evangelium non gratis doceremus, possent gloriari idem se facere quod nos. Nunc cum nos gratis doceamus, non habent eam occasionem; nec enim gratis docere sustinent, cum suo serviant abdomini.” εὑρεθῶσι autem positum est, ut in Hebraeo sermone מצא, quod saepe in passivo est ‘exstare’ et ‘suppetere’, et in hiphil est ‘suppeditare’ et ‘suggerere’. \fl εὑρίσκεσθαι \ft Iam hic εὑρεθῶσι ἐν ᾧ καυχῶνται dictum est pro εὑρεθῇ αὐτοῖς ἐν ᾧ καυχῶνται, quemadmodum ad \+xt Philip. 3|link-href="PHP 3"\+xt* ἵνα χριστὸν κερδήσω, καὶ εὑρεθῶ ἐν αὐτῷ, ‘Ut Christum lucrer et in eo mihi satis suppetat’. Itemque \+xt Ecclesiastici cap. 15|link-href="SIR 15"\+xt* in Latino (nam Graece non exstat is versus) sic legitur: “Viri mendaces non erunt illius memores, et viri veraces invenientur in illa (scilicet sapientia) et successum habebunt usque ad inspectionem Dei,” hoc est, veracibus tantum conferet sapientia, ut, etc. Simile est quod ad \+xt Rom. 6|link-href="ROM 6"\+xt* declaravimus, εἰς ὃν παρεδόθητε τύπον διδαχῆς. Nec admodum discrepat illud Horatii: “Equitem gravatus Bellerophontem,” hoc est, ‘Fuit ei gravis eques Bellerophon’. Et illud \+xt Matth. 13|link-href="MAT 13"\+xt* ‘Qui \fl \+xt Supra 11:9|link-href="2CO 11:9"\+xt* \ft secundum viam satus est’, hoc est, semen accepit.\f*
+\v 13 Sunt enim istiusmodi falsi apostoli, fallaces operarii, qui in Christi apostolos transformantur.
+\v 14 Nec mirum, cum ipse Satanas transformetur in lucis angelum.
+\v 15 Itaque non \f a \fr 11:15 \ft mirum.\f*magnum est, si eius quoque ministri sic transfigurantur, ut iustitiae ministri esse videantur; quos quidem dignus eorum factis exitus manet.
+\v 16 Iterum dicam: nemo me dementem esse putet. Sin aliquis putat, vel ut dementem admittite me, ut ego quoque paululum me iactem.
+\v 17 Quod dico, non ut Domino dignum est dico, sed ut per dementiam in hac gloriationis materia.
+\v 18 Quandoquidem multi humano more se iactant, ego quoque me iactabo,
+\v 19 quoniam vos libenter dementes fertis, ipsi prudentes.
+\v 20 Fertis enim, si quis vobis serviliter abutitur, si quis vos exest, si quis dona accipit, si quis sese effert, si quis vos in os caedit.
+\v 21 Indecore dicam: quasi vero nos nequeamus. Quin si quid est in quo quisquam audeat (insipienter dicam), ausim et ego.\f + \fr 11:21 \fq Indecore dicam. \ft Quomodo κατ' ἄνθρωπον et κατὰ σάρκα ‘humane’, ita hic κατ' ἀτιμίαν ‘indecore’. Hoc est, dicam contra quam me deceret loqui. Dedecet enim me gloriari, sed gloriabor, ut insipiens. Quasi vero nos nequeamus, \fl Indicativus pro coniunctivo \ft scilicet idem de nobis gloriari quod illi de se. ἠσθενήσαμεν autem indicativus est pro coniunctivo, ut saepe ponitur a Paulo Hebraeorum more, quorum lingua coniunctivo caret.\f*
+\v 22 \x - \xo 11:22 \xt Phil. 3:7.|link-href="PHP 3:7"\xt*\x*Hebraei sunt, et ego; Israelitae sunt, et ego; Abrahami progenies sunt, et ego;
+\v 23 Christi ministri sunt (desipiens dicam), ego magis: in laboribus amplius, in plagis plus, in custodiis amplius, in \f b \fr 11:23 \ft capitalibus malis.\f*mortibus saepenumero.
+\v 24 \x - \xo 11:24 \xt Act. 25:19|link-href="ACT 25:19"\xt* \xt et 27:1.|link-href="ACT 27:1"\xt*\x*\x - \xo 11:24 \xt Actor. 16:1.|link-href="ACT 16:1"\xt*\x*A Iudaeis quinquies undequadragenis plagis affectus sum; ter verberatus, semel lapidatus.
+\v 25 Ter naufragium feci; noctem et diem in profundo egi,
+\v 26 saepe versatus in itineribus, in periculis fluminum, periculis latronum, periculis a meis civibus, periculis ab extraneis, periculis in urbe, periculis in solitudine, periculis in mari, periculis in falsis fratribus,
+\v 27 in labore et fatigatione, in vigiliis saepenumero, in fame et siti, in ieiuniis frequenter, in frigore et nuditate.
+\v 28 Praeter cetera, quae me cottidiana distinent, videlicet omnium ecclesiarum cura.
+\v 29 Quis aeger est, quin ego sim aeger? Quis offenditur, quin ego \f c \fr 11:29 \ft multo magis offendar.\f*urar?
+\v 30 Si gloriandum est, de imbecillitate mea gloriabor.
+\v 31 Scit Deus et Pater Domini nostri Iesu Christi, qui est collaudandus in sempiternum, me non mentiri.
+\v 32 \x - \xo 11:32 \xt Actor. 9:23.|link-href="ACT 9:23"\xt*\x*Damasci praefectus regis Aretae Damascenorum urbem custodiebat, capere me volens.
+\v 33 Itaque per fenestram in calatho demissus sum per murum, atque ita eius manus effugi.
+\c 12
+\esb
+\p Invitus recenset revelationes divinitus sibi factas, ob quas, cum vere gloriari possit, non velit, infirmitatum suarum conscius, sed hanc sibi necessitatem ineptiendi ipsos inicere, dum se addicunt ambitiosis hominibus, per quos a Christo alienantur.
+\esbe
+\p
+\v 1 Gloriari sane mihi non expedit; veniam enim ad visiones et Domini patefactiones.
+\v 2 \x - \xo 12:2 \xt Actor. 9:3.|link-href="ACT 9:3"\xt*\x*Novi hominem Christianum, ante annos quattuordecim (an in corpore, an extra corpus, nescio; scit Deus), hunc, inquam, raptum ad tertium usque caelum.
+\v 3 Et scio eum hominem (an in corpore, an extra corpus, nescio; scit Deus)
+\v 4 raptum esse in Paradisum et audivisse arcana verba quae homini eloqui nefas.
+\v 5 De huiusmodi homine gloriabor; de me vero non gloriabor nisi in meis infirmitatibus.
+\v 6 Quod si vellem gloriari, non essem equidem amens, utpote qui verum dicerem. Sed \f a \fr 12:6 \ft contineo me.\f*parco, ne quis de me existimet supra quam esse me videt aut ex me audit aliquid.
+\v 7 Ac ne ob patefactionum praestantiam me nimis efferam, appositus est mihi \f b \fr 12:7 \ft Iste stimulus non potest dici peccatum, nam ita Deus in discipulo suo peccatum reliquerat, ne discipulus peccaret.\f*stimulus carni, angelus Satanae, qui me tundat, ne nimis efferar.\f + \fr 12:7 \fq Appositus est mihi stimulus carni. \ft Hoc est, ad carnem, quomodo solet Cato loqui de re rustica: ‘Ornamenta bubus, instrata asinis, opercula doliis, centones pueris’, et multa talia.\f*
+\v 8 De eo ter Dominum oravi ut is a me facesseret.
+\v 9 Sed ille mihi sic dixit: “Satis est tibi mea gratia, nam mea fortitudo in imbecillitate \f c \fr 12:9 \ft id est, perfecte praestatur, quasi dicat: nisi temptarere, vincere non posses; nunc temptatus vincis beneficio meo; et ista demum Christiana virtus est vincere certantem, nam sine pugna non venit victoria.\f*perficitur.” Itaque multo libentissime gloriabor in meis debilitatibus, ut habitet in me fortitudo Christi.\f + \fr 12:9 \fl Christi fortitudo \fq Mea fortitudo in imbecillitate perficitur. \ft Hoc est, homo Christianus, qui a me Christo nomen habet, fortissimus evadere non potest nisi certando cum hoste, in quo certamine sentiat se imparem esse, nisi meus adsit favor, atque ita mihi confidens perfecte fortis et me dignus fiat.\f*
+\v 10 Proinde mihi placeo in debilitatibus, in contumeliis, in rebus adversis, in vexationibus, in angustiis pro Christo. Dum enim debilis sum, tum fortis sum.
+\v 11 Amens fui, qui gloriatus sim; vos me coegistis, cum deberem ego a vobis commendari. Nihilo enim inferior fui vel summis apostolis, tametsi nihil sum.
+\v 12 Specimina quidem apostoli edita sunt apud vos in summa patientia, in prodigiis et miraculis ac portentis.
+\v 13 Quid enim est in quo superati sitis a ceteris ecclesiis, nisi quod ego vos non exsuxi? Condonate mihi hanc iniuriam.
+\v 14 Iam tertium paratus sum visere vos, neque tamen vos exsugam. Non enim vestra, sed vos expeto. Nec enim debent liberi parentibus congerere, sed parentes liberis.
+\v 15 Ego vero libentissime et insumam et insumar pro vestris animis, quamvis vos maiorem in modum amans minus redamer.
+\v 16 Sed esto, ego vos non gravavi; sed vafer, credo, dolo vos cepi.
+\v 17 Num quis est eorum quos ad vos misi, per quem vos circumvenerim?
+\v 18 Hortatus sum Titum et una legavi fratrem. Numquid vos circumvenit Titus? Nonne eodem animo, nonne iisdem vestigiis ingressi sumus?
+\v 19 An rursum putatis vobis excusare nos? In Dei conspectu per Christum loquimur, et omnia, o carissimi, pro vestra utilitate facimus.
+\v 20 Vereor enim ne forte, cum venero, et ego vos non quales vellem inveniam, et ipse vobis qualem non velletis inveniar; ne forte sint lites, aemulationes, irae, iurgia, maledicta, susurri, tumores, inconstantiae;
+\v 21 ne rursus ad vos ubi venero, affligat me Deus meus, multosque deplorem, qui ante peccaverint, nec ab ea, cui operam dederint, turpitudine, stupro et libidine destiterint.\f + \fr 12:21 \fq Multosque deplorem, qui ante peccaverint. \ft καὶ πενθήσω πολλοὺς τῶν προημαρτηκότων, hoc est, πολλοὺς προημαρτηκότας, ut \+xt cap. 10|link-href="2CO 10"\+xt* συγκρῖναι ἑαυτούς τισι τῶν ἑαυτοὺς συνιστανόντων, hoc est, τισὶν οἵ τινες ἑαυτοὺς συνιστάνουσι. Nec enim est divisio, ut cum eorum aliis se conferre audeat, cum aliis non item. Tale quiddam declaravimus in \+xt Psalmo 54|link-href="PSA 54"\+xt*.\f*
+\c 13
+\cd Tertio adveniens severiorem vindictam illis denuntiat qui re ipsa experti sunt virtutem Christi in suo apostolatu. Optat tandem ut resipiscant et fausta illis precatur.
+\p
+\v 1 \x - \xo 13:1 \xt Deut. 19:15.|link-href="DEU 19:15"\xt* \xt Matt. 18:16.|link-href="MAT 18:16"\xt* \xt Ioh. 8:17.|link-href="JHN 8:17"\xt* \xt Hebr. 10:28.|link-href="HEB 10:28"\xt*\x*Iam tertio venturus sum ad vos; ex duorum triumve testium ore decernetur de omni re.
+\v 2 Et praedixi et praedico, ac, sicuti dum iterum aderam, nunc absens scribo iis qui ante peccaverint ceterisque omnibus me, si rursum venero, non esse parsurum,
+\v 3 quandoquidem experimentum petitis loquentis in me Christi, qui erga vos debilis non est, sed pollet in vobis.
+\v 4 Nam si per debilitatem crucifixus est, at vivit per Dei potentiam. Etenim nos quoque debiles in eo sumus, sed vivemus cum eo per Dei in vos potentiam.
+\v 5 \x - \xo 13:5 \xt 1 Cor. 12:22.|link-href="1CO 12:22"\xt*\x*Vos ipsos pertemptate an sitis fide praediti; vos ipsos explorate. Annon vos ipsos eos agnoscitis in quibus sit Iesus Christus, nisi forte reiectanei estis?
+\v 6 Spero equidem futurum ut nos non esse reiectaneos intellegatis.
+\v 7 Faxit Deus ut nihil mali faciatis, non ut nos accepti esse videamur, sed ut, vobis recte facientibus, nos reiectanei esse videamur.
+\v 8 Nec enim quidquam possumus contra veritatem, sed pro veritate.
+\v 9 Gaudemus enim, cum et nos debiles et vos fortes estis. Hoc equidem optamus: vos esse bene comparatos.
+\v 10 Propterea haec absens scribo, ne praesenti mihi severe sit utendum potestate quam mihi Dominus ad iuvandum, non ad officiendum, dedit.
+\v 11 Ceterum, fratres, gaudete, comparate vos, confirmamini, idem sentite, pacem agite, et Deus amoris atque pacis vobis aderit.
+\v 12 Salutate inter vos osculo sancto. Salutant vos sancti omnes.
+\v 13 Domini Iesu Christi gratia et Dei amor et Sancti Spiritus communio vobis adsit omnibus. Amen.
+\cls Ad Corinthios secunda scripta est Philippis Macedoniae, missa per Titum et Lucam.

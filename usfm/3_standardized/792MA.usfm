@@ -1,0 +1,762 @@
+\id 2MA Biblia sacra, Sebastiano Castellione interprete - 1697 edition, transcribed from page images, corrected and standardized
+\usfm 3.0
+\ide UTF-8
+\rem Source: Biblia sacra ex Sebastiani Castellionis interpretatione ... Frankfurt/Leipzig: Fritsch, 1697 (folio); MDZ bsb10212493, images 705, 706, 707, 708, 709, 710, 711, 712, 713, 714, 715, 716, 717, 718, 719, 720.
+\rem Standardized (stage 3) following docs/standardization-policy.md: modern spelling (Oxford Latin Dictionary families, Lewis & Short), i for j, u/v by sound, modern capitals, punctuation and quotation marks; no diacritics or ligatures.
+\h Machabaeorum liber II
+\toc1 Machabaeorum liber II
+\toc2 Machabaeorum liber II
+\toc3 2 Mach
+\mt1 Machabaeorum liber II
+\is In II. lib. Machabaeorum argumentum
+\ip Iudaeorum ad populares epistula. Antiochi letum. Ignis putei. Ionathan ad Iovam pro Iudaeis. Hierosolymitanorum a Ieremia institutiones. Occultatum a Ieremia tabernaculum. Hierosolymitana pecunia Apollonio indicata. Heliodorus a pecunia repulsus. In Oniam crimina. Pontifex Iason improbus. Menelai pontificis artes. Onias interfectus. Andronici finis. Iasonis saevitia. Hierosolymae fanique vastatio. Antiochus in Iudaeos crudelis. Eleazari pietas et supplicium. Matris et filiorum septem ob pietatem supplicia. In Iudaeos Nicanoris expeditio. Iudaeorum in Nicanorianos victoria. Antiochi tormina. Antiochus ad Iudaeos blandus. Urbis Hierosolymae restauratio. Machabaeus a Iova defensus. Timothei fugientis mors. In Iudaeos Lysias. Equitis prodigium. Lysiae legati ad Iudaeos de pace. Romanorum legati ad Iudaeos de pace. Iudaeorum summersio. Ioppitarum classis incensa. Victi Arabes a Iuda. Iudae cum Gorgia duellum. Menelai supplicium. In Antiochi copias Iudas. Accusatus ab Alcimo Iudas. Nicanoris et Iudaeorum pax. Iudae somnium. Iudae et Nicanoris congressus. Nicanoris nex.
+\c 1
+\cd Iudaeorum ad populares captivos epistula. Antiochi mors. Abditus in puteo sacer ignis, Ionathanis ad Iovam pro suis precatio. Locus purificationis.
+\s3 Praefatio
+\p
+\v 1 “Fratribus Iudaeis qui sunt in Aegypto, fratres Iudaei qui sunt Hierosolymis et in Iudaeae finibus salutem et bonam pacem.
+\v 2 Bene faciat vobis Deus, memorque foederis quod ei cum Abrahamo, Isaaco et Iacobo, suis fidis cultoribus, intercedit,
+\v 3 mentem vobis iniciat omnibus colendi sui voluntatemque suam magno et volenti animo exsequendi,
+\v 4 et mentem vobis in lege ac praeceptis suis aperiat, pacem praestet,
+\v 5 vestras preces exaudiat vobisque reconciliatus vos adverso tempore non deserat.
+\v 6 Haec nos vobis hic nunc precamur.
+\v 7 Regnante Demetrio, anno centesimo sexagesimo, nos Iudaei vobis scripsimus in ipso rerum adversarum articulo, quae nobis acciderunt per hosce annos, ex quo Iason eiusque gregales a sacra terra et regno desciverunt,
+\v 8 vestibulum combusserunt et innocentem sanguinem effuderunt. At nos Deum precantes exauditi sumus, hostiasque et similaginem libavimus, lucernas accendimus et panes apposuimus.
+\v 9 \x - \xo 1:9 \xt Levit. 23:24.|link-href="LEV 23:24"\xt*\x*Quare ut dies umbraculorum mense Casleu agatis, haec vobis scribimus.”
+\v 10 “Anno centesimo duodevicesimo, qui sunt Hierosolymis et in Iudaea et senatus, et Iudas, Aristobulo, Ptolemaei regis magistro, ex unctorum sacerdotum genere orto, et in Aegypto degentibus Iudaeis salutem et sanitatem.
+\v 11 Ex magnis periculis a Deo conservati tantas ei gratias agimus quantas si cum rege dimicassemus,
+\v 12 quippe qui sanctae urbis expugnatores in Persidem extruserit.
+\v 13 Quo simulac dux ipse cum suo invicto (ut videbatur) exercitu pervenit, obtruncati sunt in Nanaeae fano, fraude usis Nanaeae sacerdotibus.
+\s3 Antiochi mors
+\m
+\v 14 Cum enim Antiochus cum suis amicis in locum illum, tamquam cum ea congressurus, venisset,
+\v 15 ut appositas a Nanaeae sacerdotibus pecunias dotis nomine caperet, eo cum paucis intra delubri saeptum progresso, illi clausere fanum; et, ingresso Antiocho,
+\v 16 lapidibus per apertum lacunaris occultum ostium, ducem cum suis obruerunt, iisque frustulatim conscissis, amputata capita ad eos qui foris erant proiecerunt.
+\v 17 Omnibus modis agendae sunt Deo gratiae, qui sumpserit de impiis supplicium.
+\v 18 Itaque, acturi mensis Casleu die vicesimo quinto fani expiationem, hoc vobis significandum putavimus, ut et ipsi agatis diem tamquam umbraculorum, et ignis quo Nehemias (exstructo fano et ara) fecit rem divinam.
+\s3 Ignis in puteo abditus
+\p
+\v 19 “Cum enim in Persiam maiores nostri ducerentur, sacerdotes religiosi, qui tum erant, ignem ex ara sumptum in quodam putei cavo ab aqua arido clam abdiderunt et ita tuto collocarunt, ut omnibus esset locus ignotus.
+\v 20 \x - \xo 1:20 \xt Levit. 6:9|link-href="LEV 6:9"\xt* \xt et 16:2.|link-href="LEV 16:2"\xt*\x*Deinde, praeteritis aliquot annis, quando Deo visum est, missus a rege Persidis Nehemias posteros illorum sacerdotum qui ignem abdiderant, misit ad eum petendum. Qui cum (ut nobis est narratum) non ignem, sed aquam crassam invenissent,
+\v 21 iussit ut haustam afferrent; allatisque iis quae ad rem divinam pertinerent, iussit sacerdotibus Nehemias ut aqua ligna et ea quae erant lignis imposita perfunderent.
+\v 22 Deinde interposita mora, ubi sol, qui antea nubibus erat obductus, effulsit, tantus exarsit ignis, ut mirarentur omnes.
+\s3 Ionathan Deum suis propitium precatur
+\m
+\v 23 Interea, dum victima consumitur, supplicationem faciebant et sacerdotes et reliqui, verbis praeeunte Ionathane et cum ceteris tum Nehemia succinentibus.
+\v 24 Erat autem huiusmodi supplicatio: ‘Domine, Domine Deus, omnium creator, terribilis, potens, iuste, misericors,
+\v 25 solus rex et bonus, solus munificus, solus iustus, omnipotens, sempiternus, qui Israelitas ab omni malo tueris, qui delectos maiores nostros creasti sanctosque reddidisti,
+\v 26 macte hoc sacrificio esto pro universo tuorum Israelitarum populo; conserva et expia tuam sortem.
+\v 27 Collige nos dispersos; libera eos qui apud ceteras nationes serviunt contemptos et aliis invisos; respice et effice ut discant gentes esse te Deum nostrum.
+\v 28 Vexa eos qui in nos superbe et contumeliose potestatem exercent,
+\v 29 \x - \xo 1:29 \xt Deut. 30:5.|link-href="DEU 30:5"\xt*\x*tuosque in tuo sacro loco planta, quemadmodum fore Moses praedixit.’ Et haec quidem erat supplicatio.
+\v 30 Sacerdotes autem Dei laudes accinebant.
+\v 31 Deinde consumpta victima, iussit Nehemias reliqua aqua maiores lapides conspergi.
+\v 32 Quo facto, flamma exarsit et, lumine ex altari contra refulgente, consumpta est.
+\v 33 Haec ubi res divulgata est et Persarum regi nuntiatum quo loco sacerdotes qui translati fuerant ignem occuluissent, ibi aquam exstitisse qua Nehemias rem sacrificam expiasset,
+\v 34 rex, explorata re, locum obsaepsit sacrumque fecit
+\v 35 et ad id multa, et ea magni pretii, largitus est atque contulit.
+\v 36 Nominavit autem Nehemias locum Ephthar, id est purificatio, quamquam a multis Nephthar vocatur.
+\c 2
+\cd Occultatum a Ieremia tabernaculum. Instituta libraria. Describendae res multae.
+\p
+\v 1 “Est autem memoriae proditum Ieremiam vatem iussisse iis qui transferebantur ut ignem sumerent, quemadmodum ostensum est,
+\v 2 eisque tradita lege praecepisse ne Domini iussa obliviscerentur neve aurea et argentea simulacra eorumque ornatum videntes mentibus errarent,
+\v 3 \x - \xo 2:3 \xt Ierem. 29:4.|link-href="JER 29:4"\xt*\x*atque alia huiusmodi dicentem monuisse ne legem ex animo deponerent.
+\s3 De occultato a Ieremia tabernaculo et arca
+\m
+\v 4 \x - \xo 2:4 \xt Deut. 34:1.|link-href="DEU 34:1"\xt*\x*Est item litteris mandatum ut idem Ieremias vates, oraculo admonitus, tabernaculum et arcam se subsequi iusserit, ac, postquam in montem pervenisset (quo conscenso Moses Domini possessionem aspexerat),
+\v 5 tabernaculum et arcam et aram suffitoriam in quandam domum cavernosam, quam illic invenisset, intulerit ostiumque obstruxerit;
+\v 6 cumque comitum quidam notandae viae gratia accessissent neque eam invenissent,
+\v 7 Ieremias, cognita re, illis reprehensis dixerit eum locum ignotum fore donec pacatus Dominus suorum coetum coegisset;
+\v 8 \x - \xo 2:8 \xt Exod. 13:21.|link-href="EXO 13:21"\xt* \xt 2 Par. 7:1.|link-href="2CH 7:1"\xt* \xt 3 Reg. 8:5.|link-href="1KI 8:5"\xt* \xt 2 Par. 7:1.|link-href="2CH 7:1"\xt* \xt Levit. 10:16.|link-href="LEV 10:16"\xt*\x*tunc ea ostensurum esse eiusque splendorem et nubem apparituram esse, uti sub Mose perspicua fuisset, ut etiam Solomo postulasset ut is locus magnifice consecraretur.
+\v 9 Declaratur etiam ut idem Solomo sapientia praeditus sacrificium fecerit dedicationis et perfectionis templi;
+\v 10 ac quemadmodum, Mose Iovam precato, delatus ignis de caelo victimam consumpsisset, etiam ad Solomonis preces delapsus ignis hostias absumpsisset;
+\v 11 utque, cum Moses dixisset hostiam piacularem ideo conflagravisse, quod comesa non esset,
+\v 12 itidem Solomo octo diebus egisset.
+\v 13 Atque eadem cum in aliis scriptis tum in Nehemiae commentariis exponuntur. Atque, ut ille librariam instituens regum vatumque res, et Davidica et regum de donariis epistulas congessit,
+\v 14 similiter et Iudas bello dilapsa (quod nobis accidit) omnia collegit, eaque sunt apud nos.
+\v 15 Itaque quibus egebitis, ea qui auferant, ad nos mittite.
+\v 16 Igitur purificationem acturi scripsimus vobis.
+\v 17 Itaque recte facietis, si dies obibitis.
+\v 18 Speramus autem brevi futurum ut Deus, qui suos omnes conservavit eisque omnibus possessionem et regnum et sacerdotium et sacra (quemadmodum in nostra disciplina promiserat) restituit,
+\v 19 nos, nostri misertus, ex toto orbe terrarum in sacrum locum congreget, qui nos ex tantis malis eripuerit locumque lustraverit.”
+\s3 Propositio
+\m
+\v 20 Ceterum Iudae Machabaei eiusque fratrum res, magni templi expiationem, arae integrationem,
+\v 21 praeterea gesta cum Antiocho Epiphane et eius filio Eupatore,
+\v 22 bella et ostensa de caelo signa iis qui se Iudaismi studio fortiter gesserunt, ita ut pauci totam regionem pervaserint, barbara fugaverint agmina,
+\v 23 celebratum toto orbe fanum instauraverint, urbem liberaverint, perituras Domini leges restituerint, ipso usi propitio atque secundo, haec, inquam,
+\v 24 quae ab Iasone Cyrenaeo quinque libris declarata sunt, conabimur uno volumine perstringere.
+\v 25 Considerantes enim quanta sit in prolixitate iactatio quantumque difficultatis propter argumenti copiam subeat is qui velit in rerum gestarum narrationibus versari,
+\v 26 curavimus ut et legere volentium voluptati et res memoria complecti studentium facilitati et omnium lectorum utilitati consuleremus.
+\v 27 Ac nobis quidem, qui compendii laborem suscepimus, non pronum negotium est, sed multi laboris et vigiliarum,
+\v 28 quemadmodum convivium parare et aliorum commoditati inservire non est facile. Tamen in multorum gratiam libenter laborem subibimus
+\v 29 et, scriptori singula exsequi concedentes, in sequenda propositi compendii ratione elaborabimus.
+\v 30 Etenim, quemadmodum novae domus aedificatori totius est constructionis habenda ratio, ei vero qui sculpere aut pingere conatur, quid ad ornatum faciat quaerendum est,
+\v 31 sic arbitror et de nobis: omnia quidem consectantem dicere et in singulis immorari, auctoris esse, dictionis autem brevitatem sequi et operis vitare accurationem, ei qui rem in pauca confert, esse concedendum.
+\v 32 Igitur deinceps narrationem exordiamur, hactenus praefationem inhibentes.
+\v 33 Absurdum est enim ante historiam redundare et ipsam historiam contrahere.
+\c 3
+\cd Indicata Hierosolymae pecunia. Quaestor ablaturus pecuniam. Urbis dolor. Quaestor divinitus a rapienda pecunia prohibitus.
+\p
+\v 1 Cum urbs sancta cum summa pace habitaretur et leges quam optime servarentur, propter Oniae pontificis pietatem et in improbos odium,
+\v 2 fiebat ut ipsi etiam reges eum locum in honore haberent et fanum praeclarissimis ornarent muneribus,
+\v 3 adeo ut Seleucus, Asiae rex, omnes ad sacrificiorum procurationem necessarios sumptus de suo reditu suppeditaret.
+\s3 Simon quidam Apollonio indicat Hierosolymitanam pecuniam
+\m
+\v 4 Simon autem quidam de tribu Beniaminis, aeditimus, cum de eis quae in fori rationibus peccabantur,
+\v 5 cum Onia pontifice contendisset neque vincere eum posset, adiit Apollonium Thrasaeae filium, ea tempestate Coelesyriae et Phoeniciae praesidem,
+\v 6 eique nuntiavit Hierosolymae cellam esse ineffabili pecunia refertam, quippe cum ad eam innumerabilia dependerentur, quae ad sacrificiorum rationem non pertinentia possent sub regis potestatem redigi.
+\p
+\v 7 Apollonius, cum rege congressus, ei de hac indicata sibi pecunia ostendit, et rex Heliodorum quaestorem huic negotio praefecit eumque misit cum mandatis ut supra dictam pecuniam curaret auferendam.
+\v 8 Heliodorus protinus iter ingressus est, per speciem ille quidem urbes Coelesyriae obeundi, sed re ipsa regis exsecuturus voluntatem.
+\v 9 Postquam Hierosolymam pervenit et ab urbis pontifice comiter acceptus est, indicium exposuit et cuius causa adesset declaravit quaesivitque an vere haec ita se haberent.
+\v 10 Cui pontifex ostendit depositum esse viduarum et pupillorum,
+\v 11 partim etiam Hyrcani Tobiae filii, hominis maximis opibus praediti, non ut impius Simon calumniaretur; summam vero esse argenti talenta quadringenta, auri ducenta.
+\v 12 Fraudari autem eos qui loci sanctitate et reverendi toto orbe fani maiestate et asylo confisi fuissent, id vero prorsus esse nefas.
+\p
+\v 13 Sed Heliodorus, propter ea quae habebat a rege mandata, omnino eas pecunias regi adiudicabat.
+\v 14 Itaque constituto die ingressus est, ut curaret inspiciendas. Tum vero tota urbe non mediocris erat trepidatio.
+\v 15 Sacerdotes ante aram in vestitu sacerdotali proiecti, ad caelum eum implorabant qui de deposito legem tulisset, ut iis qui deposuissent salvas conservaret.
+\v 16 Iam vero qui pontificis faciem videret, is animo sauciaretur. Aspectus enim et immutatus color animi aestum indicabat;
+\v 17 nam circumfusus erat homo timore quodam et horrore corporis, ex quibus perspicuum cernentibus fieret quis in animo inesset dolor.
+\v 18 Tum ex domibus gregatim ad publicam supplicationem confluere, quod locus in contemptum venturus esset,
+\v 19 succinctaeque centones sub mammis mulieres semitas implere, et clausae virgines partim ad portas concurrere, partim ad muros, aliae per fenestras prospicere,
+\v 20 omnes quidem passis in caelum manibus precationes facere,
+\v 21 ut miserabilis esset vulgi ex omni genere permixta turba et vehementer aestuantis pontificis exspectatio.
+\v 22 Igitur hi ab omnipotente Domino precibus contendebant ut sibi concredita iis diligentissime salva conservaret qui ea credidissent.
+\s3 Heliodorus a depeculatione pecuniae divinitus repellitur
+\m
+\v 23 Interea Heliodorus quod statutum erat exsequebatur. Verum, eo iam apud pecuniae cellam cum satellitibus instante,
+\v 24 maiorum nostrorum Dominus et omnium rerum Praepotens tantum spectrum edidit, ut omnes ausi eo convenire, Dei potentia stupefacti, prae metu fere exanimarentur.
+\v 25 Visus est enim eis quidam equus terribilem ferens equitem, pulcherrimo adornatus tegmine, qui, impetu incitatus, priores ungulas inflixit Heliodoro. Is autem qui equo insidebat cernebatur auream habens armaturam.
+\v 26 Item alii duo ante eum iuvenes apparebant, robore excellentes, specie formosissimi, honesto vestitu, qui Heliodorum, utraque parte astantes, assidue verberabant, multas ei incutientes plagas.
+\v 27 Ac subito humi collapsum et multa caligine circumfusum corripuere sui, et impositum lecticae
+\v 28 eum qui modo cum tanto concursu, omni stipatus satellitio, ad eam quam diximus pecuniae cellam intraverat, ferebant, nihil adiuvantibus eum suis armis, aperte Dei potentiam agnoscentes.
+\v 29 Et ille quidem, divina mutus opera et omni spe salutis destitutus, iacebat.
+\v 30 At illi Domino gratias agebant, qui locum suum tanto honore afficeret, et quod paulo ante metu et perturbatione plenum fuerat templum, id ad omnipotentis Domini praesentiam gaudio et voluptate affluebat.
+\v 31 Tum protinus quidam de familiaribus Heliodori Oniam rogaverunt ut supremum Deum oraret, vitam ut illi, prorsus extremum spiritum agenti, largiretur.
+\v 32 Hic pontifex, veritus ne forte rex suspicaretur aliquid a Iudaeis esse in Heliodorum facinoris commissum, rem divinam pro hominis salute fecit.
+\v 33 Atque eo piaculum procurante, iidem iuvenes iterum Heliodoro apparuerunt, iisdem amicti vestibus, et astantes ita dixerunt: “Magnam habeto Oniae pontifici gratiam; nam propter eum vitam tibi largitur Dominus.
+\v 34 Tu vero, de caelo verberatus, omnibus singularem Dei potentiam praedicato.” Haec locuti evanuerunt.
+\v 35 Heliodorus autem, facta Domino re divina et votis maximis ei nuncupatis qui sibi vitam tutatus esset, Oniaque salutato, ad regem se cum suis militibus refert
+\v 36 et omnibus, quae Dei maximi vidisset opera, testatur.
+\v 37 Atque a rege interrogatus ecquis esset idoneus qui denuo Hierosolymam mitteretur,
+\v 38 “Si quem habes inimicum,” inquit, “aut rerum novarum cupidum, eum illuc mittito, et verberatum accipies, si tamen evaserit.
+\v 39 Nam in loco illo vere quoddam numen inest, quique caeleste domicilium tenet, is eius loci custos est et defensor; et eos qui eo nocendi causa veniunt supplicio afficit extremo.”
+\v 40 Ac quod ad Heliodorum et cellae pecuniariae defensionem attinet, ita res accidit.
+\c 4
+\esb
+\p Simon patriae proditor. In Oniam crimina. Seleuci mors. Oniae frater Iason pontificatus usurpator. Populares ad Graecismum cogens. Menelaus pontificiam potestatem ambiens et assecutus. Andronicus Oniae interfector per fidem datam. Occisoris mors foeda.
+\esbe
+\s3 Simon Oniam criminatur
+\p
+\v 1 At Simon ille superius nominatus, pecuniarum et patriae proditor, Oniam criminabatur, quasi ipse Heliodorum impulisset et malorum auctor exstitisset;
+\v 2 et bene de civitate meritum, suorum cupidum et legum studiosum, audebat rerum novarum cupidum dicere.
+\v 3 His inimicitiis eo usque procedentibus, ut etiam per quosdam Simonis necessarios caedes fierent,
+\v 4 Onias, contentionis atrocitatem videns et Apollonii insaniam, qui Coelesyriae et Phoeniciae praeturam gerens, Simonis augebat perversitatem, ad regem se contulit,
+\v 5 non ille quidem civium accusator, sed et publicae et singulorum utilitati consulens.
+\v 6 Videbat enim sine regis providentia fieri non posse ut res amplius pacatae forent, neque Simonem finem insaniae facturum.
+\s3 Iason pontificatum usurpat
+\m
+\v 7 Deinde, Seleuco vita defuncto et Antiocho, qui Epiphanes cognominatus est, regnum adepto, Iason Oniae frater pontificatum usurpavit,
+\s3 Iason Iudaeos ad Graecorum mores transfert
+\m
+\v 8 regem aggressus eique pollicitus argenti talenta sexaginta supra trecenta et alterius cuiusdam reditus talenta octoginta,
+\v 9 praeterea pollicitus sese alia centum quinquaginta scripturum, si sibi per eum potestas fieret gymnasium ei et ephebia instituendi et ex Hierosolymitanis Antiochenos transcribendi.
+\v 10 Itaque principatu, rege annuente, potitus, continuo suos populares ad Graecos mores traducebat;
+\v 11 et concessa Iudaeis regum beneficia per Iohannem, Eupolemi patrem, eius qui legationem apud Romanos de amicitia et societate obierat, abrogabat, abolensque legitima rei publicae instituta, illicitos invehebat mores.
+\v 12 Nam ultro sub ipsa arce gymnasium erexit et adulescentum praestantissimos quosque sub velarium pertrahebat.
+\v 13 Atque ita hoc impii et minime pontificis Iasonis nefario scelere factum est ut Graecus mos et ascita peregrina consuetudo adeo vigeret,
+\v 14 ut sacerdotes non iam arae muniis essent addicti, sed, contempto templo sacrificiisque neglectis, ad fruenda illicita palaestrae spectacula discique certamen properarent
+\v 15 et, patrios honores pro nihilo habentes, Graecas gloriolas pulcherrimas ducerent.
+\v 16 Quarum rerum causa gravem calamitatem passi sunt; et quorum aemulabantur instituta quorumque similes omnino se fieri studebant, hos ipsos hostes et ultores habuere.
+\v 17 Nam in divinas leges peccare non leve est, sed haec sequens tempus declarabit.
+\v 18 Cum autem ludi quinquennales Tyri ederentur praesente rege,
+\v 19 misit scelestus Iason spectatores tamquam Hierosolymitanos Antiochenos, ferentes argenti drachmas trecentas ad Herculis sacrificium.
+\v 20 Quas tamen qui ferebant, petierunt ne eae in sacrificium erogarentur (non enim convenire), sed in alium sumptum impenderentur.
+\v 21 Ita missae sunt per mittentem quidem ad sacrificandum Herculi, per latores autem ad triremes conficiendas.
+\v 22 Deinde, misso in Aegyptum Apollonio Mnestei filio ad eum diem quo Ptolemaeus Philometor rex salutandus erat, Antiochus, cum accepisset eum esse a suis rebus alienatum, de suarum rerum salute cogitabat. Itaque Ioppen profectus Hierosolymam venit
+\v 23 et, magnifice ab Iasone et civitate exceptus et cum funalibus et acclamationibus admissus, ita in Phoeniciam se recepit.
+\v 24 Post triennii spatium misit Iason Menelaum Simonis (cuius facta mentio est) fratrem, qui pecuniam regi ferret et de rebus necessariis commentarios faceret.
+\s3 Menelaus pontificatum ad se transfert
+\m
+\v 25 Menelaus vero, regi commendatus eumque veneratus, per speciem potestatis, in se ipsum transtulit pontificatum, Iasonem trecentis argenti talentis supergressus, acceptisque regiis mandatis rediit, pontificatu quidem dignum nihil afferens, sed crudelis tyranni spiritus et immanis ferae habens iras.
+\v 26 Et Iason quidem, qui fratrem suum fraudaverat, fraudatus ab altero, profugus in Ammonitarum regionem pulsus est.
+\v 27 At Menelaus, principatum adeptus, nihil eorum quae promiserat, regi praestabat, quamvis ea exigeret Sostratus, arcis praefectus;
+\v 28 nam eius curationis erat vectigalium exactio. Quam ob causam ambo sunt a rege evocati et, suo munere abdicati,
+\v 29 reliquere successores: Menelaus sui pontificatus Lysimachum fratrem suum, Sostratus autem Cratetem, Cypriorum praefectum.
+\v 30 His ita constitutis, accidit ut Tarsenses et Mallotae inter se contenderent, quod erant Antiochidi, regis concubinae, dono dati.
+\v 31 Itaque rex confestim ad res sedandas profectus est, relicto procuratore Andronico, homine dignitate praedito.
+\v 32 Tum Menelaus, commodam se occasionem nactum arbitratus, aurea quaedam templi vasa depeculatus, Andronico dono dedit, et iam alia cum aliis finitimarum civitatum hominibus tum Tyriis vendiderat.
+\s3 Oniae caedes
+\m
+\v 33 Quam rem exploratam habens Onias arguebat, cum quidem se in asylum quendam locum recepisset apud Daphnen, quae est ante Antiochiam posita.
+\v 34 Itaque Menelaus Andronicum seorsum hortatus est ut Oniam interficeret, et Andronicus ad Oniam venit eique, fraude inducto et dextra cum iureiurando data, quamvis ei suspectus, persuasit ut ex asylo prodiret; eumque statim, nihil iustitiam veritus, interemit.
+\v 35 Quam ob causam multi etiam aliarum gentium, nedum Iudaei, tam nefariam hominis caedem graviter et iniquo animo tulerunt.
+\v 36 Ac rege ex Ciliciae locis reverso, conquesti sunt apud eum, qui erant in urbe Iudaei (Graecis etiam rei indignitatem accusantibus) de tam nefanda caede Oniae.
+\v 37 Itaque Antiochus, humano more dolore affectus et ad misericordiam commotus lacrimatusque propter occisi temperantiam et modestiam excellentem
+\s3 Andronici supplicium
+\m
+\v 38 et ira inflammatus, continuo Andronicum purpura exutum, vestibus laceratis, per totam urbem circumduxit ad illum ipsum locum ubi facinus in Oniam patraverat, et illic hominem sanguinarium interfecit, Domino dignum de eo sumente supplicium.
+\s3 Seditio in Lysimachum
+\m
+\v 39 Cum autem multa essent in urbe per Lysimachum, conscio Menelao, commissa sacrilegia idque fama divulgasset, coivit plebs adversus Lysimachum, aureis vasis iam plerisque dissipatis.
+\v 40 Cumque turba concitaretur et ira glisceret, Lysimachus, armatis hominibus ad tria milia, coepit iniuste vim facere, duce quodam tyranno, aetate iuxta ac mente provecto.
+\v 41 At illi, videntes Lysimachi conatum, alii correptos lapides, pars crassas sudes, nonnulli obvium pulverem manibus comprehensum, in Lysimachios et in invadentes spargere.
+\v 42 Atque ita multos eorum vulneravere, nonnullos deiecerunt, omnes in fugam egerunt, ipsum sacrilegum apud pecuniae repositorium interfecerunt.
+\v 43 Deinde, iudicio de his rebus contra Menelaum constituto,
+\v 44 cum rex Tyrum venisset, causam egerunt apud eum viri tres a senatu missi.
+\v 45 Sed Menelaus, iam convictus, Ptolemaeo Dorymenis filio multis promissis persuasit ut regem de sententia dimoveret.
+\v 46 Itaque Ptolemaeus regem in quoddam peristylium, quasi refrigerandi causa, seductum ita immutavit,
+\v 47 ut totius mali auctorem Menelaum criminibus absolveret, miseros autem illos (qui, si apud Scythas dicerent, culpa essent liberati) capite damnaret.
+\v 48 Itaque confestim immeritas dederunt poenas, qui civitatis et plebis sacrorumque vasorum causam egerant.
+\v 49 Quam ob causam Tyrii quoque sceleris odio, quae ad illorum funus pertinebant, magnifice praebuerunt.
+\v 50 Menelaus vero per avaritiam potentum mansit in principatu, vitiis addictus et civium insidiator maximus.
+\c 5
+\cd Antiocho regnante prodigia. Iasonis in suos crudelissima tyrannis, fuga turpis. Urbis atque fani ruina Antiocho iubente.
+\s3 Prodigia
+\p
+\v 1 Sub id tempus, cum Antiochus secundam expeditionem in Aegyptum suscepisset,
+\v 2 accidit tota urbe fere per dies quadraginta
+\v 3 cerni in aere currentes aureo vestitu equites et hastatorum cohortes armatas equitumque turmas ordinatas, et conflictus concursusque utrinque fieri, clipeorum motus, crebras sudes, gladios districtos, telorum iactus, aureorum fulgores armorum et omnis generis loricas.
+\v 4 Quod ostentum ut faustum esset precabantur omnes.
+\v 5 Cum autem rumor falsus exstitisset, vita excessisse Antiochum, Iason, contractis non minus mille viris, in urbem de improviso impetum fecit, ac, pulsis iis qui erant in muris, cum ad extremum iam caperetur urbs, Menelaus in arcem fugit.
+\s3 Iason in suos saevit
+\m
+\v 6 At Iason suorum ipsius civium caedes faciebat nemini parcens, non cogitans felicitatem in suos, infelicitatem esse maximam, seque de hostibus arbitrans, non de popularibus suis, trophaea statuere.
+\s3 Iason profugus
+\m
+\v 7 Principatum tamen non obtinuit, sed turpi insidiarum exitu profugus iterum in fines Ammonitarum concessit et ad dignum scelerata vita exitum pervenit.
+\v 8 Nam accusatus apud Aretam, Arabum tyrannum, in alias atque alias urbes fugiens, omnibus eum insectantibus et odio ut legis desertorem prosequentibus et ut patriae civiumque carnificem detestantibus, in Aegyptum compulsus est.
+\v 9 Quique multos patria privaverat, is extorris periit, profectus ad Lacedaemonios, tamquam sibi praesidio propter cognationem futuros;
+\v 10 et qui multos insepultos abiecerat, is nulli defletus est et omni funeris honore patrioque sepulcro caruit.
+\s3 Antiochus Epiphanes Hierosolymam et fanum vastat
+\m
+\v 11 His rebus intellectis, suspicatus est rex deficere Iudaeam. Itaque ex Aegypto profectus efferato animo urbem vi cepit
+\v 12 et militibus ut obvios quosque sine ulla misericordia trucidarent et eos qui se in domos reciperent iugularent, imperavit.
+\v 13 Itaque tantae iuvenum senumque neces, tanta virorum mulierumque et liberorum occisio, tanta virginum et puerorum facta caedes est,
+\v 14 ut tribus non amplius diebus octoginta hominum milia perierint. Capta sunt autem quadraginta milia, nec pauciores interfectis venierunt.
+\v 15 Nec his contentus Antiochus ausus est in augustissimum toto orbe fanum, duce Menelao, legum et patriae proditore, ingredi,
+\v 16 sceleratisque manibus sacra vasa capiens et aliorum regum donaria ad loci ornamentum, gloriam honoremque collata profanis depeculans manibus, distribuere
+\v 17 et interim animo insolescere, non videns propter urbis incolarum peccata paulisper iratum esse Dominum et inde ortam esse loci contemptionem.
+\v 18 Quod nisi illos multis teneri peccatis contigisset, quemadmodum Heliodorus, a Seleuco rege missus ad auferendam pecuniam, fuerat repente fustigio ab audacia repulsus, idem et huic accidisset.
+\v 19 Verum non propter locum, gentem, sed propter gentem, locum Deus elegit.
+\v 20 Itaque locus ipse, qui calamitatum gentis quae acciderunt fuit particeps, postea fuit et beneficiorum a Domino collatorum socius; et qui Omnipotentis ira derelictus fuit, idem rursum supremi Domini reconciliatione cum omni est gloria restitutus.
+\v 21 Igitur Antiochus, sublatis ex fano mille octingentis talentis, protinus Antiochiam se contulit, putans se prae superbia posse et terram navigabilem et pelagus pedibus facere pervium; tantus erat animi fastus.
+\v 22 Reliquit autem praefectos, qui Iudaeorum genus vexarent, Hierosolymis: Philippum, natione Phrygem, moribus eo ipso qui constituerat truciorem;
+\v 23 in Garizim autem Andronicum, et praeter eos Menelaum, qui erat in suos taeterrimus omnium et hostili in Iudaeos cives animo.
+\v 24 Misit item flagitiosum illum ducem Apollonium cum militum viginti duobus milibus eique imperavit ut omnes adultos necaret, mulieres autem et iuvenes venderet.
+\v 25 Is Hierosolymam profectus, pacem simulando, negotium ad sacrum diem sabbati distulit; quo die, feriantes nactus Iudaeos, suis ut arma caperent edixit
+\v 26 et omnes ad spectaculum egressos obtruncavit; tum in urbem cum armis cursu ingressus non parvam multitudinem prostravit.
+\v 27 At Iudas Machabaeus cum aliis novem discessit in solitudinem et in montibus ferarum ritu cum suis vitam agebat; herbarumque pastu vescens durabat, ne pollutionis esset particeps.
+\c 6
+\cd In Iudaeorum religionem vis ab Antiocho rege. Piorum supplicia Iudaeorum. In Iudaismo constans Eleazarus interfectus.
+\s3 Antiochus senem Atheniensem mittit, qui Iudaeos a patriis legibus cogat desciscere
+\p
+\v 1 Non multo post tempore misit rex senem \f a \fr 6:1 \ft Latinus habet Antiochenum.\f*Atheniensem, qui Iudaeos cogeret a patriis legibus desciscere divinarumque legum usum omittere
+\v 2 et templum Hierosolymitanum polluere ac Iovis Olympii cognominare, Garizimum autem, ut erant eius loci incolae, Iovis hospitalis.
+\v 3 Erat plebi gravis et tristis tanti mali status.
+\v 4 Nam templum luxu et comissationibus replebatur ab externis, nequitiae inter scorta indulgentibus et intra sacros parietes cum feminis rem habentibus et insuper illicita intro ferentibus.
+\v 5 Ara rebus erat nefariis et lege vetitis plena.
+\v 6 Neque sabbata agere neque patria festa servare neque omnino Iudaeum se fateri licebat.
+\v 7 Ducebantur Iudaei acerba vi, menstruali regis natali die, ad viscerationem, et in Bacchanalibus cogebantur hederas ferentes, orgia celebrare Libero.
+\v 8 Praeterea promulgatum est edictum, auctore Ptolemaeo, in finitimas civitates Graecas ut ad idem institutum et ad viscerandum adigerentur Iudaei
+\v 9 ac qui in Graecorum mores transire recusarent, iugularentur. Ergo licebat praesentem videre calamitatem.
+\v 10 Nam duae mulieres productae sunt, quae suos natos circumciderant, et, suspensis de mammis infantibus publice per urbem circumductae, de muro praecipitatae sunt.
+\v 11 Alii, cum in proximas speluncas confugissent, ut septimum diem clam agerent, indicati Philippo, flammis cremati sunt, quod se ipsos defendere propter tam religiosi diei opinionem vererentur.
+\v 12 Igitur huius libri lectores hortor ne propter adversos casus animum despondeant, sed cogitent poenas non ad perniciem, sed ad correctionem esse nostri generis;
+\v 13 ac quod non diu impuniti sinantur impii, sed continuo dent poenas, id esse magni beneficii argumentum.
+\v 14 Non enim, quemadmodum in aliis gentibus patienter exspectat Dominus donec ad summum scelerum progressos puniat,
+\v 15 sic in nobis faciendum esse statuit, ne, si ad extremum peccatorum veniremus, postea in nos animadverteret.
+\v 16 Itaque numquam suam nobis misericordiam subtrahit, sed suos adversis casibus castigando non derelinquit.
+\v 17 Verum haec nobis paucis dicta sint admonitionis gratia. Iam ad narrationem veniendum est.
+\s3 Eleazarus in Iudaismo perseverans supplicio afficitur
+\m
+\v 18 Eleazarus quidam ex primariis scribis, vir iam aetate provecta et facie aspectu pulcherrima, cogebatur vi diducto ore suilla vesci.
+\v 19 Sed is, mortem cum gloria quam vitam cum infamia malens, ultro ad tympanum accedebat, idque spuens,
+\v 20 quomodo accedere oportebat eos qui mallent supplicium subire quam illicita prae vivendi cupiditate gustare.
+\v 21 Ceterum qui nefariae viscerationi praeerant, ii, propter superiorum temporum viri notitiam, seductum seorsum hortabantur ut carnes a se paratas afferret, quibus ei uti fas esset, et interim simularet se vesci iussis a rege carnibus hostiarum,
+\v 22 ut hac ratione mortem evitaret et propter veterem quae ei cum ipsis intercedebat amicitiam humane tractaretur.
+\v 23 At ille honestam rationem secutus, et aetate senectutisque excellentia, contractaque et insigni canitie, et optima iam a pueris educatione dignam, vel potius sanctae et latae divinitus legi convenienter,
+\v 24 statim respondit malle se ad inferos mitti. “Neque enim aetate nostra dignum est,” inquit, “simulare, ut multi iuvenum, putantes Eleazarum, hominem nonagenarium, in externos concessisse ritus,
+\v 25 ipsi quoque mea simulatione et culpa propter brevem caducamque vitam errent, atque ita ego meae senectuti infamiam conflem atque maculam.
+\v 26 Nam etiamsi in praesentia hominum supplicium evitavero, at Omnipotentis quidem manus neque vivus neque mortuus effugiam.
+\v 27 Quare si nunc generose vitam finiero, et senectute dignus videbor
+\v 28 et iuvenibus egregium relinquam exemplum ad mortem alacriter et generose pro tam augustis sanctisque legibus oppetendam.” Haec locutus ad tympanum statim venit.
+\v 29 Cumque hi qui eum ducebant, illam quam paulo ante ostenderant benevolentiam mutavissent in malevolentiam propter illam eius orationem, quam ipsi dementiam interpretabantur,
+\v 30 ipse, iamiam plagis vitam finiturus, ingemiscens ita loquitur: “Domino sanctam habenti cognitionem perspicuum est me, cum possem mortem evadere, duros corpore dolores ferre vapulantem, sed animo libenter, ipsius reverentia, haec perpeti.”
+\v 31 Hoc ille pacto ex vita discessit, non solum iuvenibus, verum etiam plerisque aliis suae gentis suam mortem magnanimitatis exemplum virtutisque monumentum relinquens.
+\c 7
+\cd Matris cum septem filiis cruciatus et supplicia religionis causa.
+\s3 De septem fratribus et matre supplicio ob Iudaismum affectis
+\p
+\v 1 Accidit autem ut etiam septem fratres cum matre comprehensi, quo cogerentur a rege suillam contra fas gustare, verberibus lorisque cruciarentur.
+\s3 Primus
+\m
+\v 2 Quorum unus ita princeps locutus est: “Quid interrogare et ex nobis discere cunctaris? Sumus enim parati mori potius quam patrias violare leges.”
+\v 3 Hic rex, furore percitus, sartagines iussit et lebetes candefieri, quibus ignitis
+\v 4 confestim iussit ei qui princeps locutus erat, linguam abscindi, cutem detrahi, manus et pedes amputari, spectantibus reliquis fratribus atque matre,
+\v 5 atque ita prorsus mutilatum iussit igni spirantem admoveri atque frigi. Cumque se vapor sartaginis late diffunderet, illi inter sese cum matre ad generose oppetendum cohortabantur,
+\v 6 \x - \xo 7:6 \xt Deut. 32:43.|link-href="DEU 32:43"\xt*\x*ita dicentes: “Videt haec Dominus Deus et revera in nobis propitiatur, quemadmodum in illo carmine quod palam contra Israelitas testimonio est, declaravit Moses his verbis: ‘Et suis propitiabitur.’”
+\s3 Secundus
+\m
+\v 7 Hoc pacto cum primus occubuisset, illi secundum ad idem supplicium duxerunt et, cute capitis eius cum capillis detracta, interrogabant essetne gustaturus priusquam eius corpus membratim dilaniaretur.
+\v 8 Sed ille patria voce facturum negavit. Itaque et is ad subsequentem tractus cruciatum, quemadmodum primus,
+\v 9 ubi ad extremum ventum est spiritum, sic loquitur: “Tu quidem, o furiose, ex hac vita nos laxas, sed mundi rex nos pro suis mortuos legibus in aeternam vitae restitutionem suscitabit.”
+\s3 Tertius
+\m
+\v 10 Post hunc tertius illuditur; et, linguam proferre iussus, ilico exseruit manusque audacter protendit,
+\v 11 ita generose locutus: “Ex caelo haec habeo, et propter illius leges haec contemno, et ab eodem haec me recuperaturum spero,”
+\v 12 adeo ut ipse rex et qui cum eo erant mirarentur animum adulescentis, qui dolores nihili faceret.
+\s3 Quartus
+\m
+\v 13 Hoc quoque exstincto, quartum itidem torquendo excruciabant, qui, iam morti proximus, sic est locutus:
+\v 14 “Optabile est omittere spes humanas, divina spe fretos, a Deo in vitam revocandos. Tibi quidem in vitam resurrectio non erit.”
+\s3 Quintus
+\m
+\v 15 Deinceps quintum adductum torquebant, qui, ad regem intuens,
+\v 16 “Tu quidem,” inquit, “potestatem inter homines habens, mortalis ipse, facis quod libet, sed noli arbitrari genus nostrum a Deo esse destitutum.
+\v 17 Verum perge et specta singularem eius potentiam, qui te tuamque progeniem supplicio afficiet.”
+\s3 Sextus
+\m
+\v 18 Post hunc adductus est sextus, qui iamiam moriturus dixit: “Ne temere erres; nos quidem propter nos ipsos, qui in Deum nostrum peccaverimus, haec patimur, admiratione quidem digna,
+\v 19 sed noli tu arbitrari tibi hoc impune futurum, qui cum Deo bellare conatus sis.”
+\s3 Mater
+\m
+\v 20 Verum mater supra modum admiranda et memoria felici digna est, quae, pereuntes unius diei spatio septem filios aspiciens, aequo animo ferebat propter spes in Domino collocatas
+\v 21 et singulos patrio sermone cohortabatur, generosi plena spiritus et femineum ingenium masculo animo excitans,
+\v 22 et sic eos alloquens: “Nescio equidem quo pacto vos in meo exstiteritis utero; nec ego vobis spiritum et vitam contuli neque cuiusque vestrum primordia concinnavi.
+\v 23 Nimirum mundi creator ille, qui genus humanum finxit et originis omnium auctor est, idem vobis spiritum et vitam clementer reddet, qui vos ipsos nunc propter ipsius leges contemnatis.”
+\v 24 Antiochus vero, putans se despici et \f a \fr 7:24 \ft suspicans ex pronuntiatione matris (nam ipse Hebraice nesciebat) eam sibi maledicere.\f*exprobrantem vocem suspectam habens, cum superesset adhuc natu minimus, non solum verborum hortatione utebatur, sed etiam iureiurando confirmabat se eum divitem et beatum esse facturum, si a patriis moribus descisceret, et in amicis habiturum honoresque ei mandaturum.
+\v 25 Cumque nihil iuvenis flecteretur, rex vocatam matrem hortabatur ut adulescenti salutare consilium daret.
+\v 26 At illa, multum ab eo monita, recepit se filio persuasuram
+\v 27 et, illum propius aggressa, crudelem deridens tyrannum, sic vernaculo sermone dixit: “Fili, miserere mei, quae te in ventre gessi menses novem, quae tres annos lactavi, quae educavi et enutritum ad istam aetatem perduxi.
+\v 28 Peto a te, nate, ut, caelum intuens, terramque et omnia quae in eis insunt videns, cognoscas haec Deum fecisse de nihilo atque ita hominum genus esse conditum.
+\v 29 Noli hunc metuere carnificem, sed fratribus dignus admitte mortem, ut ego te per Dei misericordiam cum tuis fratribus recipiam.”
+\s3 Septimus
+\m
+\v 30 Haec adhuc ea dicente, iuvenis ita loquitur: “Quem manetis? Non oboedio regis praecepto, sed praeceptionem legis audio, maioribus nostris per Mosem latae.
+\v 31 Tu vero, omnis in Hebraeos sceleris repertor, Dei manus non effugies.
+\v 32 Nos quidem ob nostra ipsorum peccata haec patimur.
+\v 33 Quod si correctionis et castigationis gratia immortalis noster Dominus paulisper iratus est, at idem iterum suis reconciliabitur.
+\v 34 Tu vero, o impie et omnium hominum sceleratissime, noli incerta spe tumidus efferri, caelestibus natis manus afferens;
+\v 35 nondum enim omnia potentis et videntis Dei iudicium effugisti.
+\v 36 Nam nostri quidem fratres, nunc brevem perpessi laborem, in aeternae vitae divinum foedus venerunt. At tu, vindice Deo, iustas superbiae poenas dabis.
+\v 37 Ego vero fratrum exemplo et corpus et animam pro patriis dedo legibus, Deum orans ut genti nostrae brevi fiat propitius, et tu inter cruciatus et fustigium, eum solum Deum esse fatearis,
+\v 38 utque in me fratribusque meis sedetur Omnipotentis ira, qua merito in universum genus nostrum saevitur.”
+\v 39 Hic rex, ira percitus, hunc omnium pessime tractavit, irrisionem aegre ferens.
+\v 40 Et hic igitur pure vitam finivit, prorsum Domino confisus,
+\v 41 et ultima filiorum mater interiit.
+\v 42 Ac de viscerationibus quidem et immanibus cruciatibus hactenus dictum esto.
+\c 8
+\esb
+\p Machabaei Iudae socii coacti. Iudaei Iovam rogantes. Iudaeorum gesta praeclare. Contra Iudam Nicanor. Temerarius Nicanor impiusque. Confirmans Iudas suos, Nicanoriani caesi. Victores in Iovam grati. Timotheus et Bacchides fusi. Nicanoris fuga.
+\esbe
+\s3 Iudas copias cogit
+\p
+\v 1 Iudas autem Machabaeus et eius socii, in pagos occulte obrepentes, cognatos asciscebant; et, assumptis his qui in Iudaismo permanserant, coegerunt ad sex hominum milia.
+\v 2 Dominumque orabant ut infestatum ab omnibus populum respiceret, templi ab impiis hominibus profanati misericordiam caperet,
+\v 3 urbis, quae ab omnibus vastaretur et iam solo aequanda foret, misereretur, clamantem ad se sanguinem exaudiret,
+\v 4 recordaretur nefarias innocentum caedes infantium et dictarum in nomen suum contumeliarum iniuriam persequeretur.
+\v 5 Igitur Machabaeus, facta manu, iam gentibus erat insuperabilis, ira Domini in misericordiam versa;
+\v 6 et oppida virosque de improviso aggrediens incendebat, opportunaque loca occupans, non paucos hostium victos fugabat,
+\v 7 ad tales insidias maxime utens adiumento noctium.
+\v 8 Ergo, fama virtutis eius ubique percrebescente, animadvertens Philippus hominem paulatim proficere et crebro secundis rebus procedere, ad Ptolemaeum, Coelesyriae et Phoeniciae praetorem, scripsit ut regis subveniret rebus.
+\v 9 Is continuo delectum Nicanorem Patrocli filium, unum de primariis amicis, misit, attributis ei diversarum nationum hominibus, non minus viginti milibus, ad universum Iudaeorum genus evertendum. Huic etiam Gorgiam adiunxit, hominem imperandi et rei militaris peritum.
+\s3 Nicanoris in Iudaeam expeditio
+\m
+\v 10 Statuit autem Nicanor tributum Romanis a rege pendendum, quod erat talentorum duo milium, ex Iudaeorum captivitate conficere.
+\v 11 Statimque ad maritimas civitates misit, qui ad emenda Iudaea mancipia homines invitarent, promittens se nonaginta corpora talento addicturum, non exspectans imminentes sibi ab Omnipotente poenas.
+\v 12 Hac Nicanoris expeditione Iudae nuntiata, cum suos de exercitus adventu certiores fecisset,
+\v 13 timidi et Dei vindictae diffidentes diffugiebant seque subducebant;
+\v 14 alii etiam omnia reliqua venundabant simulque Dominum orabant ut ab impio Nicanore venditos antequam captos tueretur, si non propter ipsos,
+\v 15 at propter ea quae ipsi cum eorum maioribus foedera intercederent, quoniamque ipsius venerando et augusto nomine censerentur.
+\s3 Iudas suos animat
+\m
+\v 16 Igitur Machabaeus, coactis suis, qui erant numero sex milia, hortatur ne hostes pertimescant neve externorum ipsos iniuria aggredientium multitudinem timeant, sed animose pugnent
+\v 17 et sibi ob oculos tam nefariam illorum in sacrum locum contumeliam et indignissime vastatae urbis vexationem et insuper antiquae institutionis eversionem proponant.
+\v 18 “Illi quidem et armis,” inquit, “et audacia freti sunt, at nos omnipotenti Deo (qui potest et eos qui nos adoriuntur et totum orbem uno nutu deicere) confidimus.”
+\v 19 \x - \xo 8:19 \xt 4 Reg. 18:35.|link-href="2KI 18:35"\xt* \xt Tob. 1:21.|link-href="TOB 1:21"\xt* \xt Eccl. 48:23.|link-href="SIR 48:23"\xt* \xt Esa. 37:36.|link-href="ISA 37:36"\xt*\x*Commemoravit item eis lata maioribus divinitus auxilia, et illud contra Senacheribum, quo centum octoginta quinque hominum milia periissent,
+\v 20 et illud in Babylonia factum cum ipsis Gallis proelium, ubi, cum octo omnino milia ad rem gerendam venissent cum Macedonum milibus quattuor et Macedones haesitarent, illa octo milia, caelestis interventu subsidii, centum viginti hostium milia superassent et incredibilia commoda peperissent.
+\v 21 His exemplis cum suis animum auxisset et paratos pro legibus et patria mori reddidisset,
+\v 22 exercitum quadripartito divisit et fratres suos, Simonem, Iosephum et Ionathanem, suae quemque aciei praeposuit, attributis unicuique militibus mille quingentis.
+\v 23 Praeterea Eleazarum legendo sacro libro praefecit; et, data tessera auxilii divini, ipse primam ducens aciem, cum Nicanore proelium commisit.
+\s3 Nicanoriani a Iudaeis victi
+\m
+\v 24 Atque ita Dei omnipotentis ope interfecere Nicanorianorum supra novem milia; vulnerarunt et membris mutilaverunt multo maximam partem; omnes quidem in fugam coniecerunt.
+\v 25 Eorumque facultates, qui ad ipsos venerant emendos, abstulerunt; et, illos aliquamdiu persecuti, sese receperunt,
+\v 26 tempore interclusi, quod erat pridie sabbati, quam ob causam non diu illis institerunt,
+\v 27 sed, lectis hostium armis spoliisque detractis, sabbato se dederunt, ingentes Domino gratias cum laudibus agentes, qui ipsos ad eam diem servavisset et suae misericordiae specimen eis praebuisset.
+\v 28 Post sabbatum praedam cum vexatis, cum viduis et pupillis partiti, reliqua ipsi cum famulis diviserunt.
+\v 29 His peractis, publicam supplicationem fecerunt, misericordem orantes Dominum ut tandem placaretur suis.
+\v 30 Timotheumque et Bacchidem adorti, supra viginti milia eorum interfecerunt; arduisque munitionibus praeclare potiti maximas praedas diviserunt, quas quidem aequaliter inter se et damna passos pupillosque et viduas et insuper seniores partiti sunt.
+\v 31 Et, captis hostium armis, omnia diligenter locis idoneis posuerunt; reliquam praedam Hierosolymam contulerunt,
+\v 32 occiso Timotheanorum tribuno, homine sceleratissimo et qui multa damna Iudaeis intulerat.
+\v 33 Deinde, victoriam in patria celebrantes, eum qui sacras valvas incenderat, Callisthenem, cremaverunt, cum in quoddam tugurium perfugisset. Ita ille dignam tulit impietatis mercedem.
+\s3 Nicanoris fuga
+\m
+\v 34 At consceleratus ille Nicanor, qui mille negotiatores ad Iudaeorum venditionem adduxerat,
+\v 35 is, auxilio Domini subactus ab eis qui eius erant iudicio vilissimi, deposito splendido vestitu, per mare medium fugitivi modo, ipse sibi solitudinis auctor, venit Antiochiam, re infelicissime gesta, deleto exercitu;
+\v 36 et qui se susceperat Romanis esse de captivis Hierosolymitanis tributum confecturum, is nuntiavit Iudaeos habere propugnatorem et hac ratione laedi non posse, quod latas ab eo sequerentur leges.
+\c 9
+\cd Antiochi foeda ex Perside discessio. Antiochi impotentia furentis tormina, putrefactio. Ad frugem rediens rex in aerumnis. Ad Iudaeos Antiochi litterae blandae.
+\s3 Antiochus Epiphanes ab urbe Persepoli repulsus
+\p
+\v 1 Circa id tempus Antiochus foede ex Persidis locis discesserat.
+\v 2 Nam in urbem ingressus, quae dicitur Persepolis, conatus erat fanum depeculari et urbem occupare. Quamobrem, vulgo ad armorum praesidium concitato, accidit ut pulsus ab incolis Antiochus turpem discessum faceret.
+\v 3 Cumque esset ad Ecbatana, nuntium accepit de casu Nicanoris et Timothei;
+\v 4 et iracundia elatus, cogitabat etiam acceptum ab eis, a quibus fugatus erat, detrimentum in Iudaeos impingere. Itaque iussit aurigae ut continenter pergens iter expediret, caelestibus poenis videlicet eum urgentibus; sic enim superbe dixit: “Sepulcretum Iudaeorum Hierosolyma faciam, ubi eo pervenero.”
+\s3 Antiochus Epiphanes torminibus divinitus afficitur
+\m
+\v 5 \x - \xo 9:5 \xt 2 Par. 16:12.|link-href="2CH 16:12"\xt*\x*Sed omnipotens Dominus, Israelitarum Deus, eum insanabili caecoque morbo affecit. Nam simulac eam vocem protulit, correptus est viscerum dolore irremediabili et acerbis intestinorum cruciatibus,
+\v 6 et meritissimo, qui tot et tam inauditis poenis aliorum viscera torsisset.
+\v 7 At ille tantum afuit, ut ferociendi finem faceret, ut etiam superbia plenus ignem animo spiraret in Iudaeos iterque celerari iuberet. Accidit autem ut ex curru, dum rapide fertur, caderet, gravique lapsu laesus, omnibus corporis membris discruciaretur.
+\v 8 Ac qui modo humanum excedente modum iactantia putabat se maris imperaturum fluctibus et montium moles in statera libraturum, is humi deiectus in gestatorio ferebatur, manifestam Dei potentiam omnibus ostendens,
+\v 9 adeo ut ex impii corpore vermes scaterent viventisque carnes cum doloribus et cruciatibus dilaberentur, tanto fetore, ut is toti exercitui molestus esset;
+\v 10 quique paulo ante caelestia tangere sidera videbatur, eundem propter intolerabile virus odoris gestare nemo posset.
+\v 11 Hic igitur perculsus nimiam desinere superbiam et ad sui cognitionem venire coepit, divinae scuticae doloribus assidue magis ac magis augescentibus;
+\v 12 et ne ipse quidem suum odorem ferre valens, sic loquitur: “Aequum est Deo subici et non, mortalis cum sis, sese Deo arroganter aequare.”
+\v 13 Orabat autem scelestus, iam non miserturum Dominum, ita dicens
+\v 14 sese urbem sanctam (ad quam tanta cum festinatione contendebat, eam complanaturus et in sepulcretum redacturus) liberam esse redditurum,
+\v 15 et Iudaeos (quos ne sepultura quidem dignari statuerat, sed alitibus et feris, una cum ipsorum parvulis, proicere devorandos) omnes Atheniensibus exaequaturum,
+\v 16 quodque prius depeculatus erat sacrum templum, pulcherrimis donariis ornaturum, et sacra vasa omnia multiplicata redditurum, et necessarios ad sacrificia sumptus de suis esse redditibus suppeditaturum,
+\v 17 atque insuper Iudaeum se fore omniaque habitata loca peragraturum, Dei potentiam nuntiantem.
+\v 18 Sed cum haudquaquam desinerent dolores (invaserat enim eum iustum Dei supplicium), de suis rebus desperans, scripsit ad Iudaeos infra scriptam epistulam, suppliciter compositam, haec continentem:
+\s3 Antiochi Epiphanis ad Iudaeos blandae litterae
+\m
+\v 19 “\sc Bonis Iudaeis civibus\sc*, rex et imperator Antiochus salutem plurimam et bene valere et bene rem gerere.
+\v 20 Si vos valetis vestrique liberi et vestra se vobis ex sententia habent, maximas ago sane Deo gratias, in caelo spem habens.
+\v 21 Equidem sum infirma valetudine. Cum ex Persidis tractu rediens in difficilem morbum incidissem, amice recordatus honoris et benevolentiae vestrae, operae pretium existimavi communi omnium securitati consulere,
+\v 22 non de me quidem desperans; nam magnam habeo spem fore ut ex hoc morbo evadam.
+\v 23 Sed cum viderem etiam patrem meum, quo tempore in superiores regiones expeditionem fecit, constituisse successorem,
+\v 24 ut, si quid inexspectatum accidisset aut sinistrum aliquid nuntiatum fuisset, incolae, scientes cui rerum administratio relicta fuisset, non perturbarentur,
+\v 25 praeterea cum considerarem finitimos dynastas et regno vicinos tempora aucupari, eventum exspectantes, Antiochum filium regem creavi, quem saepe, in superiores satrapias recurrens, plerisque vestrum committebam atque commendabam. Scripsi autem ad eum quae subiecta sunt.
+\v 26 Hortor igitur vos et peto ut, et publicorum et privatorum beneficiorum memores, eam quam quisque habet erga me et erga filium benevolentiam retineatis.
+\v 27 Confido enim eum, institutum meum sequentem, modeste vobis esse et humane usurum.”
+\v 28 Igitur homicida ille et in Deum contumeliosus, dira passus, ut alios affecerat, peregre in montibus miserabilissimo fato vitam finivit.
+\v 29 Cuius cum corpus, qui cum eo fuerat educatus, auferret, veritus Antiochi filium, ad Ptolemaeum Philometorem in Aegyptum se contulit.
+\c 10
+\cd Urbs a Iudaeis recepta, expiata, lustratum fanum. Veneno se vita privans Macron. Contra Iudaeos Gorgias. Idumaeorum expugnatae munitiones. Portenta pro Iudaeorum salute. Timothei fuga, nex tandem.
+\s3 Machabaeus templum lustrat urbemque reficit
+\p
+\v 1 Machabaeus autem et eius socii, duce Domino, templum urbemque receperunt,
+\v 2 exstructas in foro ab externis aras itemque delubra diruerunt,
+\v 3 et expiato templo, aliam aram fecerunt; excusoque de silicibus igne sacrificium fecerunt post biennium et sex menses, suffitumque et lucernas et apposititios panes curarunt.
+\v 4 Atque iis factis, proni contenderunt a Domino ne deinceps in eiusmodi mala inciderent, sed, si quando peccavissent, ab ipso clementer castigarentur, non autem maledicis in Deum et barbaris gentibus dederentur.
+\v 5 Ac quo die templum fuerat ab externis profanatum, accidit ut eodem die fieret templi lustratio, eiusdem mensis, scilicet Casleu, die vicesimo quinto.
+\v 6 Egeruntque cum laetitia dies octo, ritu festi umbraculorum, recordantes ut paulo ante in montibus et speluncis more ferarum tabernaculorum festum egissent.
+\v 7 Itaque thyrsos virentesque ramos itemque palmas habentes, eius laudes carminibus celebrabant, qui eis suum favorem ad lustrandum suum templum accommodasset.
+\v 8 Sanxerunt autem publico decreto et plebiscito ut universa Iudaeorum natio eos dies quotannis ageret.
+\v 9 Et Antiochi quidem, qui appellatus est Epiphanes, obitus sic se habuit.
+\s3 Antiochus Eupator
+\m
+\v 10 Iam de Eupatore Antiocho, illius impii filio, narrabimus, continua bellorum coniuncta bellis mala paucis explicantes.
+\v 11 Is regnum adeptus Lysiae cuidam rerum administrationem mandavit, Coelesyriae et Phoeniciae imperatori summo.
+\s3 Ptolemaeus Macron vita se privat
+\m
+\v 12 Ptolemaeus enim, qui Macron vocabatur, studens erga Iudaeos (quibus tanta facta fuisset iniuria) aequitatem retinere, conabatur pacem cum eis agere.
+\v 13 Unde cum apud Eupatorem ab amicis accusaretur et subinde proditor audiret, quod Cyprum sibi a Philometore commissam reliquisset et se ad Antiochum Epiphanem contulisset, cumque nullam splendidam potestatem haberet, vita se prae animi angore veneno privaverat.
+\s3 Gorgias
+\m
+\v 14 Gorgias autem, eorum locorum dux factus, milites conducebat et fere bella contra Iudaeos fovebat.
+\v 15 Accedebat eo quod Idumaei, opportunas munitiones obtinentes, Iudaeos exercebant et, ascitis his qui erant pulsi Hierosolymis, bellum alere temptabant.
+\s3 Machabaeani Idumaeorum munitiones expugnant
+\m
+\v 16 Machabaeani vero, facta supplicatione oratoque Deo ut sibi ferret auxilium, in Idumaeorum munitiones impetum fecerunt.
+\v 17 Iisque locis fortiter oppugnatis potiti sunt et, superatis omnibus qui de muro propugnabant, obvios passim trucidarunt et non minus viginti milibus occiderunt.
+\v 18 Cumque non pauciores quam novem milia in duo castella munitissima et omnia ad tolerandam obsidionem habentia confugissent,
+\v 19 Machabaeus, relicto ad eorum obsidionem Simone et Iosepho et praeterea Zacchaeo cum suis, ipse ad urgentia magis loca se contulit.
+\v 20 At Simoniani avaritia inducti, a quibusdam castellanorum pecunia corrupti sunt, acceptisque septuaginta drachmarum milibus nonnullos dilabi permiserunt.
+\v 21 Qua re Machabaeo nuntiata, coactis exercitus ducibus illos accusavit qui pecunia fratres vendidissent, hostes periculo eorum dimittendo.
+\v 22 Atque illos quidem qui fuissent proditores interfecit, statimque duo castella expugnavit,
+\v 23 et, armis feliciter usus in omnibus, delevit in illis duabus munitionibus supra hominum viginti milia.
+\v 24 Timotheus vero, qui prius victus a Iudaeis fuerat, contracto ingenti peregrinorum exercitu coactoque Asiano equitatu non pauco, aderat, ut Iudaeam subacturus armis.
+\v 25 At Machabaeani, eo propinquante, ad Deum precandum versi sunt; et capitibus terra conspersis, centonibus latera succincti,
+\v 26 ad arae gradum iacentes orabant ut ipsis propitius hostes ipsorum tractaret hostiliter et adversariis adversaretur, sicuti lex declarat.
+\v 27 Deinde supplicatione defuncti, captis armis, ab urbe processere longius; et, ubi prope hostes ventum est, restitere.
+\v 28 Deinde simulac orta dies est, concurrerunt utrique, hi pro pignore felicitatis et victoriae cum virtute coniunctae habentes in Domino perfugium, illi certaminum duce utentes furore.
+\v 29 Igitur commisso acri proelio, visi sunt adversariis de caelo in equis auro frenatis viri quinque insignes, Iudaeis praeeuntes,
+\s3 Machabaeus divinitus defensus
+\m
+\v 30 quorum duo receptum in medium Machabaeum suis armis protegentes invulneratum tuerentur et in adversarios tela iacerent, et fulmina. Itaque caligine circumfusi trucidabantur, perturbatione pleni.
+\s3 Timotheus fugit
+\m
+\v 31 Occisa sunt autem viginti milia quingenti, equites vero sescenti.
+\v 32 Ipse Timotheus aufugit in praesidium quoddam munitissimum, Gazara dictum, cui Chaereas praeerat.
+\v 33 Quod praesidium Machabaeani alacres per quattuor dies obsederunt.
+\v 34 Cumque ii qui intus erant, loci praecipitio confisi, immodica convicia et verba nefanda iactarent,
+\v 35 illucescente vicesimo quinto die, Machabaeani iuvenes, animis propter contumelias ardentes, murum fortissime et fero animo aggressi, obvios quosque caedere.
+\v 36 Item alii, distractis eo adversariorum copiis, ad interiores ascendere turresque incendere, et incensis ignibus maledicos illos viventes cremare.
+\s3 Timotheus occiditur
+\m
+\v 37 Alii, refractis portis admissaque reliqua acie, oppidum capiunt; et Timotheum in quadam specu latentem eiusque fratrem Chaeream et Apollophanem iugulant.
+\v 38 His gestis, Domino cum carminibus et laudibus gratias egerunt, qui tanto beneficio Israelitas affecisset eisque victoriam dedisset.
+\c 11
+\cd Contra Iudaeam Lysiae impetus. Auxiliantes Machabaeani consanguineis periclitantibus. Prodigium equitis caelestis pro Machabaeanis. Lysiae fuga, legatio ad Iudaeos de pace. Ad Lysiam Antiochi litterae. De compositione Romanorum litterae ad Iudaeos.
+\s3 Lysias Iudaeam invadit
+\p
+\v 1 Perparvo post tempore Lysias, regis procurator et cognatus rerumque administrator, eas res aegerrime ferens,
+\v 2 coactis peditibus ad octoginta milia, cum universo equitatu Iudaeos aggreditur, in animo habens ex urbe facere Graecorum domicilium
+\v 3 templumque quaestui (sicuti cetera gentium delubra) et pontificatum venalem quotannis habere, nihil minus quam de Dei potentia cogitans.
+\v 4 Igitur equitum magnis, peditum maioribus ferox copiis et elephantis octoginta,
+\v 5 Iudaeam ingressus et Bethsuram aggressus, locum natura munitum, a Hierosolymis circiter quinque stadia distantem, oppugnare coepit.
+\v 6 Eum postquam munitiones obsidere intellexere Machabaeani, Dominum cum querimoniis et lacrimis una cum reliquo hominum vulgo obsecrabant ut bonum angelum Israelitis mitteret ad ipsorum salutem.
+\v 7 Ipse primus Machabaeus, sumptis armis, alios hortatus est ut secum periculum subirent auxiliandi suis consanguineis.
+\s3 Prodigium
+\m
+\v 8 Ita cum simul alacres proficiscerentur nec adhuc procul Hierosolymis abessent, apparuit praecedens eos eques alba veste, aurea arma quatiens.
+\v 9 Tum illi universi Deo misericordi gratias agere et ita animis confirmari, ut non solum homines verum etiam ferocissimas bestias et ferreos muros essent confodere parati.
+\v 10 Ita instructo agmine progressi, caelestem adiutorem Domini misericordia habentes,
+\v 11 impetu in hostes leonum ritu facto prostravere peditum milia undecim et equites mille sescentos.
+\s3 Lysias fugatus, legatos ad Iudaeos de pace mittit
+\m
+\v 12 Omnesque in fugam egerunt; quorum plerique saucii, nudi evaserunt. Ipse Lysias fuga turpiter elapsus,
+\v 13 homo non insipiens, et quod acceperat detrimentum apud se considerans et invictos esse Hebraeos cogitans, propugnante pro eis omnium rerum praepotente Deo, legatos ad eos misit de compositione in quascumque leges,
+\v 14 promittens se regi persuasurum ut eis fieret amicus.
+\v 15 Quae omnia Lysiae postulata Machabaeus concessit, utilitati consulens. Nam quaecumque Machabaeus postulata de Iudaeis scripto edidit Lysiae, iis assensus est rex.
+\p
+\v 16 Sunt autem scriptae Iudaeis litterae a Lysia in hunc modum: “\sc Lysias\sc* populo Iudaeo salutem.
+\v 17 Iohannes et Absalomus a vobis missi, postquam nobis subscripta vestra postulata tradiderunt, petebant super eis quae ibi significabantur responsum.
+\v 18 Quae igitur ad regem referenda erant, ei exposui, ac quae licebat concessit.
+\v 19 Quod si in rebus benevolentiam retinueritis, dabo operam ut et in posterum vobis bonorum causa sim.
+\v 20 Sed de his singillatim praecepi et his vestris et meis quae vobiscum colloquantur.
+\s3 Antiochi Eupatoris litterae ad Lysiam, quibus concedit Iudaeis libertatem
+\m
+\v 21 Valete. Anno centesimo duodequinquagesimo, Dioscori vicesima quarta.”
+\v 22 Regis autem epistula ita continebat: “\sc Rex Antiochus\sc* fratri Lysiae salutem.
+\v 23 Patre nostro in deos relato, volentes eos qui regno subiecti sunt sine perturbatione gerere curam suarum rerum,
+\v 24 audivimus Iudaeos non consentire in factam a patre in Graecos mores mutationem, sed suis addictos institutis postulare ut sua sibi iura concedantur.
+\v 25 Cupientes igitur eam quoque gentem sine turbis esse, decernimus ut et fanum eis restituatur et maiorum suorum rei publicae institutione utantur.
+\v 26 Recte igitur feceris, si eis, missis nuntiis, fidem dederis, ut, intellegentes voluntatem nostram, bono sint animo et libenter suarum rerum administrationem recipiant.”
+\s3 Antiochi litterae ad Iudaeos
+\m
+\v 27 Ad gentem autem epistula regis talis erat: “\sc Rex\sc* Antiochus senatui Iudaeorum et aliis Iudaeis salutem.
+\v 28 Si valetis, est ut volumus; nos quoque valemus.
+\v 29 Demonstravit nobis Menelaus velle vos ad vestra remigrare et ibi esse.
+\v 30 Igitur redeuntibus usque ad diem tricesimam Xantici mensis Iudaeis licebit, data fide,
+\v 31 sine metu suo victu et legibus uti, ut prius, neque quisquam eis ullo pacto ob commissos errores molestus erit.
+\v 32 Misi etiam Menelaum, qui vos commonefaciat.
+\v 33 Valete. Anno centesimo duodequinquagesimo, Xantici vicesima quinta.”
+\s3 Romanorum ad Iudaeos litterae
+\m
+\v 34 Miserunt et Romani ad eos epistulam in hanc sententiam: “\sc Quintus\sc* Memmius et Titus Manlius, Romanorum legati, populo Iudaeo salutem.
+\v 35 Quae Lysias, regis cognatus, vobis concessit, nos quoque approbamus.
+\v 36 De quibus autem ad regem referendum iudicavit, consultate super iis,
+\v 37 et quamprimum aliquem mittite, ut rem componamus, quemadmodum vobis expedit. Nos enim Antiochiam tendimus.
+\v 38 Quare properate et mittite aliquos, ut et nos cognoscamus quae sit vestra sententia. Valete.”
+\c 12
+\esb
+\p Ad regem suum Lysias. Ad agros Iudaei. Summersi Iudaei ad ducentos. Ioppitarum incensae classes. Arabes a Iuda victi. Timothei fuga, captivitas, evasio. Cum Gorgia Iudae congressus. Profligati Gorgiani. Pro mortuis expiatio Machabaei.
+\esbe
+\p
+\v 1 Igitur anno centesimo quadragesimo octavo, Xantici vicesima quinta, factis his pactionibus, Lysias ad regem discessit. Iudaei ad agriculturam se contulerunt.
+\v 2 Sed regionum praesides Timotheus et Apollonius Gennaei filius itemque Hieronymus et Demophon et praeter eos Nicanor, Cypri praetor, eos tranquillo statu quietem agere non sinebant.
+\s3 Ioppitae Iudaeos summergunt
+\m
+\v 3 Ioppitae quoque huiusmodi facinus admiserunt. Hortati inquilinos suos Iudaeos ut in scaphas, quas ipsi praebebant, conscenderent cum suis uxoribus et liberis, tamquam nulla inter eos intercedente simultate,
+\v 4 sed civitate ita publice sciscente, cum Iudaei consensissent, quippe pacem volentes et nihil suspectum habentes, illi eos in altum subductos summerserunt, non minus ducentos.
+\v 5 Hac in suos populares crudelitate cognita, Iudas, suis arma capere iussis et invocato iusto iudice Deo,
+\v 6 adversum fratrum suorum interfectores contendit et portum noctu incendit scaphasque combussit, et qui eo confugerant, trucidavit.
+\v 7 Tum oppido exclusus discessit, reversurus et Ioppitarum civitatem universam exstirpaturus.
+\v 8 Deinde cum intellexisset Iamnitas quoque idem facinus in inquilinos Iudaeos conari,
+\v 9 eos noctu adortus portum cum classe incendit, ita ut incendii splendor usque a Hierosolymis cerneretur, stadiis ducentis quadraginta.
+\s3 Iudas vincit Arabes
+\m
+\v 10 Inde cum stadia novem progressus ad Timotheum contenderet, invaserunt eum Arabes, quorum erant pedites non minus quinque milia et equites quingenti.
+\v 11 Commissoque acri proelio, cum Iudaei divino auxilio rem feliciter gessissent, victi Nomades Iudam de deditione oraverunt, promittentes se et pecora tradituros et in aliis adiuturos.
+\v 12 Iudas considerans eos sibi ad multa plane utiles, pacem eis concessit; et illi accepta fide ad sua tabernacula se receperunt.
+\v 13 Aggressus est et oppidum quoddam pontibus munitum, muris circum saeptum, nomine Caspim, quod diversarum nationum incolae tenebant.
+\s3 Iudas Caspim oppidum capit
+\m
+\v 14 Qui murorum firmitate congestoque commeatu freti contumeliosius in Iudaeos agebant, conviciantes et maledicentes nefandaque dicentes.
+\v 15 \x - \xo 12:15 \xt Ios. 6:20.|link-href="JOS 6:20"\xt*\x*Tum Iudaei, invocato summo mundi rectore, qui sine arietibus et machinarum apparatu Hierichuntem Iosuae temporibus deturbasset, in moenia ferocissime impetum fecerunt,
+\v 16 et oppido Dei voluntate potiti incredibilem caedem fecerunt, adeo ut adiacens lacus, latitudine duo stadia patens, sanguine, quo conspersus erat, plenus esse videretur.
+\v 17 Illinc profecti, septingentorum quinquaginta stadiorum itinere expedito, pervenerunt in Characem ad eos Iudaeos qui Tubieni dicuntur;
+\v 18 et Timotheum quidem in eis locis non offenderunt; nam is infecta re illinc discesserat, relicto validissimo praesidio in quodam loco munito.
+\v 19 Quem locum aggressi Dositheus et Sosipater, qui erant ex Machabaeanorum ducibus, relictos illic a Timotheo deleverunt, homines supra decem milia.
+\s3 Machabaeus Timotheum persequitur
+\m
+\v 20 Machabaeus autem, instructo exercitu suo et in cohortes ordinato, ad Timotheum ire contendit, habentem apud se peditum milia centum viginti, equitum duo milia quingentos.
+\p
+\v 21 Timotheus, cognito Iudae adventu, mulieres et parvulos aliaque impedimenta miserat in locum qui Carnion appellabatur; et erat oppugnatu adituque difficilis propter omnium locorum angustias.
+\v 22 Sed conspecta prima Iudae cohorte, tantus hostes terror metusque ad Dei omnia videntis adventum pervasit, ut in fugam versi alii alio ferrentur crebroque laederentur a suis et ensium mucronibus confoderentur.
+\v 23 Quos cupidius insecutus Iudas et sceleratos obtruncans hominum triginta milia delevit.
+\s3 Timotheus captus evadit callide
+\m
+\v 24 Ipse Timotheus, a Dositheo et Sosipatro exceptus, magna cum calliditate petiit ut salvus dimitteretur, propterea quod complurium parentes, nonnullorum fratres haberet, qui in periculo futuri essent, si ipse mortuus fuisset.
+\v 25 Ita cum ille fidem multis verbis fecisset et se illos indemnes redditurum esse pepigisset, illi eum propter fratrum suorum salutem demiserunt.
+\v 26 At Machabaeus ad Carnion et Atargatium profectus hominum viginti quinque milia interemit.
+\s3 Iudas Ephronem oppidum capit
+\m
+\v 27 Iisque fusis atque deletis, exercitum duxit ad Ephronem, oppidum munitum, quod Lysias et magna convenarum multitudo incolebat. Et quamvis iuvenes robusti pro muris stantes fortiter propugnarent et machinarum telorumque apparatus adesset,
+\v 28 tamen Iudaei, invocato illo rerum Praepotente, qui sua vi hostium vires frangit, oppidum expugnarunt et oppidanorum ad viginti quinque milia trucidarunt.
+\v 29 Illinc profecti contenderunt ad Scythopolim, distantem Hierosolymis stadia sexaginta.
+\v 30 Sed cum incolae Iudaei testati essent quanta erga ipsos Scythopolitae benevolentia praediti essent quantaque in ipsos humanitate adversis temporibus usi fuissent,
+\v 31 \x - \xo 12:31 \xt Supr. 12:31.|link-href="2MA 12:31"\xt*\x*illi, actis gratiis Scythopolitis eosque hortati ut in eadem erga Iudaeorum genus benignitate perseverarent, Hierosolymam, instantibus Septimanalibus, pervenerunt.
+\s3 Iudas cum Gorgia congreditur
+\p
+\v 32 Deinde post festum diem qui Pentecoste vocatur, profectus est Iudas adversus Gorgiam, Idumaeae praetorem,
+\v 33 cum peditum tribus milibus et equitibus quadringentis.
+\v 34 Commissoque proelio, cum paucos Iudaeorum cadere contigisset,
+\v 35 Dositheus quidam Bascenoris filius, eques, vir robustus, Gorgiae instabat et chlamyde prehensum magna vi trahebat, volens hominem sceleratum vivum capere. Verum cum invectus in eum quidam Thrax eques ei umerum abscidisset, effugit Gorgias Maresam.
+\v 36 Sed diutius pugnantibus Gorgianis et iam defatigatis, Iudas, Dominum precatus ut se pugnae adiutorem ducemque praeberet,
+\v 37 clamorem cum carminibus patrio sermone exorsus et Gorgianos de improviso cum clamore aggressus, in fugam vertit.
+\v 38 Deinde receptum exercitum ad Odollam oppidum duxit; et instante die septimo, lustrati, ut mos erat, ibi sabbatum egerunt.
+\v 39 Postridie cum Iudaei convenissent ad Iudam, quemadmodum res postulabat, ut caesorum corpora auferrent et patriis sepulcris cum fratribus mandarent,
+\s3 Occisi propter deastrorum studium
+\m
+\v 40 \x - \xo 12:40 \xt Deut. 7.|link-href="DEU 7"\xt*\x*invenerunt sub omnium mortuorum tunicis donaria Iamnianis deastris consecrata, quibus lex Iudaeis interdicit; ex quo omnibus perspicuum fuit hanc ob causam eos occubuisse.
+\v 41 Itaque omnes, iustum iudicem Deum collaudantes, qui occulta redderet aperta,
+\v 42 et ad preces conversi rogaverunt ne ipsi propter id commissum peccatum prorsus delerentur. Tum nobilis ille Iudas multitudinem hortatus est ut se insontes conservarent, ante oculos videntes ea quae propter occisorum peccatum evenissent.
+\v 43 Deinde stipe coacta et redactis argenti drachmis ad duo milia, eas misit Hierosolymam ad sacrificium pro peccato procurandum, recte sane et honeste faciens, qui de resurrectione cogitaret.
+\v 44 Nisi enim eos qui occubuerant revicturos speraret, supervacaneum esset et nugatorium pro mortuis orare.
+\v 45 Praeterea quod si considerabat iis qui pie obdormivissent optimam esse repositam gratiam, sancta erat et pia cogitatio.
+\v 46 Hanc ob causam pro mortuis expiationem procuravit, ut absolverentur a peccato.
+\c 13
+\cd In Iudaeam Antiochi expeditio. Menelaus ab Antiocho supplicio affectus. Antiochi castra noctu Iudas invadens. Res feliciter per Iudaeos gesta. Facta cum Antiocho pax.
+\p
+\v 1 Anno autem centesimo quadragesimo nono Iudae nuntiatur Antiochum Eupatorem adventare cum copiis in Iudaeam,
+\v 2 et cum eo Lysiam, procuratorem et rerum administratorem, utrumque Graecas copias habentem, peditum centena dena milia, equitum quina milia trecenos, elephantos vicenos binos, falcatos currus trecenos.
+\v 3 Menelaus quoque se cum eis coniunxerat et multa cum simulatione hortabatur Antiochum, non ob salutem patriae, sed spe principatus adipiscendi.
+\s3 Antiochus Eupator Menelaum supplicio afficit
+\m
+\v 4 Sed regum rex animum Antiochi in sceleratum illum concitavit; itaque cum Lysias demonstrasset eum esse omnium malorum causam, iussit eum Antiochus Berroeam duci et in eo loco, uti mos erat, interfici.
+\v 5 Erat in eo loco turris quinquaginta cubitorum, plena cineris, quae machinam habebat rotundam, undique in cinerem praecipitem.
+\v 6 Ibi sacrilegii convictos aut quopiam alio singulari facinore obstrictos universi ad necem detrudebant.
+\v 7 Tali fato mori contigit nefarium illum Menelaum, ne humationem quidem adeptum.
+\v 8 Et merito sane, qui multa in aram facinora patravisset, ubi sacer ignis et cinis erat, is in cinere mortem oppetiit.
+\v 9 Ceterum efferatus animo rex pergebat, taeterrima patraturus in Iudaeos, qualia sub eius patre facta fuerant.
+\p
+\v 10 Quod ubi Iudas accepit, multitudini denuntiavit Dominum ut dies noctesque obsecrarent ut, si quando alias, nunc maxime succurreret iis qui in periculum de lege, de patria, de sacro templo venirent,
+\v 11 neve populum modo paululum recreatum sineret in infandarum gentium venire potestatem.
+\v 12 Hoc ubi omnes simul fecerunt Dominumque misericordem cum ploratu et ieiuniis iacentes humi per dies tres obsecrarunt, Iudas eos consolatus iussit ut praesto adessent.
+\v 13 Ipse seorsum cum senatoribus consilium habuit, ut, priusquam regis exercitus Iudaeam invaderet et urbe potiretur, egressi ope Domini de summa rerum decernerent.
+\v 14 Deinde commendato dominatori mundi negotio, suos cohortatus ut egregie pro legibus, pro sacris, urbe, patria, civitate vel ad mortem usque decertarent, castra apud Modinum fecit.
+\s3 Iudas Antiochi castra noctu invadit
+\m
+\v 15 Dataque suis tessera, Dei victoria, noctu cum delectis iuvenum praestantissimis tabernaculum regis adortus, peremit in castris ad hominum \f a \fr 13:15 \ft Latinus quattuordecim.\f*quattuor milia et principem elephantum cum familiae turba confecit;
+\v 16 et ita, castris terrore et turbarum plenis, re feliciter gesta discessit.
+\v 17 Atque hoc illucescente iam die factum est, opitulante ei Domini praesidio.
+\v 18 Tum rex, hoc audaciae Iudaeorum gustu capto, loca arte attemptabat,
+\v 19 et ad Bethsura, quod erat firmum Iudaeorum praesidium, exercitum admovit. Sed pellebatur, offendebat et inferior erat,
+\v 20 cum interim Iudas iis qui intus erant necessaria summisit.
+\v 21 Quod arcanum enuntiavit hostibus Rhodocus ex Iudaico exercitu, qui conquisitus captusque in vincula coniectus est.
+\v 22 Rex autem iterum cum Bethsurensibus collocutus, data acceptaque fide, discessit; et cum Iuda congressus inferior fuit.
+\s3 Antiochus cum Iudaeis pacem facit
+\m
+\v 23 Deinde postquam accepit descivisse Philippum, qui Antiochiae ad res administrandas relictus fuerat, perturbatus Iudaeos oravit summissusque quasvis in leges iuravit; et bello composito rem divinam fecit, templo honorem habuit,
+\v 24 humanitate in locum usus est, cum Machabaeo rediit in gratiam, et Hegemonide a Ptolemaide usque ad Gerrenos praeside relicto, Ptolemaidem venit.
+\v 25 Cumque Ptolemaenses compositionem aegre ferrent et ita indignarentur, ut condiciones violare vellent,
+\v 26 Lysias, conscenso suggestu, causam ita probabiliter defendit, ut illis persuaserit eosque pacaverit; atque ita conciliata eorum benevolentia, ille se Antiochiam recepit. Hoc se modo regis expeditio et receptio habuit.
+\c 14
+\esb
+\p Demetrius Antiochum interficiens. Alcimus iam pontifex ad Demetrium. In Iudam criminationes Alcimi. Inflammatus in Iudam Demetrius. Pax inter Nicanorem atque Iudaeos. Iudae coniugium. Contra Nicanoris nomen Alcimus apud Demetrium. Razis obitus admirandus.
+\esbe
+\p
+\v 1 Exacto triennio, nuntiatum est Iudae Demetrium Seleuci filium Tripolitano portu cum validis copiis et classe invectum, regione potitum esse,
+\v 2 Antiocho et eius procuratore Lysia de medio sublatis.
+\s3 Alcimus Demetrium adit ad accusandum Iudam
+\m
+\v 3 Alcimus autem quidam, antea pontifex, sed qui per ea tempora quibus omnia erant permixta, fuerat sua sponte pollutus, cogitans nulla sibi iam ratione neque ad salutem neque ad sacram aram patere aditum,
+\v 4 adiit regem Demetrium, anno centesimo quinquagesimo primo, afferens ei coronam auream et palmam et item de iis ramis qui in templo solebant adhiberi. Atque eo quidem die quietum se tenuit.
+\v 5 Deinde accommodum insaniae suae tempus nactus, a Demetrio in concilium vocatus et quo in statu essent quidve conarentur Iudaei interrogatus,
+\v 6 respondit in hunc modum: “Qui ex Iudaeis dicuntur Asidaei, quorum dux est Iudas Machabaeus, bellum et seditiones fovent, regnum tranquillitate frui non sinentes.
+\v 7 Itaque ego, avita dignitate (pontificatum dico) privatus, huc nunc veni,
+\v 8 primum regis commodis sincere studens, deinde etiam civium meorum rationem habens. Nam eorum quos dixi importunitate universum genus nostrum laeditur non mediocriter.
+\v 9 His omnibus perspectis, tu, rex, et regioni et circumvento generi nostro prospicito pro istius erga omnes humanitatis facilitate.
+\v 10 Nam quamdiu Iudas supererit, fieri non potest ut res pace potiantur.”
+\v 11 Talibus ab eo dictis, continuo reliqui amici male in Iudam animati, Demetrium inflammarunt.
+\v 12 Itaque statim vocatum Nicanorem, elephantorum magistrum, Iudaeae praesidem facit.
+\v 13 Eumque mittit cum mandatis ut Iudam interficiat, eius socios profliget et Alcimum pontificem statuat summi templi.
+\v 14 Tum extranei a Iuda ex Iudaea fugati Nicanori se gregatim adiungebant, Iudaeorum infelicitates et calamitates suam fore felicitatem putantes.
+\v 15 \x - \xo 14:15 \xt Supr. 10:25.|link-href="2MA 10:25"\xt*\x*Hac Nicanoris expeditione et externorum conatu audito, illi terra conspersi supplicabant ei qui populum suum in aeternum stabilivisset suisque semper sua praesentia subvenisset.
+\v 16 Deinde iubente duce, illinc continuo profecti, cum hostibus congressi sunt ad pagum Dessau,
+\v 17 ubi Simon Iudae frater cum Nicanore congressus erat et paene propter hostium repentinum tacitumque adventum lapsus.
+\v 18 Tamen audiens Nicanor quanta Iudaeorum fortitudo et alacritas esset in certaminibus pro patria, sanguine decernere formidabat.
+\s3 Nicanor cum Iudaeis pacem componit
+\m
+\v 19 Itaque Posidonium et Theodotum et Matthathiam misit, qui fidem darent et acciperent.
+\v 20 Quibus de rebus adhibita maiore deliberatione, cum dux rem ad vulgum retulisset et sententia consentiens exstitisset, assensi sunt compositioni,
+\v 21 et diem colloquio statuerunt, quo die seorsum eodem convenirent. Is dies postquam advenit et ab utroque diversae positae sunt sellae,
+\v 22 cum Iudas armatos disposuisset in locis opportunis paratos, ne quid fraudis ab hostibus repente nasceretur, colloquium rite habuerunt.
+\v 23 Quo habito, Nicanor Hierosolymis deinceps manebat neque quidquam reprehendendum committebat.
+\v 24 Dimissaque gregariorum militum turba, Iudam semper in oculis habebat.
+\s3 Iudas liberis dat operam
+\m
+\v 25 Eumque humane colens hortatus est ut uxorem duceret et liberis operam daret. Itaque ille duxit et, tranquillam vitam ingressus, coniugio se dedit.
+\s3 Antiochus Machabaeum sibi iubet adduci
+\m
+\v 26 At Alcimus, animadversa eorum inter se benevolentia et intellectis pactionibus inter eos factis, ad Demetrium venit eique retulit Nicanorem contra ipsum sentire, quippe qui eius regni insidiatorem Iudam successorem statuisset.
+\v 27 Tum rex, iratus et illius conscelerati calumniis irritatus, scripsit Nicanori, sese compositionem graviter ferre dicens et Machabaeum vinctum mitti statim Antiochiam iubens.
+\v 28 Quo accepto nuntio confusus Nicanor aegre ferebat violanda esse pacta, nulla orta ab illo iniuria.
+\v 29 Sed postquam regi contravenire non erat commodum, studebat id astu facere.
+\v 30 At Machabaeus, videns austerius secum agere Nicanorem et occurrere solito truculentiorem, cogitans austeritatem illam non ab optima re proficisci, collectis suorum non paucis, Nicanori se subtraxit.
+\v 31 Tum ille, intellegens egregie se ab homine esse deceptum, ingressus in summum sanctumque fanum, sacerdotibus rem divinam rite facientibus, iussit hominem tradi.
+\v 32 Atque illis cum iureiurando negantibus scire se ubinam esset qui quaerebatur, ille, porrecta ad templum dextera, haec iuravit:
+\v 33 \x - \xo 14:33 \xt 2 Mach. 7.|link-href="2MA 7"\xt*\x*“Nisi vos mihi vinctum Iudam tradideritis, ego hoc Dei domicilium in campum redigam, aram exstirpabo et hic Baccho insigne fanum exstruam.”
+\v 34 Haec locutus discessit. Tum sacerdotes, passis in caelum manibus, perpetuum gentis nostrae defensorem implorant, haec dicentes:
+\v 35 “Tu, omnium dominator, nullius indigus, voluisti templum tuae habitationis apud nos fieri.
+\v 36 Quapropter, o sancte, omnis sanctitatis Domine, tuere in perpetuum intaminatum hoc recens purificatum domicilium, atque ita omnia improba ora obstrue.”
+\v 37 Razis autem quidam, Hierosolymitanus senator, indicatus est Nicanori, vir rei publicae amans et imprimis bene audiens, qui ob benevolentiam pater Iudaeorum appellabatur.
+\v 38 Nam superioribus temporibus, cum Iudaei a ceterarum gentium commercio abstinerent, causam dixerat Iudaismi, et corpus et animam pro Iudaismo cum summa constantia exposuerat.
+\s3 Nicanor Razim capi iubet
+\p
+\v 39 Igitur Nicanor, volens perspicuum facere odium quod in Iudaeos gerebat, misit supra quingentos milites ad illum comprehendendum.
+\v 40 Iudicabat enim, illo capto, rem fore Iudaeis calamitosam.
+\v 41 Cum militum multitudo turrim iamiam captura foret vestibulique portae vim faceret et ignem admoveri foresque succendi iuberet, deprehensus Razis incubuit gladio,
+\v 42 generose mori malens quam in sceleratorum venire manus et indignam generositate sua contumeliam pati.
+\v 43 Sed cum ob trepidationis aestum vulnus parum recte inflixisset, turba iam intra ostia irrumpente, in murum magno animo cucurrit et se ipsum fortiter in turbam praecipitavit;
+\v 44 et illis celeriter dissipatis, dato loco, in media ilia delatus est,
+\v 45 atque adhuc spirans et animis inflammatus emicuit, et manante fonte sanguinis, gravibus affectus vulneribus per turbam cursu penetravit,
+\v 46 et in praerupto quodam saxo stans, iam prorsus exsanguis, prolata intestina et ambabus comprehensa manibus in turbam proiecit; vitaeque et spiritus dominatorem precatus ut ea sibi iterum redderet, hoc modo vitam finivit.
+\c 15
+\cd Contra Iudam Nicanor. Suos confirmans Iudas. Somnio copiae Iudae animatae. Iovam orans Iudas in hostes congressuros. Hostes caesi. Nicanor interfectus. Praefixum Nicanoris caput in arce Hierosolymae.
+\s3 Nicanor Iudae imminet
+\p
+\v 1 Nicanor autem audiens Iudam cum suis esse in tractu Samariae, statuit eos die quietis, adhibita omni diligentia, invadere.
+\v 2 Cumque Iudaei, qui eum coacti sequebantur, monerent ne illos tam inhumane et barbare perderet, sed honorem tribueret diei quam omnium spectator Deus sanctitate prae ceteris decoravisset,
+\v 3 quaesivit ille consceleratus numquid esset aliquis in caelo rerum praepotens qui sabbati diem agi iussisset.
+\v 4 Cumque illi respondissent esse immortalem Dominum, in caelo imperantem, qui diem septimum celebrari imperavisset,
+\v 5 “Et ego,” inquit ille, “potens sum in terris, qui arma capere regisque negotia peragere iubeo.” Neque tamen improbitatis suae conata perficere potuit.
+\v 6 Et Nicanor quidem cum omni fastu insolescens commune de Iuda trophaeum erigere statuerat.
+\v 7 At Machabaeus perpetuo summa cum spe confidebat auxilium se a Domino consecuturum.
+\v 8 Suosque hortabatur ne externorum adventum reformidarent, sed memoria tenentes auxilia, quibus antea de caelo fuissent defensi, nunc quoque sperarent victoriam se et auxilium ab omnipotente Deo adepturos.
+\v 9 Deinde eos lege et vatibus citandis consolans, commemoratis etiam certaminibus quibus fuissent perfuncti,
+\v 10 alacriores reddidit erectosque eorum animos incitavit, simul ostendens externorum perfidiam ac periurium.
+\v 11 Ita singulos eorum non tam clipeorum et hastarum munimento quam bonae orationis consolatione armando, narrato etiam somnio fide digno, mirifice delectavit.
+\s3 Iudae somnium de Onia et Ieremia
+\m
+\v 12 Erat autem somnii visum huiusmodi: Oniam eum qui fuerat pontifex, probum honestumque virum, in congressionibus gravem, moribus comem, oratione facundum et a puero in omnibus virtutis rationibus exercitatum, hunc, inquam, passis manibus orare pro universo Iudaeorum statu.
+\v 13 Deinde ita apparuisse hominem quendam canitie et gloria praestantem, mirabili quadam et magnificentissima praeditum excellentia.
+\v 14 Tum Oniam ita respondentem dixisse: “Hic est ille fratrum amator, qui multa pro populo sanctaque urbe precatur, Ieremias Dei vates.”
+\v 15 Deinde Ieremiam, porrecta dextera, tradidisse Iudae ensem aureum et eo tradendo sic fatum esse:
+\v 16 “Accipe sanctum ensem, munus a Deo, quo ense frangas adversarios.”
+\v 17 Hac illi Iudae oratione tam pulchra confirmati, quae posset ad virtutem excitare et iuvenum animos erigere, decreverunt castra non facere, sed egregie invehi et cum omni fortitudine congressi atque confligentes, de summa rerum decernere, quandoquidem et urbs et sacra et fanum periclitarentur.
+\v 18 Erat enim eis de uxoribus et liberis itemque de fratribus et cognatis periculum minoris momenti; maximus vero et primus de consecrato templo metus.
+\v 19 Erat et iis qui urbe continebantur, non mediocris aestus, de subdiali conflictu sollicitis.
+\v 20 Iamque omnibus futurum certamen exspectantibus et iam congressis hostibus, distensoque exercitu et beluis opportuno loco positis atque equitatu ad cornua ordinato,
+\v 21 animadvertens Machabaeus multitudinis incessum armorumque varium apparatum et beluarum feritatem, passis ad caelum manibus invocavit monstrificum illum Dominum spectatorem, intellegens non in armis positam esse victoriam, sed illum eam iis quos dignos statuisset, conciliare.
+\s3 Iudas cum Nicanore dimicaturus, divinum auxilium implorat
+\m
+\v 22 Invocabat autem verbis huiusmodi: “Tu, Domine, angelum tuum misisti, Ezechia regnante in Iudaea, qui angelus in castris Senacheribi centum octoginta quinque hominum milia interfecit.
+\v 23 \x - \xo 15:23 \xt 4 Reg. 19:35.|link-href="2KI 19:35"\xt* \xt Tobiae 1:21.|link-href="TOB 1:21"\xt* \xt Eccl. 48:24.|link-href="SIR 48:24"\xt* \xt Esaiae 37:36.|link-href="ISA 37:36"\xt*\x*Nunc, o caeli Praepotens, praemitte nobis tuum bonum angelum ad hostium timorem terroremque; perterrefiant tui bracchii magnitudine,
+\v 24 qui cum impiis conviciis tuum sanctum populum adoriuntur.” Hactenus ille precandi finem fecit.
+\v 25 Nicanoriani vero cum tubis et paeanibus accedebant.
+\v 26 At Iudaei cum Dei invocatione et precibus cum hostibus congressi sunt,
+\v 27 et manibus pugnantes, animis autem Deum orantes, prostraverunt triginta quinque non minus hominum milia; adeo Dei praesentia fuerunt hilares.
+\s3 Nicanoris obitus
+\m
+\v 28 Deinde cum opere defuncti se cum laetitia reciperent, Nicanorem cum armatura occubuisse cognoverunt.
+\v 29 Ortoque clamore et tumultu, praepotenti Deo patria voce gratias egerunt.
+\v 30 Iussitque ille, prorsum et corpore et animo princeps civium propugnator, qui benevolentiam toto aevo erga suos populares conservavit, caput manumque Nicanoris una cum umero abscissam ferri Hierosolymam.
+\v 31 Ac postquam eo pervenit, convocatis suis popularibus et sacerdotibus ante aram constitutis, iussit arcessi eos qui erant in arce;
+\v 32 et ostenso scelerati capite Nicanoris manuque maledici, qua ille in sanctam Omnipotentis aedem porrecta verbis superbiverat,
+\v 33 exsectaque impii Nicanoris lingua, dixit eam se frustulatim daturum alitibus dementisque manus pro templo suspensurum.
+\v 34 Hic vero omnes ad caelum tam nobili Domino gratias agere et eius laudes praedicare, qui locum suum conservasset impollutum.
+\v 35 Praefixit autem Nicanoris caput in arce, evidens omnibus et manifestum auxilii Domini indicium.
+\v 36 Decreveruntque omnes communi suffragio eum diem nequaquam ignobilem sinere,
+\v 37 sed insignem habere, decimum tertium mensis duodecimi (Adar Syriaca voce dicitur), uno die ante Mardochaicum diem.
+\v 38 Igitur cum res Nicanoris sic se habuerint et ex illis temporibus Hebraei urbem tenuerint, ego quoque hic librum finiam.
+\v 39 Et si quidem bene et argumento convenienter, hoc est quod volui; sin exiliter et ieiune, hoc est quod potui.
+\v 40 Ut enim vinum seorsim bibere aut rursus aquam insuave est, ac quomodo vinum aqua temperatum suave est et gratam efficit delectationem, ita contextus orationis aures legentium delectat constructione. Atque hic finis erit.

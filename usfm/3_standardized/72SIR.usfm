@@ -1,0 +1,1854 @@
+\id SIR Biblia sacra, Sebastiano Castellione interprete - 1697 edition, transcribed from page images, corrected and standardized
+\usfm 3.0
+\ide UTF-8
+\rem Source: Biblia sacra ex Sebastiani Castellionis interpretatione ... Frankfurt/Leipzig: Fritsch, 1697 (folio); MDZ bsb10212493, images 467, 468, 469, 470, 471, 472, 473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 485, 486, 487, 488, 489, 490, 491, 492, 493, 494, 495, 496.
+\rem Standardized (stage 3) following docs/standardization-policy.md: modern spelling (Oxford Latin Dictionary families, Lewis & Short), i for j, u/v by sound, modern capitals, punctuation and quotation marks; no diacritics or ligatures.
+\h Ecclesiasticus
+\toc1 Ecclesiasticus, sive Sapientia Iosuae Sirachi filii
+\toc2 Ecclesiasticus
+\toc3 Eccli
+\mt1 Ecclesiasticus, sive Sapientia Iosuae Sirachi filii
+\is In Ecclesiasticum argumentum
+\ip Sapientia unde. In parentes pietas, benignitas, lenitas, improborum consuetudo. Feminae vitia, amicitia. Gubernator. Rex, opulentiae verae. Natorum amor. Hominis creatio. Vinum. Largitiones. Multiloquus. Iuramenta. Adulterium. Ictus tres pessimi. Iovana lex et foedus. Mutuum. Continentia. Mensa, fides, irrisor. Divinationes. Vera sacrificia. Mulieris pulchritudo. Sepulturae. Nomen honestum. Paterna virginis cura. Patrum priscorum amplitudo.
+\ip Quae sunt inclusa his duabus notis (.) non in omnibus exstant Graecis exemplaribus. Neque tamen id ubique notavimus, praesertim ubi eadem Latine exstant.
+\is Interpretis Graeci praefatio
+\ip Cum multa nobis et magna per legem atque vates aliosque qui illos secuti sunt, tradita sint, propter quae laudandi sunt Israelitae eruditionis ac sapientiae nomine,
+\ip cumque non solum lectores ipsos oporteat doctos evadere, sed etiam externis posse studiosos et dicendo et scribendo utiles esse,
+\ip avus meus Iosua, cum se legis et vatum aliorumque patriorum librorum lectioni multum addixisset et in his magnum progressum fecisset, adductus est et ipse ut aliquid eorum quae ad eruditionem ac sapientiam pertinerent conscriberet,
+\ip ut studiosi et qui se his dedidissent, multo plus ad legitime vivendum proficerent.
+\ip Vos igitur exhortor ut cum benevolentia et attentione legatis ac veniam detis, sicubi videbimur circa interpretationem elaborando, vim quorundam verborum non assecuti.
+\ip Non enim eandem vim habent eadem quae suo modo Hebraice dicuntur, cum in alienam linguam translata fuerint.
+\ip Neque vero solum haec, sed alia quoque, ut ipsa lex et oracula ceterique libri, non parum interest utrum sua lingua dicantur.
+\ip Igitur anno regis Ptolemaei Evergetae duodequadragesimo cum venissem in Aegyptum, ibique commoratus, non mediocris eruditionis exemplar reperissem, imprimis operae pretium duxi studium aliquod et laborem ad interpretandum hunc librum adhibere.
+\ip Multum autem et vigilantiae adhibui et industriae eo temporis spatio, ut ad finem perductus liber ederetur, utque qui vellent in exsilio studiis operam dare, ii componendis moribus ex lege viverent.
+\c 1
+\cd Origo sapientiae. Qui ea donentur. Simulationis detestatio.
+\p
+\v 1 \x - \xo 1:1 \xt 3 Reg. 3:12.|link-href="1KI 3:12"\xt* \xt Iacobi 1:5.|link-href="JAS 1:5"\xt*\x*Omnis sapientia a Domino est, et penes eundem est perpetuo.
+\v 2 Harenam maris et pluviae guttas et saeculi dies qui enumeret? Altitudinem caeli et terrae latitudinem et pelagi profundum quis demetiatur?
+\v 3 \x - \xo 1:3 \xt Rom. 11:34.|link-href="ROM 11:34"\xt*\x*Et sapientiam Dei omnia excellentem quis pervestiget?
+\v 4 Prima omnium creata est sapientia, et prudens intellegentia ab aeternitate.
+\v 5 Sapientiae fons est supremus Dei sermo, et aditus eiusdem aeterna praecepta.
+\v 6 Sapientiae radix cui detecta est? Eius calliditatem quis novit?
+\v 7 Sapientiae disciplina cui detecta patefactaque est, aut quis eius tam multiplicem viam novit?
+\v 8 Unus est sapiens, creator omnium supremus, omnipotens et rex potens,
+\v 9 valde terribilis, sedens in solio suo Dominus et dominans Deus.
+\v 10 Is eam Sancto Spiritu creavit, vidit, enumeravit et mensus est.
+\v 11 Hac omnia opera sua mortalesque omnes pro sua munificentia perfudit, eamque sui amantibus suggessit.
+\v 12 Domini metus gloria est et gloriatio et voluptas et corona laetitiae.
+\v 13 Domini metus mentem delectat, voluptatemque et gaudium et longum aevum praebet.
+\v 14 Metuenti Dominum bene erit ad extremum, isque tum, cum obibit, inveniet gratiam.
+\v 15 Amor Dei praeclara est sapientia, quam qui intuentes viderunt, ii visam et ex ipsius amplitudine agnitam diligunt.
+\v 16 \x - \xo 1:16 \xt Prov. 1:7|link-href="PRO 1:7"\xt* \xt et 9:10.|link-href="PRO 9:10"\xt* \xt Psal. 111:10.|link-href="PSA 111:10"\xt*\x*Sapientiae caput est Deum metuere, eaque cum fidelibus una in utero creatur et cum lectis feminis graditur et cum iustis et fidelibus agnoscitur.
+\v 17 Domini metus scita est religio.
+\v 18 Religio mentem custodit iustamque reddit, et voluptatem gaudiumque praebet.
+\v 19 Ea apud homines sempiternum iecit fundamentum, eorumque soboli concreditur.
+\v 20 Sapientiae plenitudo est metuere Dominum, eaque homines fructibus suis exsaturat.
+\v 21 Suam domum omnem suis deliciis et cellas proventibus replet, quod utrumque Dei muneris est, ad felicitatem pertinens.
+\v 22 Sapientiae corona est Domini metus, pacem germinans et salutarem incolumitatem, cuius amatores gloria abunde exhilarat.
+\v 23 Scientiam et prudentiae cognitionem depluit sapientia, et capessentes se gloria extollit.
+\v 24 Sapientiae radix est metuere Dominum; rami autem grandaevitas.
+\v 25 Sapientiae cellis inest intellegentia scitaque religio, sed sontibus invisa est sapientia.
+\v 26 (Domini metus peccata depellit, et quamdiu praesens est, iram arcet.)
+\v 27 Non potest homo iracundus absolvi, utpote cum eius ad furorem proclivitas sit ei ruinae causa.
+\v 28 Ad tempus tolerat qui patiens est, et postea exoritur ei laetitia.
+\v 29 Ad tempus sua verba supprimit, et eius prudentia multorum oratione praedicatur.
+\v 30 In sapientiae cellis reposita est intellegentia, sed sonti invisa est pietas.
+\v 31 Sapientiam si cupis, exsequere praecepta, et Dominus eam tibi suggeret.
+\v 32 Sapientia enim et eruditio Domini metus est, eique accepta fides est et mansuetudo.
+\v 33 Ne esto in Domini metum contumax,
+\v 34 neve eum, si qua re eges, adito corde duplici.
+\v 35 \f a \fr 1:35 \ft ne te apud alios laudato, cum lateant in te crimina.\f*Ne simulator esto apud ora hominum,
+\v 36 et da operam ne te ipsum tuis labris extollas, ne cadas et tibi ipsi dedecus confles,
+\v 37 detegatque arcana tua Dominus et te palam vulgo deiciat,
+\v 38 quod Domini metum vere non susceperis, sed animum fraudis plenum habueris.
+\c 2
+\cd Incitatio ad aequanimitatem, constantiam, fidem, spem, studium, pietatem, precationes.
+\p
+\v 1 \x - \xo 2:1 \xt Matt. 4:1.|link-href="MAT 4:1"\xt* \xt 1 Tim. 3:3.|link-href="1TI 3:3"\xt* \xt 1 Pet. 4:12.|link-href="1PE 4:12"\xt*\x*Fili, si Domino Deo servire aggrederis, retine iustitiam ac religionem, et animum tuum ad res adversas para.
+\v 2 Habe rectam mentem et dura. Praebe aurem scitaque verba percipe,
+\v 3 et ne incursionis tempore trepidato. Sustine patienter Deum, ei adhaereto neve desciscito, ut ad extremum amplificeris.
+\v 4 Quidquid tibi contigerit, libenter accipe; dolorem tolera, et in afflictionis tuae vicissitudine patiens esto.
+\v 5 \x - \xo 2:5 \xt Prov. 17:3.|link-href="PRO 17:3"\xt*\x*Nam et aurum igne, et homines accepti afflictionis fornace probantur.
+\v 6 Fidem habe Deo, et tibi subveniet; rectis insiste viis, et in illo spem habeto.
+\v 7 \x - \xo 2:7 \xt Psal. 31:1.|link-href="PSA 31:1"\xt* \xt Esa. 26:8.|link-href="ISA 26:8"\xt*\x*Eius metum retine, et in eo consenesce.
+\v 8 Qui Dominum reveremini, exspectate eius misericordiam, et ne deflectite, ne cadatis.
+\v 9 Qui Dominum reveremini, ei fidem habete, et merces vestra non intercidet.
+\v 10 Qui Dominum reveremini, sperate bona, et aeternam voluptatem ac misericordiam.
+\v 11 Qui Dominum reveremini, eum diligite, et vobis illustrabuntur animi.
+\v 12 \x - \xo 2:12 \xt Psal. 31:1.|link-href="PSA 31:1"\xt*\x*Contemplamini prisca saecula, et considerate ecquis Domino fidem habuerit et fuerit frustratus, aut quis in eius metu perstiterit et desertus fuerit, aut quis eum invocaverit quem ille despexerit.
+\v 13 Nam clemens et misericors Dominus peccata condonat et adverso tempore defendit, omniumque tutator est qui ei vere student.
+\v 14 Vae mentibus ignavis scelestisque labris et mentibus remissis et improbo, duabus in terra viis gradienti!
+\v 15 Vae dissolutae menti, quae, quia fidem non habet, ideo non protegetur!
+\v 16 Vae vobis qui amisistis patientiam, relictisque rectis viis, in pravas divertistis!
+\v 17 Ecquid facietis, cum Dominus in homines inquiret?
+\v 18 Qui Dominum reverentur, non sunt in eius dicta contumaces; et qui eum amant, eius vias tenent.
+\v 19 Qui Dominum reverentur, eius favorem quaerunt; et qui eum amant, eius lege complentur.
+\v 20 Qui Dominum reverentur, mentes suas componunt, et animos illi summittunt.
+\v 21 Qui Dominum reverentur, eius praecepta exsequuntur, et donec ipsorum ille rationem habeat, tolerant,
+\v 22 dicentes: “Nisi resipuerimus, incidemus in manus Domini, non in manus hominum.
+\v 23 Quanta enim eius est maiestas, tanta est et misericordia.”
+\c 3
+\cd Erga parentes caritas. Quae proveniant bona ex hac re.
+\s3 Natorum officium
+\p
+\v 1 Sapientiae filii coetus iustorum est, et eorum genus oboedientia et caritas.
+\v 2 Sententiam patris audite, nati, et sic agite ut servemini.
+\v 3 Dominus enim patrem liberis decoravit, et matris sententiam in liberos sanxit.
+\v 4 Qui patrem observabit, peccata expiabit et ab eis sese continebit, ac interim orans exaudietur.
+\v 5 Et qui matrem suam honorat, perinde est ac si thesaurum comparet.
+\v 6 Qui patrem observabit, liberis delectabitur, cumque supplicabit, exaudietur.
+\v 7 \x - \xo 3:7 \xt Exod. 20:12.|link-href="EXO 20:12"\xt* \xt Deut. 5:16.|link-href="DEU 5:16"\xt* \xt Matth. 15:4.|link-href="MAT 15:4"\xt* \xt Marc. 7:10.|link-href="MRK 7:10"\xt* \xt Ephes. 6:2.|link-href="EPH 6:2"\xt*\x*Qui patrem honorabit, vivet diu.
+\v 8 Et qui Dominum audiet, matrem suam recreabit, et parentibus suis, tamquam dominis, serviet.
+\v 9 Et re et verbis cum omni patientia honora patrem tuum, ut ipse tibi bene precetur,
+\v 10 eiusque fausta precatio perpetuo maneat.
+\v 11 Patris enim fausta precatio stabilit liberorum domos; matris vero imprecatio funditus eas diruit.
+\v 12 Noli ex tui patris dedecore tibi gloriam quaerere; nec enim tibi gloriae est patris dedecus.
+\v 13 Nam hominis gloria ex eius honore patris est, et probrosa liberis est mater infamis.
+\v 14 Fili, subveni tuo patri in eius senectute, neve ei acerbam vitam reddito,
+\v 15 et si sensibus fuerit alienatus, ignosce, et ne eum non honores summa ope caveto.
+\v 16 Nam adhibita in patrem beneficentia non tradetur oblivioni; quin tibi adversum peccata construetur.
+\v 17 In tuis rebus adversis recordabitur tui; ut per serenitatem gelu, sic resolventur tua peccata.
+\v 18 O quam impius est qui patrem deserit, et Domino exsecratus, qui matrem suam irritat!
+\v 19 Fili, res tuas comiter transige, et hominibus probis carus eris.
+\v 20 Quanto maior es, tanto te magis summitte, et a Domino gratiam inibis. Multi quidem praestantes sunt et illustres, sed modestis patefiunt arcana.
+\v 21 Nam magna est Domini potentia, et a modestis honoratur.
+\v 22 Maiora ac difficiliora tuis viribus ne quaere aut scrutare.
+\v 23 Quae tibi a Deo praecepta sunt, ea sancte meditare, nec in multis eius operibus esto curiosus. Non enim tibi opus est ut oculis tuis arcana spectes.
+\v 24 Quae ad tua negotia non pertinent, supervacuo curare noli;
+\v 25 nam plura tibi quam pro humano captu monstrata sunt.
+\v 26 Multos enim sua decepit vana persuasio, eorumque mentes labefactavit opinio prava. (Pupulis orbus lumine carebis; itaque scientiam cuius expers es ne profitere.)
+\v 27 Durus animus tandem malo multabitur, et qui periculum amat, in eo peribit.
+\v 28 Animus duabus viis ingrediens, successibus carebit, et mala mens in eis offendet.
+\v 29 Durus animus laboribus gravabitur, et improbus peccata peccatis adicit.
+\v 30 Persuasionis superborum nullum est remedium (eorumque gressus convellentur); nam in eis radices egit stirps nequitiae.
+\v 31 Prudentum animus sententias excogitat, et auditorum auris, \f a \fr 3:31 \ft est id quod cupiunt.\f*cupiditas est sapientum.
+\v 32 Sapiens et intellegens animus a peccatis se abstinet, et in iuste factis feliciter versatur.
+\v 33 Ut ardentem ignem restinguit aqua, ita peccata expiat beneficentia.
+\v 34 Qui gratiam refert, \f b \fr 3:34 \ft sibi prospicit in futurum. Nam qui non est ingratus, huic libenter subvenimus.\f*memor est futuri, ita ut, si quando labatur, adminiculum inveniat.
+\c 4
+\cd In egenos benignitas, modestia, caritas, misericordia.
+\p
+\v 1 Fili, pauperem victu ne defraudato, neve oculos egenos differto.
+\v 2 Esurientem hominem ne contristato, neve quemquam in eius inopia irritaveris.
+\v 3 Irritatum animum ne insuper turbato, neve indigenti donare differto.
+\v 4 \x - \xo 4:4 \xt Tob. 4:7.|link-href="TOB 4:7"\xt* \xt Deut. 15:4.|link-href="DEU 15:4"\xt* \xt Matt. 23:23.|link-href="MAT 23:23"\xt*\x*Supplicem afflictum ne repudiato, neve a paupere vultum averteris.
+\v 5 Ab egente oculos ne averteris, neve locum homini dederis detestandi te.
+\v 6 Nam si te ille exacerbato animo detestatus fuerit, exaudiet eius preces eius creator.
+\v 7 Praebe te pauperum coetui amabilem, animumque tuum seniori, et optimati caput summitte.
+\v 8 Praebe aurem pauperi non gravate. Fungere officio tuo eique amice et comiter responde.
+\v 9 Libera eum, cui fit iniuria, ab eo qui infert iniuriam; neve parvum animum habeas in iudicando.
+\v 10 Esto pupillis ut pater, et eorum matri pro viro;
+\v 11 et eris Supremo pro filio, qui te plus amabit quam tua ipsius mater.
+\v 12 Sapientia filios suos extollit, suique studiosis subvenit et iustitiae viam praeit.
+\v 13 Eam qui amat, vitam amat; et qui ei invigilant, voluptate refercientur.
+\v 14 Ea potitus, gloriam consequetur; et quocumque iverit, fortunabit Dominus.
+\v 15 Hanc qui colent, \f c \fr 4:15 \ft Dei sacerdotes erunt, hoc est beati.\f*fano ministrabunt, et eius amatores amat Dominus.
+\v 16 Sapientiae qui oboediet, gentes iudicabit; quique ei operam dederit, tuto habitabit.
+\v 17 Si se fidum praestiterit, eam possidebit, suisque posteris hereditariam relinquet.
+\v 18 Ea quidem primum cum eo aget oblique,
+\v 19 eique metum ac formidinem incutiet, et eum sua disciplina torquebit, donec eius animo fidem habeat.
+\v 20 Deinde, ubi eum suo iure temptaverit, rursus recta aggredietur via exhilarabitque,
+\v 21 et ei arcana sua deteget, eumque scientia et iustitiae prudentia locupletabit.
+\v 22 Quod si aberraverit, eum deseret et in casum permittet. Fili,
+\v 23 observa tempus et cave malum,
+\v 24 neve te de temet ipso verum dicere pudeat.
+\v 25 Nam alius pudor peccatum affert, alius gloriam gratiamque conciliat.
+\v 26 Ne personarum habeto rationem, si tuam salutem amas,
+\v 27 neve alterum ita verearis, ut ea res tibi detrimentum afferat.
+\v 28 Cum est aliquis defendendus, orationem ne cohibueris (neve tuam celaveris sapientiam, cum sit illustranda).
+\v 29 Nam ex sermone verbisque linguae cognoscitur sapientia ac eruditio, et prudentia et scientia et doctrina ex oratione prudentis, et ex iustis operibus firmitas.
+\v 30 Noli ullo modo contradicere veritati; quin te, si quid per imprudentiam falsum dixeris, \f d \fr 4:30 \ft ne impudenter nega, sed verecunde fatere.\f*pudeat.
+\v 31 Ne verecundare tuum peccatum confiteri.
+\v 32 \f e \fr 4:32 \ft effreni stultitiae non magis obsisti potest quam flumini.\f*Ne obnitere contra fluminis agmen, neve te homini stulto substraveris.
+\v 33 Potentis personae rationem ne habeto; ad mortem usque decerta pro veritate, et vel cum vitae periculo contende pro iustitia, et Dominus Deus pro te contra tuos inimicos propugnabit.
+\v 34 Ne lingua audax, factis autem ignavus et remissus esto.
+\v 35 Ne esto domi tuae quasi quidam leo, neve cerebrosus domesticos contunde aut subditos opprime.
+\v 36 Ne manum habeto ad accipiendum porrectam, ad reddendum contractam.
+\c 5
+\cd Nulla spes in opibus collocanda, neque mortalium potentia.
+\p
+\v 1 Noli tuas spectare facultates, neve tibi ad vitam satis esse cogitaveris; nihil enim proderunt, tum cum ad supplicium deposceris.
+\v 2 Noli tuae libidini aut viribus obsequi, animi tui cupiditatibus obsequendo, neve te ita potentem esse cogites, ut sis insuperabilis; nam te vindex Dominus ulciscetur.
+\v 3 Ne dixeris nihil tibi, quamvis peccaveris, accidisse,
+\v 4 Dominum enim esse lentum atque placabilem; is vero te non sinet impunitum.
+\v 5 \x - \xo 5:5 \xt Prov. 10:9.|link-href="PRO 10:9"\xt*\x*Ne securus esto, peccata peccatis addendo,
+\v 6 neve sic cogites: eum pro sua singulari clementia tuis tot peccatis esse veniam daturum.
+\v 7 Cum enim ab eo et misericordia proficiscatur et ira, in nocentes incumbit saevitia.
+\v 8 Ne cunctare ad Dominum redire, neve diem ex die ducas;
+\v 9 nam ex improviso prodibit ira Domini, ita ut neglegendo perdaris et ultionis tempore pereas.
+\v 10 \x - \xo 5:10 \xt Prov. 10:2|link-href="PRO 10:2"\xt* \xt et 11:4.|link-href="PRO 11:4"\xt*\x*Ne specta facultates iniustas; nihil enim tibi proderunt, tum cum ad poenas peteris.
+\v 11 Neque quolibet vento ventila, neque qualibet semita gradere, tamquam bilinguis improbus.
+\v 12 In tua certa sententia viaque Domini et scientia firmus esto, et unus esto sermo tuus, verbaque pacata atque iusta sint tibi familiaria.
+\v 13 Esto et ad audiendum celer, et ad responsum reddendum tardus.
+\v 14 Si rem tenes, alteri respondeto; sin minus, os tuum manu comprimito, ne indocto sermone turpiter capiaris.
+\v 15 In sermone et decus inest et dedecus, suaque homini lingua ruinae est.
+\v 16 Cave, si tuam vitam amas, ne calumniator vocere neve tua lingua insidieris.
+\v 17 Nam cum furem comitetur pudor, bilinguem sequitur paenitentia et gravissima vituperatio; et calumniatorem odium, inimicitiae atque infamia.
+\v 18 Nihil tantum tantillumve imprudenter age.
+\c 6
+\cd Bilingues. Insolentes. Mansuetudo.
+\p
+\v 1 Noli ex amico inimicus fieri. Nomen enim malum, probrum et dedecus feret talis improbus bilinguis.
+\v 2 Ne te ipsum extollito in animi tui consilio, ne te tuus animus \f a \fr 6:2 \ft ut solent tauri vastare stirpes.\f*quasi taurus quidam discerpat,
+\v 3 tuaque folia depascat et fructus perdat, teque tamquam aridam in silvis arborem relinquat.
+\v 4 Nam improbus animus eum perdit a quo habetur, et inimicorum ludibrio exponit ac in impiorum sortem deducit.
+\v 5 Suave guttur multos sibi conciliat amicos et mitigat inimicos, linguaque diserta multum parat affabilitatis.
+\v 6 Pacatos habeto multos, consiliarios vero unum de mille.
+\v 7 Si amicum paras, periclitatione parato, et ne ei cito credideris.
+\v 8 Est enim aliquis amicus, dum ipsi opportunum est, qui in tuis rebus adversis non perseveret.
+\v 9 Est amicus qui ad inimicitias et bellum transferatur, tuumque probrum detegat.
+\v 10 Est et amicus mensarum socius, qui in tuis difficultatibus non maneat.
+\v 11 Rebus quidem tuis secundis erit alter tu, et in tuos domesticos \f b \fr 6:11 \ft si quid in te peccaverint, obiurgabit, eisque libere imperabit, tibi ea ratione adulans.\f*utetur libertate.
+\v 12 Quod si fueris deiectus, erit tibi contrarius, seque tuo conspectui subtrahet.
+\v 13 Ab inimicis tuis te ipsum separa, et ab amicis cave.
+\v 14 Fidus amicus, firmum praesidium; eum qui invenit, thesaurum invenit.
+\v 15 Amicum fidelem nulla res exaequat, nec ullum auri argentive pondus eius fidei dignitatem aequiparat.
+\v 16 Fidus amicus salutaris medicina est et immortalitas. Quem quidem inveniunt qui Dominum reverentur.
+\v 17 Qui Dominum reveretur, \f c \fr 6:17 \ft verum amicum Dei munere nanciscitur.\f*recta utitur amicitia, adeo ut sit ille tamquam alter idem.
+\v 18 Fili, ab ineunte aetate expete disciplinam, et usque ad canos sapientiam invenies.
+\v 19 Eam quasi arans aut serens adito, et eius bonos fructus exspectato.
+\v 20 Nam in eius opere paululum laborabis, et brevi eius vescere proventibus.
+\v 21 Ea est indocilibus perquam aspera, nec in ea manent excordes, quippe quae tam rigida sit eis quam est \f d \fr 6:21 \ft cos.\f*probator lapis, ita ut eam abicere non cunctentur.
+\v 22 Eis enim sapientia \f e \fr 6:22 \ft nomine non re nota est.\f*nomine est, neque multis est perspicua.
+\v 23 Audi, fili, et sententiam meam admitte, nec consilium meum repudia.
+\v 24 Insere tuos pedes in eius compedes, et collum in numellam.
+\v 25 Eam subiecto umero tuo porta, neve eius gravare vincula.
+\v 26 Ad eam toto animo accede, totisque viribus vias eius tene.
+\v 27 Vestiga et quaere, et tibi cognoscetur. Qua tu potitus, ne eam reliqueris.
+\v 28 Ad extremum enim requietem eius invenies, tibique ea vertetur in voluptatem,
+\v 29 et erunt tibi eius compedes pro valido praesidio solidoque fundamento, et numellae pro amictu honorifico.
+\v 30 Est enim aureo compta mundo, eiusque vincula sunt textum hyacinthinum.
+\v 31 Ea pro amictu honesto vestieris, et festae coronae loco indueris.
+\v 32 Si volueris, fili, erudieris; et si animum adhibueris, cautus fies.
+\v 33 Si libenter audieris, adipiscere prudentiam; et si aurem praebueris, fies sapiens.
+\v 34 In seniorum coetu versare, et si quis sapiens est, huic te adiunge.
+\v 35 Omnem divinum sermonem audire velis, nec te scita dicta fugiant.
+\v 36 Si quem videris intellegentem, ei invigilato, eiusque forium gradus tuo pede terito.
+\v 37 De Domini praeceptis prorsus cogita, eiusque mandata assidue meditare.
+\v 38 Is tibi mentem confirmabit, cupientique tibi sapientia dabitur.
+\c 7
+\cd Maleficium damnatum, ambitio, vana gloria, mendacium. Custodiendae filiae. Coniunx non repudianda. Liberalitas.
+\p
+\v 1 Mala ne facito, ne te malum invadat.
+\v 2 Abstine ab iniustitia, et recedent a te mala.
+\v 3 Fili, ne sere in sulcos iniustitiae, ne septuplum inde metas.
+\v 4 Nec a Domino principatum pete, nec a rege sedem honorificam.
+\v 5 Neque te apud Dominum excusa, utpote qui mentes norit, neque apud regem sapientiam ostenta.
+\v 6 Ne stude iudex fieri, ne \f a \fr 7:6 \ft iudex eorum odiis et iniuriis obnoxius est, quos condemnaverit.\f*iniurias ferre non possis, ne forte potentis personam veritus, \f b \fr 7:6 \ft iniquam sententiam feras.\f*integritati tuae labem inuras.
+\v 7 Ne pecca in civitatis multitudinem, neve te in turbam praecipita.
+\v 8 Peccatum ne iterando concatenato, ne unum quidem impune laturus.
+\v 9 Ne cogitaveris supremum Deum tua quamlibet multa munera respecturum et libamina accepturum.
+\v 10 Ne sis animi pusilli in tuis precibus, neve benigne facere omiseris.
+\v 11 Hominem animi aegritudine laborantem ne derideto; \f c \fr 7:11 \ft potest Deus et illum derisum extollere, et te derisorem deprimere.\f*est enim qui et deprimat et evehat, Deus animadversor.
+\v 12 Ne quid falsum machinare contra fratrem tuum, neve quid tale facito in amicum.
+\v 13 Noli ullo modo mentiri; nam mendacii frequentatio nihil affert boni.
+\v 14 In seniorum coetu ne garrito, nec eandem rem in tuis precibus iterato.
+\v 15 Laboriosum opus et conditam a Supremo agriculturam ne oderis.
+\v 16 Ne te ipsum ad improborum coetum aggrega; animum tuum multum summitte.
+\v 17 Memento poenam non afuturam diu; nam impiorum supplicium ignis est atque vermes.
+\v 18 Amicum rei quamvis excellentis causa ne permutato, nec germanum fratrem vel auro Ophirio.
+\v 19 Sapiente bonaque uxore ne excide, quam Domini metuentem sortitus sis; nam eius pudicitiae gratia pluris est quam aurum.
+\v 20 Ne male tractaveris famulum fideliter operantem, aut se ipsum impendentem mercenarium.
+\v 21 Bonum famulum animo carum habeto; ne eum libertate defraudaveris.
+\v 22 Sunt tibi pecora, ea curato; et si tibi sunt utilia, maneant tibi.
+\v 23 Sunt tibi nati, eos doceto, eorumque cervicem a pueris flectito.
+\v 24 Sunt tibi filiae, earum corpus observato, nec eis hilarem vultum praebeto.
+\v 25 Eloca filiam, et magnum opus peregeris, et eam viro prudenti tradito.
+\v 26 Uxorem habes ex animi tui sententia, ne eam repudiaveris, neve te invisae credideris.
+\v 27 \x - \xo 7:27 \xt Tob. 4:4.|link-href="TOB 4:4"\xt*\x*Toto corde patrem tuum honorato, neve matris \f d \fr 7:27 \ft quos te gestando et pariendo pertulit.\f*dolores obliviscere.
+\v 28 Memento te per eos natum, non posse eis parem gratiam referre.
+\v 29 Toto animo reverere Dominum, et sacerdotes eius suspice.
+\v 30 Totis viribus dilige creatorem tuum, neve sacros eius ministros deserueris.
+\v 31 \x - \xo 7:31 \xt Levit. 2:3.|link-href="LEV 2:3"\xt*\x*Dominum verere et sacerdotes honora, eisque suam portionem tribue, ut tibi praeceptum est:
+\v 32 primitias, piacularia, porrectitios armos, lustrales victimas sacrorumque primitias.
+\v 33 Tum pauperibus manum porrige, ut perfecta sit tua liberalitas ac munificentia.
+\v 34 Grata est apud mortales omnes largitio; \f e \fr 7:34 \ft Quid sit hoc, vide quae in \+xt Tob. 4|link-href="TOB 4"\+xt* scripsimus.\f*ne mortuo quidem liberalitatem denegaveris.
+\v 35 \x - \xo 7:35 \xt Matt. 25:36.|link-href="MAT 25:36"\xt*\x*Ne deesto plorantibus quominus eos consolere, et cum lugentibus lugeto.
+\v 36 Aegrotum visere ne pigrere; nam ob talia carus eris.
+\v 37 In omnibus tuis negotiis memento exitus tui, et numquam peccabis.
+\c 8
+\cd Cavendum a contentione, a potente. Alienis malis non gaudendum. Senectae reverentia. Non cum iudice disceptandum. Taciturnitas.
+\p
+\v 1 Ne pugna cum homine potente, ne in eius manus incidas.
+\v 2 Ne contende cum locuplete homine, ne te \f a \fr 8:2 \ft sua auctoritate et pecunia superet.\f*praeponderet.
+\v 3 Multos enim perdidit aurum et argentum, etiamque regum mentes distraxit ac depravavit.
+\v 4 Ne pugna cum homine linguaci, neve eius \f b \fr 8:4 \ft loquacitatem contradicendo.\f*ignem lignis confercito.
+\v 5 Ne collude cum indocto, ne dedecorentur maiores tui.
+\v 6 Ne convicium dicito homini ab improbitate recedenti; memento nos omnes esse in crimine.
+\v 7 Hominem in eius senectute ne spernito; etenim ex nobis sunt qui consenescunt.
+\v 8 Ob inimicum tuum mortuum ne gaudeto, memor omnes obire nos.
+\v 9 Ne omittito senum sapientum sermones, et in eorum versare sententiis.
+\v 10 Nam ab eis disces sapientiam scitamque doctrinam, et commode ministrare magnatibus.
+\v 11 Senum sermones ne praetermitte; didicerunt enim ipsi a patribus suis.
+\v 12 Itaque ab eis prudentiam disces, et tempestive responsum dare.
+\v 13 Ne incende carbones improbi, eum arguens, ne eius peccatorum ignea flamma conflagres.
+\v 14 Noli contumelioso non assurgere, ne quasi insidiatorem corpori tuo colloces.
+\v 15 Ne mutuato homini te potentiori; quod si mutuaveris, pro amisso habeto.
+\v 16 Ne fideiubeto supra vires tuas; quod si fideiusseris, esto sollicitus, perinde ac soluturus.
+\v 17 Cum iudice ne litiga; nam secundum eum fiet iudicium.
+\v 18 Cum audace iter ne facito, ne tibi sit gravis; nam ipse arbitratu suo aget, et tu simul per eius amentiam peribis.
+\v 19 Cum iracundo pugnam ne commiseris, neve cum eo deserta peragraveris; nam sanguinem pro nihilo ducit; et ubi aberit auxilium, prosternet te.
+\v 20 Cum stulto consilium ne inito; nec enim rem continere poterit.
+\v 21 Coram alieno nihil arcani feceris; nescis enim quid designaturus sit.
+\v 22 Ulli homini mentem tuam ne aperi, ne tibi falsam referat gratiam conviciumque faciat.
+\c 9
+\cd Maledicentia damnata. Quanta a feminis pericula. Cavendum a muliere marita. Veteris amicitiae praestantia.
+\p
+\v 1 Coniugi quam complecteris, ne obtrectato, neve contra te ipsum malam disciplinam doceto.
+\v 2 Uxori animum tuum ne addicito, ita ut potestatem tuam superscandat, ad tuum dedecus.
+\v 3 Meretricanti mulieri ne occurrito, ne forte in eius laqueos incidas.
+\v 4 Fidicinam ne frequentato neve audito, ne eius capiaris artibus.
+\v 5 Virginem ne contemplare, ne ea tibi crimini sit et detrimento.
+\v 6 Scortis animum tuum ne addicito, ne et te et tuam perdas hereditatem.
+\v 7 Ne circumspice per urbis vicos, nec per eius infrequentia loca vagare.
+\v 8 Averte a muliere formosa oculos, nec alienam contemplare pulchritudinem.
+\v 9 Mulieris pulchritudine multi decepti sunt, atque ex ea amor, ut ignis, exardescit.
+\v 10 Omnis impudica mulier quasi stercus in via, ab omnibus praetereuntibus conculcabitur.
+\v 11 Multi mulieris alienae faciem admirati, nequam facti sunt; colloquium enim illius quasi ignis exardescit.
+\v 12 Cum marita muliere omnino ne sedeto,
+\v 13 neve cum ea in convivio accumbito, neve vino commercium cum ea habeto, ne forte ad eam tuus inclinet animus, atque ita affectu tuo prolabaris in perniciem.
+\v 14 Amicum veterem ne deserito; nam recens ei par non est.
+\v 15 Vinum novum, amicus novus; si inveteraverit, id cum voluptate bibes.
+\v 16 Improbi gloriae et opibus ne invideto; nescis enim quis sit futurus eius exitus.
+\v 17 Improborum prosperitas tibi ne placeat; memento eos non esse ad \f a \fr 9:17 \ft interitum.\f*Orcum usque poenas evasuros.
+\v 18 Procul abesto ab homine qui potestatem habet interficiendi, et non eris mortis timore dubius.
+\v 19 Quod si ad eum accesseris, ne delinquito, ne tibi vitam adimat.
+\v 20 Cognosce te per medias meare pedicas, et per urbium pinnas ingredi.
+\v 21 Pro virili alios explorato, et cum sapientibus consultato, cumque prudentibus colloquia conferto, et de Supremi lege tuus sit omnis sermo.
+\v 22 Viri boni sint tibi convivae, et in Domini metu sit tua gloriatio.
+\v 23 De manu artificum laudatur opus, et de oratione sua populi gubernator, et de prudentia senilis oratio.
+\v 24 Formidolosus est in civitate linguax homo, et temerarius oratione sua invisus est.
+\c 10
+\cd Populorum sapiens rector. A Iova mortalium felicitas, mansuetudo. Unde superbiae caput. Superborum hostis Iova. Mala, optima quae progenies.
+\p
+\v 1 Rector sapiens populum suum docet, et prudentis principatus est ordinatus.
+\v 2 Qualis populi rector est, tales et eius ministri; et qualis est urbis gubernator, tales sunt omnes eius incolae.
+\v 3 Rex imperitus perdit suum populum, et potentum prudentia frequentatur urbs.
+\v 4 In Domini manu terrae potestas est, qui ei quem expedit, opportune praeficit.
+\v 5 In Domini manu est hominis prosperitas, idemque suam litteratorum personis gloriam tribuit.
+\v 6 Ullam ob iniquitatem alteri ne irascere, neve quidquam per iniuriam facito.
+\v 7 Invisa et Domino et hominibus est superbia, et utrique iniusta facinora aversantur.
+\v 8 Propter iniurias enim et contumelias et fraude partas opes, regnum ab alia ad aliam gentem transfertur.
+\v 9 Nam avaro \f a \fr 10:9 \ft Quod hic interpositum erat, “Quid terra superbit et cinis”, id transposuimus.\f*nihil est scelestius. Nihil est iniquius quam amare pecuniam;
+\v 10 is enim etiam animam venalem habet, quippe qui in vita \f b \fr 10:10 \ft G. intestina aut viscera sua: locum puto depravatum.\f*omnem humanitatis affectum abiecerit.
+\v 11 Omnis potentatus brevis vita est; languor prolixior gravat medicum.
+\v 12 Longum morbum praecidit medicus, et hodie rex, cras morietur.
+\v 13 Quid terra superbit et cinis, cum mortui hominis hereditas serpentes sint et bestiae et vermes?
+\v 14 Superbiae caput est hominem a Domino deficere, et animum a creatore suo avocare;
+\v 15 nam peccati caput est superbia, et qui ea praeditus est, nefaria designat, donec tandem evertatur.
+\v 16 Propterea deturbat Dominus fastus malorum, eosque evertit ad extremum.
+\v 17 Solia superborum principum deturbat Dominus, eorumque loco mansuetos collocat.
+\v 18 Superbarum gentium stirpem exstirpat Dominus, et pro eis humiles gloriose plantat.
+\v 19 Gentium regiones evertit Dominus, et eas ex terra funditus abolet.
+\v 20 Eos tollit atque perdit, et eorum memoriam ex terris aufert.
+\v 21 Superborum memoriam Deus abolet, et memoriam relinquit eorum qui sunt animo modesti.
+\v 22 \f c \fr 10:22 \ft aliena debet esse ab hominis natura.\f*Nec hominibus superbia, nec furiosa ira generi mulierum creata est.
+\v 23 Honesta progenies est, scilicet hominis progenies; honesta progenies est, scilicet Dominum reverentes. Turpis progenies est, scilicet hominis progenies; turpis progenies est, scilicet qui praecepta violant. Certa progenies sunt qui reverentur Dominum, et honesta planta qui eum amant. (\dc Turpis progenies sunt qui legem neglegunt; vana progenies, qui praecepta violant.\dc*)
+\v 24 Inter fratres, qui eis praeest, honorabilis est; et qui Dominum reveretur, apud \f d \fr 10:24 \ft scilicet Dominum honorabilis est.\f*ipsum. Ne deficiat imperium, obstat Domini metus; duritia vero et superbia imperium amittitur.
+\v 25 Et divitis et illustris et pauperis gloriatio esse debet Domini metus.
+\v 26 Nec prudentem pauperem non honorari, nec divitem improbum honorari aequum est.
+\v 27 Summates et gubernatores et potentes honorantur, sed eorum nullus maior est reverente Dominum.
+\v 28 Sapienti servo liberi serviunt, et vir prudens ac docilis, cum docetur, non fremit; et imperitus non honorabitur.
+\v 29 Ne verecundare opus tuum facere, neve \f e \fr 10:29 \ft ab opere abhorrens, quasi indignum sit tua gloria.\f*ita gloriosus esto difficili tempore.
+\v 30 Praestat qui operatur et omnibus abundat, quam qui gloriosus eget victu.
+\v 31 \x - \xo 10:31 \xt Prov. 12:9.|link-href="PRO 12:9"\xt*\x*Fili, mansuetudine personam tuam honestato, et ei pro eius dignitate honorem conciliato.
+\v 32 Peccantem contra suam ipsius personam quis excuset, aut quis suam ipsius vitam infamantem honoret?
+\v 33 Pauper ob scientiam religionemque suam, dives ob suas divitias honoratur.
+\v 34 Qui vero honoratur in paupertate, quanto magis si esset in divitiis? Et qui infamis est in divitiis, quanto foret in paupertate magis?
+\c 11
+\cd Sapientia, virtus ac beneficia. Iovana maiestas. In tenaces. Omne bonum a Deo. Cavendum a malefico. Alienus quanta ferat hospiti damna.
+\p
+\v 1 Sapientia humilium caput extollit, et eos inter optimates collocat.
+\v 2 Ne virum ob eius pulchritudinem laudaveris; ne hominem ob eius formam abhorrueris.
+\v 3 Cum volucrum minima sit apis, eius fructus dulcedinis primas tenet.
+\v 4 In amictu vestium ne gloriare, nec cum in honore es, efferaris; nam \f a \fr 11:4 \ft periculum est ne te ille deprimat, ut solet superbos.\f*solius supremi Domini opera mirabilia sunt et gloriosa et occulta, ignotaque eius facta apud homines.
+\v 5 Multi tyranni sederunt humi, et non nemo praeter opinionem diadema gestavit.
+\v 6 Multi potentes magnam subierunt infamiam, et honorati in aliorum manus traditi sunt.
+\v 7 Priusquam exploraveris, ne reprehende; cognosce prius, deinde iure obiurgato.
+\v 8 \x - \xo 11:8 \xt Prov. 18:13.|link-href="PRO 18:13"\xt*\x*Antequam audieris, ne responde, neve medios sermones interpella.
+\v 9 De re quae tua nihil interest, ne contende, neve in improborum iudicio confide.
+\v 10 Fili, ne labores multa congerere; si enim abundaveris, non eris innocens; et si persecutus fueris, non assequeris, neque si aufugeris, effugies.
+\v 11 Est qui laboret et moliatur et satagat, qui tamen tanto magis indiget.
+\v 12 \x - \xo 11:12 \xt Prov. 10:22.|link-href="PRO 10:22"\xt*\x*Est tardus et opis indigus viribusque destitutus, qui tamen in paupertate abundat.
+\v 13 Eumque Dominus benignis respicit oculis et ex humilitate attollit et eius caput ex calamitate evehit, ita ut eum spectantes admirentur multi Deumque praedicent.
+\v 14 Bona et mala, vita et mors, paupertas et divitiae a Domino proficiscuntur.
+\v 15 A Domino item sapientia ac scientia legisque peritia, tum caritas et bene morata vita.
+\v 16 (\dc Scelerosis cognata sunt error et tenebrae; et qui sibi placent in vitiis, in pravitate consenescunt.\dc*)
+\v 17 Domini liberalitas permanet piis, eiusque favor feliciter perpetuatur.
+\v 18 Est qui diligentia et tenacitate ditescat, cuius mercedis condicio ea est:
+\v 19 \x - \xo 11:19 \xt Luc. 12:19.|link-href="LUK 12:19"\xt*\x*quod, dum se nactum esse quietem dicet et nunc suis epulaturum bonis,
+\v 20 nescius quod tempus venturum sit, relinquet aliis ea et morietur.
+\v 21 Mane in condicione tua et in ea versare, ac in opere tuo consenesce.
+\v 22 Improborum facta ne mirare; fidem habe Domino et in labore tuo persevera;
+\v 23 nam Domino facile est cito repente ditare pauperem.
+\v 24 Dominus favore suo ad piorum mercedem festinat, brevique tempore favorem suum germinat.
+\v 25 \f b \fr 11:25 \ft neque pauperi calamitoso desperanda est melior fortuna, neque fortunato non metuendus casus.\f*Ne dixeris: “\f c \fr 11:25 \ft Quid agam? aut quando desinam esse miser?\f*Quis est usus mei, aut quaenam mihi deinceps erunt bona?”
+\v 26 Neve dixeris: “Satis habeo multaque possideo. Et quid deinceps in vita mali patiar?”
+\v 27 Bonorum tempore ne immemor esto malorum, et malorum tempore memento bonorum.
+\v 28 Facile est enim Domino obitus tempore homini digna factis praemia solvere.
+\v 29 \x - \xo 11:29 \xt Infra 18:25.|link-href="SIR 18:25"\xt*\x*Temporis difficultas oblivionem affert deliciarum, et in hominis interitu est eius operum patefactio.
+\v 30 Ante obitum neminem beatum dixeris, atque ex suis natis cognoscitur vir.
+\v 31 Ne quemvis hominem domum tuam introducito; nam multae sunt malitiosorum insidiae.
+\v 32 Ut enim eructant praecordia fetidorum, utque capta perdix conicitur in caveam, et ut caprea in laqueum, ita superbi animus, tamquam speculator, casum observat.
+\v 33 Nam bona in mala convertens insidiatur, et laudabilibus labem infert.
+\v 34 Ut una ignis scintilla fit multa pruna, ita ab uno malitioso fit multus sanguis, et improbus homo sanguini insidiatur.
+\v 35 A malefico (fabricatur enim mala) caveto, ne tibi notam inurat aeternam.
+\v 36 Alienum in contubernium admitte, et te turbis evertet, ac tuis ipsius bonis privabit.
+\c 12
+\cd Non temere beneficia conferenda. Liberalitas. Amicus certus. Cum inimico cautiones.
+\p
+\v 1 Si bene facis, cognosce cui facias, et multam inibis tuis bene factis gratiam.
+\v 2 Piis bene facito, et magnum consequere praemium, si non ab ipsis, at a Supremo.
+\v 3 Non sunt bona perseveranti in malis, et egentibus non largienti. Cum Supremus improbos odio habeat et resipiscentium misereatur,
+\v 4 largire pio, et ne subveni improbo; bene fac inopi, et ne impio largire; quin eum victu prohibe, neve ei largire, ne te per ea opprimat.
+\v 5 Nam bis tantum malorum consequere, quantumcumque bonorum in eum contuleris;
+\v 6 siquidem Supremus improbos odit, et impiis poenas irrogabit, quos in supplicii diem reservat.
+\v 7 Largire bonis, neve improbis succurre.
+\v 8 Nec secundis rebus dinoscitur amicus, nec adversis latet inimicus.
+\v 9 Secunda hominis fortuna eius inimici dolent; adversa etiam amicus abscedit.
+\v 10 Inimico tuo numquam credideris; nam quale aeruginosum aes, \f a \fr 12:10 \ft simulatione tegitur, ut aes aerugine.\f*talis est eius malitia.
+\v 11 Et quamvis sese deiciat ac summisse gerat, adverte animum et ab illo cave, et eris ei perinde ac qui speculum exterseris, cognoscesque eum tandem \f b \fr 12:11 \ft detecta simulationis aerugine.\f*non aeruginosum.
+\v 12 Eum apud te ipsum ne statueris, ne te everso in locum tuum subeat. Eum tibi ad dextram ne collocaveris, ne tuam conetur occupare sedem, tandemque dicta mea recognoscas, et te mea verba remordeant.
+\v 13 \x - \xo 12:13 \xt Psal. 58:5.|link-href="PSA 58:5"\xt*\x*Quis misereatur incantatoris a serpente icti, aut ullius qui ad bestias accesserit, itidem etiam eius qui hominem improbum adierit seque eius peccatis admiscuerit?
+\v 14 Unam horam tecum in statu iusto permanebit; quod si nutaveris, non durabit.
+\v 15 Labris quidem suavibus utetur inimicus et multum garriet et tecum bella oratione aget
+\v 16 et oculis illacrimabit, sed mente deliberabit de te in foveam praecipitando; quod si tempus fuerit nactus, \f c \fr 12:16 \ft utetur inexplebili crudelitate.\f*non explebitur sanguine.
+\v 17 Mala si tibi acciderint, eum ibi priorem te reperies.
+\v 18 Atque is opitulari se simulans, tibi calcem supplantabit.
+\v 19 Caput suum quassabit et manibus plaudet et multa garriet et personam suam mutabit.
+\c 13
+\cd Quis pauperi cum locuplete sit usus. Iova cumprimis colendus. In audaces. Curarum violentia quanta.
+\p
+\v 1 Qui picem tangit, contaminatur ea; et qui cum superbo communicat, fit eius similis.
+\v 2 Gravius quam pro te onus ne subiveris, neve cum potentiori te aut ditiori communica.
+\v 3 Quid communicet olla cum aeno, in quod si offenderit ea, confringetur?
+\v 4 Dives etiam, cum fecit iniuriam, minatur; pauper etiam, cum passus est iniuriam, supplicet oportet.
+\v 5 \f a \fr 13:5 \ft Loquitur de falso amico, de quo \+xt supra cap. 6|link-href="SIR 6"\+xt*.\f*Si utilis eris, inserviet tibi; sin egebis, deseret te.
+\v 6 Si habebis, vivet tecum, teque exinaniet, nec ipse laborabit.
+\v 7 Egens tui te decipiet, tibi arridebit spemque dabit et pulchre alloquetur.
+\v 8 “Ecqua tibi re opus est?” inquiet, sed te parasitando turpiter illudet, donec te bisque terque exinaniat et ad extremum etiam irrideat. Postea te spectabit et deseret et caput suum adversum te quassabit.
+\v 9 Summitte te Deo, et eius manus exspecta.
+\v 10 Cave ne mente fallaris aut amentia tua affligaris.
+\v 11 \f b \fr 13:11 \ft Hanc sententiam non intellego.\f*Noli humilis esse in sapientia tua, ne depressus in stultitiam seducaris.
+\v 12 Advocatus a potente, fac ut refugias, et tanto te magis advocabit.
+\v 13 Ne ingere te, ne repellaris; neve procul absiste, ne tradaris oblivioni.
+\v 14 Ne stude cum eo colloqui, neve pluribus eius verbis crede; multo enim sermone temptabit te, et quasi arridens arcana tua rimabitur.
+\v 15 Immisericors \f c \fr 13:15 \ft in Graeco est ‘non observans’, sed malui Latinum sequi, cuius aptior est sententia.\f*observabit tua verba, nec a laedendo et vinculis abstinebit.
+\v 16 Observa et diligenter operam da ut audias, nam in periculo versaris.
+\v 17 Atque illis auditis verbis, simula somnum, et tamen vide et vigila.
+\v 18 Per omnem vitam tuam ama Deum, et ad salutem tuam invoca.
+\v 19 Omne animal sui simile diligit, et omnis homo alterum.
+\v 20 Denique omnia animalia cum suo genere congregantur, et sui similibus coniunguntur homines.
+\v 21 Quid commune lupo cum agno? Sic improbo cum pio.
+\v 22 Quae pax hyaenae cum cane? Quae pax diviti cum paupere?
+\v 23 Ut praeda leonum silvestres asini sunt in saltibus, sic divitum pabula pauperes.
+\v 24 Ut invisa superbo humilitas, ita invisus est diviti pauper.
+\v 25 Dives nutans confirmatur ab amicis, at humilis lapsus repellitur.
+\v 26 Divitis, si deliquerit, multi sunt adiutores, qui etiam nefaria locutum defendant.
+\v 27 Humilis, si deliquit, etiam obiurgatur; si docte verba facit, non datur ei locus.
+\v 28 Divite loquente silent omnes, et eius orationem ad nubila extollunt;
+\v 29 pauper si loquitur, dicunt: “Quis iste est?” Quod si offenderit, eum etiam evertunt.
+\v 30 \f d \fr 13:30 \ft nec malae sunt divitiae, si dives sit bonus, nec bona paupertas, si pauper malus.\f*Bonae sunt divitiae quibus conscia non inest improbitas, et mala paupertas in impiorum domibus.
+\v 31 Hominis cor eius vultum mutat, modo ad laetitiam, modo ad maerorem.
+\v 32 Cordis indicium in rebus prosperis est vultus hilaris, et laboriosae cogitationes, sententiarum commentatio est.
+\c 14
+\cd Felix qui sit. Avaritiae miseria. Erga Iovam gratitudo. Sapientis beatitas. Sapientiae laudes.
+\p
+\v 1 Felix homo qui nec ore delinquit, nec peccati dolore angitur.
+\v 2 Felix \f a \fr 14:2 \ft qui non est sibi male conscius.\f*quem suus non damnat animus, quique sua spe non excidit.
+\v 3 Hominem sordidum non decent divitiae. Et homini invido quorsum pecuniae?
+\v 4 Qui defraudando suo genio iniuste congerit, aliis congerit, eiusque bonis luxuriabuntur alii.
+\v 5 Qui ipse sibi malus est, cui bonus erit, cum ipse suis rebus non oblectetur?
+\v 6 Qui sibimet invidet, eo nemo nequior est; atque hoc est eius malignitatis praemium.
+\v 7 Quod si bene facit, dolens nolensque facit, et tandem malignitatem suam patefacit.
+\v 8 \x - \xo 14:8 \xt Prov. 27:4.|link-href="PRO 27:4"\xt*\x*Nequam est oculis qui invidet, vultum avertit et homines despicit.
+\v 9 Avari oculus nulla condicione expletur, et maligni iniquitas eius animum tabefacit.
+\v 10 Malignus oculus in pane invidus, et in sua mensa indigens.
+\v 11 Fili, pro eo quod habes bene fac tibi ipsi, et Domino munera digne libato,
+\v 12 memor non tardaturam mortem, nec tibi statum fati tempus esse declaratum.
+\v 13 \x - \xo 14:13 \xt Supra 4:1.|link-href="SIR 4:1"\xt* \xt Tob. 4:7.|link-href="TOB 4:7"\xt*\x*Antequam obeas, amico bene fac, eique pro tuis facultatibus subministra atque largire.
+\v 14 Ne careto suavi tempore, neu te bonae cupiditatis sors praeterfugiat.
+\v 15 Nempe tuos labores aliis, et aegre quaesita sortis divisioni relinques.
+\v 16 Da et accipe, animumque sanctum habe. Ante obitum tuum exerce liberalitatem;
+\v 17 nec enim est apud inferos alimentum quaerendum.
+\v 18 Omne animal vestis more veterascit; est enim ab omni aeternitate fatale mortem obire.
+\v 19 \x - \xo 14:19 \xt Esa. 40:6.|link-href="ISA 40:6"\xt* \xt Iacob. 1:11.|link-href="JAS 1:11"\xt* \xt 1 Pet. 1:24.|link-href="1PE 1:24"\xt*\x*Ut virentia in frondosa arbore folia alia decidunt, alia nascuntur, ita carnis et sanguinis genus aliud obit, aliud gignitur.
+\v 20 Omne opus putrescens deficit, et eius auctor post id discedit.
+\v 21 Omne vero egregium opus evadet, et eius auctor per id decorabitur.
+\v 22 Beatus homo qui sapienter honesta meditatur, qui prudenter et sancte disputat,
+\v 23 qui sapientiae vias mente cogitat, et arcana perpendit. Insequere eam a tergo tamquam explorator, et in eius insidiare diverticulis.
+\v 24 Qui per eius fenestras inspicit, et pro foribus eius auscultat,
+\v 25 qui iuxta eius domum deversatur, et (\dc fixo in eius parietibus palo\dc*) propter eam tabernaculum suum collocat,
+\v 26 is perpetuo versabitur in deversorio bonorum; suos natos illius tutelae committet, sub eiusque ramis deget;
+\v 27 per eam ab ardore protegetur, et in eius gloria versabitur.
+\c 15
+\cd Iovae reverentia beatum faciens. Sapientiae munera. Laudator improbus. Non scelerum auctor Iova. Praeceptorum observantia salutaris.
+\p
+\v 1 Qui Dominum metuit, recte facit; et qui legem tenet, sapientiam comprehendit.
+\v 2 Eaque illi, tamquam honesta mater, occurrit, et eum quasi uxor virgo ducta excipit.
+\v 3 Haec eum vitae ac prudentiae pabulo pascit, et ei salutaris sapientiae potionem bibere dat.
+\v 4 Ea firmatus atque nixus haudquaquam labefactatur aut frustratur.
+\v 5 Haec eum supra alios extollit, et in media contione os eius aperit, eumque sapientiae et prudentiae spiritu replet et gloriae amictu vestit.
+\v 6 Ei voluptatem et laetitiae coronam comparat, et nomen aeternum conciliat.
+\v 7 Non eam comprehendunt indociles homines; non improbi vident.
+\v 8 Abest a superbia doloque procul, nec eius meminerunt homines mendaces. At veraces per eam tantum consequuntur, ut usque ad Dei cognitionem proficiant.\f + \fr 15:8 \fq At veraces per eam tantum consequuntur, etc. \ft Haec sententia in Latina translatione (nam Graece versus hic non exstat) ita legitur: “Et viri veraces invenientur in illa, et successum habebunt usque ad inspectionem Dei.” Quam sententiam ita fuisse scriptam puto: εὑρεθήσονται ἐν αὐτῇ, quod verbum etiam Graece ‘adipisci’ et ‘consequi’ significat, sicut Hebraice מצא; atque ita positum est \+xt Philip. 3|link-href="PHP 3"\+xt*.\f*
+\v 9 Non est honesta laus in ore improbi, quippe quae a Domino non proficiscatur.
+\v 10 Nam et a Deo proficiscitur sapientia, et per sapientiam pronuntianda laus est. Quae laus ubi in ore fideli multa est, Dominus ei aspirat.
+\v 11 Ne te dixeris \f b \fr 15:11 \ft Dominum esse in causa ut tu deliqueris, cum delinquere vetet.\f*auctore Domino deliquisse; quae enim odit, facere non debes.
+\v 12 Ne dixeris te ab eo deceptum esse; \f c \fr 15:12 \ft non est eorum similis qui improbos corrumpunt, ut eorum opera faciant quod volunt.\f*nec enim homine eget improbo.
+\v 13 Omne nefas odit Dominus, idque eum reverentibus carum non est.
+\v 14 Ipse Deus principio cum creasset hominem, eum arbitrio sui consilii permisit.
+\v 15 Adiecit mandata et praecepta sua.
+\v 16 Si praecepta exsequi volueris et fideliter ac libenter agere, ipsa te conservabunt.
+\v 17 Propositus est tibi ignis et aqua; ad utrum voles manum tuam porriges.
+\v 18 \x - \xo 15:18 \xt Ierem. 21:8.|link-href="JER 21:8"\xt*\x*Homini proposita est vita et mors, bonum et malum; utrum ei placuerit, id ei dabitur.
+\v 19 \x - \xo 15:19 \xt Matt. 19:17.|link-href="MAT 19:17"\xt*\x*Est enim multa sapientia Dominus, et potentia pollet et omnia videt sine intermissione,
+\v 20 \x - \xo 15:20 \xt Psal. 34:16.|link-href="PSA 34:16"\xt*\x*et coniectos habet oculos in sui metuentes, et omne opus hominis cognoscit,
+\v 21 neque cuiquam impie agere praecepit, neque cuiquam peccandi licentiam dedit.
+\v 22 \f d \fr 15:22 \ft si peccandi licentiam dedisset, placerent ei qui peccarent, sicut placet patri filius qui est ei dicto audiens.\f*Non enim ullo omnino infideli et nequam filio delectatur.
+\c 16
+\cd Vana ex filiorum numero gaudia si mali sint. Improborum coetus discriminis plenus. In gigantes Iovae indignatio. Clemens et iracundus Deus, omnia noscens. Opera Dei mirifica.
+\p
+\v 1 Ne opta copiam inutilium liberum, neve impiis laetare filiis; si multi sunt, ne eis delectare, nisi Domini metu praediti sunt.
+\v 2 Noli eorum aut vitae confidere, aut multitudinem spectare.
+\v 3 Praestat enim unus bonus quam mille improbi,
+\v 4 et sine liberis mori quam liberos habere impios.
+\v 5 Per unum enim prudentem frequentatur urbs; \f a \fr 16:5 \ft Latinus sic, “a tribus impiis desolatur”.\f*improborum vero genus brevi vastatur.
+\v 6 Multa talia et oculis vidi, et auribus etiam his graviora audivi.
+\v 7 In improborum coetum incenditur ignis, et in contumacem gentem exarsit ira.
+\v 8 Implacabilis fuit Deus in priscos gigantes, qui suis insanis viribus depravati essent.
+\v 9 Non iis pepercit apud quos commorabatur Lotus, quos ob eorum superbiam abominaretur.
+\v 10 Non est misertus gentis perditorum, qui suis peccatis sublati sunt,
+\v 11 atque ita sescenta milia peditum, qui animi pertinacia conspiraverant, flagellando, miserando, caedendo, sanandoque Dominus misericordia castigationeque conservavit.
+\v 12 Quod si vel unus in populo contumax fuerit, mirum hoc erit, si impune feret. Est enim eius et clementia et ira; et veniam dare et iram fundere potest; ut magnae clementiae, ita et magnae severitatis est; pro suis quemque factis iudicat.
+\v 13 Nec rapinis effugiet improbus, nec pii frustra erit patientia.
+\v 14 Omni beneficentiae locum dabit. Suis quisque digna factis et anteactae vitae prudentia consequetur. (\dc Dominus Pharaonem ita induravit, ut Pharao eum non cognosceret, ut ipsius fortia facta subiectae caelo terrae innotescerent. Omni rerum naturae eius clementia nota est; adamante discrevit lucem suam et tenebras.\dc*)
+\v 15 Noli ita cogitare: “Latebo Dominum. Quis mei supra meminerit?
+\v 16 Inter tot homines nulla erit mei recordatio. Nam quantula est mea persona in immensitate rerum?”
+\v 17 \x - \xo 16:17 \xt 2 Petr. 3:7 et|link-href="2PE 3:7"\xt* \xt 10.|link-href="2PE 3:10"\xt*\x*Ipsum etiam caelum, caelique caelum Dei, profundum et tellus, et quaecumque in eis insunt, eius aspectu commoventur,
+\v 18 simulque montes et terrae fundamenta, eo intuente, tremore concutiuntur. Quae omnia
+\v 19 nulla mente digne perspici queunt, cum illi perspicuae sint mentes omnium.
+\v 20 Eius quidem rationes et impetus ne animo quidem comprehendi possunt, nedum oculis cerni humanis,
+\v 21 et maior eius operum pars occulta est. Iustitiae opera quis enuntiet aut quis sustineat? Nam ita remotum est fatum, ut omnium inquisitio fatiscat.
+\v 22 Haec summissa mens cogitat, at insanus homo et errans stulta cogitat.
+\v 23 Audi me, nate, et scientiam disce, et mea dicta animadverte.
+\v 24 Explicabo perpensam doctrinam, exacteque scientiam indicabo.
+\v 25 Cum ratione fecit Dominus principio opera sua, et iis conditis, eorum partes distribuit.
+\v 26 Ornavit in perpetuum opera sua, et eis sua manu eiusmodi principia dedit, in alias atque alias aetates duratura (\dc ut non esuriant, nec in suis operibus defatigentur, aut ab officiis cessent\dc*).
+\v 27 Non infesta sunt aliis alia, nec umquam eius imperium detrectant.
+\v 28 Deinde intuitus Dominus terram, eam suis implevit bonis,
+\v 29 ita ut eius solum omni animalium genere operiatur, quorum fiat in eandem reversio.
+\c 17
+\cd Hominis creatio, vitae definitio. In hominem dona divina. Paenitentium salus. Iovae clementia. Humani generis levitas.
+\p
+\v 1 \x - \xo 17:1 \xt Gen. 1:27|link-href="GEN 1:27"\xt* \xt et 5:1.|link-href="GEN 5:1"\xt*\x*Dominus ex terra creavit hominem, rursumque redegit in eandem.
+\v 2 Numeratos dies et tempus eis dedit, eos ad imaginem sui conditos suis viribus induit,
+\v 3 \x - \xo 17:3 \xt Gen. 2:19.|link-href="GEN 2:19"\xt*\x*et eorum metum omnibus incussit animantibus, ita ut bestiis ac volucribus imperarent, creato ex ipsis adiumento eorum simili.
+\v 4 Eis iudicium et linguam et oculos et aures et cor dedit ad cogitandum.
+\v 5 (\dc Sexto loco mentem quoque impertivit, et septimo sermonem operibus suis explicandis.\dc*)
+\v 6 Eos prudenti scientia replevit, et eis bona malaque demonstravit.
+\v 7 Adiecit ad eorum corda suos oculos, eis operum suorum magnificentiam ostendens.
+\v 8 (\dc Eis dedit miraculis suis gloriari perpetuo, ut prudenter enarrent eius opera, et electi nomen eius sanctum collaudent.\dc*)
+\v 9 Addidit scientiam, legemque vitae possidendam dedit (\dc ut se mortales esse cognoscerent\dc*).
+\v 10 Cum eis foedus iniit aeternum, et eis sua iura monstravit.
+\v 11 Eius et gloriae magnificentiam suis viderunt oculis, et vocis gloriam audiverunt auribus.
+\v 12 Iussitque ut omne nefas caverent, et de cuiusque erga alios officio praecepit.
+\v 13 Ei semper patent eorum mores, nec eius oculos latent. (\dc Sed omnes homines ab ineunte aetate malis dediti sunt, nec potest eorum cor ex lapideo fieri carneum.\dc*
+\v 14 \dc Igitur in distribuendis totius terrae gentibus\dc*) suum cuique genti ducem praefecit,
+\v 15 sed Israelitam sibi peculiariter desumpsit (\dc quem ut primogenitum disciplina educat, et lumen caritatis impertiens non deserit\dc*).
+\v 16 Ergo omnia eorum facta tam ei perspicua sunt quam sol, in eorumque mores oculos habet assiduos.
+\v 17 Non eum praetereunt eorum iniuste facta, suntque omnia eorum peccata Domino perspicua. (\dc Verum ipse cum benignus sit et opificium suum habeat cognitum, nec abicit homines nec deserit, ut qui parcat eis.\dc*)
+\v 18 \x - \xo 17:18 \xt Infra 29:18.|link-href="SIR 29:18"\xt*\x*Apud eum hominis beneficentia quasi consignata est, conservatque cuiusque benigne factum, tamquam pupillam (\dc eius filiis ac filiabus dans locum paenitentiae\dc*).
+\v 19 Postea exsurget, eisque praemia solvet, et in suum cuiusque caput meritum rependet.
+\v 20 Ceterum paenitentibus concedit regressum, et defetiscentes hortatur ad patientiam, eisque sortem veritatis destinavit.
+\v 21 Redi ad Dominum, et peccata relinque.
+\v 22 Ei coram supplica, et offensam minue.
+\v 23 Propera ad Supremum (is enim te ex tenebris in lucem pacis adducet) et ab iniustitia recede, et nefas odio summo prosequere,
+\v 24 et Dei virtutes ac iura cognosce, et in sorte proposita et supremi Dei imploratione manens,
+\v 25 \f a \fr 17:25 \ft da operam ut beatam sanctorum vitam consequaris.\f*in partes concede saeculi sancti.
+\v 26 Supremum quis laudabit apud inferos ut vivi et gratias agentes? Ne persiste in impiorum errore; ante mortem lauda Deum.
+\v 27 A mortuo perinde ac si nullus esset, abest gratiarum actio;
+\v 28 vivus et sanus Dominum laudat, et in eius misericordia gloriatur. Quae sane Domini misericordia et erga redeuntes ad ipsum placabilitas permagna est.
+\v 29 Non enim in hominibus esse possunt omnia, quippe cum non sit immortale genus humanum, quod vitiorum vanitate delectatur.
+\v 30 Quid solis luce splendidius? Atqui haec quoque deficit, nedum ut nequiter cogitans caro et sanguis non refellatur,
+\v 31 cum ille sublimitatis caeli virtutem perlustret, et homines omnes terra sint atque cinis.
+\c 18
+\cd Iova sempiternus omnium conditor, iustus, victor. Hominis infirmitas. Iovae maiestas ac virtus in omnibus rebus. Prudentia, vota, suspicio prudentis. In luxum.
+\p
+\v 1 \x - \xo 18:1 \xt Gen. 1:1.|link-href="GEN 1:1"\xt*\x*Qui sempiternus vivit, omnia pariter condidit Dominus, solus iustus habendus, et manens invictus rex in perpetuum. (\dc Is mundum suae manus palmo condidit, cunctaque parent eius voluntati, quippe qui sua potentia regat omnia, quae in eis sunt sacra disiungens a profanis.\dc*)
+\v 2 Cui hoc dedit ut eius opera exponat?
+\v 3 Aut quis eius magnificentiam pervestiget? Eius magnitudinis imperium quis declaret?
+\v 4 Aut quis eius clementiam exponere aggrediatur?
+\v 5 Non est minuere aut augere, sed neque pervestigare Domini miracula.
+\v 6 \f a \fr 18:6 \ft Si quis Dei magnitudinem vestiget, cum omne studium eo contulerit, nihil tamen effecerit.\f*Cum absolverit homo, tum incipiendum erit; et cum destiterit, tum dubitabit.
+\v 7 Quid homo, aut quis eius usus est? Quod bonum, quodve eius malum est?
+\v 8 \x - \xo 18:8 \xt Psal. 90:10.|link-href="PSA 90:10"\xt*\x*Aetatis hominis numerus est, ut multum, centum annorum (\dc nec ullius ex omnibus certus est obeundi modus\dc*). Quantula est aquae gutta e mari aut ex harena calculus, tantillum sunt anni mille in infinitate temporis.
+\v 9 Propterea tolerat eos Dominus, et misericordia sua perfundit.
+\v 10 Videt et intellegit eorum animi arrogantiam ac perversitatem esse malam.
+\v 11 Ideo multa utitur placabilitate, et eis viam aequitatis ostendit.
+\v 12 Hominum misericordia est aliorum in alios;
+\v 13 Domini vero misericordia est in omne corporeum genus.
+\v 14 Arguit, castigat, docet et revocat, ut pastor gregem suum; eorum qui disciplinam admittunt miseretur, et qui eius sententiis student.
+\v 15 Fili, \f b \fr 18:15 \ft ne exprobra cui bene facis.\f*beneficiis aut ulli largitioni reprehensionem aut verborum molestiam ne addito.
+\v 16 Nimirum ut ardorem mitigat ros, ita ipso dono potior est oratio.
+\v 17 Cumque sit ipso munere melior oratio, \f c \fr 18:17 \ft et bene facit, et orationis gratiam muneri addit.\f*utrumque est in homine munifico.
+\v 18 Stultus ingrate exprobrat, invidique donum tabefacit oculos.
+\v 19 Antequam loquaris, disce; et ante morbum sanare.
+\v 20 Ante iudicium explora te ipsum, et animadversionis hora veniam consequere.
+\v 21 \x - \xo 18:21 \xt Luc. 18:1.|link-href="LUK 18:1"\xt* \xt 1 Thess. 5:17.|link-href="1TH 5:17"\xt*\x*Antequam aegrotes, te ipsum continentia domato, et tempore peccatorum ostende vitae correctionem.
+\v 22 Noli impediri quominus votum tempestive exsolvas, neve \f d \fr 18:22 \ft Voti solutionem qua fidem tuam liberes.\f*tui absolutionem ad mortem usque differto, quoniam divina merces aeterna manet.
+\v 23 Priusquam vota facias, praepara te ipsum, et ne esto quasi qui homo temptet Deum.
+\v 24 \x - \xo 18:24 \xt Supra 7:17.|link-href="SIR 7:17"\xt*\x*Memento irae extremo tempore futurae, et temporis supplicii quod \f e \fr 18:24 \ft severe et irato Deo.\f*averso vultu irrogabitur.
+\v 25 Recordare tempus famis tempore ubertatis, pauperiem ac penuriam tempore divitiarum.
+\v 26 A \f f \fr 18:26 \ft forsitan hodie morieris, ne in crastinum diem vitae correctionem differas.\f*mane ad vesperam mutatur tempus, et apud Dominum subita sunt omnia.
+\v 27 Vir sapiens semper metuit, et \f g \fr 18:27 \ft huius vitae in qua peccatur.\f*peccatorum tempore delicta cavet (\dc at insipiens non explorat tempora\dc*).
+\v 28 Omnis prudens sapientiam agnoscit (\dc et doctrinam\dc*) et eam adepto laudem tribuit.
+\v 29 Prudentes et verbis sapiunt, et verum aequumque sciunt, et animi moderatione exactas fundunt sententias. (\dc Optima loquendi auctoritas solius est Domini; siquidem mortali cor inhaeret mortuum.\dc*)
+\v 30 Cupiditates tuas ne sequere, et appetitus tuos cohibe.
+\v 31 Si animo tuo cupiditatis libidinem indulseris, exponet te hostium ludibrio, qui tibi invident.
+\v 32 \x - \xo 18:32 \xt Rom. 13:14|link-href="ROM 13:14"\xt* \xt et 6:6.|link-href="ROM 6:6"\xt*\x*Ne delectare nimis deliciis, ne earum consortio constringaris.
+\v 33 Noli pauper fieri, convivando de mutuo, cum nihil sit tibi in marsupio (\dc alioquin insidiator vitae tuae famosus eris\dc*).
+\c 19
+\cd In ebriosos. Vinum, mulier, scelerosus, taciturnitas. Stultus eloquens. Iovae metus ad beatitudinem perducens. Exacta calliditas. Unde noscatur homo.
+\p
+\v 1 Ebriosus operarius non ditescit; qui spernit exigua paulatim cadit.
+\v 2 Vinum et mulieres depravant prudentes.
+\v 3 Confutantque cordatos, et qui meretricibus haeret, nequior est. Eum caries et vermes obtinebunt, et homo temerarius tolletur (\dc gravique supplicio contabescet\dc*).
+\v 4 Qui cito credit, levis animi est, et peccando delinquit in se ipsum.
+\v 5 Qui nequitia gaudet, damnandus est; (\dc qui vero voluptatibus resistit, vitam suam coronat.\dc*
+\v 6 \dc Qui linguae temperat, is potest etiam cum homine difficillimo vivere\dc*) et qui loquacitatem odit, minus est vitiosus.
+\v 7 Numquam nequiter et dure dicta retuleris, et nihil tibi incommodabitur.
+\v 8 Cuius tibi conscius es, id nec apud amicum nec apud inimicum enuntiato; et si quidem inest in te peccatum, ne patefacito.
+\v 9 Nam ille, audito te, observabit, et aliquando oderit te.
+\v 10 Si quid adversus alterum audivisti, id \f a \fr 19:10 \ft numquam enuntiato, nec enim tibi tacuisse nocebit, ut noceret venenum nisi evomeres.\f*una tecum moriatur, neu metue ne te rumpat.
+\v 11 Orationem enititur stultus, ut fetum quae parit.
+\v 12 Quale est corporis femori affixum telum, talis est in stulti pectore oratio.
+\v 13 Amicum reprehende, ne forte \f b \fr 19:13 \ft scilicet vitiosum aliquid.\f*faciat; et si quid fecit, ne amplius faciat.
+\v 14 \x - \xo 19:14 \xt Levit. 19:17.|link-href="LEV 19:17"\xt* \xt Matt. 18:15.|link-href="MAT 18:15"\xt* \xt Luc. 17:3.|link-href="LUK 17:3"\xt*\x*Amicum reprehende, ne forte dicat; et si semel dixit, ne iteret.
+\v 15 Amicum reprehende, sed \f c \fr 19:15 \ft ne prius reprehende, quam rem compertam habeas.\f*ne cuivis orationi crede; saepe enim exsistit calumnia.
+\v 16 Est qui verbis, non animo, delinquat. Et quis lingua non peccat?
+\v 17 Alterum reprehende priusquam mineris, et (\dc expers irae\dc*) da locum legi Supremi.
+\v 18 (\dc Domini metus primus, quo ad eum recipiare, gradus est; amorem autem eius demeretur sapientia.\dc*
+\v 19 \dc Cognitio praeceptorum Domini vitalis doctrina est; et qui ei oboediunt, fructum percipient immortalitatis.\dc*)
+\v 20 Domini metus summa sapientia est, et summae sapientiae est legis exsecutio (\dc ac summae eius potentiae cognitio.\dc*
+\v 21 \dc Si servus neget domino facturum se quod illi placet, et tamen idem postea faciat, offendit altorem suum.\dc*)
+\v 22 Non est sapientia nequitiae scientia, nec est consilium improborum prudentia, sed est nequitia, eaque nefaria, estque homo demens expers sapientiae.
+\v 23 Praestat expers ingenii religiosus, abundanti prudentia et eidem contra legem facienti.
+\v 24 Est interdum exacta calliditas, eaque iniusta est; et qui sententiae pronuntiandae gratiam evertat (\dc rursumque alius, qui iuste iudicet, sapiens\dc*).
+\v 25 Est improbitate praeditus demissus ac tristis, cuius pectus fraude refertum est, faciem tegens et surdum se simulans.
+\v 26 Is te nec opinantem opprimet, et si defectu virium peccare prohibeatur, si occasionem nactus fuerit, malum dabit.
+\v 27 Ex aspectu cognoscitur homo, et ex vultus occursu cognoscitur cordatus.
+\v 28 Suus quemque vestitus et dentium risus et incessus indicant.
+\c 20
+\cd Indecora reprehensio. Sapiens taciturnus, multiloquens insanus. Discrimen ab opibus. Insipientis munus. A lingua casus. Mendacium.
+\p
+\v 1 Est quaedam indecora reprehensio, in ira contumeliosi; est et iudicium quod improbum arguitur; est et qui prudenter taceat.
+\v 2 Longe honestius est reprehendere quam clam irasci; et qui culpam fatetur, ab incommodo defenditur.
+\v 3 Qualis est spadonis virginem stuprandi libido, talis est qui per vim exercet iudicia.
+\v 4 (\dc Est qui tacendo se sapientem ostendat; est et qui crebra loquacitate sit odiosus.\dc*)
+\v 5 Est qui taceat, quia non habet quod respondeat; est et qui taceat, tempori serviens.
+\v 6 Homo sapiens silet ad tempus, at nugator et amens tempus omittit.
+\v 7 Qui verbis multis utitur, invisus est; et qui sibi potestatem vindicat, odio est.
+\v 8 (\dc Perpulchrum est reprehensum agere paenitentiam; sic enim voluntarium peccatum effugias.\dc*)
+\v 9 Est interdum homini damnosa prosperitas, et est cum reperisse aliquid sit incommodum.
+\v 10 Est largitio quae tibi nihil prosit; est et largitio cuius dupla sit remuneratio.
+\v 11 Est interdum incommodi causa gloria; est et qui ex humilitate caput attollat.
+\v 12 \f a \fr 20:12 \ft quae videntur parvo constare, interdum magno constant.\f*Est qui multa parvo emat, et eadem septuplo rependat.
+\v 13 Sapiens oratione se ipsum reddit amabilem; stultorum vero gratiae fluxae sunt.
+\v 14 Munus insipientis tibi nihil proderit (\dc acceptum, nec item invidi propter importunitatem\dc*); nam oculos habet (\dc ad accipiendum\dc*) pro uno multos; pauca dabit, et multa exprobrabit, atque os suum more praeconis aperiet.
+\v 15 Hodie commodabit, et cras repetet; invisus (\dc et Deo et hominibus\dc*) est talis homo.
+\v 16 Dicit stultus: “Amicum non habeo, nec est meis bonis gratia; qui meo victu vescuntur, sunt lingua futiles.”
+\v 17 Quoties et quot eum derident, quippe qui quod habet \f b \fr 20:17 \ft largitur assentatoribus, qui ei non magis gratiam referunt, quam si nihil accepissent.\f*non recta ratione distribuat, id quod perinde est ac si non haberet?
+\v 18 Pronior est a lingua casus quam a lacunari; adeo velociter malorum ruina venit.
+\v 19 Homo illepidus, intempestiva fabula, ore indocto continuata.
+\v 20 In ore stulti displicet sententia, quod eam parum tempestive pronuntiat.
+\v 21 Est qui inopia peccare prohibeatur, qui in quiete sua non \f c \fr 20:21 \ft scilicet peccati conscientia, quod fieret si per opes peccare posset.\f*stimulatur.
+\v 22 Est qui animam suam \f d \fr 20:22 \ft dum alicuius gratia aliquid vel iustum facere, vel iniquum non facere pudet.\f*verecundia perdat, et ob dementem personam pereat, ac personae alicui indulgendo perdat se ipsum.
+\v 23 \f e \fr 20:23 \ft qui negare non audet, quod tamen praestiturus non est, is postea non praestando promissum, facit ex amico inimicum.\f*Est qui prae verecundia promittat amico, et eum sibi nequiquam inimicum faciat.
+\v 24 Malum vitium est in homine mendacium, in indocto ore assiduum.
+\v 25 \f + \fr 20:25 \ft pudet.\f*Tolerabilior est fur quam mendaciis assuetus, tametsi in perniciem uterque incurret.
+\v 26 Familiaris est homini mendaci ignominia, suumque dedecus eum comitatur assidue.
+\v 27 Sapiens se ipsum dictis provehit, placetque primoribus vir prudens.
+\v 28 Qui terram colit, \f f \fr 20:28 \ft multum frumenti comparat.\f*altum sibi facit acervum, et qui iustitiam colit, se ipsum evehit; et qui primatibus placet, evitat iniuriam.
+\v 29 \x - \xo 20:29 \xt Exod. 23:8.|link-href="EXO 23:8"\xt* \xt Deut. 16:19.|link-href="DEU 16:19"\xt*\x*\x - \xo 20:29 \xt Prov. 12:11|link-href="PRO 12:11"\xt* \xt et 28:19.|link-href="PRO 28:19"\xt*\x*Largitiones donaque excaecant oculos sapientum, et tamquam oris obstructio reprehensiones impediunt.
+\v 30 Sapientia occulta et thesauro abdito quid est in utrovis utilitatis?
+\v 31 \x - \xo 20:31 \xt Infra 41:16.|link-href="SIR 41:16"\xt*\x*Potior est homo qui stultitiam quam qui sapientiam suam celat.
+\v 32 (\dc Potior est necessaria sequenti Dominum patientia quam suae vitae gubernator absque Domino.\dc*)
+\c 21
+\cd Ad veniam contendendum. Peccati pernicies quanta. Castigationes renuens. Qui docilis. Inepti sermones. Risus profusus. Auscultare ad ianuas. Calumniator.
+\p
+\v 1 Fili, si peccasti, ne deinceps facito, et praeteritorum veniam petito.
+\v 2 Tamquam anguem fuge peccatum; nam si accesseris mordebit te.
+\v 3 \x - \xo 21:3 \xt Supra 5:9|link-href="SIR 5:9"\xt* \xt et 7:1.|link-href="SIR 7:1"\xt* \xt Psal. 41:5.|link-href="PSA 41:5"\xt* \xt Lucae 15:21.|link-href="LUK 15:21"\xt*\x*Peccati dentes leonini sunt, hominum animas perimentes.
+\v 4 Perinde ac anceps gladius est omne nefas, cuius irremediabile vulnus est.
+\v 5 Concertationes et iniuriae divitias depopulantur, et domus, quae nimis locuples est, aboletur superbia; ita superbi domus devastatur.
+\v 6 \f a \fr 21:6 \ft cum petit, ei statim responderi debet; nam dilationem non patitur paupertas.\f*Pauperis petitio est ab ore ad eius aures, eiusque responsum festinanter venit.
+\v 7 Qui reprehensionem odit, \f b \fr 21:7 \ft improbus est.\f*in improbi vestigio est, at qui Dominum reveretur, is ex animo se corrigit.
+\v 8 Potens procul ex lingua cognoscitur, sed cordatus novit quando ille delinquat.
+\v 9 \x - \xo 21:9 \xt Supra 16:7.|link-href="SIR 16:7"\xt*\x*Qui domum suam aere construit alieno, \f c \fr 21:9 \ft in suam perniciem construit.\f*perinde facit ac si quis sibi lapides ad sepulcri sui tumulum congerat.
+\v 10 Stuppa congesta est sceleratorum coetus, quorum exitus est flamma ignis.
+\v 11 Improborum via lapidibus est complanata, cuius in extremo est Orci barathrum et tenebrae atque poenae.
+\v 12 Qui servat legem Domini, is suis cogitationibus imperat, et \f d \fr 21:12 \ft fortassis haec est sententia, Domini metus est perfecta sapientia.\f*perfectus Domini metus est sapientia.
+\v 13 Docilis non est qui non est astutus, sed est quaedam astutia quae multum habet acerbitatis.
+\v 14 Sapientis scientia eluvionis in modum redundat, eiusque consilium est quidam quasi limpidus vitae fons.
+\v 15 Stulti pectus, perinde ac confractum vas, nullius scientiae capax est.
+\v 16 Sapienter dictum si quando audit, intellegens laudat, idque exaggerat; idem si audiit aliquis imperitus, improbat, et post tergum suum abicit.
+\v 17 Stulti sermo est quasi in itinere sarcina, at in labris intellegentis invenitur lepos.
+\v 18 Prudentis os in conventu requiritur, eiusque dicta animo perpenduntur.
+\v 19 Stulto sapientia \f e \fr 21:19 \ft pro nihilo.\f*perinde est ac deleta domus, imprudentisque scientia sunt inconsiderata dicta.
+\v 20 Compedes sunt insanorum pedibus doctrina, et quasi manicae in manu dextra.
+\v 21 Stultus sublata voce ridet, at cautus homo vix et tacite subridet.
+\v 22 Pro ornatu aureo est prudenti doctrina, proque armilla in bracchio dextro.
+\v 23 Stulti pes in alterius domum velox est, at peritus homo etiam ad aspectum potentis erubescit.
+\v 24 Insipiens per \f f \fr 21:24 \ft Latinus, “fenestram”.\f*ianuam domum introspicit, at doctus homo stat foris.
+\v 25 Ad ianuam auscultare hominis inscitia est; prudens vero dedecus aegre fert.
+\v 26 Labra loquacium dicunt absurda, at prudentium dicta statera ponderantur.
+\v 27 Stulti cor in ore, sapientes \f g \fr 21:27 \ft sapientis mens eius ori moderatur.\f*os in corde habent.
+\v 28 Dum impius Satanam exsecratur, ipse se ipsum exsecratur.
+\v 29 Polluit semet ipsum calumniator, et ubicumque degit, invisus est, at tacitus et cordatus honoratur.
+\c 22
+\cd Pigritia foeda, ignorantia. Filia prudens, temeraria, marita mulier. In luctu carmen. Ab insipiente cavendum. Amicitiae dissolutio. Conviciator.
+\p
+\v 1 Lapidi conspurcato similis est piger (\dc quem omnes contumeliose derideant.\dc*
+\v 2 \dc Sterquilinii stercori similis est piger, quod quisquis tollit, manum excutit.\dc*)
+\v 3 Probrosa patri est indocta proles, et fatua filia damnosa est.
+\v 4 Filia prudens est sui viri patrimonium, at turpis genitori dolorem parit.
+\v 5 Et patrem et virum dedecorat temeraria,
+\v 6 nec ab impietate abest, et utrique despicatui est.
+\v 7 Carmen in luctu est intempestivus sermo, at flagra et doctrina quovis tempore sunt sapientiae.
+\v 8 Liberi, si cum proba vita victum habent, ignobilitatem parentum obliterant.
+\v 9 Liberi, si cum contumacia imperitiaque fastuosi sunt, foedant suae cognationis nobilitatem.
+\v 10 Testam conglutinat qui stultum docet, et veterno sopitum expergefacere conatur.
+\v 11 Oscitantem alloquitur qui stultum alloquitur, qui finito sermone quaerat quidnam id sit.
+\v 12 Mortuum deplora qui luce careat, et stultum deplora qui prudentia careat.
+\v 13 Mitius deplora mortuum qui requiescat, at stulti vita morte deterior est.
+\v 14 Mortui luctus septem dierum est, at stulti et impii totius aevi eius vitae.
+\v 15 \x - \xo 22:15 \xt Supra 12:12.|link-href="SIR 12:12"\xt*\x*Cum insipiente ne verba multa facito, neve imprudentem adito.
+\v 16 Eum cave, ne tibi negotium exhibeatur, aut eo \f a \fr 22:16 \ft ut inquinata sus si suum corpus excutiat, contaminat quod prope est.\f*excusso contamineris.
+\v 17 Eum declina, et adipisceris requiem, nec eius amentia torqueberis.
+\v 18 \x - \xo 22:18 \xt Prov. 27:3.|link-href="PRO 27:3"\xt*\x*Plumbo quod gravius sit nihil est, nisi is cui nomen est stultus.
+\v 19 Harenam et salem et ferri massam ferre facilius est quam hominem stupidum.
+\v 20 Ut lignea compages in aedificio conexa concussu non dissolvitur, sic animus meditato consilio firmatus nullo tempore pertimescit.
+\v 21 Animus prudenti sensu nixus perinde est ac politus paries harenaceo tectorio.
+\v 22 \x - \xo 22:22 \xt 1 Cor. 14:14.|link-href="1CO 14:14"\xt*\x*Ut positi sublimiter valli et caementa sine impensa posita ventum non sustinent, ita timidus animus in cogitatione stulta nullum metum subsistere potest.
+\v 23 Qui pungit oculum, lacrimas elicit; qui pungit animum, patefacit affectum.
+\v 24 Qui volucres lapide petit, eas abigit; et qui amico facit convicium, dissolvit amicitiam.
+\v 25 In amicum si gladium strinxeris, ne despera; est enim regressus.
+\v 26 In amicum si verbis invectus fueris, bono es animo; est enim reconciliatio.
+\v 27 \x - \xo 22:27 \xt Infra 27:18.|link-href="SIR 27:18"\xt*\x*Ceterum convicio et superbia et arcani enuntiatione et ictu fallaci, his, inquam, fugatur amicus omnis.
+\v 28 \f b \fr 22:28 \ft si pauper es, fidelis esto et tibi bene facient alii.\f*Fidem retine in paupertate erga alios, ut eorum bonis pariter fruare.
+\v 29 Adverso tempore perge in eos fidelis esse, ut eorum facultatum sis particeps.
+\v 30 (\dc Nec enim spernenda semper angusta res est, nec dives mentis inops admirandus.\dc*)
+\v 31 Ut ignem camini vapor fumusque, sic sanguinem convicia, contumeliae, minaeque praecedunt.
+\v 32 Amicum tueri non me pudebit, nec me eius conspectui surripiam; quod si malum mihi propter eum acciderit, quisquis audiverit, ab eo sibi cavebit.
+\v 33 Utinam habeam praefectam ori meo custodiam et labris cautum sigillum, ne his delinquam, et me mea lingua perdat!
+\c 23
+\cd Ad Iovam precatio. Veritatis amor. Iusiurandum. In parentes caritas. Iovam res nulla fugit. Impudica mulier. Gloria prima.
+\p
+\v 1 Domine vitae meae pater et domine, ne me in \f a \fr 23:1 \ft adversariorum.\f*eorum arbitrio desere, ne me sine apud eos labi.
+\v 2 Utinam praeficiantur menti meae stimuli et cordi meo sapientiae disciplina, quae neque meis parcant erroribus neque peccata praetereant,
+\v 3 ne erroribus et peccatis abundans atque scatens labar coram meis adversariis, quod sit hosti meo voluptati (\dc cuius spes procul abest a tua misericordia\dc*)!
+\v 4 Domine vitae meae pater atque Deus, ne mihi supercilium dederis (\dc sed giganteum animum a tuis semper prohibe\dc*).
+\v 5 Averte a me (\dc spes vanas, etc.\dc*) cupiditates (\dc tibique perpetuo servire cupientem, in officio retine\dc*).
+\v 6 Ne me ventris et coitus invadat appetentia, neve me tuum impudentibus et vesanis addixeris hominibus.
+\v 7 Veracis oris disciplinam audite, nati, quam qui servaverit, non capiatur suis ipse labris, nec nequiter factis laedatur.
+\v 8 His capientur improbi; his maledici et superbi laedentur.
+\v 9 Iusiurando tuum os ne assuefacito, nam multi casus in eo sunt.
+\v 10 Neve Sanctum \f b \fr 23:10 \ft hoc est, iurare.\f*nominare consuesce aut sacris uti nominibus; nam ea impune non feres.
+\v 11 \x - \xo 23:11 \xt Infra 27:15.|link-href="SIR 27:15"\xt*\x*Ut enim vapulans assidue servus non caret vibicibus, ita qui semper deierat et Deum nominat, non est a peccato purus.
+\v 12 Iurator homo nequitiae plenus est, nec facesset ab eius domo calamitas.
+\v 13 Si deliquerit, dabit poenas; si contemptim fecit, dupliciter peccavit.
+\v 14 Quod si inaniter iuravit, non evadet quin eius domus calamitatibus impleatur.
+\v 15 Est quaedam vestita morte locutio; ea ne inveniatur in Iacobidarum patrimonio;
+\v 16 nam a piis haec omnia facessunt, nec ii in peccatis volutantur.
+\v 17 Imperitae temeritati os tuum ne assuefacito; est enim in ea peccati meditatio.
+\v 18 Memento tui patris atque matris, dum \f c \fr 23:18 \ft dignitate praeditus es.\f*inter optimates sedes,
+\v 19 ne Deo apud eos venias in oblivionem et tua consuetudine infatueris, ita ut \f d \fr 23:19 \ft fias miserrimus.\f*cupias te numquam fuisse natum et natalem tuum exsecrere diem.
+\v 20 \x - \xo 23:20 \xt 2 Reg. 16:7.|link-href="2SA 16:7"\xt*\x*Homo verbis probrosis assuescens numquam per omnem vitam suam docebitur.
+\v 21 Duo sunt quae multa peccata committunt, et tertium adducit poenas.
+\v 22 Animus in modum ardentis ignis aestuans, non ante exstinguendus quam consumatur.
+\v 23 Libidinosus homo, qui sui corporis membro non nisi incenso igne conquiescit.
+\v 24 Homini libidinoso \f e \fr 23:24 \ft mulier.\f*panis omnis suavis est; numquam cessat donec intereat.
+\v 25 \x - \xo 23:25 \xt Esa. 29:15.|link-href="ISA 29:15"\xt*\x*Homo migrat ex suo lecto, ita secum cogitans: “Quis me videt?
+\v 26 Tenebris circumsaeptus sum et parietibus tectus, neque me videt quisquam.
+\v 27 Quid metuam? Peccata mea non meminit Supremus.”
+\v 28 Humanos metuit oculos, nec intellegit oculos Domini millies sole splendidiores intueri mores hominum omnes, et ima profundi, et hominum corda, et abstrusas contemplari partes.
+\v 29 Omnia ei cognita sunt, et antequam condita, et postquam perfecta.
+\v 30 Is per urbis fora punietur, et quasi pullus equinus fugabitur, ac de improviso comprehendetur, eritque turpis omnibus, quod Domini metum nescierit.
+\v 31 Itidem et mulier quae virum suum relinquit et \f f \fr 23:31 \ft filios ex adultero gignit, qui sint heredes mariti.\f*heredes summittit ex alieno.
+\v 32 Etenim primum est in Supremi legem contumax; deinde in virum suum delinquit; tertio stupratur adulterio, et natos ex alieno viro supponit.
+\v 33 Haec in contionem producetur, et in eius natos animadvertetur.
+\v 34 Non agent eius nati radices, nec rami fructum ferent; suique memoriam relinquet infamem, nec umquam abolebitur eius probrum.
+\v 35 Scientque minores nihil esse religione melius, nihil suavius quam Domini praeceptis operam dare.
+\v 36 (\dc Deum sequi ingens est gloria, et ei acceptum esse vitae longinquitas.\dc*)
+\c 24
+\cd Sapientiae praestantia, laudationes ex origine, virtute, beneficiis in hominum genus.
+\esb
+\p Sapientiae laudatio.
+\esbe
+\p
+\v 1 Sapientia se ipsam commendat, et inter suos gloriatur.
+\v 2 In Supremi re publica verba facit, et apud eius potentiam gloriatur,
+\v 3 atque inter suos sese extollit, estque in sancta civitate admirationi,
+\v 4 et in electorum multitudine laudem obtinet, seque beatam inter beatos praedicat, ita dicens:
+\v 5 “Ego ex ore Supremi prodii, ante omnem rerum naturam genita.
+\v 6 Ego feci in caelis ut oriretur perenne lumen, et quasi nebula terram omnem operui.
+\v 7 Ego in sublimi consedi, solium habens in nubis columna.
+\v 8 Caeli orbem sola circuivi, et ima perambulavi profunda.
+\v 9 Fluctus marinos totamque terram et omnes populos ac gentes obtinui,
+\v 10 et omnium tum excellentium tum humilium corda virtute calcavi,
+\v 11 cum his omnibus quietem quaesivi et cuius in possessione degerem.
+\v 12 Tum omnium conditor, qui me creavit, meum fixit tabernaculum,
+\v 13 mihi praecipiens ut in Iacobeis degerem, in Israelitis possessionem haberem, ac inter eius electos radices agerem.
+\v 14 \x - \xo 24:14 \xt Exod. 31:3.|link-href="EXO 31:3"\xt*\x*\x - \xo 24:14 \xt Prov. 8:23.|link-href="PRO 8:23"\xt*\x*Is me ante aevum principio creavit, numquam defecturam. In sacro tabernaculo apud eum ministerium inii, atque ita in Sione firmata sum.
+\v 15 Et in urbe dilecta per eum quietem adepta sum, estque mea potestas Hierosolymis;
+\v 16 et in glorioso radicata populo, in sorte possessionis Domini,
+\v 17 excrevi in altum ut cedrus in Libano, et ut in montibus Hermoniis cupressus.
+\v 18 Quasi palma in litoribus in sublime crevi, et ut rosarum stirpes apud Hierichuntem;
+\v 19 ut elegans olea in amoeno campo, et ut umore platanus evecta sum.
+\v 20 Ut cinnamomum et aspalathus aromaticum odorem dedi, et ut eximia murra suavi odore fragravi;
+\v 21 ut galbanus et onyx et stacte, utque turis nidor in tabernaculo.
+\v 22 Ego ut terebinthus expandi meos ramos, qui mei rami gloriae sunt et gratiae rami.
+\v 23 Ego sum quasi vitis, quae eleganter egerminavit, meique flores sunt gloriae fructus et divitiarum.
+\v 24 (Ego pulchrae caritatis, ego religionis sanctaeque spei mater,
+\v 25 meis natis quibus iussit Deus, universis aeterna praemia do.)
+\v 26 In me omnis est viae veritatisque gratia; in me omnis vitae spes est et virtutis.
+\v 27 Accedite ad me omnes mei cupidi, meisque fructibus explete vos.
+\v 28 Nam mei memoria atque possessio melle est, mellisque favo dulcior,
+\v 29 \x - \xo 24:29 \xt Ioan. 6:33.|link-href="JHN 6:33"\xt*\x*adeo ut qui me comedunt, adhuc esuriant; et qui bibunt, sitiant.
+\v 30 Qui mihi oboedit numquam frustratur; et qui mihi navant operam, non peccant.
+\v 31 Quique me declarant, vitam consequentur aeternam.”
+\v 32 Haec omnia vitalis est liber foederis supremi Dei, et veritatis cognitio,
+\v 33 lex quam Moses tradendis virtutum praeceptis tulit, rei publicae Iacobeorum possidendam.
+\v 34 (\dc Ne elassescite quominus erga Dominum fortiter vos geratis, ut ipse quoque confirmet vos.\dc*)
+\v 35 Ei adhaerete, quandoquidem Dominus omnipotens Deus unus est, nullo praeter eum servatore;
+\v 36 is suo Davidi pollicitus est fore ut ex ipso regem excitet potentissimum, qui in maiestatis solio sedeat in sempiternum.
+\v 37 \x - \xo 24:37 \xt Gen. 2:11.|link-href="GEN 2:11"\xt*\x*Ea lex sapientia abundat ut Ganges, et ut Tigris verno tempore.
+\v 38 \x - \xo 24:38 \xt Ios. 3:15.|link-href="JOS 3:15"\xt*\x*Exuberat prudentia ut Euphrates, aut ut Iordanis tempore messis.
+\v 39 Disciplinam ostendit ut lumen, quasi Nilus vindemiae tempore, quam \f a \fr 24:39 \ft nec primus, nec ultimus, hoc est, nemo umquam.\f*neque primus perfecte novit,
+\v 40 nec ultimus item pervestigavit, quippe cuius mens et consilium mari sit et Oceano abundantius.
+\v 41 Ego vero (\dc sapientia\dc*) quasi immensae aquae corrugus a flumine,
+\v 42 quasique aquae ductus in pomarium exivi, statuens meum praestantissimum hortum irrigare, meumque iustum pulvinum perfundere;
+\v 43 et ecce meus corrugus factus est fluvius, meusque fluvius evasit in mare.
+\v 44 Nam disciplinam ceu diluculum illustro ac procul ostendo.
+\v 45 Omnes imas terrae partes penetro, omnes dormientes inspicio, et omnes Dominum sperantes collustro.
+\v 46 Item doctrinam ut oraculum effundo, ac in omnem saeculorum perpetuitatem relinquo quaerentibus sapientiam, neque per eorum aetates desinam usque in aevum sanctum.
+\v 47 \x - \xo 24:47 \xt Infra 33:17.|link-href="SIR 33:17"\xt*\x*Videte non soli mihi laborasse me, sed omnibus ipsam quaerentibus veritatem.
+\c 25
+\cd Sapientiae de se ipsa elogium. Inopia cavenda quamprimum. Experientia senectae gloria. Beatitas ex liberis, honesta coniuge, Iovano cultu. Mulieris pertinacis misera consuetudo.
+\p
+\v 1 Tribus rebus exornor, et apud Dominum et apud homines venusta efficior.
+\v 2 Eae sunt fratrum concordia, propinquorum amicitia et uxor atque vir inter se consentientes.
+\v 3 Tria item sunt quae odi, eorumque vitae infensissima sum: pauperem superbum, mendacem divitem et senem adulterum, mente captum.
+\v 4 Nisi in iuventute congesseris, quo pacto in senectute rem facies?
+\v 5 Quam decet canos iurisdictio, et seniores consilii peritia!
+\v 6 Quam honesta senibus est sapientia, et honoratis prudentia atque consilium!
+\v 7 Senum corona et gloria est multa experientia, Dominique metus.
+\v 8 Novem decemve sunt quae et animo beata iudico et lingua hominibus eloquar:
+\v 9 homo qui et liberis vivens fruitur et inimicorum suorum ruinam videt.
+\v 10 Beatus qui cum prudenti uxore degit, quique nec lingua delinquit nec indigno se servit.
+\v 11 Beatus qui \f a \fr 25:11 \ft Lat. “amicum verum”.\f*prudentiam assecutus de virtute disserit in auribus audientium.
+\v 12 Permagnus est qui sapientiam est adeptus, sed Domini metuentem nullus antecellit.
+\v 13 Domini metus claritate superat omnia.
+\v 14 Beatus homo cui datum est ut Dominum revereatur.
+\v 15 Qua reverentia qui praeditus est, incomparabilis est.
+\v 16 (\dc Domini metus est eius amoris initium, et fides origo coniunctionis cum ipso.\dc*)
+\v 17 Summum vulnus est animi tristitia, summaque malitia est mulieris nequitia.
+\v 18 Quodvis esto vulnus, dum ne sit vulnus animi; quaevis nequitia, dum ne feminae nequitia;
+\v 19 quaevis invectio, dum ne malevolorum invectio;
+\v 20 quaevis poena, dum ne ab inimicis irrogata poena.
+\v 21 Nullum caput serpentis capite nocentius est; nulla ira, mulieris iram superat.
+\s3 In malam mulierem
+\m
+\v 22 Cum leone malim et dracone degere, quam cum mala muliere habitare.
+\v 23 \x - \xo 25:23 \xt Prov. 21:9.|link-href="PRO 21:9"\xt*\x*Mulieris nequitia eius aspectum immutat, et vultum tamquam saccum infuscat.
+\v 24 Ea efficit ut vir eius cogatur inter alios sedere et acerbe gemere.
+\v 25 Parva est quaevis pravitas prae mulieris pravitate, in quam precor improbi sorte cadant.
+\v 26 Quod scrupulosus ascensus est pedibus senis, id est linguax mulier quieto viro.
+\v 27 In feminae pulchritudinem ne offendito, neve mulierem voluptatis causa concupiscito.
+\v 28 Ingens poena et impudentia et turpitudo est mulier, si suo viro imperat.
+\v 29 Afflicta mens et maesta facies et animi vulnus est, et remissae manus resolutaque genua, ubi mala mulier est, quae virum suum nequaquam beat.
+\v 30 \x - \xo 25:30 \xt Gen. 3:6.|link-href="GEN 3:6"\xt*\x*A femina initium peccati, per eamque morimur omnes.
+\v 31 Nec aquae vel tantillum exitum dederis, nec malae mulieri potestatem.
+\v 32 Nisi tibi sub manu obsequitur, te in inimicorum conspectu pudore afficiet.
+\v 33 Abscinde eam a tuo corpore, amanda ac repudia, ne te semper abutatur.
+\c 26
+\cd Ex coniugio felicitas. Mulier prudens. Formidabilia quattuor. Impudica mulier unde noscatur. Impudens oculus. Coniunx cordata thesaurus. Periculosa duo.
+\s3 Bona femina
+\p
+\v 1 Bonae feminae vir beatus est, et duplicem vivit aetatem.
+\v 2 Strenua mulier virum suum exhilarat, et eius annos cum pace complet.
+\v 3 Mulier bona, sors bona est, quae Dominum metuentibus sorte datur ob recte facta.
+\v 4 Tam divites quam pauperes, si bonae mentis sunt, ii semper in Domino vultum habentes hilarem exsultant.
+\v 5 Tria sunt, atque adeo quattuor, quae et animo reformido et vultu pertimesco:
+\v 6 civitatis proditionem et vulgi seditionem et calumniam.
+\v 7 Quae omnia morte deteriora sunt.
+\v 8 Animi dolor et luctus est obtrectans femina feminae,
+\v 9 et linguae flagellum, quae cum omnibus communicat.
+\v 10 \f a \fr 26:10 \ft ut discordes in iugo boves omnia perturbant, sic uxor mala coniugium.\f*Iugum boum quod agitatur, est uxor mala; eam qui tenet, perinde est ac qui scorpionem prehendit.
+\v 11 Magnum supplicium est ebriosa (\dc et indomita\dc*) mulier, neque suam turpitudinem tegit.
+\v 12 Mulieris impudicitia in eius supercilio ac palpebris agnoscitur.
+\v 13 Filiae severissimam adhibe custodiam, ne nacta licentiam utatur sua libidine.
+\v 14 Oculum impudentem observa, et noli mirari si in te deliquerit.
+\v 15 Tamquam viator sitiens reperto fonte hiabit, et ex proxima quaque aqua bibet; apud omnem palum sedebit, et contra omne telum pharetram aperiet, donec deficiat.
+\v 16 Uxoris sedulae gratia eius virum delectat, virique pinguefacit artus eius peritia.
+\v 17 Domini donum est taciturna cordataque coniunx,
+\v 18 neque quidquam est quod doctum animum aequiparet.
+\v 19 Multiplex gratia est mulier pudica et fidelis, nec ulla re digne rependi potest eius animi continentia.
+\v 20 Quod est in sublimi sol oriens Domini, hoc est bonae feminae pulchritudo in eius domus ornamento.
+\v 21 Lucerna splendens in sacro candelabro est formae venustas in aetate constanti.
+\v 22 Aureae columnae in basibus argenteis sunt formosi pedes cum pectore stabili.
+\v 23 (\dc Fili, aetatis tuae vigorem incolumem conserva, neve robur tuum alienis impertire.\dc*)
+\v 24 Ubi per omnes campos fecundam \f b \fr 26:24 \ft uxorem.\f*possessionem quaesieris, fac, generositate tua fretus, propria semina iacias.
+\v 25 Ita fiet ut soboles tua superstes, libera ingenuitatis professione confisa, adolescat.
+\v 26 Meretricem feminam scrofae similem putato; nuptas autem maritis propugnaculum contra mortem existimato.
+\v 27 Mulier impia, sorte datur iniusto; pia vero contingit reverenti Dominum.
+\v 28 Inhonesta mulier contemnit ignominiam, at honesta puella virum reveretur.
+\v 29 Impudica femina cum cane conferenda est, at pudica Dominum metuit.
+\v 30 Mulier virum suum honorans, sapiens ab omnibus iudicatur, at eum spernens, nobilitatur superbia.
+\v 31 (\dc Clamosa mulier et linguax ad hostes fugandos exquiratur; cum eiusmodi moribus quisquis homo vivit, eius animus versatur inter tumultus bellicos.\dc*)
+\v 32 Ut aeterna sunt in solido saxo fundamenta, sic Dei praecepta in animo sanctae mulieris.
+\v 33 Duo, vel potius tria sunt, quae animo meo dolorem faciunt et mihi stomachum movent:
+\v 34 vir bellicosus laborans egestate; viri prudentes, si contaminantur; et qui a virtute redit ad vitia, quem quidem Dominus gladio destinat.
+\v 35 Duo sunt quae mihi difficilia videntur et periculosa: vix delictum evitat mercator, et caupo peccato non caret.
+\c 27
+\cd Ab opulentia discrimen. Domini metus. Piorum sermo et stultorum. Superbia rixosa. Oculo innuens machinator. Non gaudendum piorum luctu.
+\p
+\v 1 Propter opes multi peccarunt, et qui studet abundare, \f a \fr 27:1 \ft iniustus est et irreligiosus.\f*perverso est oculo.
+\v 2 Inter coagmenta lapidum figitur palus; itidem inter venditionem et emptionem pangitur peccatum,
+\v 3 et delictum cum delinquente conteretur.
+\v 4 Nisi quis Domini metum studiose tenuerit, brevi evertetur eius domus.
+\v 5 Ut excutiendo cribro remanent sordes, ita \f b \fr 27:5 \ft qui malus est, male loquitur.\f*in hominis oratione sunt ipsius spurcitiae.
+\v 6 Ut fictilia vasa explorat fornax, ita hominis exploratio in ipsius oratione posita est.
+\v 7 Ut suus cultam arborem fructus declarat, sic hominem sermo ab eius mente dictatus.
+\v 8 Ante locutionem ne quemquam laudaveris; nam ea est hominum exploratio.
+\v 9 Si sectabere iustitiam, assequeris, et eam quasi honorificam togam indues, et cum ea habitabis, eaque te perpetuo proteget; et cum animadvertetur, invenies praesidium.
+\v 10 Ut volucres ad sui similes divertunt, ita veritas ad eos qui ei dant operam se confert.
+\v 11 Ut leo feris, ita maleficis insidiatur peccatum.
+\v 12 Pii sermo, ut \f c \fr 27:12 \ft scilicet semper suum lumen retinet.\f*sol, semper est cum sapientia coniunctus, at insipiens more lunae mutatur.
+\v 13 Inter imprudentes observa loquendi occasionem, at inter cordatos continuato.
+\v 14 \x - \xo 27:14 \xt Supra 23.|link-href="SIR 23"\xt*\x*Stultorum sermo odiosus est, eorumque risus peccati sunt deliciae.
+\v 15 Iuratoris verba horrorem incutiunt, taliumque concertationes aures obtundunt.
+\v 16 Superborum concertatio, sanguinis effusio est, eorumque convicia auditu gravia.
+\v 17 Qui arcana enuntiat, fidem amittit, nec sibi amicum inveniet.
+\v 18 \x - \xo 27:18 \xt Supra 22:28.|link-href="SIR 22:28"\xt*\x*Amicum dilige, et ei fidelis esto; quod si eius arcana detexeris, nolito eum insequi.
+\v 19 Ut enim perdit aliquis hostem suum, sic tu alterius amicitiam perdidisti;
+\v 20 et perinde ac si avem de manu tua emisisses, sic alterum amisisti, non recepturus.
+\v 21 Noli eum persequi; nam procul abscessit et effugit, ceu caprea laqueum.
+\v 22 Etenim vulneri mederi licet, et a maledictis est reconciliationi locus,
+\v 23 sed qui arcana patefecit, huic, infelici animae, desperandum est.
+\v 24 \x - \xo 27:24 \xt Prov. 10:10.|link-href="PRO 10:10"\xt*\x*Qui oculo innuit, machinatur mala; et eum qui novit, ab eo abstinebit.
+\v 25 In tua praesentia utetur ore suavi et tua dicta admirabitur, sed postea os suum invertet et tua dicta in deteriorem partem trahet.
+\v 26 Multa odi, sed nihil aeque ac eum quem etiam Dominus odit.
+\v 27 Qui lapidem in sublime iacit, in suum ipsius caput iacit, et fraudulentus ictus vulnus infligit.
+\v 28 \x - \xo 27:28 \xt Prov. 26:26.|link-href="PRO 26:26"\xt* \xt Eccl. 10:8.|link-href="ECC 10:8"\xt*\x*Qui foveam cavat, in eam cadet; et qui laqueum ponit, eodem capietur.
+\v 29 Qui mala facit, ea in eum revolventur, neque sciet unde ea sibi veniant.
+\v 30 Illusio et ignominia superborum est, eisque poena more leonis insidiatur.
+\v 31 Laqueo capientur qui piorum casu delectantur, et ante mortem dolore conficientur.
+\v 32 Saevitia et poena eiusmodi sunt, ut ab iis abhorreatur, sed eis obnoxii sunt improbi.
+\c 28
+\cd Vindex animus malus. Inimicitiae deponendae. Lingua duplex. Dominum qui deserunt quales aerumnae maneant.
+\p
+\v 1 \x - \xo 28:1 \xt Deut. 32:35.|link-href="DEU 32:35"\xt* \xt Matt. 6:14.|link-href="MAT 6:14"\xt* \xt Marc. 11:25.|link-href="MRK 11:25"\xt* \xt Rom. 12:19.|link-href="ROM 12:19"\xt*\x*Vindictae cupidum manet a Domino supplicium, isque acriter in eius peccata animadvertet.
+\v 2 Remitte alteri iniuriam; ita fiet ut oranti tibi peccata condonentur.
+\v 3 Homone in hominem iram retineat, et a Domino remedium petat?
+\v 4 Homini sui simili misericordiam non tribuat, et peccata sua deprecetur?
+\v 5 Ipse mortalis foveat iram, et Deum veniam oret? Quis ei peccata condonet?
+\v 6 Memento extrema, et depone inimicitias.
+\v 7 Neve alteri exitium et necem per iram molire, sed in praeceptis persiste.
+\v 8 Memento praeceptorum, et alteri ne irascere.
+\v 9 Memento Supremi foedus, et alterius imprudentiae ignosce.
+\v 10 Abstine a iurgiis, peccata minues;
+\v 11 nam iracundus homo pugnam accendit.
+\v 12 Improbus homo turbat amicos, inter pacatos calumniam iniciens.
+\v 13 Prout est materia, ita incenditur ignis; pro cuiusque viribus est eius furor, et pro cuiusque divitiis intumescit ira; et pro rixae vehementia gliscit ardor.
+\v 14 Festinata lis incendit ignem, et festinata pugna effundit sanguinem.
+\v 15 Scintillam si affles, exardescit; sin conspuas, exstinguitur; et tamen utrumque ex ore tuo proficiscitur.
+\s3 In linguaces
+\m
+\v 16 Sycophanta et bilinguis exsecrandi sunt; multos enim alioqui pacatos perdunt.
+\v 17 Lingua duplex multos exagitavit et ex alia in aliam gentem transtulit et validas urbes diruit et potentum domos evertit,
+\v 18 et populorum vires excidit et potentes delevit gentes.
+\v 19 Lingua duplex strenuas mulieres eiecit, suisque laboribus defraudavit.
+\v 20 Qui ei deditus est, tranquillitatem non inveniet, nec quiete deget.
+\v 21 Scuticae ictus vibices facit, at linguae ictus confringit ossa.
+\v 22 Multi acie gladii occubuerunt, sed non tot quot per linguam.
+\v 23 Felix qui contra eam defensus est, qui in eius furorem non incurrit, qui eius nec iugum subiit nec vinculis constrictus est.
+\v 24 Eius enim iugum, ferreum iugum est; et vincula, aerea vincula.
+\v 25 Mors mala, mors eius est; et Orcus est ea conducibilior.
+\v 26 Ea non perdurat aeternum, sed iniustorum mores tenet. Pios quidem nequaquam tenet, nec ii eius flamma conflagrant.
+\v 27 Qui Dominum deserunt, in eam incidunt, eaque in eos exardet inexstincta. In eos more leonis immittitur, eosque tamquam pardus vastat.
+\v 28 Spinis \f a \fr 28:28 \ft G. possessionem tuam.\f*aures tuas circumsaepito, et linguam nequam audire noli, et ori tuo fores et auribus seras facito.
+\v 29 \f b \fr 28:29 \ft Impende omnia, hoc est magnopere operam da ut considerate verba facias.\f*Argentum aurumque tuum conflato, unde verbis tuis trutinam stateramque facias, et ori tuo \f c \fr 28:29 \ft Lat. “frenos rectos”.\f*portam atque claustrum.
+\v 30 Da operam ne quid \f d \fr 28:30 \ft lingua.\f*ea delinquas et coram insidiatoribus inimicis labare, qui tuus casus letalis sit et insanabilis.
+\c 29
+\cd In egenos benignitas. Mutuum. Debitor sceleratus. Quis piorum thesaurus. Fideiussores. Paupertatis requies.
+\p
+\v 1 Qui benigne facit, \f a \fr 29:1 \ft ei cum faenore reddetur.\f*faeneratur alteri; et qui \f b \fr 29:1 \ft largitur. Nam ‘manum aperire’ pro ‘largiri’ dicitur. Inde ‘larga manus’.\f*manui suae imperat, is praecepta exsequitur.
+\v 2 Alteri commodato, dum eget; et rursum alteri reddito suo tempore.
+\v 3 Dictis stato, et alteri te fidum praestato, et omni tempore tibi necessaria invenies.
+\v 4 Plerique quod mutuo acceperunt, pro re inventa habent, et iis a quibus adiuti sunt negotium facessunt.
+\v 5 Dum accipiat, osculabitur alterius manum, et propter eius pecunias utetur voce humili.
+\v 6 Idem, dum solvendum erit, diem extrahet, et aegro sermone fremens respondebit, tempusque causabitur.
+\v 7 Quod si solvendo sit, tergiversabitur sedulo; dimidium vix afferet, idque \f c \fr 29:7 \ft tibi imputabit, quasi tu id repereris, et ipsi debeas tu, non ipse tibi.\f*pro reperticio ducet.
+\v 8 Aut etiam creditorem sua pecunia fraudabit, eumque sibi inimicum sine causa faciet.
+\v 9 Ei maledicta conviciaque reddet, et pro honore ac beneficio contumeliam rependet.
+\v 10 Multi homines aversantur, non nequitia illi quidem, sed per iniuriam fraudari metuentes.
+\v 11 Verumtamen inopi facilis esto, nec ei beneficium differto.
+\v 12 Ob praeceptum subveni pauperi, nec in eius egestate eum remitte vacuum.
+\v 13 \x - \xo 29:13 \xt Tob. 4:8 et 9.|link-href="TOB 4:8-9"\xt*\x*Impende argentum propter fratrem et amicum, neve id sub saxo ad perniciem \f d \fr 29:13 \ft alias absconde.\f*obducatur robigine.
+\v 14 Thesaurum tuum ex Supremi praeceptis colloca, et tibi magis proderit quam aurum.
+\v 15 In cellas tuas conclude beneficentiam, et ea te ab omni malo asseret.
+\v 16 Hominis beneficentia ipsi pro loculis est, quae hominis gratiam quasi pupillam conservet,
+\v 17 \x - \xo 29:17 \xt Supra 17:18.|link-href="SIR 17:18"\xt*\x*et postea resurgat et in suum cuiusque caput meritum rependat.
+\v 18 Ea magis quam praevalidus clipeus robustaque hasta adversus hostem pro te propugnabit.
+\v 19 Vir bonus pro altero fideiubet; qui vero verecundiam amisit, eum deserit.
+\v 20 Fideiussoris beneficium ne obliviscere, qui vitam suam pro te impenderit.
+\v 21 Fideiussoris beneficium evertit improbus
+\v 22 (improbus fideiubere non vult) et ingrata mente liberatorem suum deserit.
+\v 23 Fideiussio multos bene alioquin agentes perdidit, et in modum marini fluctus exagitavit.
+\v 24 Viros potentes versans domo exegit, ita ut apud extraneas gentes vagarentur.
+\v 25 Improbus contra Domini praecepta faciens, ad malas fideiussiones delabitur;
+\v 26 et qui redemptiones sectatur, incidit in litem.
+\v 27 Succurre alteri pro virili, sic tamen ut operam des ne offendas.
+\v 28 \x - \xo 29:28 \xt Infra 39:30.|link-href="SIR 39:30"\xt*\x*Vitae hominis caput est aqua, cibus, vestitus et domus quae deformitatem tegat.
+\v 29 Potior est pauperis vita sub tecto trabum, quam epulae lautae in alieno.
+\v 30 Vel paulum vel multum boni consule, et \f e \fr 29:30 \ft non habitabis in alieno, id quod tibi exprobretur.\f*peregrinitatis probrum non audies.
+\v 31 Vita misera est ex alia domo in aliam migrare; ubi eris inquilinus, non audebis hiscere.
+\v 32 Hospitio cibo et potione accipies \f f \fr 29:32 \ft eos qui tibi nullam habebunt gratiam.\f*nullam ad gratiam, et insuper acerba audies:
+\v 33 “Ades, inquiline, mensam exstrue, et si quid tibi ad manum est, praebe mihi cibum.”
+\v 34 “Migra, inquiline, ad adventum honoratiorum amicorum meorum; hospes mihi frater est; opus est domo.”
+\v 35 Gravia sunt haec homini cordato: obiectatio domus et creditoris convicium.
+\c 30
+\cd Verberum utilitas in filium. Filio nimis indulgens. Sanitatis praestantia. Simulacri vanitas. Hilaritas retinenda.
+\s3 De liberis instituendis
+\p
+\v 1 \x - \xo 30:1 \xt Prov. 13:24|link-href="PRO 13:24"\xt* \xt et 23:13.|link-href="PRO 23:13"\xt*\x*Qui filium suum amat, ei verbera continuat, ut eo laetetur ad extremum neque palpet ostia proximorum.
+\v 2 Qui filium suum castigat, iuvabitur eo, et inter notos de eo gloriabitur.
+\v 3 Qui filium suum docet, lacesset inimicum, et apud amicos de eo renidebit.
+\v 4 Si obiit eius pater, perinde est ac si mortuus non esset, quippe qui sui similem reliquerit superstitem.
+\v 5 Et in vita sua eum videns laetatus est, nec in obitu doluit, nec eum apud inimicos puduit.
+\v 6 Reliquit et adversus inimicos vindicem et qui amicis gratiam referat.
+\v 7 Qui filio indulget, \f a \fr 30:7 \ft in causa erit ut sit nequam et percussor, atque ita vapulet, adeo ut ubicumque pater tumultum audierit, metuat ne ibi periclitetur filius.\f*eius vulnera obligabit, eique ad omnem clamorem turbabitur pectus.
+\v 8 Equus indomitus fit durus, et filius remissus fit temerarius.
+\v 9 Lacta filium, te stupefaciet; collude cum eo, te torquebit.
+\v 10 Ne cum eo rideto, ne etiam una doleas et aliquando dentibus infrendeas.
+\v 11 \x - \xo 30:11 \xt Supra 7:23.|link-href="SIR 7:23"\xt*\x*Ne dederis ei in pueritia licentiam.
+\v 12 Tunde eius latera, dum puer est, ne duratus tibi non pareat animoque tuo dolorem faciat.
+\v 13 Castiga tuum filium, et in eo elabora, ne in eius turpitudinem offendas.
+\v 14 Praestat pauperem esse sanum et firma valetudine, quam divitem male affecto corpore.
+\v 15 Sanitas et bona habitudo est omni auro praestantior, et valens corpus immensis opibus.
+\v 16 Nullae meliores sunt divitiae quam sanitas corporis, nec ulla voluptas maior quam animi laetitia.
+\v 17 Potior est mors quam acerba vita, et aeterna requies quam longus morbus.
+\v 18 Boni cibi ori \f b \fr 30:18 \ft aegrotantis, cui non sapiunt epulae.\f*clauso offusi, sunt epularum fercula in sepulcro apposita.
+\v 19 \x - \xo 30:19 \xt Dan. 14:6.|link-href="DAG 14:6"\xt*\x*Quid prodest simulacro libamentum, cum nec comedat nec odoretur?
+\v 20 Ita se habet qui a \f c \fr 30:20 \ft aegrotat.\f*Domino infestatur et criminis poenas luit,
+\v 21 \f d \fr 30:21 \ft epulas videlicet.\f*aspiciens oculis, et gemiscens quasi spado virginem complectens, et suspirans.
+\v 22 Noli animum tuum dedere dolori aut te ipsum deliberationibus angere.
+\v 23 Animi voluptas homini vita est, thesaurusque sanctitatis inexhaustus, et hominis laetitia est longaevitas.
+\v 24 Ama tuam ipsius animam, acceptus Deo, eiusque sanctimonia solare tuum animum, et maerorem a te procul amove.
+\v 25 Multos enim maeror interemit, nec ulla in eo utilitas est.
+\v 26 Invidia et iracundia aetatem minuunt, et ante tempus senectam affert sollicitudo.
+\v 27 Lautus ac bonus animus cibos sibi procurat ad vescendum.
+\c 31
+\cd Avaritiae angor. Convivae prudentia, sobrietas. Vini discrimina.
+\p
+\v 1 Divitiis invigilare corpus tabefacit, earumque sollicitudo somnum abigit.
+\v 2 Sollicitudo vigil soporem arcet, et gravis aegritudo somnum excutit.
+\v 3 Sive laborat dives, congerit opes; sive cessat, expletur voluptatibus.
+\v 4 Sive laborat pauper, victu caret; sive cessat, fit indigens.
+\v 5 Qui aurum amat, poenas non evadet; et qui corruptelam sectatur, \f a \fr 31:5 \ft scilicet poena.\f*explebitur.
+\v 6 Multi propter aurum pessundati sunt, idque eis palam fuit exitio.
+\v 7 Est aurum quasi stipes quidam in quem offendatur, eis qui ipsi sacrificant, eoque capitur omnis amens.
+\v 8 \x - \xo 31:8 \xt Luc. 6:24.|link-href="LUK 6:24"\xt*\x*Beatus dives qui reperitur insons, quique aurum non sequitur nec spem in pecunia thesaurisque ponit.
+\v 9 Quis est, ut eum praedicemus, qui tam mira inter sui generis homines faciat?
+\v 10 Quis auro exploratus est, qui se praestiterit integrum, ut sit is gloriosus?
+\v 11 Quis peccare potest qui non peccet, et malefacere qui non faciat? Sanciantur eius recte facta, eiusque beneficia omnis sanctorum coetus praedicet.
+\s3 In conviviis quomodo sit agendum
+\m
+\v 12 Magnae mensae accubans, noli ei faucibus inhiare aut \f b \fr 31:12 \ft te ob epularum copiam ingurgitare.\f*multa ibi apposita esse cogitare.
+\v 13 Memento malam rem esse oculum sordidum.
+\v 14 Improbius oculo quid creatum est? Ideo quacumque de causa lacrimatur.
+\v 15 Quocumque aspexerit, ne manum extendito, nec in catinum una cum eo inculcato.
+\v 16 Alterius ingenium ex te ipso conice, et rem omnem considera.
+\v 17 Appositis tibi ut sobrius homo vescere, neve te ingurgita, ne venias in odium.
+\v 18 Desine primus civilitatis gratia, neve sis insatiabilis, ne offendas.
+\v 19 Quod si inter complures discumbes, noli primus omnium manum porrigere primusve potum petere.
+\v 20 Nam paululum homini bene morato satis est, isque in cubili suo \f c \fr 31:20 \ft ut solent qui se nimio cibo onerarunt.\f*non anhelat neque dolorem sentit.
+\v 21 Somnus salubris est temperato ventri; mane surgit estque sui compos,
+\v 22 cum insatiabilem hominem comitetur pervigiliae choleraeque labor et tormina.
+\v 23 Quod si fueris ad cibos coactus, surge obambula, et vome ut conquiescas nec morbum corpori tuo contrahas.
+\v 24 Audi me, fili, neve me sperne, et tandem mea dicta invenies.
+\v 25 In omnibus tuis negotiis esto strenuus, et tibi nullus morbus accidet.
+\v 26 \x - \xo 31:26 \xt Prov. 22:9.|link-href="PRO 22:9"\xt*\x*Qui victu lautus est, ei vulgo bene precantur, estque eius honestatis durabile testimonium.
+\v 27 At de victu sordido fremit civitas, estque eius sordium certum testimonium.
+\v 28 In vino virum te praebere noli; multos enim perdidit vinum.
+\v 29 Ut fornax aciem in tinctu ostendit, sic vinum animos in superborum certamine.
+\v 30 Vitale est homini vinum, si id temperate bibas.
+\v 31 Quae vita est ei qui vino vincitur, quod ad voluptatem hominibus, non ad ebrietatem, principio creatum est?
+\v 32 Laetitiam animi parit et hilaritatem vinum tempestive modiceque potum.
+\v 33 Animo corporique salubris est potus sobrius.
+\v 34 Animo acerbitati est vinum affatim potum cum rixis ac dissidiis.
+\v 35 Insanis ebrietas furorem et multum parit et perniciosum, vires enervans et item vulnera faciens.
+\v 36 In vinoso convivio alterum ne reprehende, neve in eius voluptate vitupera.
+\v 37 Eum probroso dicto ne pete, neve adversando preme.
+\c 32
+\cd In insolentes. Verba effutiens. Pudoris gratia. Vigilantia. Iovana reverentia. Ineptus homo.
+\p
+\v 1 Si \f a \fr 32:1 \ft scilicet convivii.\f*magister factus es, noli efferri; esto inter alios quasi unus eorum.
+\v 2 Cura eos, deinde sedeto, et tuo munere rite perfunctus accumbe,
+\v 3 ut per eos voluptatem capias et ornatus gratia coronam accipias.
+\v 4 \x - \xo 32:4 \xt Eccles. 3:7.|link-href="ECC 3:7"\xt* \xt Supra 20:7.|link-href="SIR 20:7"\xt*\x*Loquere, senex (decet enim te), sed eleganter atque docte, et ne impedito musica.
+\v 5 \f b \fr 32:5 \ft alias, ubi est audientia, hoc est ubi sunt alii audiendi.\f*Ubi non est audientia, noli verba effutire aut intempestive sapere.
+\v 6 Sigillum carbunculi in ornamento aureo est, concentus musicus in vinoso convivio,
+\v 7 et smaragdi sigillum in aureo vase est musicum carmen ad suave vinum.
+\v 8 Audi tacitus, et verecundia consequere benevolentiam.
+\v 9 Loquere, adulescens, si tui usus est, vix; etiam bis rogatus in pauca confer orationem, et paucis multa.
+\v 10 Esto perinde ac sciens et tamen tacens; inter proceres noli te eis aequare, et \f c \fr 32:10 \ft alias, praesente sene.\f*alio loquente noli multum garrire.
+\v 11 Ut tonitru fulgetra praecurrit, ita pudentem anteit gratia.
+\v 12 Ita fiet ut isto pudore benevolentiam consequaris.
+\v 13 Mature surge, et noli ultimorum esse.
+\v 14 Fuge domum impigre, ibi ludito et animo tuo indulgeto, dummodo absint peccata superbusque sermo;
+\v 15 et simul agito creatori tuo gratias, qui te suis bonis exuberet.
+\v 16 Qui Dominum reveretur, eius disciplinam admittit; et qui ei invigilant, eius favorem inveniunt.
+\v 17 Qui legi studet, explebitur ea, sed qui simulate agit, per eam laedetur.
+\v 18 Qui Dominum reverentur, ius obtinebunt, et virtutum quasi lumine lucebunt.
+\v 19 Improbus homo reprehensionem declinat, et arbitratu suo defensionem comminiscitur.
+\v 20 Consultus homo deliberationem non spernit,
+\v 21 at ineptus et superbus metu non afficitur, etiamsi agat inconsulte.
+\v 22 Inconsulte nihil facito, sed ita facito, ut te non paeniteat.
+\v 23 Neque per impeditam viam ingredere, ne in petricosis offendas; neque planae viae confide, et a tuis liberis cave, et tuos famulos observa.
+\v 24 In omni opere tuo animum fidelem habeto; hoc est enim exsecutionis praeceptorum.
+\v 25 Qui legi fidus est, praeceptis dat operam; et qui Domino confidit, non laedetur.
+\c 33
+\cd Piorum securitas. Prudentiae pax. Stulti verba copiosa temere. Scurra. Hominis ortus ex humo. Nulli potestas in te danda. Testamenti tempus ac ratio. Servis quomodo utendum.
+\p
+\v 1 Dominum reverenti non accidet malum; quin contra defendetur a periculis.
+\v 2 Vir sapiens legem non odit, sed qui ficte versatur in ea, perinde est ac navis in procella.
+\v 3 Prudens homo et ipse in lege fideliter versatur, et lex ipsi fidelis est.
+\v 4 Tamquam praeclara quaestio sit, praemeditare quod dicas; ita tibi audientiam facies; compara doctrinam atque ita respondeto.
+\v 5 Dum stultus eloquitur quae habet in pectore, \f a \fr 33:5 \ft aegre loquitur, et radit aures.\f*est perinde ac versata circum axem rota plaustri.
+\v 6 Ut equus admissarius hinniens sub omni insidente, sic est amicus scurra.
+\s3 Dierum discrimen
+\m
+\v 7 Cur dies diem praecellit, cum totius anni dierum lux sit a sole?
+\v 8 Domini providentia distincti sunt, qui temporum festorumque vices disposuit, divinaque sapientia divisit, facto sole, qui iussa exsequatur.
+\v 9 Igitur alios dies extulit et consecravit; alios in reliquorum numero dierum posuit.
+\v 10 \x - \xo 33:10 \xt Gen. 1:27.|link-href="GEN 1:27"\xt*\x*Item homines omnes ab humo, et Adamus ex terra creatus est;
+\v 11 tamen eos singulari prudentia distinxit Dominus, eorumque vitae vias diversas fecit.
+\v 12 Eorum partim fortunavit evexitque, partim consecravit ac sibi cooptavit. Alios detestatus depressit et de suo statu evertit.
+\v 13 \x - \xo 33:13 \xt Rom. 9:20.|link-href="ROM 9:20"\xt*\x*Ut figulo creta in manu est, isque ea arbitratu suo in quemcumque modum utitur,
+\v 14 ita homines creatori suo in manu sunt, qui eos, ut ei visum fuerit, remuneretur.
+\v 15 \x - \xo 33:15 \xt 2 Cor. 6:14.|link-href="2CO 6:14"\xt*\x*Contrarium est malo bonum, et contraria morti vita est (itidem pio contrarius est improbus, et improbo pius). Ita in omnibus Supremi operibus bina quaeque videas, quorum alterum repugnet alteri.
+\v 16 Equidem ultimus expergefactus sum, qui racemos post vindemiatores, favente Domino, colligere insisterem et quasi vindemia torcular implerem.
+\v 17 \x - \xo 33:17 \xt Sup. 24:47.|link-href="SIR 24:47"\xt*\x*Considerate non soli mihi laborasse me, sed omnibus discendi cupidis.
+\v 18 Audite me, populi proceres, et rei publicae gubernatores, auscultate.
+\v 19 Filio uxorive, fratri amicove ne dederis in te potestatem, dum vives.
+\v 20 Neve facultates tuas dederis alteri, ne tibi paenitenti sit propter eas supplicandum.
+\v 21 Dum vivis adhuc et tibi superest spiritus, noli te ulli mortalium emancipare;
+\v 22 satius est enim tuos liberos supplicare tibi, quam te in natorum tuorum manus spectare.
+\v 23 In omnibus rebus tuis tene principatum, ne existimationi tuae labem inferas.
+\v 24 Cum tibi ultimus vitae dies claudendus et ex vita migrandum erit, tum tu hereditatem distribuito.
+\v 25 Asino pabula et baculus et onera; servo victus et castigatio et opus.
+\v 26 Servo utere, invenies requiem; eidem manus remitte, quaeret libertatem.
+\v 27 Iugum et lorum cervicem duram subigunt; item malum servum nervus et tormenta.
+\v 28 Adhibe eum ad opus, ne otietur; nam multa vitia docet otium.
+\v 29 Operi eum admove, ut ei convenit; quod si non paret, ei graves adhibe compedes,
+\v 30 sic tamen ut ne sis nimius in ullum corpus neve quid sine iudicio facias.
+\v 31 \x - \xo 33:31 \xt Supr. 7:21.|link-href="SIR 7:21"\xt*\x*Si tibi fidelis servus est, sit eadem condicione qua es tu, quoniam \f b \fr 33:31 \ft non est belua, sed homo ut tu.\f*consanguineum eum comparasti.
+\v 32 Si tibi servus est, tracta eum ut te ipsum; nam eo perinde ac te ipso indiges.
+\v 33 Quod si eum iniuria laeseris, ita ut fuga sibi consulat, qua via eum quaeres?
+\c 34
+\cd Imperiti spes vana. In divinationes et somnia. Imprudentiae mala. Piorum spiritus vivax. Sacra ex bonis pauperum. Mercede fraudans operas hominem iugulat.
+\p
+\v 1 Inanes falsasque spes habet imperitus homo, et \f a \fr 34:1 \ft dementes somniant se volare, hoc est inflantur inani spe.\f*somnia alatos faciunt dementes.
+\v 2 Tamquam qui umbram comprehendit ventumque persequitur, sic est qui pendet a falsis somniis.
+\v 3 \f b \fr 34:3 \ft perinde est quod cernitur in somniis, ac rei imago, quae cernitur in speculo.\f*Aliquid alicuius simile est somniorum visio, contra formam effigies formae.
+\v 4 Ab impuro quid purgetur? Et a falso quid veri exsistat?
+\v 5 Divinationes, auguria somniaque maleficorum vana sunt, et quasi animi deliria parturientis feminae.
+\v 6 Nisi a Supremo tui curam gerente missa fuerint, noli ad ea animum adicere.
+\v 7 Multos enim deceperunt insomnia, qui in eis spem habentes lapsi sunt.
+\v 8 \f c \fr 34:8 \ft quid sit agendum, ex lege discendum est, non ex falsis somniis et auguriis; et qui vult perfecte sapiens esse, legi pareat, quae est lata divinitus.\f*Citra mendacium lege perfungendum est, et perfecta sapientia in ore fideli sita est.
+\v 9 Vir edoctus multa novit; et qui multa expertus est, eius est prudenter disserere.
+\v 10 Qui periclitatus non est, pauca novit, sed qui deceptus fuit, est multo cautior.
+\v 11 Multa vidi interea dum deceptus sum, pluraque quam mea dicta ferunt intellego.
+\v 12 Saepe de vita periclitatus, per haec evasi, Dei beneficio.
+\v 13 Reverentium Dominum spiritus vivet, quandoquidem eorum spes in ipsorum servatore sita est.
+\v 14 Qui Dominum reveretur, nihil timet aut formidat, quippe cuius spes ille sit.
+\v 15 Metuentis Dominum beata est anima, qui ab illo pendeat eoque nitatur.
+\v 16 Oculis observat amatores suos Dominus,
+\v 17 potens praesidium firmamentumque validum, tegumentum adversus aestum, umbraculum contra meridiem, contra offensionem custodia auxiliumque contra casum.
+\v 18 Is animum allevat, collustrat oculos, medicinam dat vitamque et prosperitatem.
+\v 19 \x - \xo 34:19 \xt Prov. 15:8.|link-href="PRO 15:8"\xt*\x*Sacrificium ex iniuste partis nugatoria est libatio, nec accepta sunt sceleratorum donaria,
+\v 20 sed solis integritatis iustitiaeque viam tenentibus adest Dominus.
+\v 21 Non mactus fit Supremus impiorum libaminibus, nec iniustorum donaria respicit, nec ob sacrificiorum multitudinem peccatis dat veniam.
+\v 22 \f d \fr 34:22 \ft non magis est acceptus Deo, quam si, etc.\f*Filium praesente patre mactat qui sacra facit ex bonis pauperum.
+\v 23 \x - \xo 34:23 \xt Deut. 24:14.|link-href="DEU 24:14"\xt*\x*Victus tenuis est vita pauperum; eam qui defraudat, sanguinarius est.
+\v 24 Hominem interficit qui victum aufert, et sanguinem fundit qui mercenarium mercede fraudat.
+\v 25 Si quod unus exstruit, alter destruit, quid praeter laborem consequuntur?
+\v 26 Uno bene precante et altero imprecante, utrius vocem exaudiet Dominus?
+\v 27 \x - \xo 34:27 \xt Num. 19:11.|link-href="NUM 19:11"\xt*\x*Qui tacto mortuo lavat rursumque tangit, quid lotione profecit?
+\v 28 \x - \xo 34:28 \xt 2 Pet. 2:20.|link-href="2PE 2:20"\xt*\x*Similiter homo, qui propter peccata sua ieiunat, deinde rursus eadem commissum it, eius preces quis exaudiet, aut quid is se ipsum affligendo proficit?
+\c 35
+\cd Sacrificium quod Iovae gratum. Gratitudinis dignitas probitatisque. Pura religio. Afflictos non contemnens Deus. Humilium eiulatus Iova non avertens.
+\p
+\v 1 \x - \xo 35:1 \xt Ier. 7:3.|link-href="JER 7:3"\xt*\x*Qui legem exsequitur, multum libat;
+\v 2 \x - \xo 35:2 \xt Phil. 4:18.|link-href="PHP 4:18"\xt*\x*salutariter sacrificat qui studet praeceptis.
+\v 3 \x - \xo 35:3 \xt Exod. 23:15,|link-href="EXO 23:15"\xt*\xt 24.|link-href="EXO 23:24"\xt*\x*Qui gratiam refert, similagine supplicat;
+\v 4 \x - \xo 35:4 \xt Deut. 16:17.|link-href="DEU 16:17"\xt*\x*et qui benigne facit, sacrificium facit gratiarum actionis.
+\v 5 A nequitia recedere, Domino acceptum est; et ab iniustitia desistere, litatio est.
+\v 6 Coram Domino vacuus comparere noli;
+\v 7 \f a \fr 35:7 \ft quoniam praecepit Deus ut sacrificent, oboediendum est. Alioqui faciendum non esset.\f*haec enim omnia praecepti gratia facienda sunt.
+\v 8 Aram pinguefacit iustorum libatio, eaque Supremo suave olet.
+\v 9 Viri boni sacrificium acceptum est, et memoriae numquam obliviscendae.
+\v 10 \x - \xo 35:10 \xt 2 Cor. 9:7.|link-href="2CO 9:7"\xt*\x*Bono oculo Dominum honora, et \f b \fr 35:10 \ft quas libas.\f*manuum tuarum primitias ne minue.
+\v 11 \x - \xo 35:11 \xt Tob. 4:6.|link-href="TOB 4:6"\xt*\x*In omni munere hilari vultu esto, et cum laetitia decumas consecrato.
+\v 12 Da Supremo \f c \fr 35:12 \ft pro eo quod tibi largitus est.\f*pro eius munificentia, idque bono oculo, pro eo quod tibi suppetet;
+\v 13 nam Dominus is est qui remuneretur, qui tibi reddet septuplum.
+\v 14 Noli iniustum aliquid donare; non enim accipiet.
+\v 15 \x - \xo 35:15 \xt Levit. 22:21.|link-href="LEV 22:21"\xt* \xt Deut. 15:21.|link-href="DEU 15:21"\xt*\x*Neve iniquo fungere sacrificio; nam Dominus is iudex est, apud quem nulla sit personarum dignitas.
+\v 16 \x - \xo 35:16 \xt Iob 34:19.|link-href="JOB 34:19"\xt* \xt Sap. 6:8.|link-href="WIS 6:8"\xt* \xt Act. 10:34.|link-href="ACT 10:34"\xt* \xt Galat. 2:6.|link-href="GAL 2:6"\xt* \xt Ephes. 6:9.|link-href="EPH 6:9"\xt* \xt 1 Pet. 1:17.|link-href="1PE 1:17"\xt*\x*\x - \xo 35:16 \xt Rom. 2:11.|link-href="ROM 2:11"\xt* \xt Deut. 10:17.|link-href="DEU 10:17"\xt* \xt 2 Par. 19:7.|link-href="2CH 19:7"\xt*\x*Nullam habebit personae rationem adversus pauperem quin eius preces exaudiat, cui facta erit iniuria.
+\v 17 Pupilli supplicationem aut verba cum gemitu fundentem viduam non contemnet.
+\v 18 Nimirum descendentes per viduae genas lacrimae de eo expostulant qui eas excutit.
+\v 19 \x - \xo 35:19 \xt Coloss. 3:25.|link-href="COL 3:25"\xt*\x*A genis enim ad caelum usque ascendunt eisque favet is, qui exaudit, Dominus.
+\v 20 Qui Deum colit, is favorabiliter admittitur, eiusque supplicatio adusque nubila pertingit.
+\v 21 Humilium precatio nubila penetrat,
+\v 22 nec prius finem facit aut desistit quam ad Supremum pervenerit, qui animadvertat iusteque iudicet et aequum faciat.
+\v 23 Dominus vero in ea re non ita lentus erit, ut committat ut immites non delumbet et de gentibus poenas sumat;
+\v 24 ut non tot iniuriosos tollat et iniustorum sceptra confringat;
+\v 25 ut non suis cuique digna factis rependat et hominum facta, ut digni sunt eorum conatus, remuneretur;
+\v 26 ut non suorum causam iudicet eosque pro sua misericordia laetos reddat.
+\v 27 Quae eius misericordia tam est calamitatis opportuna tempore, quam sunt nubes tempore siccitatis.
+\c 36
+\cd Ad Iovam pro Israelitis, preces contra alienos, in principes tyrannos. Selectae sententiae, de prava mente, de pulchritudine.
+\s3 Preces pro Israelitis
+\p
+\v 1 Miserere nostri, Domine Deus omnium, et respice nos, nobisque tuae clementiae lumen ostende,
+\v 2 metumque tui cunctis gentibus, quae tui studiosae non sunt, incute, ut intellegant nullum praeter te deum esse atque ita tua praedicetur amplitudo.
+\v 3 Intenta manum istam gentibus alienis, quo tuam videant potentiam.
+\v 4 Ut spectantibus illis numen tuum in nobis declarasti, ita spectantibus nobis magnitudinem tuam exsere in illis,
+\v 5 ut agnoscant, quemadmodum et nos agnoscimus, nullum esse deum praeter te, Domine.
+\v 6 Instaura, ostenta, itera miracula, decora manum istam bracchiumque dextrum.
+\v 7 Excita et effunde saevas iras, aufer adversarios et profliga hostes.
+\v 8 Urge tempus, memor \f b \fr 36:8 \ft alias irae, alias decreti.\f*iurisiurandi, ut tua praedicentur praeclara facinora.
+\v 9 Ira ardenti conficiantur qui supersunt, et iis pernicies accidat qui tuis faciunt iniuriam.
+\v 10 Contere principum capita \f b \fr 36:10 \ft alias gentium.\f*hostium qui se solos esse iactant.
+\v 11 Congrega Iacobidarum tribus omnes, ut intellegant nullum, excepto te, deum esse, tuaque praeclara facta praedicent, easque ut olim posside.
+\v 12 Miserere populi, Domine, ex tuo nomine appellati, et Israelitae, quem \f c \fr 36:12 \ft alias primogenitum nominasti.\f*primogeniti loco habuisti.
+\v 13 \x - \xo 36:13 \xt Exod. 4:22.|link-href="EXO 4:22"\xt*\x*Miserere \f d \fr 36:13 \ft al. loci.\f*urbis tui sacrarii Hierosolymae, urbis tuae quietis.
+\v 14 Reple Sionem tuis excellentibus promissis, tuaque populum tuum gloria.
+\v 15 Da oraculum tuae priscae possessioni, et excita nomine tuo vaticinationes.
+\v 16 Da praemium pendentibus a te, et effice ut tuis vatibus habeatur fides.
+\v 17 Exaudi, Domine, \f e \fr 36:17 \ft alias servorum.\f*supplicum tuorum preces, ut habet \f f \fr 36:17 \ft hoc est pontificis.\f*Aharonis ad populum tuum fausta precatio;
+\v 18 \x - \xo 36:18 \xt Num. 6:24.|link-href="NUM 6:24"\xt*\x*et nos in virtutis viam dirige, ut intellegant, quicumque usquam terrarum sunt, te Dominum esse Deum sempiternum.
+\p
+\v 19 Omni cibo vescitur venter; est tamen cibus cibo melior.
+\v 20 Ut palatum ferinam gustu deprehendit, ita sagax animus verba falsa.
+\v 21 Prava mens dolorem facit, sed peritus homo resistit ei.
+\v 22 Omnem marem admittit femina, sed puella puellam antecellit.
+\v 23 Feminae pulchritudo vultum exhilarat, et omnem hominis cupiditatem excedit.
+\v 24 Si linguae eius inest pietas, comitas et sanitas, \f g \fr 36:24 \ft ita felix est ut Deus esse videatur.\f*non est vir eius humanae condicionis.
+\v 25 Qui bonam uxorem nactus est, principium habet facultatum, adiutorem sibi accommodatum et columnam in qua conquiescat.
+\v 26 Ubi non est saepes, diripitur possessio; item cui non est uxor, is gemit vagus.
+\v 27 \f h \fr 36:27 \ft uxore carenti habendus est famulus, cui cum laribus careat, non magis fidendum est quam latroni vago.\f*Quis enim fidat accincto latroni, ex alia in aliam urbem transilienti?
+\v 28 Quis item homini non habenti nidum et, ubicumque advesperaverit, considenti?
+\c 37
+\cd Amici ficti. Erga amicos officia. De communicando consilio. Viri probi consuetudo. Vultus animi index. Res quattuor. Gloriosus amens. Mortalium vita. In delicatos et helluones.
+\p
+\v 1 Quivis amicus dicit: “Huic ego quoque sum amicus,” sed sunt quidam amici solo nomine amici.
+\v 2 Ergo permanet ad mortem dolor, sodali aut amico in inimicum verso.
+\v 3 O mala mens, unde prorepsisti, quae dolo terram operires?
+\v 4 Sodalis rebus amici laetis delectatur, idem calamitoso tempore futurus adversarius.
+\v 5 Sodalis amicum adiuvat ventris causa, et adversus hostem sumit clipeum.
+\v 6 Amicum animo oblivisci noli, neve sis eius immemor, cum locuples eris.
+\v 7 Omnis consiliarius extollit consilium suum, sed sunt qui in rem suam consulant.
+\v 8 A consiliario tibi caveto, et prius qua re indigeat cognoscito
+\v 9 (nam ipse sibi consulet), ne te in fortunae periculum coniciat et tuum quidem institutum rectum esse dicat,
+\v 10 sed interim stet ex adverso, ut quid tibi sit eventurum videat.
+\v 11 Cui suspectus es, cum eo ne consultato;
+\v 12 et invidentes tibi de tuo consilio celato.
+\v 13 De sanctitate cum irreligioso, de iustitia cum iniusto, cum femina de eius paelice, cum timido de bello, cum mercatore de permutatione, cum emptore de venditione, cum sordido de referenda gratia,
+\v 14 cum inclementi de humanitate, cum pigro de ullo opere, cum annuo mercenario de operis perfectione, cum ignavo servo de multo opere, cum his, inquam, nullum consilium consociato,
+\v 15 sed virum pium frequentato, quem Domini praeceptis oboedientem cognoveris,
+\v 16 cuius ingenium tuo conveniat ingenio, quique, si lapsus fueris, tuam vicem doleat.
+\v 17 Animi consilium tecum institue; nam eo nemo tibi fidelior
+\v 18 (solet enim interdum septies plura monere suus cuiusque animus quam in celsa specula sedentes speculatores);
+\v 19 et tamen Supremum ora, ut institutum tuum fideliter dirigat.
+\v 20 Omnis operis initium sit ratio, et actionem omnem praecedat consilium.
+\v 21 Mutationis animi indicium est vultus.
+\v 22 Quattuor exsistunt res, bonum et malum, vita et mors, quarum perpetuo dominatrix est lingua.
+\v 23 Est qui cautus sit multorumque doctor, et idem sibimet inutilis.
+\v 24 Est qui sibi verbis sapientiam arroget, qui sit invisus.
+\v 25 Is omni alimento carere debet, quippe cui non ea sit a Domino concessa gratia, cum careat omni sapientia.
+\v 26 Est qui sibi sit ipsi sapiens, cuius in ore \f a \fr 37:26 \ft alias laudabiles.\f*certi sint fructus prudentiae.
+\v 27 Vir sapiens docet suos, eiusque prudentiae certi sunt fructus.
+\v 28 Vir sapiens faustis cumulatur ominibus, eumque beatum praedicant quicumque vident.
+\v 29 Hominis vita finiti est aevi, at Israelitarum aevum est infinitum.
+\v 30 Sapiens apud suos gloriam obtinebit, eiusque nomen vivet in perpetuum.
+\v 31 Fili, dum vivis, fac animi tui periculum, et vide ecquid insit in eo vitii, neve ei indulgeto;
+\v 32 ut enim non omnia conducunt omnibus, ita \f b \fr 37:32 \ft fieri potest ut insit aliquod in animo tuo vitium.\f*non omnis animus in omni re probatur.
+\v 33 Noli te ullis ingurgitare deliciis, neve cibis profusus esto; nam nimias epulas comitatur morbus, et in bilem abit edacitas.
+\v 34 Per edacitatem multi interierunt, cum temperantes diutius vivant.
+\c 38
+\cd Honorandus medicus. A Deo medicina, dignitas eiusdem. Aegrotantis refugium. Ex flagitio morbi. Maerori ponendus modus. Opificum labores proprii.
+\s3 De medicis
+\p
+\v 1 Medicum suis praemiis affice, ut habeat ea quibus opus est; nam eum creavit Dominus.
+\v 2 Est enim a Supremo medicina, et a rege stipendium accipit.
+\v 3 Medici scientia eius caput extollit, ita ut proceribus sit admirationi.
+\v 4 \x - \xo 38:4 \xt Exod. 15:25.|link-href="EXO 15:25"\xt*\x*Dominus creavit ex terra medicamenta, quae prudens homo non fastidit.
+\v 5 Nonne ligno dulcuit aqua amara, ut eius vis ab hominibus cognosceretur?
+\v 6 Ipse scientia hac donavit homines, ut suis miraculis gloriam consequeretur.
+\v 7 Per haec medetur, eorumque dolores tollit.
+\v 8 Ex his et compositiones facit seplasiarius ad suavitatem et malagmata ad valetudinem, \f a \fr 38:8 \ft fiunt infinitae ex stirpibus compositiones, tantus est Dei in homines favor.\f*nec ullus est eius operum modus; ea est ab illo per orbem prosperitas.
+\v 9 Fili, in morbo tuo Dominum orare ne neglege et ipse te sanabit.
+\v 10 Amove culpam, rectas habe manus et ab omni peccato cor tuum expurga.
+\v 11 Obmove suaves odores et similaginis monumentum opimumque libamen, ut qui non \f b \fr 38:11 \ft scilicet ista Deo, sed ab eo accepta ei referas.\f*conferas;
+\v 12 et da medico locum, utpote cuius auctor sit Dominus; neve a te discedat, cum eo sit opus.
+\v 13 Est etiam cum eis prospere succedit opus;
+\v 14 nam et ipsi Dominum orant ut sibi lenimentum secundet et vitae causa sanationem.
+\s3 Lugentis officium
+\m
+\v 15 Qui in creatorem suum peccat, \f c \fr 38:15 \ft aegrotabit.\f*incidet in medici manus.
+\v 16 Fili, super mortuo demitte lacrimas, et acerba patiens fungere luctu, illiusque corpus pro eius condicione velato, neve sepulturam neglegito.
+\v 17 Acerbum ploratum ardentemque planctum adhibe, et luctu fungere, ut decet, unum atque alterum diem calumniae vitandae gratia.
+\v 18 Deinde consolare te propter dolorem; nam ex dolore mors oritur, animique aegritudo vires infringit.
+\v 19 \x - \xo 38:19 \xt Prov. 15:13.|link-href="PRO 15:13"\xt*\x*Animi inductione dolor abit, et calamitosi vita animo constat.
+\v 20 Animum tuum angori ne dedito, sed eum a te repellito, memor exitus.
+\v 21 Noli oblivisci nullam esse reditionem; et illi nihil proderis, et tibi ipsi officies.
+\v 22 Memento eandem eius esse ac tuam condicionem: “Heri mihi, tibi hodie.”
+\v 23 Requiescente mortuo depone eius memoriam, et te de eo consolare egresso eius spiritu.
+\v 24 Litteratorum sapientia in otii opportunitate est; et quo quisque minus habet negotii, eo facilius fit \f d \fr 38:24 \ft eruditus.\f*sapiens.
+\s3 De illitteratis
+\m
+\v 25 Qui fiat sapiens qui tenet aratrum, qui in stimuli hastili sibi placet, boves agens et in eorum operibus versans, cuiusque circa taurorum genus versatur oratio?
+\v 26 Ducendis sulcis intendit animum, vaccarumque pabulis invigilat.
+\v 27 Itidem fabri omnes et fabrorum magistri, seu quis noctu seu agit interdiu.
+\v 28 Qui sigillorum sculpunt caelaturas et quorum assiduitatis est multam adhibere varietatem, ii animum ad exprimendam picturam applicant et operi perficiundo invigilant.
+\v 29 Itidem faber ferrarius ad incudem manens opusque ferreum considerans, ignis vapore eius corpus exsiccante, fornacis aestu conflictatur;
+\v 30 et mallei sonitu eius aures obtundente,
+\v 31 oculis in propositum operis exemplum intentis animum operis absolutioni adicit et ei exacte poliendo invigilat.
+\v 32 Similiter manens in opere suo figulus rotamque suis convertens pedibus, in opus suum sollicite assiduus incumbit,
+\v 33 et omnia ad numerum agens nunc lutum bracchio figurat, nunc pedibus vim eius prosubigit,
+\v 34 nunc animo ad perliniendum opus incumbit, et fornacem vigilanter expurgat.
+\v 35 Omnes hi suis freti manibus in sua quisque arte industriam exserunt,
+\v 36 nec sine his frequentatur urbs, nec habitatur nec perambulatur.
+\v 37 (Verum nec sententiam rogantur in consultatione populi,
+\v 38 nec in contione emicant, nec pro tribunalibus sedent), nec iudiciorum rationem tenent,
+\v 39 sed neque de iure et aequo pronuntiant, nec in sententiis locum habent, sed opificium mundi tuentur, versanturque eorum vota circa artis exercitationem.
+\c 39
+\cd Legis Iovanae cupidus, consultus, gravis, doctor, celebratus ab omnibus. Laudandus Deus. Laudationis forma. Ad poenas constitutae calamitates. Collaudandus Iova.
+\s3 De doctis
+\p
+\v 1 Qui vero ad meditandam Supremi legem animum adiecit, is antiquorum omnium sapientiam exquirit, vatibusque vacat.
+\v 2 Illustrium virorum disputationes observat, et in sententiarum subtilitates penetrat.
+\v 3 Arcana proverbiorum exquirit, et in sententiarum ambagibus versatur.
+\v 4 Inter proceres obit munia, et principibus apparet.
+\v 5 Alienarum gentium terras peragrat, nempe bona simul et mala inter homines experitur.
+\v 6 Animum ad invigilandum Domino creatori suo confert,
+\v 7 et Supremum orans os suum reserat in preces, deque peccatis suis obsecrat.
+\v 8 Si Dominus ille magnus voluerit, is prudentiae spiritu replebitur, et sapientiae verba profundet,
+\v 9 interque preces Dominum celebrabit, ac per eum recto consilio scientiaque utetur, et eius meditabitur arcana.
+\v 10 Idem illius doctrinae disciplinam declarabit, et in lege foederis dominici se iactabit.
+\v 11 Eius prudentiam laudabunt multi, nec umquam delebitur aut deficiet eius memoria, quin eius nomen in perpetua vivat saecula.
+\v 12 Eius sapientiam praedicabunt gentes, eiusque laus celebrabitur in circulis.
+\v 13 Sive vita defungatur, millies celebrius nomen relinquet quam alii; sive permaneat in vita, \f a \fr 39:13 \ft scilicet famam.\f*acquiret.
+\v 14 Plura commentatus edisseram, quandoquidem ut plena luna plenus sum.
+\v 15 Audite me, pii filii, et tamquam ad undosum nata fluvium rosa pullulate, utque tus odore suavi fragrate, et lilii more flores emittite.
+\v 16 Spirate odorem et cantate laudes, Dominum de tot eius operibus celebrantes.
+\v 17 Tribuite eius nomini magnitudinem, et suis eum laudibus celebrate, tum labrorum carminibus, tum citharis.
+\s3 Dei laudes
+\m
+\v 18 Sic autem in laudatione dicetis:
+\v 19 \x - \xo 39:19 \xt Gen. 1:31.|link-href="GEN 1:31"\xt* \xt Mar. 7:37.|link-href="MRK 7:37"\xt*\x*“Opera Domini omnia sunt optima, et omnia iussa fient suo tempore, nec licet dicere:
+\v 20 ‘Quid hoc? Quorsum hoc?’ Omnia enim suo tempore examinabuntur.”
+\v 21 Ad eius dictum stetit aqua quasi acervus, et ad eius oris verbum concretae sunt undae.
+\v 22 In eius iussu inest omnis favor, nec est qui eius praesidium minuat.
+\v 23 Ei mortalium omnium facta patent, neque licet eius oculos latere.
+\v 24 Ab omni aeternitate in omnem aeternitatem pervidet, nec ei quidquam est arduum.
+\v 25 Nihil est quod dicatur: “Quid hoc? Quorsum hoc?” Omnia enim in usus suos creata sunt.
+\v 26 Eius favor ut amnis exuberat.
+\v 27 Utque diluvium terram mersit, sic eius iram sentient gentes, quae eum non curant, sicut olim \f b \fr 39:27 \ft Sodomam Gomorramque in salsum lacum.\f*aquas convertit in salsuginem.
+\v 28 \x - \xo 39:28 \xt Gen. 7:20.|link-href="GEN 7:20"\xt* \xt Exod. 14:21.|link-href="EXO 14:21"\xt*\x*Eius viae ut piis rectae, ita sceleratis scrupulosae sunt.
+\v 29 Ut bona bonis principio creata sunt, ita improbis mala.
+\v 30 \x - \xo 39:30 \xt Supr. 29:28.|link-href="SIR 29:28"\xt*\x*Summa omnium ad hominis vitam necessariorum est aqua, ignis, ferrum, sal, simila tritici, mel, lac, sanguis uvarum, oleum et vestitus.
+\v 31 \x - \xo 39:31 \xt 1 Thim. 4:4.|link-href="1TI 4:4"\xt*\x*Haec omnia ut piis bona sunt, sic improbis vertuntur in mala.
+\v 32 Sunt quidam ad irrogandas poenas conditi spiritus, qui saeviter verbera incutiunt,
+\v 33 et internecionis tempore vires effundunt, creatorisque sui saevitiam explent.
+\v 34 \x - \xo 39:34 \xt Infr. 40:9.|link-href="SIR 40:9"\xt*\x*Ignis, grando, fames, letum, haec omnia ad poenas condita sunt.
+\v 35 Ferarum dentes et scorpii et serpentes et gladii, impios capitali poena plectentes, illius praecepto gaudent,
+\v 36 et in terris, ubi opus est, praesto sunt, neque contra iussa temporibus suis faciunt.
+\v 37 Hanc ob rem principio explorata meditataque re, litteris mandavi opera Domini omnia esse bona,
+\v 38 et eum omnia necessaria suo tempore subministrare, nec dici posse aliud alio deterius esse; omnia enim tempore comprobatum iri.
+\v 39 Quare toto corde atque ore nomen Domini cantate atque collaudate.
+\c 40
+\cd Angores mortalium perpetui. Terrenorum in terram reditus. Sapientiae praestantia. Coniugii dignitas. Mendici miseria. Impudentia, curae.
+\s3 Hominum miseria
+\p
+\v 1 Ingens negotium et grave iugum omnibus Adamo prognatis hominibus impositum est a die eorum egressionis ex suae cuiusque matris utero ad diem reversionis in omnium matrem:
+\v 2 cogitationes, timores animi, exspectandarum rerum imaginationes et dies obitus.
+\v 3 Tam eum qui in solio gloriose sedet, quam qui humi et in paedore est,
+\v 4 tam qui hyacinthum coronamque gestat, quam qui crudo lino indutus est,
+\v 5 hos, inquam, furor, aemulatio, perturbatio, commotio, mortis timor, iracundia, lites et tempore quietis nocturnus in cubili somnus dementant.
+\v 6 Parum ac paene nihil datur quieti; deinde in somnis, perinde ac si sint excubiae, animorum suorum visionibus perturbati,
+\v 7 quasi ex proelio evaserint (cum sint extra periculum), expergefiunt, et terrorem, qui nullus est, mirantur.
+\v 8 Haec cum omnibus animantibus, tam hominibus quam bestiis, insunt,
+\v 9 \x - \xo 40:9 \xt Sup. 39:34.|link-href="SIR 39:34"\xt* \xt Gen. 7:11.|link-href="GEN 7:11"\xt*\x*tum improbis praeterea septuplo plura: neces, caedes, lites, gladii, impressiones, fames, calamitates, clades, quae omnia in sceleratos creata sunt, propter quos etiam fuit diluvium.
+\v 10 \x - \xo 40:10 \xt Gen. 3:19.|link-href="GEN 3:19"\xt* \xt Infr. 41:11.|link-href="SIR 41:11"\xt* \xt Eccles. 1:7.|link-href="ECC 1:7"\xt*\x*Quaecumque ex terra orta sunt, in terram redeunt; et quae ex aqua, in mare revertuntur.
+\v 11 Omnis largitio et iniustitia abolebitur, at fides semper manebit.
+\v 12 Iniustorum facultates in modum fluminis exarescent, et ut ingens strepit in pluvia \f a \fr 40:12 \ft ut tonitru vehementer strepit et cito evanescit, ita tantus opum strepitus cito peribit.\f*tonitru.
+\v 13 Dum \f b \fr 40:13 \ft dona accipiunt.\f*manus aperiunt, laetantur.
+\v 14 Non multos edet ramos soboles impiorum, et impurae in summa rupe radices.
+\v 15 \f c \fr 40:15 \ft Vide eandem similitudinem \+xt Iob 24|link-href="JOB 24"\+xt*.\f*Carices in quantovis umore et ripa fluminis primae omnium herbarum evelluntur; ita delinquentes prorsus deficient.
+\v 16 Benignitas est felicium hortorum similis, duratque in perpetuum beneficentia.
+\v 17 Dulcis est vita contenti suis et operarii, sed utrumque superat qui thesaurum invenit.
+\v 18 Liberi et urbis exstructio nomen stabile reddunt, sed utroque potior censenda est uxor inculpata.
+\v 19 Vinum et musica delectant animum, sed utrique praestat amor sapientiae.
+\v 20 Tibia et psalterium suaves cantus edunt, sed utrumque suavis lingua vincit.
+\v 21 Venustatem licet et pulchritudinem expetant oculi tui, tamen utrumque excellit segetis viriditas.
+\v 22 Amicus et socius commode conveniunt, sed utrumque antecellit uxor iuncta viro.
+\v 23 Fratres et auxilium in calamitosum tempus, sed utroque magis tuetur beneficentia.
+\v 24 Aurum et argentum pedem stabiliunt, sed utroque commendabilius est consilium.
+\v 25 Opes et potentia animum erigunt, sed utroque magis Domini metus.
+\v 26 Domini metui nihil deest, nec opem in eo desideres.
+\v 27 Domini metus similis est felicis pomarii, cuius ornatus omnem magnificentiam exuperat.
+\v 28 Fili, mendicam vitam ne degito; mori satius est quam mendicare.
+\v 29 Hominis ab aliena mensa pendentis vita non est habenda vita, qui se ipsum cibis contaminet alienis, id quod peritus vir et doctus cavebit.
+\v 30 Impudentis ori dulcis est mendicatio, sed in eius ventre ardet ignis.
+\c 41
+\cd Mors locupleti amarissima, dulcis afflicto. Nati scelesti a patre nefario. Creaturarum ex terra finis. Doctrinae sublimitas. In luxuriam. Pudoris gratia.
+\p
+\v 1 O mors, quam amara tui recordatio est homini in bonis suis quieto,
+\v 2 homini otioso omniaque prospera habenti et adhuc cibum capere valenti!
+\v 3 O mors, quam convenit tuum fatum homini egenti, effetis viribus decrepito, undique districto, desperanti patientiaque destituto!
+\v 4 Ne formida mortis fatum; memento \f a \fr 41:4 \ft moriendum omnibus.\f*et maiores et minores tuos.
+\v 5 Quod cum sit a Domino omnibus animantibus fatale, cur quod Supremo placet recuses?
+\v 6 Sive decem sive centum sive mille sint anni, nulla est apud ditem vitae defensio.
+\v 7 Nefarii nati sunt improborum nati, et qui in impiorum habitationibus versentur.
+\v 8 Improborum natorum perit hereditas, eorumque posteritatem aeterna comitatur infamia.
+\v 9 Patrem impium est quod accusent nati, qui per eum sint infames.
+\v 10 Hei vobis, homines impii, qui supremi Dei legem reliquistis! Nam sive nascimini, in miseriam nascimini; sive morimini, misera est vestra condicio.
+\v 11 Quaecumque ex terra orta sunt, in terram abibunt; itemque impii ex miseria in exitium.
+\v 12 Hominum corpora lugentur, sed improborum nomen sinistrum delebitur.
+\v 13 Habe curam tui nominis; id enim tibi magis manebit quam auri mille ingentes thesauri.
+\v 14 Bonae vitae aetas finita est, at bonum nomen durat in perpetuum.
+\v 15 Doctrinam placide conservate, nati. Occulta sapientia et thesaurus abditus quid prodest utrumvis?
+\v 16 Praestat homo suam celans stultitiam quam homo suam celans sapientiam.
+\v 17 Ergo in eis quae dicam erubescite; nam quovis quidem pudore teneri non est honestum, \f b \fr 41:17 \ft sunt quaedam in quibus verecundus esse sine perfidia non possis, quae cap. sequenti dicentur.\f*nec ubique probatur fides.
+\v 18 Pudeat vos luxuriae propter patrem et matrem,
+\v 19 mendacii propter principem et potentatum,
+\v 20 delicti propter praesidem et magistratum,
+\v 21 sceleris propter civitatem et populum,
+\v 22 iniuriae propter socium et amicum,
+\v 23 furti propter quem incolis locum et propter divinam \f c \fr 41:23 \ft legis, quae furari vetat.\f*foederis veritatem.
+\v 24 Pudeat et \f d \fr 41:24 \ft hoc in mensa dedecet.\f*panibus inniti cubito, et criminis accepti dative muneris,
+\v 25 et salutatum silere, et meretricem feminam aspicere,
+\v 26 et a cognato vultum avertere, et hereditariam donatamve rem alicui eripere,
+\v 27 et maritam mulierem contemplari, et eius ancillam sollicitare aut ad eius lectum accedere,
+\v 28 et amicis convicium facere, et, postquam donaveris, exprobrare, et quam rem audiveris enuntiare, et arcana dicta patefacere.
+\v 29 Ita vere pudens eris, et tibi omnium hominum conciliabis benevolentiam.
+\c 42
+\cd Uxor mala, insipiens, virgo, pulchritudo. Solis virtus. Nihil Iovam latet. Creaturarum decor, ordo, perfectio.
+\p
+\v 1 \x - \xo 42:1 \xt Levit. 19:15.|link-href="LEV 19:15"\xt* \xt Deut. 1:17.|link-href="DEU 1:17"\xt* \xt 16:19.|link-href="DEU 16:19"\xt* \xt Prov. 24:27.|link-href="PRO 24:27"\xt* \xt Iacob. 2:2.|link-href="JAS 2:2"\xt*\x*At in his verecundus ne esto, neve, indulgendo personae,
+\v 2 peccaveris in Supremi lege ac foedere, in iudicio secundum eum a quo iniuria est iudicando,
+\s3 Vitiosus pudor
+\m
+\v 3 in sociorum viatorumque ratione, in sociorum hereditate partienda,
+\v 4 in librae et ponderum aequitate, in multis paucisve possidendis,
+\v 5 in aequabili venditione mercium, in multa liberum castigatione et mali servi latere cruentando.
+\v 6 Si uxor mala est, convenit claustrum; et ubi multae manus, conclude.
+\v 7 Quidquid committes, id ad numerum pondusque facito;
+\v 8 et quidquid vel dabis vel accipies, in codicem referto.
+\v 9 Insipientem et fatuum castigato, et si quis aetate decrepita cum iuvenibus litiget; et eris vere doctus omnibusque mortalibus acceptus.
+\v 10 Filia patri clam curae est et sollicitudini tantae, ut ea somnum abigat: in iuventute, ne exolescat; in coniugio, ne sit invisa; in virginitate, ne stupretur et in patria domo fiat gravida; viro iuncta, ne delinquat aut ne elocata sit sterilis.
+\v 11 Filiae rigidissimam adhibe custodiam, ne te faciat inimicorum ludibrium, civium fabulam, in populoque famosum, et in vulgus dedecoret.
+\v 12 In nullius hominis pulchritudinem intuere, neve inter feminas sedeto;
+\v 13 nam et a vestibus tinea, et a feminis proficiscitur nequitia.
+\v 14 Satius est cum improbo viro contrahere quam cum muliere proba quidem, sed quae causa sit turpis infamiae.
+\s3 De Dei operibus
+\m
+\v 15 Commemorabo equidem opera Domini, et quae eius facta in eius dictis didici exponam.
+\v 16 Sol lucidus intuetur omnia, estque eius splendore plenum illius opus.
+\v 17 Neque vero dedit hoc sanctis Dominus ut eius omnia exponerent miracula, quae condidit Dominus omnipotens, universitate gloriose stabilienda,
+\v 18 qui profunda mentesque perscrutatur, earumque calliditates pervidet.
+\v 19 Novit enim Dominus quidquid sciri potest, et aevi penetrale aspicit; praeterita futuraque declarat, et arcanorum vestigia detegit.
+\v 20 Eum nulla praeterit cogitatio, nullum verbum latet.
+\v 21 Sapientia praeditus est ita magnifica atque ornata, ut, cum sit et ante aevum et in omne aevum, nec augeatur nec diminuatur nec ullius egeat consilio.
+\v 22 O elegantia eius omnia opera, quorum tantum quasi scintillam spectare licet!
+\v 23 Vivunt haec omnia et durant per aevum, omniaque ad omnes usus oboediunt.
+\v 24 Omnia bina, alterum alteri contrarium, neque quidquam fecit mancum.
+\v 25 Alterum alterius bona confirmat, et quis Dei spectanda gloria satietur?
+\c 43
+\cd Caelestium creaturarum gratia, sublimitas mirifica. Sol, luna, iris, nix, fulgur, nubes, flatus, pruina, ros. Est omnia Deus.
+\p
+\v 1 Sublimitatis ornamentum, puritas aetheris, species caeli, gloriosa visu,
+\s3 Sol
+\m
+\v 2 sol in exortu suo conspicuus exsistens, instrumentum mirabile, opus Supremi,
+\v 3 qui meridianus agros ardore torret, vel eis intolerabili qui fornacem afflant in \f a \fr 43:3 \ft quae igne fiunt.\f*ardoris operibus.
+\v 4 Sol triplo magis montes exurit vapores exhalans igneos, radiisque coruscans praestringit oculos.
+\v 5 Magnus est Dominus qui eum fecit, cuiusque iussu accelerat iter.
+\v 6 Fecit et lunam ut suo tempore exsistat, indicium temporis et saeculi signum.
+\s3 Luna
+\m
+\v 7 A luna festa designantur, lumine eo usque decrescente ut deficiat.
+\v 8 Ab eadem denominatur mensis, eaque accretione mirabili mutatur.
+\s3 Stellae
+\m
+\v 9 In sublimi apparatus est castrensis,
+\v 10 in aethere caelesti refulgens caeli pulchritudo, siderum splendor, lucens ornatus, in supremis Domini locis,
+\v 11 ad cuius sacra iussa stant illa continuo, nec in suis stationibus fatiscunt.
+\s3 Nix
+\m
+\s3 Iris
+\m
+\v 12 \x - \xo 43:12 \xt Gen. 9:14.|link-href="GEN 9:14"\xt*\x*Vide irim, et eius auctorem praedica, quae fulgore venustissima, splendido caelum ambit circulo, Supremi manibus exporrecta.
+\s3 Fulgura
+\m
+\v 13 Idem imperio suo nivem urget, et fulgura suo concitat arbitratu.
+\s3 Grando
+\m
+\s3 Nubes
+\m
+\v 14 Ergo reclusis cellis provolant volucrum more nubes, quas eo pro sua magnitudine cohibente, eliduntur grandinis lapides.
+\s3 Ventus
+\m
+\v 15 Ad eius aspectum concutiuntur montes; ad arbitrium flat Auster.
+\s3 Tonitru
+\m
+\v 16 Eius tonitrui fragor terram tremefacit, et Aquilonis procella
+\s3 Nix
+\m
+\v 17 et venti turbo nivem quasi devolantes spargit aves, cuius lapsus similis est locustarum sidentium,
+\v 18 cuius et candoris pulchritudinem mirentur oculi, et imbrem stupeat animus.
+\s3 Pruina
+\m
+\v 19 Idem pruinam quasi salem fundit humi, quae concreta palos inspicat.
+\s3 Glacies
+\m
+\v 20 Tum frigidus ventus Boreas spirans cogit aquam in glaciem, et in omnem aquae affluentiam sidens, aquam quasi lorica induit,
+\v 21 montes depopulatur, silvas adurit et herbas ut ignis exstinguit.
+\s3 Nebula. Ros
+\m
+\v 22 Omnium praesens remedium est nebula, et ros occurrens post ardorem exhilarat.
+\v 23 Ille aequor mente sua pacat, et in eo plantavit insulas.
+\v 24 Qui mare navigant, narrant eius pericula, quae nos auribus audientes miramur.
+\v 25 Atque illic incredibiles sunt et mirae res, tanta varietas animalium et natura cetorum.
+\v 26 Denique per eum succedit eius opificium, eiusque mandato constant omnia.\f + \fr 43:26 \fq Denique per eum succedit eius opificium. \ft εὐοδοῖ ὁ ἄγγελος αὐτοῦ. Videtur in Hebraeo fuisse מלאכתו, id est ‘opus eius’, quod vertit interpres quasi legeretur מלאכו, hoc est ‘genius eius’, una detracta littera.\f*
+\v 27 Multa licet dicamus, non tamen rem expediemus.
+\v 28 Summa autem dictorum haec est: ipse est omnia.
+\v 29 Laudando quidem quantulum valemus, cum sit ipse maior cunctis suis operibus?
+\v 30 Terribilis est Dominus et permagnus et mirabili potestate.
+\v 31 Collaudantes Dominum quantum potestis extollite, tamen adhuc exuperabit.
+\v 32 In eo extollendo summas vires indefessi impendite, ne sic quidem satisfacturi.
+\v 33 Quis eum vidit, ut exponat, aut quis eum pro eius natura magnificet?
+\v 34 Multa occulta sunt his maiora; pauca enim eius operum didicimus.
+\v 35 Nam fecit omnia Dominus, deditque piis sapientiam.
+\c 44
+\cd Maiores ac viri digni ornandi sunt. Reges, pii Iovae cultores. Henochus, Noa, Abrahamus, Isaacus, Iacobus.
+\s3 Priscorum Israelitarum laudes
+\p
+\v 1 Laudemus sane nobiles viros et nostri generis parentes,
+\v 2 per quos multam sibi gloriam peperit Dominus, quae est eius ab omni aeternitate magnitudo.
+\v 3 Qui in regnis suis dominati sunt, viri potentia celebres; qui ingenii consilio valuerunt; qui prodiderunt oracula;
+\v 4 qui consiliis et publicarum litterarum peritia populo praefuerunt, quorum in doctrina sapienter dicta sunt;
+\v 5 qui concentus musicos excogitarunt; qui scriptorum carmina explanarunt;
+\v 6 homines divites, potestate excellentes, qui domi pacem habuerunt:
+\v 7 omnes hi suis saeculis in gloria fuerunt, suorumque temporum decus.
+\v 8 Eorum sunt qui explicandis \f a \fr 44:8 \ft Psalmis. Nam is liber sic apud Hebraeos inscribitur.\f*laudationibus nomen reliquerunt;
+\v 9 sunt et quorum nulla est memoria, qui perierunt et facti sunt perinde ac si numquam vixissent aut nati fuissent, tum ipsi tum eorum nati post eos.
+\v 10 Hi vero pii sunt homines, quorum virtutes non sunt oblivioni traditae, quorum stirpi permanet bona hereditas,
+\v 11 quorum progenies pacto stat, quorum posteri durant aeternum,
+\v 12 quorum neque progenies neque gloria aboletur umquam,
+\v 13 quorum et corpus cum pace sepultum est et nomen vivit vel ad perpetuitatem,
+\v 14 \x - \xo 44:14 \xt Sup. 39:14.|link-href="SIR 39:14"\xt*\x*quorum sapientiam praedicant populi, quorumque laudes celebrantur in vulgus.
+\s3 Henochus
+\m
+\v 15 \x - \xo 44:15 \xt Gen. 5:24.|link-href="GEN 5:24"\xt* \xt Heb. 11:5.|link-href="HEB 11:5"\xt*\x*Henochus Deo placuit et in paradisum translatus est, exemplum emendandae vitae saeculis.
+\s3 Noa
+\m
+\v 16 Noa perfecte iustus inventus tanti est habitus, ut, cum exstitit diluvium, fuerit orbis reliquiae,
+\v 17 \x - \xo 44:17 \xt Gen. 6:9.|link-href="GEN 6:9"\xt* \xt 7:1.|link-href="GEN 7:1"\xt* \xt Heb. 11:7.|link-href="HEB 11:7"\xt*\x*et cum eo factum sit foedus aeternum, numquam omnes animantes diluvio abolendas esse.
+\s3 Abrahamus
+\m
+\v 18 Abrahamus ille magnus, tot gentium pater, gloria fuit incomparabilis.
+\v 19 \x - \xo 44:19 \xt Gen. 12:3.|link-href="GEN 12:3"\xt* \xt Gen. 17:4.|link-href="GEN 17:4"\xt*\x*Qui Supremi legem exsecutus cum eo venit in foedus,
+\v 20 idque foedus in suo corpore sanxit, et in periclitatione fidelis est inventus.
+\v 21 \x - \xo 44:21 \xt Galat. 3:8.|link-href="GAL 3:8"\xt*\x*Ideoque ille ei iureiurando confirmavit felicitatum iri gentes per eius semen,
+\v 22 \x - \xo 44:22 \xt Gen. 22:16.|link-href="GEN 22:16"\xt*\x*et se eum ad instar pulveris terrae multiplicaturum, eiusque posteros ad astra evecturum,
+\v 23 eisque possessionem daturum ab altero mari ad alterum et a flumine usque ad regionis extremum.
+\s3 Isaacus
+\m
+\v 24 Idem in Isaaco quoque, propter eius patrem Abrahamum, sancivit,
+\s3 Iacobus
+\m
+\v 25 et omnium hominum felicitatem et foedus in Iacobi caput peregit.
+\v 26 Eum favore suo curavit et hereditate donavit, eamque partitus in duodecim tribus divisit.
+\c 45
+\cd Moses, Aharon, eiusque ornamenta, munera. Factiosi in Mosem. Phinees sacerdos. David rex.
+\s3 Moses
+\p
+\v 1 \x - \xo 45:1 \xt Exod. 11:3.|link-href="EXO 11:3"\xt* \xt Actor. 7:20.|link-href="ACT 7:20"\xt*\x*Ex eo virum eduxit pium, cunctis mortalibus acceptum, et Deo et hominibus carum Mosem, cuius felix est memoria.
+\v 2 Hunc \f a \fr 45:2 \ft divis.\f*sanctis gloria aequavit, et hostium terrore magnum fecit.
+\v 3 Ad huius dicta peregit portenta; hunc apud reges honoravit; huic ad populum suum mandata dedit, et splendorem suum ostendit.
+\v 4 Hunc fide sacravit et lenitate, et ex omnibus delegit mortalibus.
+\v 5 Huic suam vocem edidit audiendam, et in caliginem inducto praecepta coram tradidit,
+\v 6 vitalis scientiae legem, ut Iacobeos foedus, ut Israelitas iura sua doceret.
+\s3 Aharon
+\m
+\v 7 \x - \xo 45:7 \xt Exod. 4:28.|link-href="EXO 4:28"\xt*\x*Huic similem Aharonem sanctum evexit, eius fratrem ex tribu Levitica.
+\v 8 Cum quo foedus iniit aeternum, cui populi sacerdotium dedit,
+\v 9 quem ornatu beavit et vestitu nobili amicivit,
+\v 10 quem perfecto decore vestivit et egregio instruxit apparatu, tibialibus, toga et epomide,
+\v 11 \x - \xo 45:11 \xt Exod. 28:35.|link-href="EXO 28:35"\xt*\x*et globulis succinxit aureis crebrisque per circuitum tintinnabulis, quae eo incedente tinnirent et in aede sonitum redderent, quod esset generis eius popularium monumentum.
+\v 12 Vestis sacra auro, hyacintho, purpura opere variegata, cum oraculo iudicii “\sc Claritas et integritas\sc*”,
+\v 13 opere coccinis filis artificioso, pretiosis lapidibus caelatura sigillari auro illigatis, opere gemmarii, quod monumentum esset, inscriptione pro Israeliticarum tribuum numero incisa.
+\v 14 Item aurea imposita cidari corona, sigilli sacri figura, honorificum ornamentum, opus eximium, elegans et oculorum aspectu ornatissimum,
+\v 15 quale ante id nullum umquam factum est,
+\v 16 nec ullus extraneus induit, sed soli eius nati et nepotes in perpetuum, hostiis bis cottidie consumendis perpetuo.
+\v 17 \x - \xo 45:17 \xt Levit. 8:12.|link-href="LEV 8:12"\xt*\x*Eius manus initiavit Moses, eumque sacro inunxit oleo.
+\v 18 Ei sempiterno foedere assignatum est eiusque posteritati, quamdiu caelum durabit,
+\v 19 ut Deo administrent simul et sacra faciant, eiusque populo fausta precentur per eius nomen.
+\v 20 Eum ex omnibus elegit mortalibus, qui Domino libamen, suffitum et suaves odores obmoveret, monumenti ergo, ut suo populo propitiaretur.
+\v 21 Ei suis praeceptis potestatem dedit in iudiciorum constitutionibus, docendi Iacobeos oracula et suam legem Israelitis declarandi.
+\v 22 \x - \xo 45:22 \xt Num. 16:1.|link-href="NUM 16:1"\xt*\x*Adversus eum cum conspirassent alii, et ei furiose ac iracunde inviderent in silvis gregales Dathanis et Abirami Coranaque factio,
+\v 23 Dominus id animadvertens adeo improbavit, ut illi atroci supplicio confecti sint, eosque monstrifice ignis sui flamma consumpsit,
+\v 24 Aharonique gloriam adiecit et hereditatem dedit, \f b \fr 45:24 \ft Aharoniis sacerdotibus.\f*eis frugum primitias dividendo
+\v 25 et primis victum abunde parando, scilicet ut Domini victimis vescerentur, quas ipse tum ei,
+\v 26 tum eius stirpi dedit, ea condicione ut in populi terra patrimonium non haberent
+\v 27 neque possessionem inter populares suos sortirentur, quippe quibus pro hereditatis sorte Dominus esset.
+\s3 Phinees
+\m
+\v 28 Tum Phinees Eleazari filius gloria tertius est,
+\v 29 \x - \xo 45:29 \xt Num. 25:13.|link-href="NUM 25:13"\xt* \xt 1 Mach. 2:54.|link-href="1MA 2:54"\xt*\x*qui religionis studio impulsus, in populi defectione, strenua animi bonitate constiterit, et Israelitis veniam impetrarit.
+\v 30 Quapropter ille ei pacificatoria pactione sanxit antistitem fore sacrorum populique sui, ita ut tum ipse, tum eius progenies sacerdotii amplitudinem obtineret in sempiternum.
+\v 31 \f c \fr 45:31 \ft hanc totam verborum complexionem ex Graeco simul et Latino concinnavi, ut potui; est enim valde depravata.\f*Ceterum qui et Davidi Isaei filio tribus Iudaicae regni, et Aharoni eiusque semini sacerdotii possessionem pactus est, quae ad solos solius posteros perveniret,
+\v 32 is nobis eam det animi sapientiam, ut eius populus iuste regatur, ne illorum bona aboleantur, sed eorum gloria duret apud ipsorum minores.
+\c 46
+\cd Iosua dux populi. Sol per Iosuam immotus. Calebi virtus. Praesides Israelitarum. Samuel vates.
+\s3 Iosua
+\p
+\v 1 Potens bellis Iosua, Nunis filius et Mosis in divinatione successor, fuit magni nominis ad electorum Dei salutem,
+\v 2 dum infestos hostes ulciscitur, ut Israelitas induceret in possessionem.
+\v 3 Quantam est adeptus gloriam vel manibus suis \f a \fr 46:3 \ft in preces.\f*extollendis vel gladio in civitates vibrando?
+\v 4 \x - \xo 46:4 \xt Ios. 10:7.|link-href="JOS 10:7"\xt* \xt 12:13.|link-href="JOS 12:13"\xt*\x*Quis ante eum talis exstitit, utpote cum Domini bella gesserit?
+\v 5 Nonne per eum restitit sol, et dies unus excrevit ad duos?
+\v 6 Cum supremum rerum Praepotentem, hostibus undique urgentibus, invocasset,
+\v 7 ille, eo exaudito, magnus Dominus, vehementis violentaeque grandinis lapidibus ruit in proelium adversus gentem illam,
+\v 8 et in clivo perdidit adversarios, ut gentes illius arma et id bellum contra Dominum geri cognoscerent.
+\s3 Calebus
+\m
+\v 9 \x - \xo 46:9 \xt Num. 14:6.|link-href="NUM 14:6"\xt*\x*Nam rerum Potentem secutus erat, et Mosis temporibus pie se gesserat una cum Calebo Iephonis filio, hosti resistendo, populum a peccando prohibendo et improbitatis fremitum cohibendo.
+\v 10 Atque hi duo ex sescentis peditum milibus evaserunt, ducendi in possessionem, in terram lacte melleque manantem.
+\v 11 \x - \xo 46:11 \xt Ios. 14:11.|link-href="JOS 14:11"\xt*\x*Dedit autem Calebo Dominus eam fortitudinem quae ei usque ad senectutem permansit, ita ut regionis fastigium scanderit, eiusque progenies hereditatem obtinuerit,
+\v 12 ut intellegerent omnes Israelitae quam Dominum sequi sit bonum.
+\v 13 \f + \fr 46:13 \ft Praesides qui iudices dici solent.\f*Praesidum quoque nominatim omnium,
+\v 14 quotquot animo non fuerunt impudico nec a Domino defecerunt, fausta fuerit memoria.
+\v 15 Eorum et ossa suis locis revirescant, et nomen per successiones ad celeberrimos quosque posterorum tradatur.
+\s3 Samuel
+\m
+\v 16 Carus Domino suo Domini vates Samuel reges constituit, et in eius populum principes inunxit.
+\v 17 Ex Domini lege rem publicam administravit, per eiusque fidem subvenit Dominus Iacobeis.
+\v 18 Compertus est vates, et ex fide sua fidus oraculorum interpres agnitus.
+\v 19 \x - \xo 46:19 \xt 1 Reg. 7:1 et deinceps.|link-href="1SA 7:1"\xt*\x*Cumque Domino potenti, hostibus undique prementibus, agno lactante supplicasset,
+\v 20 intonuit de caelo Dominus et ingenti cum strepitu voce sua personuit,
+\v 21 et Tyriorum duces et omnes Palaestinorum principes obtrivit.
+\v 22 Tum antequam in perpetuum obdormiret, testatus est coram Domino atque eius uncto se nihil rei ab ullo mortalium, ne calceos quidem, abstulisse, nec de eo quisquam hominum conquestus est.
+\v 23 Itemque postquam obdormivit, vaticinatus est, et regi ipsius interitum ostendit, ac ex terra oraculum edens verba fecit populi scelus deletum iri.
+\c 47
+\cd Vates Nathan. Rex David inclutus, clarissimus, pius. Filius Solomo, sapiens, pacificus, praedives. Roboamus. Ieroboamus malus.
+\s3 David
+\s3 Nathan
+\p
+\v 1 Post hunc exstitit qui vaticinaretur Nathan tempore Davidis.
+\v 2 \x - \xo 47:2 \xt 2 Reg. 12:1 et deinceps.|link-href="2SA 12:1"\xt*\x*David tamquam adeps ex hostia pro salute, sic ex Israelitis secretus fuit.
+\v 3 Cum leonibus quasi cum haedis lusit, cumque ursis quasi cum ovillis agnis.
+\v 4 Annon iuvenis adhuc gigantem interemit,
+\v 5 et populi dedecus abolevit, admota ad fundae silicem manu et Goliathi fastu deiecto?
+\v 6 Invocaverat enim Dominum supremum, qui ei id dextrae robur dedit, ut potentem bello virum tolleret, suorumque popularium cornu extolleret,
+\v 7 atque ita eum inter tot legiones cohonestavit, et divinis laudibus celebravit, delato ad eum gloriae diademate.
+\v 8 Nam hostes undique obtrivit, et adversarios Palaestinos profligavit, fracto ad hunc diem eorum cornu.
+\v 9 In omni opere suo gratias supremo numini honorifica oratione egit;
+\v 10 creatorem suum Deum, qui sibi adversus hostes potestatem dedisset, toto pectore celebravit amavitque,
+\v 11 et cantores ante aram, suavibus ad eorum modos carminibus compositis, instituit (qui suis cantibus laudes cottidie dicerent).
+\v 12 Festis addidit decorem, et ad summum exornavit sollemnia, quibus sanctum Dei nomen collaudarent et usque a mane sacrarium personarent.
+\v 13 (Eius peccata delevit Dominus, eiusque cornu in perpetuum erexit, et ei regnum et maiestatis in Israelitis solium pactus est.)
+\s3 Solomo
+\m
+\v 14 \x - \xo 47:14 \xt 3 Reg. 4:21 et deinceps.|link-href="1KI 4:21"\xt*\x*Huic successit prudens filius Solomo, qui per eum late viguit, et pacato tempore, idque gloriose, regnavit,
+\v 15 cum Deus ei omnia undique pacasset, ut ipsius nomini aedem statueret et sacrarium pararet in perpetuum.
+\v 16 Quam sapiens in iuventute tua fuisti et fluminis in morem prudentia refertus!
+\v 17 Totum orbem operuit animus tuus, et sententiarum ambagibus implevit.
+\v 18 Ad insulas procul tuum nomen pervenit, et pace tua carus fuisti.
+\v 19 Te in carminibus et proverbiis et sententiis et interpretationibus admiratae sunt nationes in Domini Dei nomine, qui Israelitarum Deus vocatur.
+\v 20 Tu aurum quasi stannum congessisti, et argenti, quantum si plumbum esset, comparasti.
+\v 21 Verum dum latera ista mulieribus acclinas et isto corpore subigeris,
+\v 22 inussisti gloriae tuae maculam, semenque tuum profanasti, quo supplicium tuis natis conflasti, amentiaque tua causa fuisti ut angerentur,
+\v 23 diviso imperio et ex Ephraimitis exorso regno contumaci.
+\v 24 Sed Dominus suam erga opera sua clementiam numquam omiserit aut perdiderit; numquam electi sui nepotes deleverit aut amatoris sui progeniem sustulerit.
+\v 25 Itaque Iacobo reliquias et Davidi ex ipso stirpem dedit.
+\v 26 Igitur Solomo, ubi cum maioribus requievit,
+\s3 Roboamus
+\m
+\v 27 reliquit post se ex semine suo \f a \fr 47:27 \ft manifesto dementem.\f*populi dementiam, expertemque prudentiae Roboamum,
+\s3 Ieroboamus
+\m
+\v 28 \x - \xo 47:28 \xt 3 Reg. 12:10.|link-href="1KI 12:10"\xt*\x*qui consilio suo populum abalienavit, et Ieroboamum Nabati filium, qui Israelitis peccandi causa fuit et Ephraimitis flagitii viam tradidit.
+\v 29 Quorum tot peccata exstiterunt, ut eos patria sua expellerent, adeoque omne flagitiorum genus exquisiverunt,
+\v 30 ut eos saevum invaserit supplicium, quo tot peccata luerent.
+\c 48
+\cd Vates igneus Elias, oratione potens, ad caelum sublatus. Elisaeus, Ezechias. Senacheribus. Ezechiae pietas. Esaias vates magnus.
+\s3 Elias
+\p
+\v 1 \x - \xo 48:1 \xt 3 Reg. 17:1.|link-href="1KI 17:1"\xt*\x*Igitur exstitit Elias, vates igneus, oratione facis in morem ardente.
+\v 2 Qui eis gravem invexit famem, eosque severitate sua redegit ad paucos, quod Domini praecepta sustinere non possent.
+\v 3 Is Domini iussu caelum continuit, ignemque ter de caelo deduxit.
+\v 4 Quantam gloriam adeptus es, Elia, tuis miraculis? Ecquis se tibi parem gloriari potest?
+\v 5 Qui Supremi iussu mortuum ex leto atque Orco excitasti;
+\v 6 qui reges in exitium et nobiles ex sede sua deturbasti, eorumque potentiam facile fregisti;
+\v 7 qui in Sina Domini obiurgationem et in Horebo ultrices sententias audivisti;
+\v 8 qui reges ad vicem rependendam et successuros tibi vates unxisti;
+\v 9 \x - \xo 48:9 \xt 4 Reg. 2:11.|link-href="2KI 2:11"\xt*\x*qui sublatus es ignea procella, in curru igneorum equorum;
+\v 10 qui reprehensionibus in certa tempora destinatus es ad sedandam iram iudicii Domini, antequam saeviatur, et \f a \fr 48:10 \ft Malach. ult. de Iohanne Baptista.\f*ad reconciliandum patris animum filio, Iacobeasque tribus constabiliendas.
+\v 11 Beati qui te viderint et cum caritate obdormiverint;
+\v 12 etenim nos \f b \fr 48:12 \ft ita beati erunt qui cum caritate vixerint.\f*reviviscemus.
+\s3 Elisaeus
+\m
+\v 13 Huius Eliae, procella circumfusi, spiritu repletus est Elisaeus, qui suo tempore a nullo principe perculsus neque cuiusquam potestate subiectus est, omni ratione invictus.
+\v 14 Quin vita defuncti corpus vatem egit; cumque edidisset ille in vita prodigia, etiam in obitu mira sunt eius opera.
+\v 15 Sed ne sic quidem ad sanitatem rediit populus, nec a suis peccatis destiterunt, eo usque ut ex patrio solo abacti toto orbe dispersi sint,
+\v 16 relicto exiguo popello et principe in domo Davidis, quorum tamen partim ad Dei voluntatem se gesserunt, partim multa peccarunt.
+\s3 Ezechias
+\p
+\v 17 Ezechias munivit urbem suam et in eam induxit aquam;
+\v 18 cavavit ferro scopulum, et fontes, aquae gratia, construxit.
+\v 19 \x - \xo 48:19 \xt 4 Reg. 18:13.|link-href="2KI 18:13"\xt*\x*Huius tempore Senacheribus expeditionem fecit, misitque Rabsacem, qui contra Sionem et manum extulit et superbe gloriatus est.
+\v 20 Tunc illi et animis et manibus perculsi parturientium ritu dolentes, misericordem Dominum, passis ad eum manibus, implorarunt.
+\v 21 Et Sanctus ille de caelo protinus eos exaudivit,
+\v 22 nec eorum memor peccatorum hostibus eos dedidit,
+\v 23 \x - \xo 48:23 \xt 4 Reg. 19:34.|link-href="2KI 19:34"\xt* \xt Esa. 37:36.|link-href="ISA 37:36"\xt*\x*sed interprete sancto vate liberavit, concisis Assyriorum castris et a Domini angelo profligatis.
+\v 24 Gessit enim se Ezechias ad Domini arbitrium, tenuitque parentis sui Davidis vivendi viam,
+\s3 Esaias
+\m
+\v 25 quam praeceperat Esaias, vates ille magnus et in divinatione fidelis, cuius tempore retrocessit sol, vitamque regis ampliavit.
+\v 26 Is magno spiritu vidit ultima, et lugentes in Sione consolatus est;
+\v 27 olim futura et abdita demonstravit, priusquam evenirent.
+\c 49
+\cd Iosiae gratia, dexteritas. Degeneres Iudaeae reges. Ieremias, Ezechiel vates. Zorobabel, Iosua, Nehemias ac patres principes.
+\s3 Iosias
+\p
+\v 1 \x - \xo 49:1 \xt 4 Reg. 23:1.|link-href="2KI 23:1"\xt*\x*Iosiae memoria, quasi quaedam suffiminis compositio confecti arte unguentarii,
+\v 2 in omnium ore dulcis est ut mel aut ut musica in vinoso convivio.
+\v 3 Is in emendando populo dexteritate usus sustulit nefaria flagitia.
+\v 4 Animo fuit bene erga Dominum composito, et sceleratorum tempore pietatem composuit.
+\v 5 Praeter Davidem, Ezechiam et Iosiam omnes relicta Supremi lege deliquerunt.
+\v 6 Degeneres Iudaeae reges suum cornu aliis, suam gloriam extraneae genti prodiderunt.
+\s3 Ieremias
+\m
+\v 7 Quae lectam urbem sacrarii cremavit, eiusque semitas desolavit, ut fuerat a Ieremia praedictum.
+\v 8 \x - \xo 49:8 \xt Ier. 1:5|link-href="JER 1:5"\xt* \xt et 38:6.|link-href="JER 38:6"\xt*\x*Hunc enim laeserant, cum ab utero vates consecratus esset ad exstirpandum et affligendum et perdendum,
+\v 9 itemque ad exstruendum ac plantandum.
+\s3 Ezechiel
+\m
+\v 10 \x - \xo 49:10 \xt Ezech. 1:4.|link-href="EZK 1:4"\xt*\x*Est et Ezechiel is qui splendoris visum vidit, quod ei in cheruborum curru ostensum est.
+\v 11 Is enim et \f a \fr 49:11 \ft Israelitis nimbum, hoc est, hostes minatus est.\f*in nimbo memoravit hostes et recta incedentes via erexit.
+\v 12 Duodecim quoque vatum ossa ex suo loco revirescant (eorum fausta sit et felix memoria, qui Iacobeos consolati sint et spe fida defenderint).
+\s3 Zorobabel
+\m
+\s3 Duodecim vates
+\m
+\v 13 \x - \xo 49:13 \xt Agg. 2:3.|link-href="HAG 2:3"\xt*\x*Zorobabelem vero quo pacto praedicem, qui fuerit quoddam quasi sigillum in Israelis manu dextra?
+\s3 Iosua Iosedeci filius
+\m
+\v 14 Item Iosuam Iosedeci filium, qui tempore suo instauravere templum
+\v 15 aedemque sacram Domino exstruxerunt, sempiternae gloriae destinatam.
+\s3 Henochus
+\m
+\s3 Nehemias
+\m
+\v 16 \x - \xo 49:16 \xt Sup. 44:15.|link-href="SIR 44:15"\xt*\x*\x - \xo 49:16 \xt Nehem. 7:1.|link-href="NEH 7:1"\xt*\x*\x - \xo 49:16 \xt 2 Esd. 1:1.|link-href="NEH 1:1"\xt*\x*Inter eximios est et Nehemias, diuturnae memoriae, qui nobis collapsos erexit muros, portasque et claustra posuit, et complanatas domos nostras erexit.
+\s3 Iosephus
+\m
+\v 17 \x - \xo 49:17 \xt Gen. 50:18.|link-href="GEN 50:18"\xt*\x*Iam vero Henocho par in terris exstitit nemo, quippe qui sit sublatus ex terris;
+\v 18 ne Iosepho quidem, fratrum duci, populi praesidio, cuius ossa reposita sunt.
+\s3 Adamus
+\m
+\s3 Semus et Sethus
+\m
+\v 19 Semus et Sethus inter homines gloria excelluerunt, sed omnium in rerum natura animalium princeps exstitit Adamus.
+\c 50
+\cd Pontifex Simon illustris, pius, sacerdos. Aharoniorum cantus pro Iova laudibus ornando. Agendae Iovae gratiae. Invisi populi Samariae, Sichimis, Palaestinae. Ecclesiastici libri scriptor. Praedicandus Deus.
+\s3 Simon pontifex
+\p
+\v 1 Simon Oniae filius pontifex aedem in vita sua instauravit, et templum suo tempore firmavit.
+\v 2 Ab eoque duplex altitudo fundata est, celsum munimen templo circumiectum.
+\v 3 Huius tempore conceptaculum aquae, hoc est lacus aeneus, tertia circiter parte minutum est.
+\v 4 Hic popularium suorum curam contra casus adversos gessit, urbemque adversus obsidionem firmavit.
+\v 5 Quanto vero erat in honore, cum versaretur in populo, egressus extra templi velum,
+\v 6 quasi stella matutina per mediam nubem,
+\v 7 sicuti suis plena diebus luna lucet,
+\v 8 ut sol Supremi templum collustrans, utque iris in splendidis refulgens nubibus,
+\v 9 ut flos rosarum verno tempore, ut apud aquae rivos lilia,
+\v 10 ut turis surculus aestivo tempore, ut ignis et tus in foculo,
+\v 11 ut vas auro solidum, omni gemmarum genere exornatum,
+\v 12 ut elegans ac fructifera olea, utque cupressus ad nubes usque procera,
+\v 13 cum nobilem illam vestem sumebat perfectumque decus induebat, et in sacri altaris ascensu sacrarii ambitum condecorabat!
+\v 14 Cum vero ex sacerdotum manibus frusta accipiebat et ad arae focum fratrum corona cinctus astabat, similis erat natae in Libano cedri,
+\v 15 illis quasi palmarum stirpibus, et omnibus Aharoniis cum suo splendore circumstantibus, et Domini fertum manu tenentibus, coram universo coetu Israelitarum.
+\v 16 Igitur rem divinam ad aram faciens, Supremo omnipotenti munus obmovendo, admota paterae manu libabat uvae sanguinem,
+\v 17 fundens ad arae radices, suavem odorem summo omnium regi.
+\v 18 Tunc exclamare Aharonii, et ductilibus strepentes tubis magna voce personare, quod esset apud Supremum monumento.
+\v 19 Tunc universus populus communiter properans pronus humi procidere, Dominum suum adorando, omnipotentem Deum supremum,
+\v 20 cum quidem cantores Deum cum multo dulcissimi carminis sonore collaudarent,
+\v 21 populo Supremum clementem Dominum precibus interpellante, donec Domini cultus peractus esset atque illi rem divinam absolvissent.
+\v 22 Tunc ille descendebat, manusque suas in totum Israelitarum conventum extollebat, Domino suis ipse labris gratias agens et in eius nomine glorians.
+\v 23 Deinde preces ad Supremi favorem impetrandum iterabat.
+\v 24 Quamobrem agite cuncti Deo gratias, Deo prorsus magnifico, qui nostrum aevum ab utero matris evehit et erga nos utitur sua clementia.
+\v 25 Det nobis animi laetitiam, faciatque ut nostris temporibus pax sit in Israelitis, ut priscis temporibus,
+\v 26 ut rata sit eius erga nos clementia, et nos nostro tempore liberet.
+\v 27 Duabus tribusve gentibus infensus est animus meus, quae gentes non sunt:
+\v 28 incolis montis \f a \fr 50:28 \ft Latine Seir.\f*Samariae, incolis Palaestinae et stulto populo Sichimis habitanti.
+\v 29 Doctrinam prudentiae scientiaeque exaravit in hoc libro Iosua Sirachi filius, Eleazari nepos Hierosolymitanus, qui animi sui sapientiam effudit.
+\v 30 Felix qui in his versabitur, et his memoriae mandatis sapiens erit.
+\v 31 Nam haec si fecerit, ad omnia valebit; ponet enim in Domini luce vestigia (\dc qui sapientia pios imbuit.\dc*
+\v 32 \dc Praedicetur Deus in perpetuum.\dc*) Etiam atque etiam.
+\c 51
+\cd Ad Iovam Sirachi precatio et gratiarum actio, in maledicos, assentatores. Sapientiae studium, assecutio, laudationes. Ad pietatem invitatio.
+\esb
+\p Iosuae Sirachi filii precatio.
+\esbe
+\p
+\v 1 Ago tibi gratias, Domine rex; te laudo, Deum servatorem meum.
+\v 2 Ago tuo nomini gratias, qui mihi defensor fueris et adiutor
+\v 3 meumque corpus ab interitu et calumniatricis linguae decipula liberaveris,
+\v 4 qui mihi adversus falsiloqua labra contraque adversarios auxilium tuleris
+\v 5 meque pro tua tanta clementia tantoque nomine liberaveris a rictibus ad vorandum paratis, ab eorum manu qui mihi vitam eripere conabantur,
+\v 6 a tot, in quibus eram, angustiis, ab ignis circumiecti suffocatione et ex medio igne, ita ut eo non arserim,
+\v 7 ab imo Orci barathro, et impura lingua falsaque apud regem criminatione, et iniustae linguae calumnia.
+\v 8 Ad mortem paene venerat, et prope imum Orcum erat anima vitaque mea;
+\v 9 tenebar undique, nec erat qui succurreret, et intuenti mihi in humanum auxilium nullum erat.
+\v 10 Ergo tuae clementiae, Domine, priscorumque factorum recordatus, qui te fretos liberes et ab hostium iniuria tueare, supplex a terra sursum versus, ut a morte defenderer, oravi,
+\v 11 Dominum \f a \fr 51:11 \ft Messiae quem Dominum suum vocat, ut David \+xt Psal. 110|link-href="PSA 110"\+xt* et \+xt Dan. 9|link-href="DAG 9"\+xt*.\f*Domini mei patrem invocans ne me adverso tempore desereret, cum nullum esset contra superbos auxilium.
+\v 12 Laudabo nomen tuum assidue, agendisque gratiis cantabo.
+\v 13 Itaque auditae sunt meae preces; conservasti enim me ab interitu et periculoso tempore liberasti.
+\v 14 Hanc ob rem tibi gratias ago, te laudo, tuumque nomen, Domine, celebro.
+\v 15 Iuvenis adhuc, antequam errarem, sapientiam precibus aperte petii;
+\v 16 eam et ante templum oravi, et ad extremum conquiram, in modum maturescentis uvae florentem.
+\v 17 Ea delectatus est meus animus, meusque pes recta ingressus est.
+\v 18 Hanc a pueris vestigavi, et paulisper admota aure admisi, multamque doctrinam comparavi.
+\v 19 In qua progressus habens, ei qui mihi sapientiam dedit honorem tribuam.
+\v 20 Eam enim exsequi statui, nec me honestatem sequi pudebit.
+\v 21 Ad eam animo contendi, perpensisque meis actionibus, passis sursum manibus, animi mei errores agnovi, eumque ad sapientiam composui,
+\v 22 et bene erga eam ab initio animatus, eam expurgatus inveni, ideoque non deserar.
+\v 23 Eam ferventi pectore quaesivi, itaque rem bonam comparavi.
+\v 24 Dedit mihi praemio linguam Dominus, qua eum laudem.
+\v 25 Accedite ad me, imperiti, inque domo disciplinae versamini.
+\v 26 Quid cunctamini, et quid ad haec dicitis, cum tantopere sitiant animi vestri?
+\v 27 Aperto ore verba feci: comparate vobis sine pretio sapientiam.
+\v 28 Cervicem iugo subdite, et animo doctrinam admittite, quam invenire in promptu est.
+\v 29 Videte vestris oculis me et parum laborasse et multam comparasse requietem.
+\v 30 \f b \fr 51:30 \ft multo plus proderit quam quanti constiterit.\f*Comparate magna argenti copia doctrinam, et per eam multum auri quaeretis.
+\v 31 Laetentur animi vestri in illius clementia, nec vos eius laudationis pudeat.
+\v 32 Fungimini officio vestro ante \f c \fr 51:32 \ft scilicet mercedis.\f*tempus, et ille vobis solvet suo tempore mercedem.

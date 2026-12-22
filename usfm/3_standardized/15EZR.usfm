@@ -1,0 +1,368 @@
+\id EZR Biblia sacra, Sebastiano Castellione interprete - 1697 edition, transcribed from page images, corrected and standardized
+\usfm 3.0
+\ide UTF-8
+\rem Source: Biblia sacra ex Sebastiani Castellionis interpretatione ... Frankfurt/Leipzig: Fritsch, 1697 (folio); MDZ bsb10212493, images 308, 309, 310, 311, 312, 313, 314.
+\rem Standardized (stage 3) following docs/standardization-policy.md: modern spelling (Oxford Latin Dictionary families, Lewis & Short), i for j, u/v by sound, modern capitals, punctuation and quotation marks; no diacritics or ligatures.
+\h Esdrae liber I
+\toc1 Esdrae liber I
+\toc2 Esdrae liber I
+\toc3 1 Esd
+\mt1 Esdrae lib. I
+\is Argumentum in primum librum Esdrae
+\ip Iudaeorum liberatio per Cyrum. Reduces cum Zorobabele. Sacrificia in ara nova. Adversarii pravi contra instauratores. Artaxerxes imperat abstinendum a templi instauratione. Darius contra iubet. Pascha. Reduces cum Esdra. Uxores extraneae. Esdrae piae lacrimae.
+\c 1
+\cd Cyri divinus instinctus de instaurando Hierosolymae fano, edictum. Restituta vasa.
+\s3 Cyrus Iudaeos Hierosolymam remittit
+\p
+\v 1 \x - \xo 1:1 \xt Ier. 25:12.|link-href="JER 25:12"\xt* \xt 29:10.|link-href="JER 29:10"\xt* \xt 2 Par. 36:22.|link-href="2CH 36:22"\xt* \xt 3 Esdr. 2:1.|link-href="1ES 2:1"\xt*\x*Anno primo Cyri Persarum regis, ut accideret id quod Iova Ieremiae ore praedixerat, Cyrus Persarum rex, instinctu Iovae, edictum in toto imperio suo promulgavit, idque scriptum hoc modo:
+\v 2 “Sic dicit Cyrus Persarum rex: ‘Omnia mihi orbis terrarum regna dedit Iova Deus caelestis, idemque mihi construendum sibi templum Hierosolymis in Iudaea mandavit.
+\v 3 Si quis omnino in vobis est qui sit ex illius populo, proficiscatur sane, secundo eius Deo, Hierosolymam, quae est in Iudaea, ad instaurandum templum Iovae Dei Israelitarum, qui Deus est Hierosolymis.
+\v 4 Atque omnes reliquos ex omnibus locis ubi peregrinantur iuvent ipsorum conterranei argento, auro, facultatibus et bestiis, praeter voluntaria munera ad fanum Hierosolymitanum.’”
+\p
+\v 5 Tum Iudaearum et Beniamiticarum familiarum primarii, et sacerdotes et Levitae, quicumque divinitus excitabantur, sese ad proficiscendum pararunt, ad instaurandum Iovae templum Hierosolymitanum.
+\v 6 Eisque opitulati sunt omnes finitimi argentea aureaque supellectile, facultatibus, bestiis et strenis, praeter omnia quae ultro collata sunt.
+\s3 Vasa Hierosolymam reportata
+\p
+\v 7 Tum Cyrus Persarum rex templi Iovae vasa, quae Nabuchodonosor Hierosolymis exportata in dei sui templo posuerat,
+\v 8 deprompsit per Mithridatem quaestorem suum, qui ea Sasbasari Iudaeae praesidi numeravit, quorum quidem numerus hic est:
+\v 9 phialae aureae triginta, argenteae mille, cultri undetriginta,
+\v 10 scyphi aurei triginta, scyphi argentei secundarii quadringenti decem, vasa alia mille.
+\v 11 Omnium aureorum argenteorumque vasorum summa est quinque milia quadringenta, quae omnia Sasbasar cum his qui ex captivitate discedebant, Babylone Hierosolymam deportavit.
+\c 2
+\cd Redeuntium Hierosolymam duces. Collata pro fano dona.
+\s3 Qui Hierosolymam cum Zorobabele redierint
+\p
+\v 1 Atque hi sunt provinciales qui ex captivis, quos Nabuchodonosor Babyloniae rex Babylonem deportaverat, discesserunt, et Hierosolymam et in Iudaeam sua quique in oppida redierunt.
+\v 2 \x - \xo 2:2 \xt 2 Esdr. 7:6.|link-href="NEH 7:6"\xt* \xt 3 Esdr. 5:4.|link-href="1ES 5:4"\xt*\x*Qui quidem venerunt cum Zorobabele, Iesua, Nehemia, Saraia, Reeleia, Mardochaeo, Belsane, Mesphare, Begvai, Rehumo et Baana. Hominum, inquam, Israelitarum numerus hic est.
+\v 3 A Pharoso orti duo milia centum septuaginta duo.
+\v 4 A Sephatia trecenti septuaginta duo.
+\v 5 Ab Ara septingenti septuaginta quinque.
+\v 6 A Phahathmoabo ex Iesuaioabi natis duo milia octingenti duodecim.
+\v 7 Ab Elamo mille ducenti quinquaginta quattuor.
+\v 8 A Zattu nongenti quadraginta quinque.
+\v 9 A Zachaeo septingenti sexaginta.
+\v 10 A Bani sescenti quadraginta duo.
+\v 11 A Bebai sescenti viginti tres.
+\v 12 Ab Azgado mille ducenti viginti duo.
+\v 13 Ab Adonicamo sescenti sexaginta sex.
+\v 14 Ab Begvai duo milia quinquaginta sex.
+\v 15 Ab Adine quadringenti quinquaginta quattuor.
+\v 16 Ab Atere ex Ezechia nonaginta octo.
+\v 17 A Besai trecenti viginti tres. A Iora centum duodecim.
+\v 18 Ab Hasumo ducenti viginti tres.
+\v 19 A Gibbare nonaginta quinque.
+\v 20 A Bethlehemo centum viginti tres.
+\v 21 Netophaenses quinquaginta sex.
+\v 22 Anathothenses centum viginti octo.
+\v 23 Ab Azmavetho orti quadraginta duo.
+\v 24 A Cariathiarimo Cephirani et Berothenses septingenti quadraginta tres.
+\v 25 Ab Harama et Gaba sescenti viginti unus. Machamantini centum viginti duo.
+\v 26 Bethelenses et Haienses ducenti viginti tres.
+\v 27 A Nebone orti quinquaginta duo.
+\v 28 A Magbi centum quinquaginta sex.
+\v 29 Ab Elamo altero mille ducenti quinquaginta quattuor.
+\v 30 Ab Harimo trecenti viginti.
+\v 31 A Lodhadide et Onone septingenti viginti quinque.
+\v 32 A Hierichunte trecenti quadraginta quinque.
+\v 33 A Senaa tria milia sescenti triginta.
+\v 34 Sacerdotes a Iadaia orti ex stirpe Iesuae nongenti septuaginta tres.
+\v 35 Ab Emmere mille quinquaginta duo.
+\v 36 A Phashure mille ducenti quadraginta septem.
+\v 37 Ab Harimo mille septendecim.
+\v 38 Levitae Iesua et Cadmiele ex Odaviae natis prognati septuaginta quattuor.
+\v 39 Cantores ex Asapho orti centum viginti octo.
+\v 40 A ianitoribus orti, a Sellumo, ab Atere, a Talmone, ab Accubo, ab Hatita, a Sobai, in summa centum triginta novem.
+\v 41 Dediticii prognati Siha, Hasupha, Tabbaotho,
+\v 42 Ceroe, Siaa, Phadone,
+\v 43 Lebana, Hagaba, Accubo,
+\v 44 Hagabo, Samlai, Hanane,
+\v 45 Giddele, Gahare, Raaia,
+\v 46 Rasine, Necoda, Gazamo,
+\v 47 Oza, Phasea, Besai, Asna,
+\v 48 Munimo, Nephusimo, Bacbuco,
+\v 49 Hacupha, Harhure, Baslutho,
+\v 50 Mahira, Harsa, Barcomo,
+\v 51 Sisara, Thama, Nasia, Hatipha;
+\v 52 tum Solomoniis prognati, Sotai, Sopheretho, Pharuda,
+\v 53 Iaala, Darcone, Giddele,
+\v 54 Saphatia, Hattile, Phochereto,
+\v 55 Sebaimenses, ex Ami.
+\v 56 Quorum omnium dediticiorum et Solomoniis prognatorum summa est trecenti nonaginta duo.
+\v 57 A Thelmela autem profecti, Thelharsa, Cherubus, Addan et Emmer,
+\v 58 non potuere suam familiam et stirpem ostendere an ex Israelitis essent.
+\v 59 Dalaiae, Tobiae et Necodae posteri sescenti quinquaginta duo.
+\v 60 Ex sacerdotum genere autem orti ab Habaia, Haccoso, Berzellaeo,
+\v 61 qui ducta de Berzellaei Galaaditae filiabus uxore, in illud nomen concesserat,
+\v 62 hi, inquam, cum suae stirpis codicem scrutati non exstarent, abdicati sunt sacerdotio,
+\v 63 vetiti ab Atersatha vesci sacrosanctis, donec exsisteret pontifex \f a \fr 2:63 \ft qui ex Dei oraculo (adhibito Aharonis monili, in quo “Claritas et integritas” scriptum erat) sciscitaretur an illi ex sacerdotum genere essent.\f*claritatis et integritatis.
+\v 64 Totius omnino multitudinis summa erat quadraginta duo milia trecenti sexaginta,
+\v 65 praeter eorum servos et ancillas, qui erant septem milia trecenti triginta septem, et in his cantores et cantrices ducenti.
+\v 66 Eorum equi septingenti triginta sex, muli ducenti quadraginta quinque,
+\v 67 cameli quadringenti triginta quinque, asini sex milia septingenti viginti.
+\v 68 Ex familiarum autem primariis, cum ad Iovae templum Hierosolymitanum venissent,
+\v 69 fuere qui ad fanum in integrum restituendum sua sponte conferrent pro viribus ad operis impensas, auri drachmarum unum et sexaginta milia, argenti minarum quinque milia et sacerdotales tunicas centum.
+\v 70 Consederunt autem sacerdotes et Levitae et plebeii cantoresque et ianitores et dediticii in suis oppidis, itemque omnes Israelitae in suis oppidis.
+\c 3
+\cd Ara nova et sacrificia. Templi instauratio. Praefecti ad opus intenti.
+\s3 Instauratur ara, et fiunt sacrificia
+\p
+\v 1 Iamque propinquante mense septimo, cum Israelitae suis degerent in oppidis, convenit totus ad unum populus Hierosolymam.
+\v 2 Et Iesua Iosedeci filius eiusque cognati sacerdotes, et Zorobabel Salathielis filius eiusque cognati, aram Dei Israelitarum institerunt construere ad facienda in ea solida sacrificia, ut in divini Mosis lege praescriptum est.
+\v 3 Instructaque in suis fundamentis ara, quamvis impendente eis terrore a ceterarum regionum nationibus, fecerunt in ea solida Iovae sacrificia, videlicet matutina et vespertina.
+\v 4 Et umbraculorum festum ex praescripto egerunt, et cottidiana solida sacrificia ad numerum, ut cuiusque diei ritus atque ratio postulabat, fecerunt.
+\v 5 Deinde iuge solidum sacrificium et noviluniorum et omnium Iovae consecratarum sollemnitatum et omnium qui Iovae sua sponte libabant.
+\v 6 A primo die mensis septimi coeperunt Iovae solida facere sacrificia, nondum fundato Iovae fano.
+\v 7 Itaque pecuniam dederunt lapicidis et fabris, et cibum potionemque et oleum Sidoniis et Tyriis, ob vehendam cedrinam materiem ex Libano ad mare Ioppicum, ut eis erat a Cyro Persarum rege concessum.
+\s3 Incipit instaurari templum
+\p
+\v 8 Anno autem secundo adventus eorum ad fanum Hierosolymitanum, mense secundo, aggressi negotium Zorobabel Salathielis et Iesua Iosedeci filius, reliquique eorum consanguinei sacerdotes et Levitae, et quotquot Hierosolymam ex captivitate venerant, Levitas eos qui vicesimum aetatis annum excesserant urgendo operi templi Iovae praefecerunt.
+\v 9 Fueruntque pariter intenti Iesua cum suis filiis et cognatis, Cadmiel eiusque filii Iuda prognati, ad instandum iis qui in fano opus faciebant, necnon Henadabo nati eorumque filii et cognati Levitae.
+\v 10 Cumque iacerentur a structoribus fundamenta cellae Iovae, statuerunt indutos sacerdotes cum tubis et Asapho prognatos Levitas cum cymbalis, ad Iovam auctore Davide Israelitarum rege laudandum.
+\v 11 Atque his Iovae bonitatem et aeternam erga Israelitas clementiam cum laudum celebratione cantantibus, in hac Iovae laudatione iaciendis templi Iovae fundamentis, universus ingenti strepitu populus personabat.
+\v 12 Sed multi sacerdotum et Levitarum et familiarum primarii senes, qui prius templum viderant, cum hoc templum spectantibus ipsis fundaretur, flebant ingenti voce;
+\v 13 rursumque multi cum laeto strepitu clamorem edebant, ita ut hominum laetitiae sonus a flebili voce non discerneretur, illis ingentem sonitum voce procul audienda reddentibus.
+\c 4
+\cd Adversarii contra fani instauratores. Impedita fabricatio. Ad Artaxerxem adversarii. Persuasus male rex contra pios.
+\s3 Adversarii volunt ad aedificationis templi societatem admitti
+\p
+\v 1 Postquam Iudaeorum et Beniamitarum adversarii audivere Iovae Israelitarum Dei fanum a captivis instaurari,
+\v 2 Zorobabelem et familiarum principes adeunt et ad aedificationis societatem admitti postulant: sese enim eiusdem cum illis Dei studiosos esse, eique ab Esarhaddonis Assyriae regis tempore, a quo eo deducti fuissent, sacrificare.
+\p
+\v 3 Quibus Zorobabel et Iesua reliquique Israeliticarum familiarum primarii respondent non esse sui Dei templum ab illis simul et a se construendum, sed unos se Iovae Israelitarum Deo simul esse aedificaturos, quemadmodum ipsis esset a Cyro Persarum rege mandatum.
+\s3 Impeditur templi instauratio
+\m
+\v 4 Ita factum est ut incolae Iudaeos impedirent et ab aedificando deterrerent
+\v 5 atque in eos consultores subornarent, qui eorum consilium dissolverent, toto tempore Cyri Persarum regis, usque ad regnum Darii Persarum regis.
+\v 6 Atque in initio regni Assueri scripserunt adversus Iudaeos et Hierosolymitanos criminationem.
+\v 7 \x - \xo 4:7 \xt 3 Esdr. 2:16.|link-href="1ES 2:16"\xt*\x*Ac temporibus Artaxerxis scripsit Bislamus, Mithridates, Tabeel et reliqui eius collegae ad Artaxerxem Persarum regem epistulam et litteris et sermone Syriaco.
+\v 8 Item Rehumus rationum magister et Samsais scriba epistulam contra Hierosolymitanos scripserunt ad Artaxerxem regem in hunc modum.
+\v 9 Exemplar epistulae, quam tum ad eum miserunt Rehumus rationum magister, Samsais scriba et reliqui eius societatis Dinaei, Apharsathacaei, Tarphelaei, Apharsaei, Arcavaei, Babylonii, Susanechaei, Deani, Elamitae et reliquae nationes,
+\v 10 quas Asenaphar ille magnus et celebris transtulerat et in urbibus Samariae collocaverat, reliquique in Syria et Chananaea degentes:
+\s3 Adversariorum epistula ad Artaxerxem de impedienda Hierosolymae instauratione
+\m
+\v 11 “Artaxerxi regi, homines eius in Syria et Chananaea servi.
+\v 12 Scito, rex, Iudaeos huc istinc profectos venisse Hierosolymam, urbem rebellem et improbam, quam instaurant moeniaque iactis fundamentis ponunt.
+\v 13 Nunc scito, rex, si ea urbs instaurata fuerit eiusque muri constructi, eos non esse tributum, vectigal, portoria soluturos; ita fiet ut regii redditus detrimentum capiant.
+\v 14 Quamobrem nos, qui aulae sale conditi, regis dedecus videre non sustinemus, propterea hoc tibi, rex, significandum curamus, ut librum Gestorum maiorum tuorum inspicias.
+\v 15 Invenies enim in iis commentariis et cognosces hanc urbem esse rebellem et regibus atque provinciis incommodam, in eaque defectiones olim factas esse, eo usque, ut vastata sit. Igitur hoc tibi, rex, indicamus: hac urbe instaurata eiusque muris refectis, fore ut in Syria nihil iuris habeas.”
+\p
+\v 16 Tum rex Rehumo rationum magistro et Samsai scribae, reliquisque eorum sociis Samariam incolentibus et ceteris in Syria degentibus, responsum cum salutatione misit in hunc modum:
+\s3 Artaxerxis responsio, qua impeditur Hierosolymae instauratio
+\m
+\v 17 “Quam ad nos misistis epistulam, explicata coram me est; meoque iussu, cum quaesitum esset, compertum est urbem istam iam olim regibus repugnavisse et in ea rebelliones ac defectiones exstitisse,
+\v 18 regesque praepotentes Hierosolymis fuisse,
+\v 19 quibus omni Syriae regioni imperantibus tributa, vectigalia portoriaque solverentur.
+\v 20 Quamobrem edictum proponite ut cessent homines isti neve urbs ista instauretur, nisi a me fuerit aliter decretum.
+\v 21 Cavete ne istud non fiat, ne inde oriatur damnum quod sit regibus detrimento.”
+\v 22 Hoc epistulae regis Artaxerxis exemplar simulac apud Rehumum rationum magistrum et Samsaim scribam eorumque socios recitatum est,
+\v 23 illi celeriter Hierosolymam ad Iudaeos profecti sunt eosque per potestatem atque vim impediverunt.
+\v 24 Ita intermissum fani Hierosolymitani opus iacuit, usque ad annum secundum regni Darii Persarum regis.
+\c 5
+\cd Zorobabelis ac Iesuae studium in templi instauratione. Praetores ad regem Darium rursum de instauratoribus probis. Ad eundem praetorum consilium.
+\p
+\v 1 Vaticinantibus autem Haggaeo vate et Zacharia Addonis filio vate nomine Dei Israelitarum, quo erant praediti, ad Iudaeos qui vel in Iudaea vel Hierosolymis erant,
+\s3 Zorobabel et Iesua templum instaurare incipiunt
+\m
+\v 2 \x - \xo 5:2 \xt 3 Esdr. 6:2.|link-href="1ES 6:2"\xt*\x*excitati Zorobabel Salathielis et Iesua Iosedeci filius coepere Hierosolymitanum instaurare fanum, divinis vatibus praesentibus eosque confirmantibus.
+\v 3 Eo tempore venerunt ad eos Thathanais Syriae praetor et Stharbozanais eorumque socii, qui ex eis quaesiverunt cuiusnam mandato id templum instaurarent murosque reficerent.
+\v 4 Ad quae nos ita respondimus, nomina indicantes auctorum eius aedificationis,
+\v 5 ut respiciente Deo senatores Iudaeos, prohibiti non sint, donec causa ad Darium relata, referretur super ea re epistula.
+\v 6 Est autem in exemplari litterarum, quas Thathanais Syriae praetor et Stharbozanais sociique Apharsechaei in Syria degentes ad Darium regem miserunt, scriptum in hanc sententiam:
+\v 7 “Dario regi salutem plurimam.
+\s3 Praetorum Syriae litterae ad Darium, quibus ei templum Hierosolymitanum instaurari demonstrant
+\m
+\v 8 Scito, rex, venisse nos in Iudaeam provinciam ad templum Dei magni, quod ingentibus saxis struitur, lignisque parietes integuntur, atque ab illis et diligenter fit opus et feliciter.
+\v 9 Nos ex senibus illis sciscitati sumus cuiusnam mandato templum illud aedificarent murosque reficerent.
+\v 10 Eosque de eorum nominibus percontati sumus, qui sunt eorum principes, ut ea scriberemus tibique id significaremus.
+\v 11 Illi nobis in hanc sententiam responderunt: ‘Nos caeli terrarumque Dei cultores templum instauramus, quod multis ante saeculis a maximo regum Israelitarum constructum fuerat atque absolutum.
+\v 12 Sed irritatus a maioribus nostris caeli Deus eos Nabuchodonosori Babyloniae Chaldaeorum regi dedidit, qui hoc templum evertit illiusque populum Babylonem captivum transtulit.
+\v 13 Verum rex Cyrus anno primo sui Babyloniae regni edictum de hoc instaurando fano proposuit.
+\v 14 Fanique vasa aurea atque argentea, quae Nabuchodonosor ex Hierosolymitano templo sublata in Babylonicum fanum deportaverat, abstulit ex Babylonico fano; iisque cuidam nomine Sasbasari (quem praetorem fecerat) traditis,
+\v 15 ei imperavit ut ea in templo Hierosolymitano positum iret utque fanum eodem fundamento construendum curaret.
+\v 16 Tum Sasbasar ille profectus Hierosolymitani fani fundamenta iecit, atque ex eo hactenus aedificatur, necdum absolutum est.’
+\v 17 Quamobrem si tibi, rex, ita videtur, quaeratur in regio tablino, quod istic Babylone est, an sit a Cyro rege decretum ut Hierosolymitanum fanum instauretur, et nobis significato tuam super hac re sententiam.”
+\c 6
+\cd Cyri decretum inventum pro fani constructione. Darii mandatum de reficiendo fano. Pascha reducum Hierosolymae celebratum.
+\p
+\v 1 \x - \xo 6:1 \xt 3 Esdr. 6:23.|link-href="1ES 6:23"\xt*\x*Tunc rex Darius imperavit ut in libraria, ubi thesauri Babylone conditi erant, vestigaretur.
+\v 2 Inventusque est Ecbatanis (quod castrum est in Media provincia) liber quidam, in quo sic memoriae proditum erat:\f + \fr 6:2 \fq Inventusque est Ecbatanis. \ft In Chaldaeo est ‘Amathae’, sed et vetus et Iosephus verterunt ‘Ecbatana’, quo fit ut locus ille aliter Chaldaice quam aliis linguis vocatus esse videatur, ut fit et in multis aliis.\f*
+\v 3 “Anno primo regni sui Cyrus rex edicto sanxit ut Hierosolymitanum templum construeretur, ubi sacrificia fierent, ea amplitudine, ut altitudo sexaginta et latitudo totidem pateret cubitos,
+\v 4 trinis ingentium saxorum ordinibus et singulis ligni; sumptus autem ex regia suppeditaretur.
+\v 5 Vasa quoque fani aurea et argentea, quae Nabuchodonosor ex Hierosolymitano sublata fano Babylonem deportaverat, redderentur et in Hierosolymae relata fanum, suum in locum in aede reponerentur.”
+\s3 Darius templum instaurari imperat
+\m
+\v 6 “Quamobrem tu, Thathanai Syriae praetor, et Stharbozanai vestrique socii Apharsechaei in Syria degentes, facessite istinc.
+\v 7 Istudque fanum fieri et a Iudaeae praetore Iudaeisque senatoribus in sua sede construi sinite.
+\v 8 Impero autem ut ita cum istis Iudaeae senatoribus ad istius fani constructionem agatis, ut de regio fisco, id est, de tributis, quae in Syria penduntur, sedulo suppeditetur istis sumptus, ne opus intermittatur.
+\v 9 Ac quae opus erunt, tauri, arietes, agni ad sacrificandum caeli Deo, tum frumentum, sal, vinum, oleum, haec uti illis Hierosolymitanorum sacerdotum arbitratu cottidie sine dubio subministrentur,
+\v 10 ut habeant unde caelesti Deo suaviter olentia libent proque regis et eius filiorum vita supplicent.
+\v 11 Atque hoc impero: ut quisquis hominum hoc mandatum immutaverit, is in tigno ex ipsius aedibus detracto et erecto suspendatur, eiusque domus hanc ob rem publicata complanetur.
+\p
+\v 12 “Deus autem, qui suum nomen ibi collocavit, omnem vel regem vel privatum hominem perdat qui ad istud Hierosolymitanum templum vel immutandum vel corrumpendum manum admoverit. Ego Darius hoc sedulo faciendum impero.”
+\p
+\v 13 \x - \xo 6:13 \xt 3 Esdr. 7:1.|link-href="1ES 7:1"\xt*\x*Tum Thathanais Syriae praetor et Stharbozanais eorumque socii Darii regis mandatum diligenter exsecuti sunt.
+\v 14 Igitur Iudaei senatores feliciter aedificantes, vaticinantibus Haggaeo vate et Zacharia Addonis filio, tum Dei iussu, tum Cyri et Darii et Artaxerxis Persarum regis, aedificium absolverunt.
+\v 15 Et eo templo ad diem tertium mensis Adaris, anno regni Darii sexto exaedificato, egerunt Israelitae sacerdotes et Levitae reliquique exsules eius templi dedicationem cum laetitia.
+\v 16 Ad quam dedicationem immolavere tauros centum, arietes ducentos, agnos quadringentos,
+\v 17 capros caprinos ad universorum Israelitarum expiationem duodecim, pro numero tribuum Israeliticarum,
+\v 18 sacerdotibus in suas curias et Levitis in classes ad Hierosolymitanum Dei cultum ex libri Mosis praescripto distributis.
+\v 19 Egerunt etiam exsilii reduces Pascha die mensis primi decima quarta.
+\s3 Reduces agunt Pascha
+\m
+\v 20 \x - \xo 6:20 \xt Num. 3:6|link-href="NUM 3:6"\xt* \xt et 8:9.|link-href="NUM 8:9"\xt*\x*Lustratisque sacerdotibus et Levitis et omnibus ad unum puris, Levitae Pascha tum omnibus exsulibus, tum sacerdotibus suis consanguineis, et sibi ipsis immolarunt.
+\v 21 Et epulati sunt tam omnes ex captivitate reversi Israelitae quam omnes qui apud eos ex incolarum gentibus impuritatem deposuerant Iovae Israelitarum Dei studio.
+\v 22 Egeruntque Azymalia septemdialia cum laetitia, quod eos Iova laetitia affecisset eisque regis Assyriae benevolentiam conciliavisset, ad eos in opere fani Dei Israelitarum iuvandos.
+\c 7
+\cd Esdrae sacerdotis Babylone profectio, pietas mira. Artaxerxis ad Esdram litterae benignae.
+\s3 Esdras Babylone Hierosolymam proficiscitur
+\p
+\v 1 \x - \xo 7:1 \xt 3 Esdr. 8:1.|link-href="1ES 8:1"\xt*\x*Post eas res regnante Artaxerxe Persarum rege, Esdras ad Aharonem pontificem per Saraiam, Azariam, Helciam, Sellumum, Sadocum, Achitobum, Amariam, Azariam, Meraiothum, Zaraiam, Ozim, Boccim, Abisuam, Phineem et Eleazarum genus referens,
+\v 2 vir Mosaica lege a Iova Israelitarum Deo tradita acute eruditus, Babylone discessit,\f + \fr 7:2 \fq Acute eruditus. \ft In Hebraeo est ‘litteratus celer’, sed ‘celeritas’ pro ‘acumine’ ponitur, ut etiam Latine dicitur ‘ingenii celeritas’. Est autem ספר (qui Graece γραμματεὺς a litteris appellatur) aliquando doctus et eruditus, idque vel coniuncte, ut paulo post \fl γραμματεὺς \ft hunc locum ספר דתא idem est quod νομοδιδάσκαλος, ‘legisperitus’ aut ‘professor’, quem Plato lib. de Legib. 6 vocat ἐξηγητὴν, hoc est, ‘interpretem’, vel absolute, ut \+xt Esa. 33|link-href="ISA 33"\+xt*, tum nos ‘litteratum’ aut ‘eruditum’ appellamus. Nonnumquam est scriba regis. Item Iudaica secta scribarum; tum nos ‘scribam’ interpretamur.\f*
+\v 3 impetratis a rege, Iovae Dei sui auxilio, omnibus suis postulatis.
+\v 4 Cumque eo nonnulli Israelitarum et sacerdotum et Levitarum et cantorum et ianitorum dediticiorumque Hierosolymam profecti sunt, anno regis Artaxerxis septimo.
+\v 5 Pervenit autem Hierosolymam primo die mensis quinti anni regis septimi, cum primo die mensis primi Babylone primum profectus esset.
+\v 6 Tam propenso Dei sui auxilio usus est.
+\v 7 Applicuerat enim animum suum Esdras non solum ad Iovae legis studium atque exsecutionem, verum etiam ad Israelitas aequo et iure erudiendos.
+\s3 Artaxerxis litterae ad Esdram
+\p
+\v 8 Dederat autem rex Artaxerxes epistulam Esdrae sacerdoti professori, et verbis praeceptorum et institutorum Israelitis a Iova traditorum erudito.
+\v 9 Cuius epistulae hoc est exemplar:
+\v 10 “Artaxerxes rex regum, Esdrae sacerdoti legis Dei caelestis professori eximio Chananaeo.
+\v 11 A me decretum est ut cuicumque Israelitici populi sacerdotum Levitarum libuerit ex meo regno Hierosolymam proficisci, tecum proficiscatur,
+\v 12 quandoquidem a rege et eius septem consiliariis mitteris, ut Dei tui quam habes legem, Iudaeorum et Hierosolymitanorum gratia excutias,
+\v 13 nec solum argentum et aurum, quod rex et eius consiliarii largiuntur Israelitarum Deo, cuius domicilium Hierosolymis est, feras, sed etiam quidquid argenti et auri nactus fueris in tota Babyloniae regione, una cum iis quae populus et sacerdotes ad sui Dei templum Hierosolymitanum ultro contulerint.
+\v 14 Emes igitur ista pecunia sedulo tauros, arietes, agnos eorumque ferta et prolibandum vinum, quae Hierosolymis ad aram templi Dei vestri libes.
+\v 15 Reliquo argento et auro utimini tuo et tuorum consanguineorum arbitrio, ex Dei vestri sententia.
+\v 16 Vasa autem tibi ad cultum templi Dei tui tradita referto ante Deum Hierosolymitanum.
+\v 17 Cetera quae tibi ad Dei tui templum fuerint impendenda solves de fisco regis.
+\v 18 Ego vero Artaxerxes rex omnibus impero in Syria degentibus
+\v 19 ut quidquid a vobis petierit Esdras sacerdos, legis Dei caelorum peritus, id sedulo praestetur, usque ad argenti talenta centum, tritici coros centum, vini et olei batos centenos et salis sine ulla praescriptione.
+\v 20 Denique quidquid caelesti Deo placuerit, id ad eius templum diligenter exhibeatur, ne regis et regnum et liberi dent poenas.
+\v 21 Hoc quoque vobis significamus: ne ulli sacerdotum, Levitarum, cantorum, ianitorum, dediticiorum et istius templi administrorum tributum, vectigal, portorium imponi liceat.
+\v 22 Tu vero, Esdra, pro Dei tui sapientia, qua praeditus es, statuito iudices et praesides,
+\v 23 eosque omnes legis Dei tui peritos, qui omnibus Syriam incolentibus ius dicant; imperitos autem docetote.
+\v 24 Ac quisquis tui Dei et regis legi non paruerit, in eum sine dubitatione animadvertatur vel morte vel exsilio vel bonorum multatione vel vinculis.”
+\c 8
+\cd Esdras pius ad Iovam. Reduces cum Esdra Hierosolymam. Supellex tradita sacerdotibus. Hostiae mactandae.
+\s3 Esdras Deo gratias agit de regis benevolentia
+\p
+\v 1 Gratias ago Iovae Deo nostro patrio, qui regi eam ornandi Hierosolymitani Iovae templi mentem dederit mihique regis et eius consiliariorum omniumque regiorum militiae ducum clementiam conciliaverit.
+\v 2 Ego igitur Iovae Dei mei ope confirmatus Israelitarum primarios, qui me comitarentur, congregavi.
+\s3 Qui cum Esdra Babylone discesserint
+\p
+\v 3 Atque hi sunt suarum familiarum principes eorumque genus, qui regnante Artaxerxe mecum Babylone profecti sunt.
+\v 4 \x - \xo 8:4 \xt 3 Esdr. 8:25.|link-href="1ES 8:25"\xt*\x*Ex Phinee prognatis Gersomus. Ex Ithamare Daniel. Ex Davide Hattus.
+\v 5 Ex Sechenia per Pharosum Zacharias, et cum eo recensiti in sua stirpe mares centum quinquaginta.
+\v 6 Ex Phahathmoabi posteris Elioenais Zarahiae filius, et cum eo mares ducenti.
+\v 7 Ex Zathoe Sechenias Iahazielis filius, et cum eo mares trecenti.
+\v 8 Ex Adine Ebedus Ionathanis filius, et cum eo mares quinquaginta.
+\v 9 Ex Elamo Esaias Athaliae filius, et cum eo mares septuaginta.
+\v 10 Ex Sephatia Zabadias Michaelis filius, et cum eo mares octoginta.
+\v 11 Ex Ioabo Abdias Iehielis filius, et cum eo mares ducenti octodecim.
+\v 12 Ex Baani Solomithus Iosiphiae filius, et cum eo mares centum sexaginta.
+\v 13 Ex Bebai Zacharias Bebais filius, et cum eo mares octo et viginti.
+\v 14 Ex Azgado Iohannes Haccatanis filius, et cum eo mares centum decem.
+\v 15 Ex Adonicamo postremi, quorum nomina sunt Elipheletus, Iehiel et Samaias, et cum eis mares sexaginta.
+\v 16 Ex Begui Uthais et Zabudus, et cum eo mares septuaginta.
+\p
+\v 17 His ego ad fluvium, qui ad Ahavam defertur, coactis, cum ibi triduum moratis nobis, cum ceteros, tum sacerdotes recognovissem neque ullos ex Levitis ibi invenissem,
+\s3 Esdras ab Eddone sacerdotes arcessit
+\m
+\v 18 misi Eliezerem, Arielem, Semeiam, Elnathanem, Iaribum, Elnathanem, Nathanem, Zachariam et Mosollamum principes, et Ioiaribum et Elnathanem, homines prudentes.
+\v 19 Iisque ad Eddonem Chasphiae loco praepositum mandata dedi et verba suggessi,
+\v 20 quibus Eddoni et eius cognatis dediticiis apud Chasphiam locum persuaderent ut administri nobis ad Dei nostri templum adducerentur.
+\v 21 Itaque adduxere nobis (hoc efficiente Deo nostro nobis propitio) peritum quendam hominem Moholi Levis filio Israelis nepote prognatum,
+\v 22 et Serebiam eiusque filios et fratres octodecim, et Hasabiam et cum eo Esaiam Merari prognatum eiusque fratres et eorum filios viginti,
+\v 23 tum dediticios a Davide et proceribus muneri Levitarum attributos, ducentos viginti, omnes nominatim appellatos.
+\v 24 Ibi ad fluvium Ahavam ieiunium indixi, ut Deo nostro summissi rectam ab eo viam nobis nostrisque parvulis et rebus omnibus peteremus.
+\v 25 Puduerat enim me milites et equites a rege petere, qui nos ab hostibus in itinere defenderent;
+\v 26 nam regi dixeramus Dei nostri ope omnes eius studiosos iuvari, omnibus autem eius desertoribus, eius viribus et ira noceri.
+\s3 Esdras sacerdotibus sacram supellectilem committit
+\m
+\v 27 Igitur cum ieiunavissemus et postulatum nostrum a Deo nostro impetrassemus, delegi ex sacerdotum principibus duodecim,
+\v 28 videlicet Serebiam et Hasabiam, et cum eis decem ex ipsorum fratribus, quibus argentum, aurum, vasa, templi Dei nostri donarium, tum a rege eiusque consiliariis et principibus,
+\v 29 tum ab omnibus qui aderant Israelitis collatum appendi, idque in manum:
+\v 30 videlicet argenti talenta sescenta quinquaginta, argentea vasa centum talentorum, auri centum talenta, crateres aureos viginti, mille drachmarum, aeris vasa fulgentis et probi duo, perinde elegantia ac si essent aurea.
+\v 31 Deinde eis demonstravi et ipsos esse Iovae sacros et vasa sacra et argentum atque aurum Iovae patrio ipsorum Deo sponte donatum.
+\v 32 Proinde vigilanter ea custodirent, donec sacerdotum Levitarumque et Israelitarum familiarum principibus Hierosolymae in templi Iovae cenaculis appendissent.
+\v 33 Cumque sacerdotes et Levitae argenti aurique pondus et vasa Hierosolymam in templum Dei nostri deportanda recepissent, profecti ab Ahava fluvio, die mensis primi duodecimo, Hierosolymam ire contendimus.
+\v 34 Eo postquam a Deo nostro adiuti, et ab hostibus et itineris insidiis defensi, pervenimus ibique triduum morati fuimus,
+\v 35 quarto die argentum, aurum et vasa in Dei nostri templo appensa in manum sunt Meremotho Uriae filio sacerdoti, cum quo aderat Eleazarus Phinee natus, et praeter eos Iozabadus Iesuae et Noadias Bennois filius Levitae.
+\v 36 Et appensa sunt omnia ad numerum, eademque hora omne descriptum pondus est.
+\v 37 Captivi autem, qui ab exsilio venerant, hostias adduxerunt Israelitarum Deo, tauros duodecim omnium Israelitarum nomine, arietes nonaginta sex, agnos septuaginta septem, capros piaculares duodecim, omnes Iovae solido sacrificio mactandas.
+\v 38 Ac postquam regis mandata regiis satrapis et praetoribus Syriae tradita sunt, populum et fanum iuverunt.
+\c 9
+\cd Iudaeorum cum extraneis mulieribus conubia. De vetitis nuptiis Esdrae lacrimae.
+\s3 Reduces affinitatem cum extraneis contrahunt
+\p
+\v 1 \x - \xo 9:1 \xt 3 Esd. 8:69.|link-href="1ES 8:69"\xt*\x*His ita peractis convenere me primates et ostenderunt homines Israelitas sacerdotesque et Levitas non se a ceteris terrarum nationibus abstinere, sed Chananaeorum, Hettaeorum, Pherezaeorum, Iebusaeorum, Ammonitarum, Moabitarum, Aegyptiorum et Amorraeorum flagitia imitari;
+\v 2 nam illorum filias sibi suisque filiis asciscere et sacrum semen cum ceteris terrarum nationibus confundere, et quidem principes et magistratus in eo crimine primas tenere.
+\v 3 Hac ego re audita, mea vestimenta et pallium lacerare, crines et barbam mihi vellere et maestus sedere.
+\v 4 Tum ad me convenerunt quicumque Dei Israelitarum dicta in exsulum crimine reformidabant. Et ego, postquam ad horam vespertini ferti maerens sedi,
+\v 5 sub eam horam ex afflictione mea surrexi; et scissa veste pallioque meo, flexis genibus et passis ad Iovam Deum meum palmis, ita dicebam:
+\s3 Esdras ad Deum conqueritur ob relapsum in vitia populum
+\m
+\v 6 “O mi Deus, vix audeo prae pudore meum ad te, mi Deus, vultum attollere; nam culparum nostrarum multitudo caput exuperat, criminis nostri magnitudo caelum pertingit.
+\v 7 Iam a maiorum nostrorum temporibus ad hunc diem magno fuimus in crimine, et ob delicta nostra dediti fuimus nos, nostri reges et sacerdotes, ceterarum regibus terrarum, ferro, captivitate, rapinis, probris, ut res indicat.
+\v 8 Nunc nonnulla ex parte nostri misertus Iova Deus noster, nostrum aliquot reliquos fecit nobisque \f a \fr 9:8 \ft firmitatem et mansionem.\f*palum in suo sacro loco concessit, ut nostros Deus noster illustraret oculos efficiendo ut pauci nostrum in servitute nostra conservarentur.
+\v 9 Sumus enim servi; cumque in servitute Deum nostrum non reliquerimus, conciliavit nobis regum Persarum clementiam, quo nostrum nonnulli conservarentur, ut Dei nostri templum exstrueretur et eius ruinae reficerentur, utque nobis in Iudaea et Hierosolymis \f b \fr 9:9 \ft urbs.\f*saeptum aliquod tribueretur.
+\v 10 Iam vero quid dicemus, o Deus noster, posteaquam tua praecepta reliquimus?
+\v 11 Qui per tuos cultores vates ita praeceperas: terram, quam occupatum veniebamus, terram esse incolarum populorum impuritate pollutam, qui eam flagitiorum suorum foeditate confertim replevissent.
+\v 12 Proinde ne filias nostras illorum filiis elocaremus neve illorum filias nostris filiis ascisceremus neve illorum saluti aut bono umquam studeremus, ut confirmati et terrae bonis vesceremur ipsi et ea liberis nostris hereditaria relinqueremus in perpetuum.
+\v 13 Igitur post omnia quae propter nostra prave facta et tanta crimina passi sumus, cum tu, Deus noster, delictis nostris ignoveris et has nostrorum reliquias servaveris,
+\v 14 nosne tuis iterum violatis praeceptis affinitatem cum his sceleratis contraxisse nationibus? Nonne tu merito in nos saevias ad exitium, ita ut nullus supersit qui evadat?
+\v 15 O Iova Deus Israelitarum, qui iustus es, ecce nos, qui hodie servati restamus, tibi ob nostra crimina obnoxios, coram quo hac in re stari non potest.”
+\c 10
+\cd Populus ad Esdram consolandum. Incusatio in Iudaeos per Esdram. Coniugatorum contra legem nomina.
+\p
+\v 1 \x - \xo 10:1 \xt 3 Esd. 8:93.|link-href="1ES 8:93"\xt*\x*Interea dum flens Esdras et ante fanum iacens orat et peccatum confitetur, convenit ad eum ingens Israelitarum, virorum, mulierum, puerorum frequentia.
+\s3 Sechenias Esdram consolatur
+\m
+\v 2 Et magnum populo ploratum edente, Sechenias Iehielis filius, Elamo prognatus, Esdram sic alloquitur: “Nos quidem in Deum nostrum commisimus, qui uxores alienas ex incolis nationibus duxerimus, sed tamen est Israelitis hac in re spes.
+\v 3 Agedum, paciscamur Deo nostro omnes feminas et ex iis natos amandare, ut fert et Domini et eorum qui Dei nostri disciplinam reverentur decretum; atque ita ex lege fiat.
+\v 4 Surge, nam tua aeque ac nostra refert; confirma te, age.”
+\p
+\v 5 \x - \xo 10:5 \xt 3 Esd. 9:1.|link-href="1ES 9:1"\xt*\x*Tum Esdras surrexit et sacerdotes primarios Levitas omnesque Israelitas ad iurandum adegit ita facturos.
+\v 6 Atque ubi iurarunt, digressus a fani vestibulo cubiculum petiit Iohannis Eliasibi filii, idque et a cibo ieiunus et a potione; tantopere exsulum crimen lugebat.
+\v 7 Deinde per Iudaeam et Hierosolymis edictum est ut omnes exsules convenirent Hierosolymam,
+\v 8 ac quisquis intra triduum non venisset, ut erat a principibus et senatoribus decretum, eius ut omnia bona sacrarentur et ipse exsulum civitate privaretur.
+\v 9 Igitur congregati omnes Iudaei et Beniamitae Hierosolymam illis tribus diebus, die mensis noni vicesima adfuerunt universi in templi area, trementes tum propter rem ipsam, tum propter pluviam.
+\s3 Esdras populum obiurgat ob ductas alienas in matrimonium
+\p
+\v 10 Ad quos Esdras sacerdos cum surrexisset, ita locutus est: “Vos crimen commisistis, qui alienas duxeritis uxores, ut Israelitarum crimen augeretis.
+\v 11 Quamobrem tribuite hanc Iovae maiorum vestrorum Deo gloriam, ut eius obtemperantes arbitrio et ab incolarum nationibus et ab alienis feminis abstineatis.”
+\v 12 Ad haec tota contio clara voce respondit in hanc sententiam: “Isto quidem modo faciendum nobis est.
+\v 13 Sed et populus multus est et tempus pluvium, nec foris stari potest nec opus unius est aut alterius diei; nam hac in re multum peccavimus.
+\v 14 Quocirca praeficiantur toti rei publicae principes nostri ad quos quicumque nostris in oppidis uxores duxerunt alienas, conveniant ad certa tempora, cumque iis adsint cuiusque oppidi senatores et iudices, donec hac tandem re ira Dei nostri a nobis avertatur.”
+\v 15 Igitur praefectis huic negotio Ionathane Asaelis et Iaazia Thecuae filio, adiutoribus Mosollamo et Sabethai Levita, paruerunt exsules.
+\v 16 Delectique Esdras sacerdos et homines suarum patriarum familiarum primarii, iique omnes nominatim appellati, consedere primo die mensis decimi, ut de re quaererent.
+\v 17 Estque transactum omnium negotium, qui uxores asciverant extraneas, intra primum diem mensis primi.
+\s3 Qui uxores duxerint externas
+\m
+\v 18 Inventi sunt autem de genere sacerdotum qui uxores duxerant externas, nati Iesua Iosedeci filio et eius fratribus Maaseias, Eliezer, Iaribus et Godolias.
+\v 19 Qui ad dimittendas uxores suas consenserunt et arietem sui criminis piaculum dederunt.
+\v 20 Ab Emmere orti Hananis et Zabadias.
+\v 21 Ab Harimo Maaseias, Elias, Semeias, Iehiel et Ozias.
+\v 22 A Phashure Elionais, Maaseias, Ismael, Nathanael, Iozabadus et Elasa.
+\v 23 Ex Levitis Iozabadus, Semeis, Celaias, qui et Calita, Phataias, Iudas et Eliezer.
+\v 24 Ex cantoribus Eliasibus. Ex ianitoribus Sellumus, Telemus et Uris.
+\v 25 Ex Israelitis a Pharoso orti Ramias, Iezias, Malcias, Miiamin, Eleazarus, Melchias et Banaias.
+\v 26 Ab Elamo Mattanias, Zacharias, Iehiel, Abdis, Ieremothus et Elias.
+\v 27 A Zattu Elioenais, Eliasibus, Mattanias, Ieremothus, Zabadus et Aziza.
+\v 28 A Bebai Iohannes, Ananias, Zabbais et Athlais.
+\v 29 A Bani Mosollamus, Malluchus, Adaias, Iasubus, Saal et Ramothus.
+\v 30 A Phahathmoabo Adna, Chalal, Banaias, Maaseias, Mattanias, Basaleel, Bennuis et Manasses.
+\v 31 Ab Harimo Eliezer, Issias, Melchias, Semeias, Simeon,
+\v 32 Beniamin, Malluchus et Samarias.
+\v 33 Ab Hasomo Mattanias, Mattatta, Zabadus, Elipheletus, Ieremais, Manasses et Semeis.
+\v 34 A Bani Maadais, Amramus, Uel,
+\v 35 Banaias, Bedias, Celvus,
+\v 36 Vanias, Meremotus, Eliasibus,
+\v 37 Mattanias, Mattenias, Iaasaus,
+\v 38 Banis, Bennuis, Semeis,
+\v 39 Selemias, Nathan, Adaias,
+\v 40 Machnadebais, Sasais, Sarais,
+\v 41 Azarel, Selemias, Samarias,
+\v 42 Sellumus, Amarias et Iosephus.
+\v 43 A Nebone Ieiel, Mathathias, Zabadus, Zebina, Iaddaus, Ioel et Banaias.
+\v 44 Hi omnes duxerant uxores extraneas, quarum nonnullae liberos genuerant.

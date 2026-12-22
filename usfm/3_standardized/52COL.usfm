@@ -1,0 +1,122 @@
+\id COL Biblia sacra, Sebastiano Castellione interprete - 1697 edition, transcribed from page images, corrected and standardized
+\usfm 3.0
+\ide UTF-8
+\rem Source: Biblia sacra ex Sebastiani Castellionis interpretatione ... Frankfurt/Leipzig: Fritsch, 1697 (folio); MDZ bsb10212493, images 975, 976, 977, 978.
+\rem Standardized (stage 3) following docs/standardization-policy.md: modern spelling (Oxford Latin Dictionary families, Lewis & Short), i for j, u/v by sound, modern capitals, punctuation and quotation marks; no diacritics or ligatures.
+\h Pauli epistula ad Colossenses
+\toc1 Pauli apostoli epistula ad Colossenses
+\toc2 Pauli epistula ad Colossenses
+\toc3 Col
+\mt1 Pauli apostoli epistula ad Colossenses
+\is Argumentum Athanasii in epistulam ad Colossenses
+\ip Istam quoque misit e Roma, cum Colossenses nondum vidisset quidem, audisset autem de illis. Argumentum autem epistulae hoc est: Colossenses quidam gentilibus sophismatis cum fide Christi pugnantibus et traditione ciborum iuxta legem et circumcisione seducere temptabant. Hoc ubi didicit apostolus, hanc illis epistulam instruendi modo scripsit. Et principio, gratias agens Deo, significat eos e tenebris ad veritatis lucem ingressos, et quod Christus, in quem crediderant, imago Dei sit et Verbum per quod omnia facta sunt, et quod decuerit eum qui rerum est opifex primogenitum fieri creaturae et primogenitum ex mortuis, ut utraque coniungeret et omnia vivificaret. Adhortatur etiam eos ut in fide persistant, significans eis se Paulum esse ministrum evangelii, in quo instructi iam erant. Deinde de lege et de cibis in lege vetitis disputat, et de diebus etiam et annis exponit, et deinceps vetera omnia, circumcisionem quoque, abolita esse declarat. Consulit etiam ne imponi sibi sinant a sophistis, qui in hoc erant ut eos subducerent. Tandem, adiectis adhortationibus pro parentibus, liberis, viris, mulieribus, servis et dominis, et quae bonos mores concernunt, epistulam finit. Denuntiat etiam illis ut, posteaquam apud ipsos lecta est epistula, efficiant ut in ecclesia Laodicena legatur, et ut ipsi vicissim eam legant quae Laodicenis scripta est.
+\c 1
+\esb
+\p Post inscriptionem illos laudat, ut attentos faciat ad se audiendum; testimonium doctrinae quam ab Epaphra audierant reddit. Divinam erga eos gratiam suis elogiis praedicat et omnes nostrae salutis partes in solo Christo omnino sitas esse exponit.
+\esbe
+\p
+\v 1 Paulus, apostolus Iesu Christi voluntate Dei, et Timotheus frater,
+\v 2 iis qui Colossis degunt sanctis, fidentibus fratribus in Christo, gratiam et pacem a Deo Patre nostro et Domino Iesu Christo.
+\v 3 Agimus Deo Patrique Domini nostri Iesu Christi gratias, semper pro vobis orantes,
+\v 4 audita vestra in Christo Iesu fide et amore in omnes sanctos,
+\v 5 propter ea quae vobis in caelis reposita sperantur, quae ante audivistis in vera evangelii oratione,
+\v 6 quod ad vos pervenit, quemadmodum etiam in toto orbe proficit, sicut in vobis, ex quo die Dei beneficium vere audivistis ac cognovistis,
+\v 7 quemadmodum ex Epaphra didicistis, conservo nostro carissimo, qui fidus est pro vobis minister Christi,
+\v 8 qui idem nobis vestram \f a \fr 1:8 \ft Christianam et spiritualem.\f*in Spiritu caritatem exposuit.
+\v 9 Itaque nos, ex quo die id audivimus, non desinimus pro vobis orare ac poscere ut eius voluntatis cognitione repleamini cum omni sapientia prudentiaque divina,
+\v 10 quo sic vos geratis ut Domino dignum est, ut ei omnino placeatis, in omnibus recte factis fructum ferentes et in Dei cognitione crescentes,
+\v 11 summa vi convalescentes per eius gloriosum robur, ut summa sitis patientia et clementia cum laetitia praediti;
+\v 12 agimusque Patri gratias, qui nos idoneos reddidit ad participandam sanctorum sortem \f b \fr 1:12 \ft in eius filii regno, ut mox dicetur.\f*in luce,
+\v 13 qui nos ex tenebrarum potestate vindicatos transtulit in regnum sui carissimi Filii,
+\v 14 in quo Filio liberationem habemus per eius sanguinem, peccatorum veniam,
+\v 15 qui imago est inaspectabilis Dei, totius rerum naturae primogenitus,
+\v 16 utpote per quem condita sunt omnia, tum quae in caelis, tum quae in terra sunt, tum aspectabilia, tum inaspectabilia, et solia et dominatus et principatus et potestates. Omnia et per eum et propter eum condita sunt,
+\v 17 et is est ante omnia, et per eum constant omnia,
+\v 18 \x - \xo 1:18 \xt 1 Cor. 15:21.|link-href="1CO 15:21"\xt*\x*et is corporis ecclesiae caput est. Is est principium, primogenitus ex mortuis, ut sit is in omnibus princeps,
+\v 19 quoniam per eum visum est Patri omnem universitatem inhabitare
+\v 20 et per eum omnia sibi reconciliare, pacificando per eius crucis sanguinem, hoc est per eum, tum terrestria, tum caelestia.
+\v 21 Et vos aliquando mentibus alienos atque hostes in prave factis,
+\v 22 nunc reconciliavit eius humano corpore per mortem, quo vos in suo conspectu sanctos, inculpatos et criminis expertes redderet,
+\v 23 si modo permanetis fide fundati atque fixi neque de evangelii spe dimovemini, quod audivistis, quod in omni creatura subiecta caelo praedicatum est, cuius ego Paulus factus sum minister.
+\v 24 Nunc laetor in eis quae pro vobis patior, et quae desunt Christi calamitates meo corpore suppleo pro eius corpore, quae ecclesia est,
+\v 25 cuius ego factus sum minister divina dispensatione, quae mihi ad vos commissa est, ut divinam doctrinam impleam.
+\v 26 Quod mysterium ab omni saeculorum aevo celatum nunc patefactum est eius sanctis,
+\v 27 quibus voluit Deus declarare quae sit huius gloriosi mysterii opulentia apud exteras gentes, qui Christus est in vobis gloriae spes.
+\v 28 Quem nos nuntiamus, omnem hominem admonentes, omnem hominem cum omni sapientia docentes, ut omnem hominem reddamus in Christo Iesu perfectum,
+\v 29 in quod ego elaboro, eius vi certando, quae fortiter in me viget.
+\c 2
+\cd Vanitatis damnat quidquid est extra Christum. Nominatim de circumcisione, ciborum abstinentia, angelorum cultu loquitur, unde constituit a decretis per Christum liberatos esse.
+\p
+\v 1 Volo enim scire vos quantum pro vobis et Laodicensibus et quicumque me corpore praesentem non viderunt, certamen habeam,
+\v 2 tum ut confirmentur eorum animi, caritate conexorum, tum ut tam divite, tam plena abundent peritia, ut Dei Patrisque et Christi mysterium percipiant,
+\v 3 in quo sunt omnes sapientiae ac scientiae opes reconditae.
+\v 4 Hoc ideo dico, ne quis vobis probabilibus verbis imponat.
+\v 5 \x - \xo 2:5 \xt 1 Cor. 5:3.|link-href="1CO 5:3"\xt*\x*Quamvis enim corpore absim, at animo quidem apud vos sum, gaudens spectansque vestrum ordinem et vestrae in Christum fidei firmitatem.
+\v 6 Quamobrem quemadmodum Christum Iesum Dominum accepistis, sic in eo vos gerite,
+\v 7 ut in eo radicati aedificemini et in fide (ut docti estis) confirmemini in ea cum gratiarum actione excellentes.
+\v 8 Videte ne quis sit qui vos philosophia fallaciaque vana praedetur, ex hominum institutione mundique rudimentis, non ex Christo,
+\v 9 in quo tota divinitatis plenitudo corporaliter habitat;
+\v 10 et vos in eo estis perfecti, qui caput est omnis principatus et potestatis,
+\v 11 in quo etiam circumcisi estis circumcisione non manu facta, exuto humanorum peccatorum corpore in Christi circumcisione,\f + \fr 2:11 \fq Exuto humanorum peccatorum corpore. \ft Hoc est exutis peccatis, quae corpus sunt, hoc est per corpus in circumcisione significantur, ut \+xt cap. 3|link-href="COL 3"\+xt* ἀπολήψεσθε τὴν ἀνταπόδοσιν τῆς κληρονομίας, hoc est τὴν κληρονομίαν, ἥ τις ἔσται ἀνταπόδοσις. Eodem modo loquuntur etiam profani, ut Plin. libr. 1 cap. 5: “Huius (scilicet aeris) vi suspensam cum quarto aquarum elemento librari medio spatio tellurem.” ‘Aquarum elementum’ vocat aquas, quod elementum est.\f*
+\v 12 \x - \xo 2:12 \xt Ephes. 2:1.|link-href="EPH 2:1"\xt*\x*una cum eo sepulti in baptismate, in quo etiam simul resurrexistis per collatam in Dei vi fiduciam, qui eum ex mortuis suscitavit.
+\v 13 \x - \xo 2:13 \xt 1 Cor. 15:21.|link-href="1CO 15:21"\xt*\x*Qui idem vos, delictis \f a \fr 2:13 \ft humanis peccatis quae tollenda esse declaratur, dum in circumcisione detrahitur praeputium.\f*et vestri corporis praeputio mortuos, in vitam una cum eo revocavit omniaque nobis delicta condonavit,
+\v 14 obliterato placitorum chirographo, quod nobis adversabatur contrariumque erat. Id ille de medio sustulit, \f b \fr 2:14 \ft per Christi crucem.\f*affixum cruci,\f + \fr 2:14 \fq Obliterato placitorum chirographo. \ft ἐξαλείψας χειρόγραφον τοῖς δόγμασι, sic dativo utitur, ut is per genetivum reddi possit, quale est \fl Dativus pro genetivo \ft illud \+xt 2 Corinth. 12|link-href="2CO 12"\+xt*: “Appositus est mihi stimulus carni,” hoc est carnis et corporis, aut ad corpus stimulandum, quod idem valet; ut \+xt Apocal. 8|link-href="REV 8"\+xt* καπνὸς τῶν θυμιαμάτων ταῖς προσευχαῖς, pro τῶν προσευχῶν. Est enim Hebraismus, quem nos in Psalmorum titulis declaravimus in τῷ δαβὶδ, pro τοῦ δαβίδ. Talia sunt et illa Catonis, quae in \+xt 2 Corinth. 12|link-href="2CO 12"\+xt* citavimus: ‘ornamenta bubus, opercula doliis’, quae possunt ita dici: ‘ornamenta boum, opercula doliaria’. Ita hic χειρόγραφον τοῖς δόγμασι est ‘placitorum chirographum’, hoc est ipsa placita decretaque divinae legis, quibus nos tamquam chirographo tenebamur obstricti, quippe cum pronuntiatum sit exsecrabilem esse quicumque legi non paruisset, idque nostra, hoc est populi, acclamatione sancitum, cum universi responderent: “Amen.” \+xt Deut. 27|link-href="DEU 27"\+xt*. Eo chirographo cogebamur parere legi; quod quia non poteramus, Christus pro nobis paruit poenasque dedit, atque ita chirographum quasi acceptilatione delevit.\f*
+\v 15 per quam in spoliatos principatus ac potestates palam exemplum edidit eosque triumphavit.
+\v 16 Quare nemo vos damnet ob cibum aut potionem aut festorum discrimen aut novilunia aut sabbata,
+\v 17 quae sunt futurorum umbrae, quarum corpus est Christus.\f + \fr 2:17 \fq Quarum corpus Christus est. \ft Christus res est illis umbris adumbrata. Est autem in Graeco ‘quarum corpus Christi est’, quod idem est, ut Latine idem est ‘summa miseria est belli civilis’ et ‘summa miseria est bellum civile’. Sed ego perspicuitati servivi.\f*
+\v 18 Nemo vos supplantet, in modestia angelorumque cultu sibi placens, in iis quae non didicit sese iactans, sua humana mente temere tumens,\f + \fr 2:18 \fl καταβραβεύειν \fq Nemo vos supplantet, etc. \ft καταβραβεύειν eo modo dixit quo καταπαλαίειν dicitur, supplantare atque ita impedire quominus brabium et palmam assequaris, quod faciunt qui Christianos a vera doctrinae via abducunt. ‘Modestiam’ vocat quae modestia videtur esse, quale est illud Terentii: “Terram intuens modeste,” hoc est cum specie modestiae. Et Iuvenalis: “---- Cum iam vertigine tectum ambulat, et geminis exsurgit mensa lucernis.” Loquitur enim de ebriis, quibus haec fieri videntur. Atque idem paulo post eadem sexta Satura Clodium vocat ‘psaltriam’, quod psaltriae vestitum gestaret. Sic igitur Paulus hoc loco ‘modestiam’ vocat cum se eo demittit homo, ut a certis cibis modeste abstineat, ut mox declarabit. \fl θέλειν \ft Quod verto ‘sibi placens’, Graece est θέλων, ex verbo חפץ translatum, quod alias εὐδοκεῖν dici solet, ut \+xt Matth. 27|link-href="MAT 27"\+xt* ῥυσάσθω νῦν αὐτὸν, εἰ θέλει αὐτὸν, hoc est εἰ εὐδοκεῖ ἐν αὐτῷ; est enim in Hebraeo, \+xt Psalmo 22|link-href="PSA 22"\+xt*, unde is locus translatus est, כי חפץ בו. Item \+xt Psal. 1|link-href="PSA 1"\+xt* ἐν τῷ νόμῳ τοῦ κυρίου τὸ θέλημα αὐτοῦ, חפצו. ‘Angelorum cultum’ vocat, eorum qui angelos colebant. ἑώρακε, pro μεμάθηκε, ut \+xt Iohan. 8|link-href="JHN 8"\+xt* καὶ ὑμεῖς ἑωράκατε παρὰ τῷ πατρὶ ὑμῶν ἐποιεῖτε.\f*
+\v 19 neque caput tenens, a quo totum corpus, dum commissuris copulisque compactum regitur, divino crescit incremento.\f + \fr 2:19 \fq Neque caput tenens, a quo. \ft In Graeco ‘caput’ est feminini generis, ‘a quo’ autem masculini; refert enim rem, non verbum, ut sit caput Christus, a quo Christo, etc.\f*
+\v 20 Quod si una cum Christo, quod ad mundi rudimenta attinet, mortui estis, cur, tamquam in mundo viventes, utimini placitis?\f + \fr 2:20 \fq Quod ad mundi rudimenta attinet mortui. \ft Hoc est: nihil iam rei habetis cum mundi prima institutione, quae rudimenta sunt pueris necessaria, adultis (adulti sunt autem Christiani) inutilia. ἀπεθάνετε ἀπὸ τῶν στοιχείων, dixit, quomodo Latini ‘paratus a pecunia’, hoc est quod ad pecuniam attinet.\f*
+\v 21 “Ne tetigeris neve gustaveris neve attrectaveris.”\f + \fr 2:21 \fq Ne contigeris. \ft scilicet immunda. Ne gustaveris.] hoc est vesci noli, ut Caesar Britannos leporem non gustare tradit. Ne tetigeris.] Non modo non gustandum, sed ne tangendum quidem. Est autem imitatio orationis eorum qui haec vetabant. Sequuntur Pauli verba: “Quorum omnium,” inquit, “is usus est ut usu pereant”; sic enim verto ἅ ἐστι πάντα εἰς φθορὰν τῇ ἀποχρήσει. Haec omnia (inquit Paulus), hoc est cibi omnes (quos illi gustare vetant), eo destinati sunt ut utendo pereant; alioquin nullus eorum usus esset, et sine usu perirent, atque ita Deus aliquid inutile fecisset. Eandem sententiam ad Corinth. posuit: “Venter escae et esca ventri.” ἀποχρήσει posuit pro χρήσει, ut Cato solet ‘abuti’ dicere pro ‘utendo \fl ἀπόχρησις \ft consumere’, et Isocrates in Paneg. dixit καταχρήσασθαι eadem notione.\f*
+\v 22 Quorum omnium is usus est ut usu pereant et ad corporis expletionem pertineant, non ut in aliquo sint honore.\f + \fr 2:22 \fq Et ad corporis expletionem pertineant, non ut in aliquo sint honore. \ft Haec verba a fine capitis in hunc locum perspicuitatis gratia transtuli, ut et \+xt Iohan. 1|link-href="JHN 1"\+xt* feci in πλήρης χάριτος καὶ ἀληθείας. Est enim adiectio ad ea quae de cibis dixit, qui, ut usu consumantur expleantque corpus et ventrem, comparati sunt, non ut sint in honore, non ut iis tantum honoris praestetur, ut sit contingere nefas.\f*
+\v 23 Ista vero placita sunt ex hominum praeceptis atque doctrinis, quae quidem sunt eiusmodi, ut rationem habeant sapientiae, ob religionis speciem atque modestiam et corporis vexationem severam.\f + \fr 2:23 \fq Ista vero placita sunt. \ft Ad verbum est ‘quae sunt’, quod ego clarius explicare volui; alioquin futurum obscurius propter interiecta.\f*\f + \fr 2:23 \fq Ut rationem habeant sapientiae. \ft Ut eorum, tamquam sapienter factorum, ratio reddi posse videatur, quod videntur modeste et religiose fieri, et quod ea continentia corpus severe aspereque tractatur. ἐν autem posuit pro ‘propter’, ut supra μηδεὶς ὑμᾶς κρινέτω ἐν βρώσει, \fl ἐν \ft et ad \+xt Ephes. 3|link-href="EPH 3"\+xt* αἰτοῦμαι μὴ ἐκκακεῖν ἐν ταῖς θλίψεσί μου.\f*
+\c 3
+\cd Terrenis exercitiis quae pseudapostoli urgebant, caelestia opponit, et a mortificatione carnis orditur, unde deducit particulares exhortationes et particularia officia, quae pendent ex singulorum vocatione.
+\p
+\v 1 Si igitur cum Christo surrexistis, superis studete, ubi Christus est, Deo dexter assidens.
+\v 2 Supera sentite, non terrestria.
+\v 3 \x - \xo 3:3 \xt 2 Cor. 6:10.|link-href="2CO 6:10"\xt* \xt Ephes. 5:3.|link-href="EPH 5:3"\xt* \xt Hebr. 2:12.|link-href="HEB 2:12"\xt* \xt 1 Petr. 1:5.|link-href="1PE 1:5"\xt*\x*Interiistis enim, vestraque vita cum Christo latet apud Deum.
+\v 4 Cum Christus, vita vestra, patefiet, tum vos quoque una cum eo patefietis gloriosi.
+\v 5 Quamobrem necate vestra membra terrestria: impudicitiam, obscenitatem, libidinem, cupiditatem malam et avaritiam, \f a \fr 3:5 \ft quod avari pecuniam colunt, ut Deum.\f*quae deastrorum cultus est,
+\v 6 propter quae invadit ira Dei contumaces homines,
+\v 7 in quibus vos quoque versati estis aliquando, cum in eis viveretis.
+\v 8 At nunc vos iidem omnia deponite: iram, odium, malitiam, maledicentiam et orationis turpitudinem ex ore vestro.
+\v 9 Nolite alii in alios mentiri, exuti veterem hominem cum suis actionibus
+\v 10 indutique novum, qui cognitione renovatur ad imaginem conditoris sui,
+\v 11 ubi non est Graecus aut Iudaeus, circumcisio aut praeputium, barbarus, Scytha, servus, liber, sed et omnia et in omnibus Christus.
+\v 12 \x - \xo 3:12 \xt Ephes. 6:11.|link-href="EPH 6:11"\xt*\x*Induite igitur, ut Dei electi, sancti amatique, affectum misericordiae, benignitatem, modestiam, mansuetudinem, patientiam,
+\v 13 alius alium ferentes et invicem condonantes, si quis habet quod de aliquo expostulet; quemadmodum Christus vobis condonavit, sic vos quoque facite.
+\v 14 Sed super haec omnia \f b \fr 3:14 \ft scilicet induite.\f*caritatem, quae perfectionis vinculum est;
+\v 15 vigeatque divina pax in vestris animis, ad quam estis \f c \fr 3:15 \ft in eo quod estis ecclesia quae unum corpus est.\f*in uno corpore vocati, et este \f d \fr 3:15 \ft beneficiorum memores.\f*grati.
+\v 16 Christi sermo large in vobis habitet summa cum sapientia. Docete et commonefacite alius alium, carminibus Deique laudationibus et divinis cantionibus Dominum animis grate canentes.
+\v 17 Ac quidquid vel verbis vel re facitis, id in Domini Iesu nomine facitote, Deo Patrique per eum gratias agentes.
+\v 18 \x - \xo 3:18 \xt 1 Cor. 10:31.|link-href="1CO 10:31"\xt* \xt Ephes. 5:22.|link-href="EPH 5:22"\xt* \xt 1 Petr. 2:18.|link-href="1PE 2:18"\xt*\x*Uxores, parete vestris viris, ut \f e \fr 3:18 \ft Christianis.\f*dominicis dignum est.
+\v 19 Viri, amate uxores vestras neve in eas saevite.
+\v 20 Nati, oboedite parentibus in omnibus; hoc enim Domino gratum est.
+\v 21 Patres, \f f \fr 3:21 \ft ne este nimis in eos morosi.\f*ne vestros irritate natos, ne despondeant animos.
+\v 22 \x - \xo 3:22 \xt 1 Petr. 2.|link-href="1PE 2"\xt* \xt Tit. 2.|link-href="TIT 2"\xt*\x*Servi, oboedite in omni re vestris, quod ad carnem attinet, dominis, non ad oculum serviendo, ut hominum captantes gratiam, sed cum animi simplicitate, metuentes Deum.
+\v 23 Ac quidquid facitis, id ex animo agitote, tamquam Domino, non hominibus servientes,
+\v 24 scientes fore ut a Domino hereditatem praemio accipiatis, quippe cum Domino Christo serviatis.
+\v 25 \x - \xo 3:25 \xt Rom. 2:11.|link-href="ROM 2:11"\xt*\x*Qui vero iniuriam facit, is quam fecerit iniuriam luet, nec habebitur ulla ratio personarum.
+\v 26 \x - \xo 3:26 \xt 1 Petr. 2:18.|link-href="1PE 2:18"\xt*\x*Domini, ex iusto aequoque cum servis agite, scientes vos quoque Dominum habere in caelis.
+\c 4
+\cd Ad generales exhortationes redit et precandi studium ac sermonis suavitatem praecipit; postremo commendationes et salutationes subiungit.
+\p
+\v 1 Supplicationi incumbite, in ea cum gratiarum actione vigilantes,
+\v 2 orantes simul pro nobis quoque ut Deus nobis portam sermonis aperiat, quo Christi mysterium eloquamur, propter quod vinctus sum,
+\v 3 ut id ita patefaciam ut loqui debeo.
+\v 4 \x - \xo 4:4 \xt 1 Thess. 3:1.|link-href="1TH 3:1"\xt*\x*\x - \xo 4:4 \xt Ephes. 6:18.|link-href="EPH 6:18"\xt*\x*Sapienter vos erga alienos gerite, tempus redimentes.\f + \fr 4:4 \fq Redimentes tempus. \ft Quae emuntur, cara sunt; ideoque damus operam ut ea diligenter servemus neve iis abutamur. Est igitur ‘tempus redimere’ magnifacere tempus et cavere ne perdatur aut male collocetur, hoc est toto tempore bene uti nec ullam recte agendi occasionem praetermittere.\f*
+\v 5 Esto semper oratio vestra gratia praedita, sale condita, ut sciatis quomodo cuique respondere debeatis.
+\v 6 De me omnia vobis exponet Tychicus, carus frater fidelisque minister et conservus in Domino,
+\v 7 quem ideo ad vos misi, ut \f a \fr 4:7 \ft alias nostrarum rerum statum cognoscatis.\f*vestrarum rerum statum cognoscat vestrosque confirmet animos,
+\v 8 cum Onesimo, fido caroque fratre, qui vestras est. Ii vos de omnibus quae hic gerantur certiores facient.
+\v 9 \x - \xo 4:9 \xt 2 Tim. 4:11.|link-href="2TI 4:11"\xt*\x*Salutat vos Aristarchus, meae captivitatis socius, et Marcus, Barnabae consobrinus, de quo mandata accepistis, si venerit ad vos, ut eum excipiatis,
+\v 10 item Iosua nomine Iustus, qui sunt ex circumcisis, et ii quidem soli ad divinum regnum adiutores, qui mihi solacio fuerunt.
+\v 11 Salutat vos Epaphras, vestras Christi servus, assiduis pro vobis precibus certans ut perfecti absolutique stetis in omni voluntate Dei.
+\v 12 Nam eum testor magno vestri et Laodicensium ac Hierapolitanorum studio teneri.
+\v 13 Salutat vos Lucas medicus, mihi carissimus, et Demas.
+\v 14 Salutate Laodicenses fratres et Nympham et eius domus ecclesiam.
+\v 15 Cumque lecta fuerit apud vos epistula, facite ut etiam in Laodicensium ecclesia legatur itemque ut Laodicensem epistulam vos quoque legatis.
+\v 16 Et Archippo dicite ut quod munus a Domino accepit, id curet implendum.
+\v 17 Salutatio mea manu Pauli. Mementote meorum vinculorum. Adsit vobis Dei gratia. Amen.
+\cls Scripta est Romae, missa per Tychicum et Onesimum.

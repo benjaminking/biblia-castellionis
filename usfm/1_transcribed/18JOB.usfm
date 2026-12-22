@@ -1,0 +1,1206 @@
+\id JOB Biblia sacra, Sebastiano Castellione interprete - 1697 edition, transcribed from page images
+\usfm 3.0
+\ide UTF-8
+\rem Source: Biblia sacra ex Sebastiani Castellionis interpretatione ... Frankfurt/Leipzig: Fritsch, 1697 (folio); MDZ bsb10212493, images 362, 363, 364, 365, 366, 367, 368, 369, 370, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 381, 382.
+\rem Transcribed by claude-opus-5-5 (effort high, run 'opus') following docs/transcription-policy.md: printed spelling, punctuation, u/v and i/j kept; abbreviations expanded; ligatures, long s and accents levelled.
+\h Jobus
+\toc1 JOBVS.
+\toc2 Jobus
+\toc3 Job
+\mt1 JOBVS.
+\is IN JOBVM PRAEFATIO.
+\ip Qui hanc Jobi narrationem et disputationem fictam esse putant, id mihi nulla ratione facere videntur. Nihil enim potest esse in vera historia, quod non sit in hac: ut qui hanc neget, omnes negare possit. Quod si putant hoc absurdum esse, quod in hoc libro Deus cum homine colloquitur: cogitent, et cum multis aliis olim colloquutum, cum Noa, Abrahamo, et caeteris. Nisi forte hoc objicient, illos ex delecto divinitus hominum genere fuisse, Jobum vero Idumaeum, quasi vero ullum sit hominum genus, quod Deus rejecerit: aut quasi non omnes recte viventes amet, sicuti contra omnes injuste viventes odit, cujuscunque sint nationis. Atque hae sunt rationes, qubus refellantur illi, si forte parum moventur Ezechielis et Jacobi autoritate: qui profecto nunquam de Jobo tam honorificam mentionem fecissent, si res fabulosa foret. Sed quo tempore vixerit Jobus, incertum est. Vixisse quidem multo tempore post Mosem, videtur ex capite 15, 19. ubi tanquam de re jam olim facta, mentio fieri videtur Israelitarum adductorum in Chananaeam. Item ex capite 32. ubi dicitur Deus homini olim declarasse, sapientiam esse metum Domini, quae profecto sententia ex Deuter. 4. aut ex Psalm. 111. sumpta est, sicut et in cap. 12. est haec sententia, Aspergit contemptu primates, ex Psalm. 107. pene tota ad verbum translata. Nisi si forte dicent, non eam ex Psalmo translatam, sed contra: qua de re ego nolo contendere. Disputationis autem argumentum est hoc: Amici affirmant Jobum improbum fuisse, qui in eam inciderit calamitatem: Deum enim nullos, nisi malos, malo afficere. Jobus contra pugnat, etiam bonos a Deo malis affici: ut se, qui fuerit innocens. Quumque dicant amici, visum quidem esse innocentem, sed innocentiam illam non fuisse veram: idque ex eventu judicari, quippe quum peccati det poenas, miseriam enim esse peccati supplicium: ostendit Jobus, etiam improbis bene esse, idque reipsa apparere. Quod quum sit, non esse absurdius, dicere aliquem bonum esse in malis, quam aliquem malum esse in bonis. At Deus controversiae judex, primum Jobum reprehendit, qui sibi a Deo injuriam fieri queratur, quod causam non videat, cur tanto malo afficiatur: ostenditque Deus, sua opera esse tam ardua, ut homines, quicquid a Deo fiat, debeant fateri non sine causa aut sine ratione fieri: quod si causam ignorent, debeant id ignorantiae suae tribuere, non Deum injustitiae accusare. Quasi hoc dicat: Quamvis insonti tibi calamitatem inflixerim, debes tamen de me, qui tantus sim, tam praeclare sentire, ut aliquam justam, sed tibi ignotam causam esse putes, cur ego mundi arbiter et conditor ita tecum agam. Causam autem non addit, cur id fecerit, vult enim voluntatem suam pro ratione haberi, quod in homine iniquum (quippe qui et errare, et injuste agere possit) in Deo est aequissimum. Atque illa causa nobis patet ex initio libri: id enim fecit, ut Jobi probitatem experiretur, idque instigante Satane. Neque vero in hac contentione victus est a Satane Jova: nam Jova contendebat, Jobum in integritate sua permansurum: Satan autem affirmabat, Jobum ideo probum esse, quod ejus res essent prosperae: quod si in calamitatem incideret, fore, ut probitas illa adeo nulla foret, ut etiam Deum, impiorum ritu, detestaretur: id quod factum non est: nam Jobus integer permansit, nec ita rebus adversis mutatus est, ut improbos imitari vellet. Et tamen in eo reprehendendus erat, quod sibi a Deo injuriam fieri dicebat: Verum id vitium non improbitatis est, sed ignorantiae. Quum enim pugnarent ejus amici, omnem calamitatem esse peccatorum poenas, et Jobus sibi sceleris conscius non esset, putabat se a Deo injuria affici. Ergo Deus illum Jobi errorem verbis castigat, ut dictum est, non punit. Amicos autem Jobi gravius arguit, qui de Deo non tam recte loquuti essent, quam Jobus. Nam in eo quod affirmabat Jobus etiam insontibus mala a Deo importari, recte dicebat: quod quum negarent illi, non vere de Deo loquebantur. Adde quod Jobus videbat, de Dei justitia non esse ex hac vita judicandum, sed ex futura, in qua bonis bene, et malis erit male: id quod ex cap. 19. intelligi potest, in quo de resurrectione loquitur. Itaque Jobum recte loquutum esse, docet Jova: nec illas, vitiosas quidem, sed doloris magnitudine expressas impatientiae voces, puniendas putat.
+\is ARGVMENTVM IN TOTVM JOBVM.
+\ip Jobi sanctitas, opes, damna. Mala Jobi conjux. Amici tres. Jobi maledicta. Amici incusatio in Jobum. Jobi angor, questus, vitae vanitas. Nulla humana probitas. In Jovam Jobus lamentans. Mortis natura. Principum conditiones. In amicos tres Jobus. Afflictorum solamen. Simulatorum exitium. Resurrectio. Mortis aeternae cruciatus. Jobus in amicos tres. Mortis cogitatio. Impiorum aerumnae. Spes resurrectionis. Levia malorum gaudia. Se purgans Jobus. Jobus insolens in Deum. Injustus a Jova magistratus. Ad Jobum Jova. Dei potentia, providentia, majestas. Jobus ad bonam rediens frugem, tandem felicitatus.
+\c 1
+\cd Sanctitas Jobi, filii, pecora. In istum Satan. Abacta pecora Jobi, filii percussi turbine.
+\p
+\v 1 VIR fuit in regione Husa, nomine Jobus, qui vir integer, probus, religiosus, et a maleficiis abhorrens erat.
+\v 2 Huic septem filii et filiae tres natae sunt.
+\v 3 Pecus ejus fuit balantum septem millia, camelorum tria millia, boum juga quingenta, et asinae quingentae, copiosissimumque servitium: denique fuit is vir omnium locupletissimus Orientalium.
+\v 4 Convenerant autem aliquando ejus filii, et convivia alternis diebus suae quisque domi agitabant, accersitis suis tribus sororibus, quae secum epularentur.
+\v 5 Quibus durantibus conviviorum diebus Jobus eos accersitos lustrabat, et primo mane totidem hostias, quot erant ipsi, immolabat, cogitans fieri posse ut sui liberi peccavissent, et animo maledixissent Deo: atque ita quotidie faciebat Jobus.
+\v 6 Accidit autem quodam die ut divi convenirent, et apud Jovam astarent, quum quidem etiam Satan una cum eis adesset.
+\v 7 Tum Jova Satani: Vnde venis? inquit. Et Satan Jovae respondens: Ex peragranda, inquit, obeundaque terra.
+\v 8 Tum Jova: Ecquid animadvertisti (inquit Satani) Jobum meum in terris incomparabilem virum, integrum, probum, religiosum, et a maleficiis alienum?
+\v 9 Hic Satan Jovae respondens: Quasi vero gratis, inquit, religiosus sit Jobus,
+\v 10 Quem tu nimirum, ejusque familiam et facultates omnes, undique circumvallaveris, et ejus negocia fortunes, ut ejus pecus per terram propagetur.
+\v 11 Sed age, injice manum, et tange quicquid habet, ni tibi palam maledicet.
+\v 12 Tum Jova Satani: En quicquid habet, tibi in manum permittitur: sic tamen, ut ipsi manum non afferas. Ita abiit ex Jovae conspectu Satan.
+\v 13 Igitur quodam die, quum Jobi filii filiaeque cibum caperent, vinumque biberent in domo fratrum natu maximi, venit ad Jobum nuncius qui sic ei retulit:
+\v 14 Quum ararent boves, et asinae secundum eos pascerentur, irruerunt Sabaei, qui eos ceperunt, famulis ferro caesis, me uno elapso, qui id tibi nunciarem.
+\v 15 Adhuc illo loquente supervenit alius qui ita dixit: Lapsus de coelo divinus ignis, et balantes et famulos incensos confecit, me uno elapso, qui id tibi nunciarem.
+\v 16 Adhuc loquebatur ille, quum superveniens alius ita narrat: Chaldaei tripartito camelos adorti ceperunt, famulis ferro trucidatis, me uno elapso, qui te certiorem facerem.
+\v 17 Quum adhuc ille verba faceret, adest alius qui sic ait:
+\v 18 Filii filiaeque tuae in aedibus sui fratris natu maximi epulabantur,
+\v 19 Et ecce ventus ingens a sylvae tractu profectus in quatuor domus angulos impegit, qua in juvenes collapsa, mortui sunt, uno me elapso qui te facerem certiorem.
+\v 20 Tum Jobus surrexit, et lacerata toga, tonsoque capite, procidit humi, Deumque venerans inquit:
+\v 21 Nudus ex utero meae matris egressus, nudus eodem revertar. Jova dederat, Jova idem abstulit, Jovae nomini grates agantur.
+\v 22 Atque in his omnibus nihil peccavit Jobus, neque quicquam in Deum inepte egit.
+\c 2
+\cd Ad Jovam Satan contra Jobum. Jobi ulcera, conjux infesta, impia. Amici tres consolantes aerumnosum.
+\p
+\v 1 QVodam autem die quum convenissent divi, et apud Jovam astarent, quum quidem etiam Satan qui inter eos venerat, apud Jovam staret, Jova Satanem sic interrogavit:
+\v 2 Vndenam ades? Cui Satan respondens: Ex perlustranda, inquit, ac perambulanda terra.
+\v 3 Et Jova: Ecquid animum advertisti, inquit, ad Jobum meum, cui nemo in terris par est? virum integrum, probum, religiosum et a maleficiis abstinentem: qui adhuc suam retinet integritatem, frustraque mihi tu ut eum perderem persuasisti.
+\v 4 At Satan: Pellem pro pelle, inquit: et quicquid habet homo, dat pro sua vita.
+\v 5 Verum tange, injecta manu, ejus membra atque corpus, ni tibi coram maledicet.
+\v 6 Et Jova Satani: Is tibi in manum datur, inquit, sed ab ejus vita cave.
+\v 7 Igitur digressus a Jovae conspectu Satan Jobum a planta pedum ad verticem usque tam diris ulceribus affecit,
+\v 8 Vt sumpta testa sese scaberet, idque sedens in medio pulvere.
+\v 9 Atque ejus uxor sic ei dicere: Adhuc tu perseveras in integritate tua: age sane Deo gratias, et morere.
+\v 10 At ille: Insanarum more loqueris, inquit ei, scilicet bona acceperimus a Deo, et mala non accipiemus? Atque in his omnibus nihil peccavit oratione sua Jobus.
+\v 11 Caeterum quum audivissent tres Jobi amici quantum ei mali evenisset, convenerunt diversis ex locis, Eliphas Themanita, Baldadus Suhita et Sophar Naamathita, et simul ad ejus vicem dolendam, et eum consolandum venerunt.
+\v 12 Ac eum procul conspicati quum non agnovissent, ploratum magna voce ediderunt, et lacerata sua quisque toga, ac pulvere in aerem jacto capita conspersi,
+\v 13 Sederunt apud eum humi per septem dies, totidemque noctes, nullo ei quicquam dicente, quippe qui viderent quanta doloris esset magnitudo.
+\c 3
+\cd Jobus impatiens in Deum. Mortis descriptio. Malorum finis.
+\p
+\v 1 DEinde Jobus aperto ore diem suam hujusmodi verbis loquens execratus est:
+\v 2 Pereat meus natalis dies, et nox in qua dictum est genitum esse marem,
+\v 3 Sit ille dies tenebricosus, nec eum desuper curet Deus, nec ei splendor affulgeat.
+\v 4 Eum foedent tenebrae, tetraque nox.
+\v 5 Ei nubes incubet, quae tanquam acerbissimum diem horrificet.
+\v 6 Noctem illam occupet caligo, ne conjungatur cum diebus anni, ne in mensium numerum veniat.
+\v 7 O sit illa nox solitaria, nec cadat in eam ovatus:
+\v 8 Eam execrentur, qui detestantur dies, Leviathanem excire conantes.\f + \fr 3:8 \fq Eam execrentur, qui detestantur dies, Leviathanem excire conantes \ft Leviathan balaena est. Job. 40. et Ps. 104: Quoniam autem balaena est omnium animalium maximum, poni videtur pro furiarum et daemonum maximo, Esa. 27. et 4. Esd. 6. quemadmodum dracones et cete pro Aegyptiis, et Leviathan sive balaena pro Pharaone dicitur, Psal. 74. Est igitur haec Jobi sententia: Eam noctem execrentur, qui dies aliqua calamitate infames detestantur, atrosque et nefastos statuunt, ut Romani Alliensem et Cannensem, qui quidem conantur excitare Leviathanem: hoc est, diras cient, diris utentes deprecationibus: quod fit in rebus tristibus et atrocibus.\f*
+\v 9 Caligent ejus diluculi stellae: praestolata lucem non assequatur, neque cernat aurorae lumina,
+\v 10 Quae mei ventris ostia non obseraverit, atque ita labores meis non subtraxerit oculis.
+\v 11 Cur non ab utero mortuus sum? cur non egressus ex ventre expiravi?
+\v 12 Quare genibus exceptus? quid suxi ubera.
+\v 13 Nunc enim tranquille jacerem dormiens, atque ita demum quietus cum orbis regibus atque arbitris,
+\v 14 Qui sibi ruinas extruxerunt, aut cum principibus qui aurum habuerunt, qui suas argento refersere domus.
+\v 15 Aut tanquam latens abortus nullus essem, sicut infantes qui lucem non viderunt.
+\v 16 Illic impii saevire desierunt, illic viribus fatigati quiescunt,
+\v 17 Simulque vincti requiescunt, nullam audientes vocem praefectorum.
+\v 18 Illic et infimi sunt et summi, et servi a suis liberi dominis.
+\v 19 Cur lux aerumnosis, cur animo tristibus vita datur?
+\v 20 Qui mortem expectantes non assequuntur, quum eam acrius indagent quam pecunias:
+\v 21 Qui laetitia gestientes exultarent, si sepulchrum invenirent:
+\v 22 Hominibus quorum fata latent operta divinitus.
+\v 23 Nam meum cibum meus antevenit gemitus, meaque fluunt undatim suspiria.
+\v 24 Etenim quod pavebam, evenit mihi: quod exhorrescebam, id mihi contigit.
+\v 25 Infelix, inquietus, irrequietus, invasus sum atrociter.
+\c 4
+\cd Eliphas objurgans Jobum. Jobum jure cruciari. Istius impietas. Angelorum infirmitas.
+\p
+\v 1 TVm Eliphas Themanita verba fecit in hanc sententiam:
+\v 2 Si quid tibi dicere tentemus, forsitan aegre feres, sed orationem cohibere quis possit?
+\v 3 Tu quidem multos arguisti, languentesque manus confirmasti:
+\v 4 Tu lapsos tuis verbis erexisti, et labentia corroborasti genua:
+\v 5 At nunc ut ad te ventum est, succumbis, tactusque perturbaris.
+\v 6 Nimirum tantum religionis, quantum expectationis: quantum spei, tantum habebas integritatis morum.
+\v 7 Recordare quaeso ecquis innocens perierit, aut quando probi deleti sint?
+\v 8 Quantum video, qui crimen et facinus machinantur atque serunt, idem metunt,
+\v 9 Dei flatu, et irae spiritu pereuntes atque confecti.
+\v 10 Leonis rugitus, pardi vox, et juvenum leonum dentes colliduntur:
+\v 11 Perit inopia praedae leo, leaenarumque catuli profligantur.
+\v 12 Mihi quidem clanculum patefacta res est,
+\v 13 Et de ea nonnihil auribus accepi inter nocturnorum visorum imaginationes, quum solet invadere sopor homines.
+\v 14 Accidit mihi pavor tremorque tantus, ut quantum est artuum meorum attonitos reddiderit,
+\v 15 Et praeter meum conspectum transiens spiritus mei corporis pilos horrificavit.
+\v 16 Stetit ob oculos meos ignota mihi species imaginis tacitae, et hujusmodi vocem audivi.
+\v 17 Scilicet Deo et creatore suo innocentior erit et purior mortalis homo?
+\v 18 Ille ne suis quidem servis credit, et angelos suos temeritatis insimulat,
+\v 19 Nedum cretacearum domorum incolas, humi fundatarum, qui a tineis comminuuntur, qui a mane ad vesperum contusi, neglecti perpetuo pereunt,
+\v 20 Scilicet abeunte qua praediti sunt excellentia, eis insipienter morientibus.
+\c 5
+\cd Eliphas Jobum dicit impium. Aegritudo mortalibus proficua. Jovae opera arcana.
+\p
+\v 1 VOciferare sane, si quis te exaudiat, et in sanctorum aliquem intuere.\f + \fr 5:1 \fq Vociferare, si quis, etc. \ft Invoca Deum, et siquidem sanctus es, exaudiet te, et isto malo liberabit: nam si sanctos viros consideres, eorum conditio talis est, ut eos semper defendat Deus. Quod si non exaudit te Deus, sed perimit, apparet te improbum esse: nam non nisi improbos perdit Deus. Atque hoc est totius hujus capitis argumentum, quod duobus primis versibus breviter comprehensum, deinceps tractatur explicatius. Potest autem hoc pacto informari: Qui pii et sancti sunt, eos contra mala defendit Deus: te autem non defendit, ergo pius non es. Item, Qui Dei severitate necantur, stulti sunt: atqui tu Dei severitate necaris, ergo stultus es.\f*
+\v 2 Nam stultos et simplices perimit occiditque severitas ac vehementia.
+\v 3 Equidem vidi radicatum stultum, cujus mansionem repente detestatus sum.
+\v 4 Cujus nati defensione caruerunt, et in senatu nullo tutante oppressi sunt.
+\v 5 Cujus messem comederunt famelici, et ex spinis rapuerunt: cujusque facultates exhauserunt sitibundi.
+\v 6 Non enim ex humo prodit poena, non germinat ex terra aerumna.
+\v 7 Tam enim nascitur homo ad aerumnam, quam stricturae naturaliter in sublime volant.
+\v 8 Verum ego Deum quaererem, eique meum proponerem negocium,
+\v 9 Qui magna et inexplicabilia, qui mira et quidem innumerabilia facit,
+\v 10 Qui pluviam per terras praebet, qui aquam per vicos immittit.
+\v 11 Qui collocat humiles in sublimi, ita ut pullati ad salutem erepant.
+\v 12 Qui astutorum cogitata ita rescindit, ut conata non perficiant.
+\v 13 Qui sapientes capit in ipsorum calliditate, versutorum consilium reddendo temerarium,
+\v 14 Ita ut interdiu tenebris occurrant, et tanquam noctu palpent in meridie.
+\v 15 Qui idem pauperes ex potentium oris ense atque manu vindicat:
+\v 16 Estque tenuibus spes, compescens os nequitiae.
+\v 17 Beatus quidem homo quem Deus castigat, neque tu omnipotentis emendationem repudiaveris.
+\v 18 Nam idem et cruciat, et medicatur: idem suis manibus vulnerat, iisdemque sanat.
+\v 19 Is te in sex septemve periculis ita tuebitur, ut te malum non attingat.
+\v 20 In fame te asseret a morte, et in bello ab armorum injuria.
+\v 21 Linguae verbera evades, nec venientem timebis perniciem.
+\v 22 Perniciem famemque ridebis, neque terrestres feras timebis.
+\v 23 Quin tibi foedus cum terrestribus intercedet lapidibus, agrestesque feras pacatas habebis,
+\v 24 Sentiesque pacatum tuum tabernaculum, et habitationem tuam curabis impune.
+\v 25 Senties et prolem posterosque tuos terrestribus herbis numerosiores.
+\v 26 Pervenies aevi maturus in sepulchrum, sicut aufertur suo tempore seges.
+\v 27 Ecce quod a nobis conquisitum sic habet: tu id audi atque cognosce.
+\c 6
+\cd Jobi excusatio de se ipso. Mortis cupidus Jobus, incusat amicorum fictam benevolentiam.
+\p
+\v 1 TVm Jobus respondens, sic fatur:
+\v 2 Vtinam mea impatientia cum mea miseria in eadem collocata trutina ponderetur:\f + \fr 6:2 \fq Vtinam mea impatientia, etc. \ft Videor vobis immoderatius dolorem ferre: sed si doloris magnitudo, quo premor, cum meis querelis conferatur, invenietur dolor tanto gravior mea querimonia, ut id verbis exprimere nequeam. Nam Deus me premit acerrime, id quod hinc intelligere sic licet. Quum rudit onager, profecto intelligitur eum pabulo carere: quod idem de bove dico, nec enim sunt ejusmodi animalia, ut sine causa conquerantur. Itidem quum ego nunc conquerar, ne putate id facere me sine magno malo. Praeterea quum videatis me optare mortem, debetis existimare, magnam aliquam esse causam, quae efficiat, ut tam acerba res (qualis est mors) mihi placeat. Nam si insubidi cibi, quale est album ovi, quamvis cibi sint, tamen sine sale non placent: quanto minus palato sapiunt, qui natura sunt amari? Quod si videatis aliquem amari cibi cupidum esse, profecto judicetis aliquid esse causae, quae cibi acerbitatem quodam quasi sale leniat atque condiat. Atqui ego mortem expeto, qua tristius nil videtur esse, et quam antea reformidabam: et ita expeto, ut solent cibos expetere qui esurinnt. Quod quum ita sit, non dubium est, quin tantus sit dolor meus, ut eo mortis acerbitas superetur, et quasi quodam sale condita, dulcis esse videatur. Quod si saeviret in me interficiendo Deus, hoc mihi esset gratissimum: tantumque abest ut Augusti, hoc est Dei, verba respuam ac reformidem, ut cupiam eum in me non verbis, sed verberibus et letho desaevire. Quod autem interpretatus sum, mihi pro victu satis esset: legitur כדוי, pro כדי: alioquin insipida esset sententia. Neque vero est (inquit Jobus) quod me putetis, quum mortem oro, nimis esse mollem et imbecillum: non hoc imbecillitati meae, sed gravitati doloris est adscribendum: quo premor ita, ut quamvis quod in me est, faciam, tamen cogar succumbere. Itaque non mirum esset, si in tanto malo parum religiosus essem: quum idem facere soleant, qui magno aliquo malo torquentur, quamvis eis adsint et subveniant amici, vincente videlicet dolore patientiam. At mihi ne hoc quidem adest, ut me amici consolentur: nam vos, qui mihi fratres estis, et amici, non me levatis, sed fallitis: perinde ac si quis torrens glacie infuscetur ac tegatur, deinde operiatur nive, quae nix efficiat, ut minus densa glacie incrustetur, ita ut vel levi calore dissolvi possit, et pristinum tenere cursum. Nam ad eum torrentem si veniant viatores, et glaciem tangant (ut fieri solet) ac baculis aut pedibus tentent, invenient fragiliorem, quam ut eos ferre possit. Itaque frustra venerint, id quod eos pessime habebit (id est enim quod dicit, Pereunt) nec poterunt transire quo tendebant, videlicet ad Themam, aut quovis alio. Vt igitur illos torrens, sic me vos fallitis: nec estis veri amici, qui viso meo malo metuitis, et estis inconstantes. Atqui non est quod metuatis: nihil enim a vobis postulo.\f*
+\v 3 Jam enim esset haec marina gravior arena, adeo ut me verba deficiant.
+\v 4 Nam Omnipotentis sagittae in me sunt, quarum virus meum spiritum haurit, colluctante me cum Dei terroribus.
+\v 5 Nunquid rudit onager apud herbam? aut mugit apposita farragine bos?
+\v 6 Nunquid comeduntur insipida sine sale? aut est in albo ovi sapor?
+\v 7 Quae ego tangere renuebam, ea mihi pro victu satis essent.
+\v 8 Vtinam eveniat quod postulo, concedatque Deus quod aveo,
+\v 9 Et me velit obterere, ac laxata manu conficere.
+\v 10 Id vero mihi etiam solatio foret, gauderemque in dolore, illo nihil parcente, tantum abest ut Augusti verba renuam.
+\v 11 Quod est meum robur ut durem? aut quis finis, ut animo perpetiar?
+\v 12 Num mihi saxeum robur, aut aeneum corpus est?
+\v 13 Nunquid ipse mihi desum, et tamen nihil proficio.
+\v 14 Afflicti, quibus ab amicis bene fit, tamen Omnipotentis metum deserunt.
+\v 15 Mei fratres fallunt ut torrens, ut transiens per alveum torrens glacie infuscatus,
+\v 16 Et sub nive latens, qui quandocunque calescit solvitur, et per aestum suo facessit ex loco.
+\v 17 Qui suum rimantur iter viatores in cassum venerunt, et pereunt,
+\v 18 Quum viam ad Themam spectavissent, aut in Sabam speravissent iter.
+\v 19 Pudet eos confidisse, et verecundantur, qui venerint ad torrentem.
+\v 20 Jam tales estis mihi vos, qui visa calamitate mea reformidatis.
+\v 21 Quasi vero postulem, ut mihi conferatis, et pro viribus vestris largiamini,
+\v 22 Meque ex rebus adversis eripiatis, et ex feroci manu vindicetis.
+\v 23 Edocete me et tacebo, ac mihi quid erraverim ostendite.
+\v 24 O quam valida sunt recte dicta? ecquid coarguit qui vestrum arguit?
+\v 25 Vosne arguendi causa orationem cogitatis, et in auram verba nefaria?\f + \fr 6:25 \fq Vosne arguendi causa? \ft Quod me excogitatis verbis reprehenditis, id plus est quam reprehensio: nec ista nefaria et injusta verba abeunt in ventum: hoc est, non sunt inania, aut innoxia: sed me pupillum, hoc est hominem destitutum ac miserum, premunt atque labefactant. Quasi hoc dicat: Quod contra me disputatis, id non arguendi, sed laedendi me gratia facitis, aut certe in eo faciendo me laeditis.\f*
+\v 26 Imo pupillum invaditis, et vestrum subruitis amicum.
+\v 27 Quocirca audete in me intueri, utrum vestro in conspectu mentiar.
+\v 28 Iterate sane, ne sit iniquitas: iterate an maneat adhuc innocentia mea, an sit in lingua mea iniquitas, aut meum palatum nequitiam non percipiat.
+\c 7
+\cd Hominis vita solum cruciatus. Ejusdem brevitas.
+\p
+\v 1 HAbet sane certum spacium in terris homo, suntque dies ejus similes dierum mercenarii.
+\v 2 Vt anhelat umbram servus, utque sperat mercedem suam mercenarius,
+\v 3 Sic ego menses habeo calamitosos, et mihi laboriosae numerantur noctes.
+\v 4 Si decumbo, cogito quando sim surrecturus, et metienda nocte sera jactationibus exatior usque ad diluculum.
+\v 5 Corpus habeo putre, et terreis obsitum sordibus, pellem ulceratam atque spurcam.
+\v 6 Aevum meum trama celerius sine ulla spe consumitur.
+\v 7 Memento vitam meam esse ventum, neque rursus meos oculos visuros esse bona.
+\v 8 Non me jam spectabunt oculi cernentium: vix oculos in me conjeceris, quum ego periero.
+\v 9 Vt consumta nubes abit, sic qui descendit in orcum non ascendit.
+\v 10 Non deinceps domum suam repetit: nec eum suus amplius agnoscit locus.
+\v 11 Igitur ego meum os non continebo, quo minus in animi mei et mentis angore ac moerore loquar atque querar.
+\v 12 Num pelagus ego sum? aut cetus? ut tu mihi custodiam adhibeas?
+\v 13 Quod si cogito fore, ut me meus lectulus consoletur, ut meam levet querimoniam meum cubile,
+\v 14 Tu me perterres insomniis, spectrisque perturbas, adeo ut meus animus suspendium malit, et mortem, quam meos artus.
+\v 15 Nolo vivere perpetuo: missum me fac, quum tam sit inanis aetas mea.
+\v 16 Quid est homo ut eum tanti facias, ejus ut rationem habeas: eumque quotidie cures, et per singula momenta explores?
+\v 17 Quamdiu me non omittes, non laxabis? dum meam glutiam salivam.
+\v 18 Peccaverim, quid tibi faciam homines observanti? cur me tibi contrarium fecisti, ut ipse mihi sum oneri?
+\v 19 Aut cur non peccatum meum tollis, et crimen aboles, qui quum jam humi jacebo, si me vigilanter conquiras, nusquam ero.
+\c 8
+\cd Baldadus amicus in Jobum. Non iniqua Jobi aerumna. Amici cohortatio pro Jobi correctione.
+\p
+\v 1 TVm Baldadus Suhita respondit in haec verba:
+\v 2 Quousque talia loquere, et vehementius spiritus oratione utere?
+\v 3 Scilicet jus aequumque pervertet omnipotens Deus?
+\v 4 Si tui liberi peccarunt in eum, ideoque eos suo ipsorum peccato addixit.
+\v 5 Si tu Deo invigilaveris, et Omnipotenti supplicaveris,
+\v 6 Si quidem purus probusque es, nae ille jam tua causa permotus tuae innocentiae domicilium beabit,
+\v 7 Adeo ut fuerit tua prior conditio tenuis prae ut posterior amplificabitur.
+\v 8 Sciscitare enim priscum aevum, et sedulo scrutare majores:
+\v 9 (Nam nos quidem hesterni sumus, et ignari, quippe quum nostra in terris aetas sit umbra)
+\v 10 Nimirum illi te docebunt, et animo dictante hujusmodi verbis alloquentur:
+\v 11 Nequaquam adolescit scirpus absque uligine, non sine humore crescit carex.
+\v 12 Et adhuc in virore suo, etiamsi non carpatur, tamen ante caeteras omnes arescit herbas.
+\v 13 Talis est omnium Dei immemorum conditio, peritque simulatoris spes,
+\v 14 Cujus fiducia fragilis, cujus confidentia domus est aranei,
+\v 15 Cui domui si quis innitatur, non stat: si quis eam prehendat, non consistit.
+\v 16 Novella arbor exposita soli ad ejus splendorem suos emittit ramos,
+\v 17 Et implexas in tumulo radices habens, existit inter lapides.
+\v 18 Quod si ex suo eruatur loco, adeo ut ibi nulla ejus extent vestigia,
+\v 19 Hoc ipsum ejus naturae voluptas est, atque ex humo pullulant aliae.
+\v 20 Deus quidem nec integros repudiat, nec malos manu prehendit,
+\v 21 Quin tibi os et labra risu hilarique clamore repleat,
+\v 22 Quin inimici tui pudore circumfundantur, et impiorum tabernaculum pereat.
+\c 9
+\cd Quanta sit Jovanae justitiae magnitudo. Quanta mortalium injustitia.
+\p
+\v 1 ET Jobus respondens:
+\v 2 Profecto, inquit, scio ita rem habere, nec posse insontem esse hominem apud Deum,
+\v 3 Cum quo si velit contendere, non respondebit ei vel ad millesimam partem.
+\v 4 Est mente sagax, viribus pollens, quis ei se salvus opposuit?
+\v 5 Qui montes ex improviso transfert, eos iratus evertens.
+\v 6 Terram ex sua sede convellit, concussis ejus columnis.
+\v 7 Eo jubente non oritur Phoebus, sidera obsignat.
+\v 8 Solus exporrexit coelum, et maris alta pervadit.
+\v 9 Fecit Arcturum, Orionem, Vergilias, et Austri penetralia.
+\v 10 Magna et incomprehensibilia, mira facit, et innumera.
+\v 11 Qui etiamsi me praetereat, non videbo: si transeat, non eum animadvertam.
+\v 12 Si rapiat, quis eum impediet? quis ab eo quid agat quaeret?
+\v 13 Dei irrevocabilis ira est, ei succumbunt conspirati superbi,
+\v 14 Nedum ut ego cum eo disceptem, selectis utens verbis apud eum.
+\v 15 Qui sive innocens essem, non tamen responderem:
+\v 16 Sin judici meo supplicarem, tametsi invocantem me exaudiret, non crederem eum meam percepisse vocem.
+\v 17 Quod si me tempestate labefactaret, et multis vulneribus afficeret immerito:
+\v 18 Non sineret respirare me, quem acerbitatibus opplevisset.
+\v 19 Si viribus agatur, invictus est: sin jure, quis me submonebit?
+\v 20 Si innocens ero, meum me damnabit os, et quamvis inculpatum pervertet.
+\v 21 Integer sim, meipsum ignorabo, meamque damnabo vitam.
+\v 22 In summa sic statuo, ille integros aeque ac sontes conficit.
+\v 23 Si verberando confestim interfecerit, deridebit innocentum pericula.
+\v 24 Terra impiorum manibus est tradita, cujus gubernatorum personas ipse protegit.
+\v 25 Quod si non ita est, ubinam est ipse? Mea quidem aetas cursore velocior fugit, neque bonis fruitur:
+\v 26 Praeterit ceu rapidae naves, ut escam involat aquila.
+\v 27 Si statuo meam querimoniam oblivisci, et memet omissa tristitia colligere,
+\v 28 Reformido meos tot labores, sciens me abs te non impune laturum.
+\v 29 Ero ego nocens, cur tandem frustra laborem?
+\v 30 Etiamsi me aqua nivali lavero, measque manus purissime emundavero,
+\v 31 Tamen in foveam demerges me adeo ut a me ipsa mea vestimenta abhorreant.
+\v 32 Nec enim ille homo est, ut ego, ut cum eo disputem, nobis inter nos jure experientibus:
+\v 33 Non intercedit arbiter qui utrique nostrum manum imponat.
+\v 34 Auferat a me suam virgam, neque me perterrendo perturbet:
+\v 35 Loquar nihil eum metuens: nam sic quidem non sum apud me.
+\c 10
+\cd Jobum vitae jam taedet, lamentatur nimiam esse Jovae severitatem. Ad poenitentiam spacium orat. Mors qualis.
+\p
+\v 1 TAEdet animum meum vitae meae, permittam mihi querimoniam, et animo aegro loquens, sic Deum alloquar:
+\v 2 Noli me condemnare: ostende mihi quam ob causam mecum certes,
+\v 3 Hoccine tibi placet, manuum tuarum laborem opprimere ac repudiare, et impiorum illustrare consilium?
+\v 4 Tune corporeos habes oculos, aut humano more vides?
+\v 5 Estne tuum aevum humano simile, aut anni tui qualis est aetas hominum,
+\v 6 Vt in meum crimen et peccatum inquiras ac animadvertas?
+\v 7 Quum scias me non esse sontem, nec sit qui contra tuam manum defendat.
+\v 8 Tuae me manus elaborarunt, ac simul undique fecerunt, et me perdes?
+\v 9 Recordare quaeso, ut tu me argillae modo feceris, et me in pulverem rediges?
+\v 10 Tu me nimirum lactis in morem fudisti, et casei ritu coagulasti,
+\v 11 Cute et carne induisti, ossibus et nervis compegisti,
+\v 12 Vita affecisti ac beneficiis, idemque mihi tua cura servas spiritum.
+\v 13 Atque haec habes in animo condita: scio hoc esse penes te.
+\v 14 An si peccavi, tu me observabis, neque meum crimen mihi impune esse sines?
+\v 15 Si sum nocens, heu me miserum: sin innocens, non attollam caput, despicatione satur, et ecce meam miseriam,
+\v 16 Quem tu pardi more gliscens venaris, et iterato mirifice tractas,
+\v 17 Instaurans tuos testes contra me, et tuam adversum me saevitiam augens, ita ut mihi per vices bellandum sit.
+\v 18 Cur me autem ex utero eduxisti? expirassem, nulli visus oculo:
+\v 19 Essem perinde ac si non fuissem, ex utero elatus in sepulchrum.
+\v 20 Quum sit aetas mea brevis, desinat ille, omittat me, ut me paulisper recipiam,
+\v 21 Prius quam non rediturus discedam in tenebricosam tetraeque noctis terram, in obscuram,
+\v 22 Nempe mortiferae caliginis et umbrae terram inordinatam, cujus splendor idem est atque caligo.
+\c 11
+\cd Incusans Jobum Sophar. Deum esse incomprehensibilem, itemque clementem erga redeuntes ad sanitatem.
+\p
+\v 1 TVm Sophar Naamathita orationem excepit in hanc sententiam:
+\v 2 Nihilne verboso contradicendum erit? aut homo loquax erit innocens?
+\v 3 Tibi tacebunt mortales, nec te nugantem quisquam confutabit,
+\v 4 Et tuam orationem mundam esse dices, teque purum esse in illius conspectu?
+\v 5 O utinam loquatur Deus, et tecum verba faciat, ac tibi patefaciat arcana sapientiae.
+\v 6 Nam merito duplum esset, ut intelligas Deum tibi de tua culpa remittere.
+\v 7 Tune Dei intima pervestiges, aut ipsam adeo perfectionem Omnipotentis invenias?
+\v 8 Quae quum coelum altitudine adaequet, quid ages? quum sit orco profundior: quid intelliges?
+\v 9 Quum sit ejus modus et terra longior, et mari latior.
+\v 10 Si evertet, si concludet, si congregabit, quis eum impediet?
+\v 11 Novit enim mortalium vanitatem, vitiositatemque videt, et aget inconsiderate?
+\v 12 Quum homo sit inaniter cordatus, quum homo nascatur onagri pullus.
+\v 13 Quod si tu composita mente manus ad eum tetenderis,
+\v 14 Si vitiositatem, qua praeditus es, removeris, ita ut non habitet in tuis tabernaculis nequitia,
+\v 15 Ita quidem fiet, ut vultum intemeratus attollas, fixus ac intrepidus,
+\v 16 Ita tu laborem oblivisceris, eum non aliter recordaturus quam praeterlapsam aquam.
+\v 17 Ac surget aevum meridie clarius: tu matutini similis splendebis,
+\v 18 Et spe tutus ages, et quum foderis tuto quiesces,
+\v 19 Et cubabis imperterritus, tibique multi supplices erunt,
+\v 20 Quum interea impii tabescentibus oculis effugium amittent, eritque spes eorum anxietas animi.
+\c 12
+\cd Jobi patientia quanta. Jovae quanta omnipotentia. Principum status inconstantes, quia sunt a Deo.
+\p
+\v 1 HIc Jobus: Nae vos viri estis, inquit, et vobiscum morietur sapientia.
+\v 2 Et mihi cor est sicut et vobis: nihilo sum ego vobis inferior:
+\v 3 Nam talia quidem quis non possit?
+\v 4 Is ero qui sit aliis derisui, Deum invocans, ut se exaudiat, quum derisui sint insontes et integri.
+\v 5 Fax parvi penditur quiescenti, gressibus destinata pedum.
+\v 6 Fortunata habent tabernacula praedones, suntque in tuto qui Deum lacessunt, quibus Deus affert sua ipsius manu.
+\v 7 Sed interroga quaeso beluas, aut coelestes volucres: quae te erudiant, ac tibi rem exponant:
+\v 8 Aut colloquere cum terra, quae te erudiat, tibique rem pisces enarrent aquatiles.
+\v 9 Quis nescit ista omnia esse Jovae manu facta?
+\v 10 Cujus in manu omnium viventium anima, omniumque humanorum corporum spiritus est.
+\v 11 Nimirum et auris probat orationem, et palatum gustat cibos.
+\v 12 In veteribus est sapientia, et longi aevi propria est prudentia.
+\v 13 Penes illum sapientia est atque fortitudo: ejusdem est consilium atque prudentia.
+\v 14 Si quid demolitur, id non instauratur: si hominem concludit, non solvitur.
+\v 15 Si cohibet aquam, arescit: sin laxat, ea terram evertit.
+\v 16 Penes eum est potentia atque ratio: ejus sunt et decepti et deceptores.
+\v 17 Consultos abigit mancipia, et praesides infatuat.
+\v 18 Regum magisterium dissolvit, et eorum latera baltheo constringit.
+\v 19 Abigit sacerdotes mancipia, et robustos evertit.
+\v 20 Eripit assiduis orationem, sensumque senibus aufert.
+\v 21 Aspergit contemptu primates, solvitque nervos potentum.
+\v 22 Abstrusa profert ex tenebris, atramque noctem educit in lucem.
+\v 23 Gentes et amplificat et perdit, gentes et dissipat et cogit.
+\v 24 Mentem adimit praecipuis hominum orbis terrae, facitque ut per divias errent solitudines,
+\v 25 Et palpantes sine luce tenebras, errent ebriorum ritu.
+\c 13
+\cd Jobus in amicos tres. Scelera sua non tegentium salus. Simulatorum judicium miserrimum.
+\p
+\v 1 HAEc equidem omnia et oculis vidi, et auribus audivi atque percepi:
+\v 2 Vt intelligitis vos, intelligo et ego, nihilo vobis inferior.
+\v 3 Sed ego cum Omnipotente, sed cum Deo loqui ac argumentari cuperem.
+\v 4 Nam vos quidem falsi concinnatores, vos omnes inepti medici estis:
+\v 5 Atque utinam tacuissetis, id vobis sapientiae fuisset.
+\v 6 Audite vero argumentationem meam, et orationis meae contentiones attendite.
+\v 7 Vosne de Deo inique, vos malitiose loqui?
+\v 8 Vosne ejus personae rationem habere? An cum Deo concertabitis?
+\v 9 An bene erit, si vos examinaverit? aut quomodo circumveniuntur homines, sic vos illum circumvenietis?
+\v 10 Castigabit vos si furtim personarum rationem habueritis.
+\v 11 Nimirum perturbabit vos ejus dignitas, ejus formidine perculsos,
+\v 12 Eritque vestri memoria pulveri similis, et vestra corpora cretacea corpora.
+\v 13 Praestate mihi silentium, et loquar ipse, dum lever aliquantulum.
+\v 14 Cur meum ipse corpus tollo dentibus, et vitae meae periculum sustineo?
+\v 15 Me licet ille interimat, tamen eum suspiciam, ac coram eo defendam meos mores:
+\v 16 Ipse quoque mihi saluti erit, quippe quum in ejus conspectum non veniant simulatores.
+\v 17 Audite mea dicta, et rationem auribus attendite.
+\v 18 Dummodo ego causam agam, scio me insontem fore:
+\v 19 Sed si ille mecum experiatur, jam ego exanimatus tacebo.
+\v 20 Tantum duo mihi ne facito, ita demum tuum conspectum non subterfugiam.
+\v 21 Manum tuam a me abstine, neve me tui terrore perturba:
+\v 22 Deinde appella, et ego respondebo: aut ipse loquar, et tu mihi respondeto.
+\v 23 Quot sunt mea crimina aut peccata? ostende mihi mea commissa atque delicta?
+\v 24 Cur tuum vultum abdis, et me pro inimico habes?
+\v 25 An in mobile folium saevies, aridamque persequere stipulam?
+\v 26 Vt adversum me tam acerba perscribas, et juventutis meae vitia in crimen voces,
+\v 27 Ac pedibus meis in compedes compactis, meas omnes semitas observes, meorum pedum vestigia definiens:
+\v 28 Quum alioqui quasi putre quiddam exolescam, veluti pannus quem tinea corrodit.
+\c 14
+\cd Quanta vitae nostrae miseria. Vaticinatio de redivivis. Piorum spes ardens, Mortis aeternae damna.
+\p
+\v 1 HOmo muliere natus tam brevis aevi, tam plenus est miseriae:
+\v 2 Qui ceu flos exortus carpitur, ac velut umbra fugit, neque durat,
+\v 3 Et tamen in hunc oculos habes apertos, et me in judicium contra te adducis?
+\v 4 Qui purum ex impuro efficiat, nullus est.
+\v 5 Si determinata est ejus aetas, si ejus mensium numerus penes te est, si ei terminum statuisti, quem non praetereat,
+\v 6 Omitte eum, ut defungatur, donec delectetur quasi mercenarius sua die.
+\v 7 Arbori quidem spes est, si excindatur, regerminaturam, neque deficiunt ejus rami.
+\v 8 Si in terra consenuit ejus radix, et humi mortuus est caudex,
+\v 9 Humoris afflatu repullulat, agitque plantarum more frutices.
+\v 10 At homo morte debilitatus ac extinctus ubi est?
+\v 11 Effluit ex lacu aqua, et exiccatus aret fluvius.
+\v 12 Itidem homines occubant non resurrecturi, donec non sit coelum, nec ex suo somno expergefaciendi aut excitandi.
+\v 13 Vtinam me in orco abditum occultes, donec tua sedetur ira, et mihi terminum definias quo mei sis recordaturus.
+\v 14 Si futurum est, ut mortuus homo resurgat, equidem toto mei spacii tempore expectabo dum mei mutatio veniat,
+\v 15 Quum quidem tu operis manuum tuarum cupidus vocabis, et ego tibi respondebo.
+\v 16 At nunc meos gressus numeras, non observans tu quidem meum peccatum,
+\v 17 Sed meo delicto in fasce concluso, mihi crimen affingens.
+\v 18 Quumque labefacti cadant montes, et rupes ex suo loco tollantur,\f + \fr 14:18 \fq Quumque labefacti cadant montes, etc. \ft Nihil est, quod temporis spacio fieri nequeat, cadere montes, transmoveri rupes, etc. at homo nihil melius ullo aevo post hanc vitam sperare potest, siquidem nunquam revicturus est. Neque vero hoc dicit, quasi nullam speret resurrectionem Jobus: nam cap. 19, aperte demonstrat, se eam sperare. Sed hic ex adversariorum sententia disputat, et eos ita refellit: Si haec duntaxat vita spectatur (ut eam vestrae spectant disputationes, in quibus nulla habetur futurae vitae ratio) profecto nihil est homine miserius, qui non solum sit in hac vita calamitosus, verum etiam omni spe in posterum careat.\f*
+\v 19 Quum lapides exterat aqua, alluentibus ejus undis humum terrae, tu spem hominis praecidisti,
+\v 20 Eum perpetuo ita domans, ut exolescente ejus facie, te eum dimittente, discedat:
+\v 21 Nec augendine sint, an minuendi sui nati, sciat aut perspiciat.
+\v 22 Tantum et corpore, quo praeditus est, dolet, et animo luget.
+\c 15
+\cd Eliphas in Jobum, sapientiam, et probitatem sibi tribuentem. Impiorum excidium.
+\p
+\v 1 AD haec Eliphas Themanita sic subjecit:
+\v 2 Estne sapientis ventosa respondere scientia, et Euro plenum habere pectus,
+\v 3 Argumentando oratione non profutura, et verbis quibus nihil adjuvetur?
+\v 4 Tu quidem religionem solvis, et solicitudinem adversus Deum expellis.
+\v 5 Nam tuo ipsius ore tuum crimen doces, callida lingua utens.
+\v 6 Ipsum tuum os te damnabit, non ego: tuaque labra te accusabunt.
+\v 7 Hominum ne tu primus natus es, et ante colles formatus?
+\v 8 An divini auditor arcani sapientiam ad te allicuisti?
+\v 9 Quid scis tu quod nesciamus nos? quid perspectum habes tu, quod ignoremus nos?
+\v 10 Et canus et senex est in nobis, natu grandior tuo patre.
+\v 11 An tibi divina solatia parvi sunt, eamque rem parvi facis?
+\v 12 Adeone mente captus, et supercilii vibrantis es,
+\v 13 Vt spiritum istum in Deum convertas, et isto ore talem depromas orationem?
+\v 14 Quid est homo ut purus sit? ut sit insons muliere natus?
+\v 15 Ille vero ne sanctis quidem suis fidem habet, nec coelum ipsum ejus judicio purum est:
+\v 16 Nedum abominandus et spurcus homo, qui nequitiam effuse imbibit.
+\v 17 Explicabo tibi, audi me, et quae perspexerim enarrabo,
+\v 18 Quae quidem sapientes prodiderunt, et de majoribus suis non celarunt,
+\v 19 Videlicet illis unis traditam esse terram, nullis inter eos trajectis peregrinis,
+\v 20 Impius quidem torquetur perpetuo, ferocemque latet annorum numerus.
+\v 21 Ejus aures circumsonat terrorum vox: eum in pace vastatio invadit.
+\v 22 Non credit evasurum se tenebras, et arma speculatur.
+\v 23 Errabundus victum quaeritat, scit tibi ad manum paratam esse tenebricosam diem.
+\v 24 Eum percellunt angustiae atque pericula, eum subigentia quasi quidam in aciem instructus rex.
+\v 25 Quoniamque manum intendit adversus Deum, contraque Omnipotentem nititur,
+\v 26 Ille ei in collum incurrit per densissima ejus clypeorum terga.
+\v 27 Et quamvis obductam pinguedine faciem, et obesa latera habeat,
+\v 28 Deletasque urbes et incultas domos habitet, quae fuerant in tumulos redactae,
+\v 29 Non tamen ditescet, neque stabiles habebit opes, nec haerentes in terra facultates.
+\v 30 Non declinabit tenebras: ejus rami flamma arefacti illius oris flatu abripientur.
+\v 31 Instabilis est, temere errans, adeo temere fit ejus mutatio.
+\v 32 Immatura die absumitur, ejusque surculi non virent.
+\v 33 Immaturam, ut vitis, extrudit uvam, et suos olivae ritu flores abjicit.
+\v 34 Nam simulatorum caterva sterilescit, et numaria consumit ignis tabernacula.
+\v 35 Facinore praegnantes pariunt crimen, et fraudes pectore concinnant.
+\c 16
+\cd Increpatores acerbi. Jobi indignatio, calamitas, innocentia.
+\p
+\v 1 AT Jobus contra: Istiusmodi multa audivi, inquit: molesti consolatores estis omnes.
+\v 2 Ecquis erit ventosae finis orationis? aut quid te contra loqui cogit:
+\v 3 Ego quoque loquerer non minus quam vos, si mea conditione essetis:
+\v 4 Communicarem verba vobiscum, et in vos caput quassarem,
+\v 5 Vos hoc ore confirmans, et oratione mea sublevans.
+\v 6 Sive loquor, non mitigatur dolor meus: sive non loquor, nihil mihi decedit.
+\v 7 Jam vero ille me fatigat, depopulatus omnes meas copias,
+\v 8 Meque corrugavit, quod sit testimonio, extante in me mea macilentia quae in meo vultu loquatur.
+\v 9 Ille rapida ira mihi, dentibus in me frendens, adversatur, meus adversarius in me suos acuit oculos.
+\v 10 Hi faucibus in me hiantes mihi colaphos foede impingunt, sese in me simul explentes.
+\v 11 Addixit me Deus insanis, et in impiorum manus impegit:
+\v 12 Me, quum fortunatus essem, contudit, et cervice prehensum perfregit, ac sibi pro scopo constituit,
+\v 13 Et mihi suis sagittariis circumsepto renes transadigere non parsit, meum fel humi profundens.
+\v 14 Me cladibus aliis super alias profligavit, in me militariter incurrens.
+\v 15 Ego sacco meam pellem insui, meumque cornu terra cooperui.
+\v 16 Vultum habeo prae ploratu squalentem, et operta atra nocte lumina.
+\v 17 Quum tamen intemeratas manus habeam, et puris utar precibus:
+\v 18 Terra ne tege meum cruorem, neve meae sit locus querimoniae.
+\v 19 Jam vero quum in coelo testem, in sublimi conscium habeam,
+\v 20 Disceptatores mei sunt mei familiares, quum mei ad Deum stillent oculi.
+\v 21 Ita fit ut idem mortalis et homine natus, et cum Deo disputet, et cum hominibus,
+\v 22 Quandoquidem numerati venerunt anni, quibus viam mihi non relegendam ingrediar.
+\c 17
+\cd Humanae vitae miseria. Jobus ad frugem hortatur maleficos. Mortem cogitat idem.
+\p
+\v 1 DEficit me spiritus, cogitur aetas mea, instat mihi sepulchrum.
+\v 2 Quid quod protervi sunt apud me, quorum in petulantia mei versantur oculi?
+\v 3 Depone sane, fac mecum sponsionem, quis erit qui mihi manum det?\f + \fr 17:3 \fq Depone sane, fac mecum sponsionem, etc. \ft Deum alloquitur. Si sponsione certandum sit, utrum tu mihi facias injuriam, nec ne: ego vincam, si modo habeam idoneos sponsores, qui mihi manum dent, hoc est, pro te absente spondeant. Sed ubi tales sponsores inveniam? hosne meos amicos tu sponsores dabis? Non opinor: nam tu eorum mentibus ingenium detraxisti: hoc est, nihil habent ingenii, stupidi sunt, et ignari rerum: ideoque ad hanc sponsionem parum idonei, si mihi licet libere et citra assentationem loqui. Dicit autem Deum eis ingenium detraxisse, pro non dedisse: sicut cap. 39. dicitur Deus struthiocamelum privavisse sapientia, hoc est, sapientiam ei non impertivisse: ut ibidem geminata sententia patet.\f*
+\v 4 Nam horum quidem mentibus tu ingenium subtraxisti, ideoque non leges eos.
+\v 5 Qui assentatorie loquitur aliis, hujus natorum oculi consumantur.
+\v 6 Ille me redegit eo, ut vulgi fabula sim, et publicum ostentum,
+\v 7 Adeo ut mihi prae taedio caligent oculi, et artus omnes habeam umbrae similes.
+\v 8 Animadvertentes hoc probi et insontes, se credo adversum simulatores excitabunt,
+\v 9 Tenebuntque justi suam vitae viam, et qui puras habent manus, firmitatem acquirent.
+\v 10 Caeterum vos omnes iterum adeste, et nullum in vobis sapientem reperiam.
+\v 11 Aetas mea praeterit, irritis meis conatibus:
+\v 12 Animi mei sollicitudines ex nocte diem faciunt, propinquiore propter tenebras luce.
+\v 13 Si spero, orcus mea domus est, in tenebris meum lectum sterno,
+\v 14 Interitum patrem, putredinem matrem appello ac sororem.
+\v 15 Vbi tandem est spes mea, et meam spem quis perspicit?
+\v 16 In orci claustra descendet, simul ac humi quietum fuerit.
+\c 18
+\cd In Jobum Baldadus. Non audiens amicos Jobus. Improbitatis poena.
+\p
+\v 1 TVm respondens Baldadus Suhita:
+\v 2 Quem tandem loquendi finem facietis? inquit; intelligite, deinde loquemur.
+\v 3 Cur pro beluis habemur, sordentes vestro judicio?
+\v 4 Qui teipsum crucias iratus, an tua causa deseretur orbis, et rupes ex suo migrabunt loco?
+\v 5 Atqui impii lux extinguitur, nec ejus ignis flamma splendet.
+\v 6 Caligat in ejus tabernaculo lux, et quod habet lumen extinguitur.
+\v 7 Arctantur ejus viriles gressus, eumque suum dejicit consilium.
+\v 8 Infert enim in rete pedes, super maculis gradiens.
+\v 9 Capit ejus calcem laqueus, corripitur avide.
+\v 10 Ei pedica humi, decipula ad viam latet.
+\v 11 Eum undique percellunt formidines, ejusque pedes implicant.
+\v 12 Famelicas habet vires, eique periculum ad latus praesto est.
+\v 13 Consumit ejus cutis toros, consumit ejus artus primaria mors.
+\v 14 Avellitur ex ejus tabernaculo ipsius fiducia, et ipse ad formidinum regem adducitur.
+\v 15 Habitat in ejus tabernaculo non suus, qui ejus domicilium sulphure conspergat:
+\v 16 Ejus et inferne radices arent, et superne amputantur rami.
+\v 17 Ejus memoria perit ex terris, nec habet in foro nomen.
+\v 18 Pellitur ex luce in tenebras, et ex orbe exigitur.
+\v 19 Non filium habet, non nepotem inter populares suos, nec superstes est ullus in ejus habitatione.
+\v 20 Ejus fatali die et posteri stupent, et majores corripiuntur horrore.
+\v 21 Atque haec sunt improborum sedes, hic locus est ignorantis Deum.
+\c 19
+\cd Jobi calamitates, probitas, spes, resurrectio sperata.
+\p
+\v 1 AD haec respondens Jobus:
+\v 2 Quousque meum animum fatigabitis? inquit, et me verbis vexabitis?
+\v 3 Jam decies me pudore afficitis, nec vos pudet opprimere me.
+\v 4 Quod si reipsa erravissem, et haereret in me meus error:
+\v 5 Si merito in me inveheremini, et me probri coargueretis,
+\v 6 Tamen scitote mihi Deum injuriam facere, qui me ita sua cingat indagine.
+\v 7 Si crudelitatem conqueror, non exaudior, neque clamans jus obtineo.
+\v 8 Mihi semitam obsepsit ne transeam, meosque calles offudit tenebris:
+\v 9 Me spoliavit mea gloria, et capitis corona privavit.
+\v 10 Me undique ita convulsit ut discedam, et spe tanquam arborem privavit:
+\v 11 Et in me ira ardens, me hostium loco habuit.
+\v 12 Me simul invaserunt ejus agmina, et facta contra me expeditione meum tabernaculum circumsederunt undique.
+\v 13 Meos fratres a me removit, meique familiares etiam sunt a me alieni.
+\v 14 Mihi desunt propinqui, meique necessarii mei sunt obliti.
+\v 15 Meae domus inquilini atque ancillae me pro alieno ducunt, et extraneum judicant.
+\v 16 Meus servus me vocantem non audit, quum ei hoc ore supplicem.
+\v 17 Meum halitum aversatur uxor mea, meique ventris filiis sum supplex.
+\v 18 Stulti quoque me despiciunt, et assurgenti obloquuntur.
+\v 19 Me abominantur omnes mei mortales intimi: et quos amavi, sunt mihi contrarii.
+\v 20 Meae pelli atque carni adhaerent ossa mea, ita ut supersim cum dentium meorum pelle.
+\v 21 Miseremini mei, miseremini mei, vos amici mei, quoniam Dei manus me tangit.
+\v 22 Cur me vos insectamini, ut Deus? carne mea insatiabiles?
+\v 23 Quod utinam scribantur mea dicta, utinam in libro exarentur,
+\v 24 Ferreo plumbeoque stylo in perpetuum insculpta saxo.
+\v 25 Equidem scio vindicem meum vivere, et postremo in terram surrecturum esse,
+\v 26 Et postea hoc ipsum circundatum iri mea cute, et me ex meo corpore visurum esse Deum,
+\v 27 Quem quidem ego ipse visurus sum, et meis ipsius, non alterius oculis aspecturus, ego cujus renes in me penitus consumuntur.
+\v 28 Itaque dolebitis vos insectatos esse me, in quo rei fuerit inventa radix.
+\v 29 Metuite vobis a gladio: nam gladio crimina punientur, ut judicium sciatis.
+\c 20
+\cd Sophar docet florentes esse malos, ad tempus esse gaudia, finem tandem impiorum esse infelicem.
+\p
+\v 1 TVm Sophar Naamathita respondit in hanc sententiam:
+\v 2 Ergo me cogitationes impellunt meae:
+\v 3 Et quia festino, ignominiosam mihi castigationem audiam, et meae prudentiae spiritu pro me respondebo.
+\v 4 Nonne scis hoc antiquitus, ex quo collocatus est in terris homo,
+\v 5 Impiorum triumphatus esse breves, et simulatoris laetitiam caducam?
+\v 6 Qui si vel in coelum sublimitate ascendat, et tangat capite nubila,
+\v 7 Tandem perit non minus quam ipsius stercus, ita ut qui eum viderant, quaerant ubi sit.
+\v 8 Somnii more avolat, ita ut nusquam extet, nocturni visi modo profligatus.
+\v 9 Qui eum viderat oculus, non amplius visurus est, nec eum deinceps suus cernit locus.
+\v 10 Ejus liberi supplicant mendici, suisque manibus suas vires recreant.
+\v 11 Membra habet occultis plena peccatis, quae cum eo cubabunt humi.
+\v 12 Quod si dulce est ei in ore scelus quod abscondit sub lingua sua, cui indulget, nec id deserit, sed in medio palato suo cohibet:
+\v 13 Ejus cibus in ejus intestinis ita vertitur, ut fiat in ejus ventre virus aspidum.
+\v 14 Quas ligurit facultates, evomet, Deo ei de ventre extrahente.
+\v 15 Fel aspidum sugit, eum viperae lingua perimet.
+\v 16 Non videbit undas fluminum melle butyroque torrentium.
+\v 17 Reddet laborem, nec eum abliguriet, aut tanquam sui mancipii re fruetur,
+\v 18 Qui tenues non solum deserat, sed pervertat, quas non aedificavit domos diripiens.
+\v 19 Itaque nullam sentit in pectore suo felicitatem, neque suas cupiditates explet.
+\v 20 Nihil ei cibi superest, ideoque non durat ejus bonum.
+\v 21 Si rebus multum abundat, angitur, et ei omni modo labores accidunt.
+\v 22 Dum in explendo ventre suo occupatur, ille in eum laxans ardorem irae suae, compluit epulantem.
+\v 23 Effugerit arma ferrea, excipit eum chalybeus arcus:
+\v 24 Deprompta et ejus egressa corpus sagitta, ejus felle splendet, terroribus perculsi.
+\v 25 Omnes tenebrae ei penitus reconditae sunt, eum consumit non afflatus ignis: affliguntur ejus domi superstites.
+\v 26 Et coelum crimen ejus patefacit, et terra consurgit in eum.
+\v 27 Facessit ejus domus germen effluens, quum de eo supplicium sumitur.
+\v 28 Haec sors est quae impium manet a Deo:
+\v 29 Haec est haereditas ei dicta divinitus.
+\c 21
+\cd Jobus de malorum hominum prosperitate. Jovae justitia. Purgat se Jobus non sua puniri scelera.
+\p
+\v 1 AD haec Jobus respondens:
+\v 2 Facite ut orationem meam audiatis, inquit, quod sit pro vestris consolationibus.
+\v 3 Ferte me, dum loquor: et postquam loquutus fuero, deridebitis.
+\v 4 An mihi cum hominibus disputatio est? aut si est, cur non est oratio mea brevior?\f + \fr 21:4 \fq An mihi cum hominibus disputatio est? etc. \ft Vos, cum quibus ego disputo, indigni estis, qui homines appellemini. Nam si vere homines, hoc est, si cordati et prudentes essetis, esset oratio mea brevior: hoc est, assentiremini meae orationi, quae vera sit. Ita fieret, ut vobis nihil contradicentibus, ego jamdudum tacerem, neque tam multa verba in vobis refellendis facerem. Homines autem dicit, pro vere hominibus (sunt enim quidam vocabulo tantum homines.) sicut Solomo Proverb. 28. et idem Proverb. 16. reges vocat, bonos reges: et Eccles. 7. virum et foeminam eodem modo. Tale est quod dicimus Latinam orationem, pro eleganti.\f*
+\v 5 Aspicite me et admota ad os manu obstupescite,
+\v 6 Qui ipsa recordatione perturbor, et corporis horrore corripior.
+\v 7 Cur impii vivunt, durant, et pollent opibus?
+\v 8 Eorum progenies coram apud ipsos, eorum posteritas spectantibus ipsis conditur:
+\v 9 Domus habent a pavore salvas: non vapulant divino verbere:
+\v 10 Eorum boves foecundi sunt, non inertes: vaccae educant, non sunt steriles.
+\v 11 Emittunt ovium ritu suos parvulos, eorumque nati saliunt.
+\v 12 Tympanis citharisque personant, et se musicorum instrumentorum voce delectant.
+\v 13 Transigunt feliciter aetatem, et subito perduntur orco, dicuntque Deo:
+\v 14 Abi hinc: tuas quidem nosse vias nobis non libet.
+\v 15 Quis est omnipotens ut ei serviamus? aut quid nobis eum interpellare proderit?
+\v 16 Si non habent in manu suum bonum, me praeterit impiorum consilium.\f + \fr 21:16 \fq Si non habent in manu suum bonum, me praeterit impiorum consilium. \ft Omnia bonum appetunt, et ad id suas actiones dirigunt. Quod si est, impii quae faciunt, boni consequendi causa faciunt. Atqui si viderent se nihil boni consequi, nihil posset esse stupidius eis, qui scientes frustra agerent quae agunt. Itaque ego non video, quo consilio ita vivant, nisi quod vident, se ita vivendo potiri bonis: neque enim sine causa faciunt, quae faciunt. Proinde necesse est, ut fateamini, improbos esse in hac vita felices.\f*
+\v 17 Si quando lux impii extinguitur, eique suum contingit exitium, Deo ei dolores ira sua impertiente,
+\v 18 Est quasi quaedam acta vento palea, aut rapti turbine aceres.
+\v 19 At ipsius dolorem reservat Deus ejus natis:
+\v 20 Remuneretur ipsum, ita ut exitium suum sentiat suisque cernat oculis, et Omnipotentis bilem potet.
+\v 21 Nam quae est ejus ex successura sibi progenie delectatio, truncata ejus aevi summa?
+\v 22 Nunquid Deus ejus rei certior fiet, quum alte judicet?
+\v 23 Hic moritur robustus et integer, totus quietus et felix,
+\v 24 Mammis lacte plenis, et ossium medullis succulentis.
+\v 25 Ille moesto moritur animo, postquam injucunde vixit,
+\v 26 Pariterque jacent humi, et vermibus obteguntur.
+\v 27 Neque vero me latent vestrae cogitationes et nefarii conatus adversum me.
+\v 28 Quaeretis enim ubi sint primariorum domus, ubi impiis habitata tabernacula?
+\v 29 Nimirum si facias iter, hoc tibi sciscitandum esse, quippe illorum indicia non agnosci:
+\v 30 Prorogari enim differrique ad exitii suppliciique diem malos.
+\v 31 Quis eis coram eorum eventus indicabit? aut quod fecerunt ipsi quis eis rependet?
+\v 32 Quum ferantur in sepulchra, et metae instent, quum sint eis suaves scrobium glebae,
+\v 33 Quumque et post eos trahantur omnes homines, et eos antecesserint innumeri.
+\v 34 Quomodo igitur me tam inaniter consolamini, ut ex responsis vestris sola supersit molestia?
+\c 22
+\cd Eliphas in Jobum. Hujus meritas poenas esse. Hortatur amicus Jobum ad meliorem frugem.
+\p
+\v 1 TVm Eliphas Themanita respondit hunc in modum:
+\v 2 Quasi vero quicquam conferat mortalis Deo, aut quasi non sibimetipsi commodet qui sapit:
+\v 3 Quasi vel jucunditati vel utilitati sit Omnipotenti, si tu sis innocens integrisque moribus,
+\v 4 Aut quasi te ob tuam religionem castiget, tecum judicio congressus.
+\v 5 Enimvero tua scelera multa, et crimina sunt infinita.
+\v 6 Tu tuos fratres pigneratus es injuria, et homines vestibus spoliasti, atque nudasti.
+\v 7 Non aquam lasso dedisti bibere, et famelico negasti panem,
+\v 8 Quum interea nervosi terram obtinuerunt, et autoritate praediti eam habitarunt.
+\v 9 Tu viduas inanes dimisisti, pupillorumque extenuasti lacertos.
+\v 10 Propterea circundatus es laqueis, teque subita formido conturbat.
+\v 11 Alioqui tenebras non videres, nec aquarum obruereris inundatione.
+\v 12 Nonne Deus coelum aequat altitudine?
+\v 13 Aspice vero siderum verticem quam sint alta, et negas quicquam scire Deum?
+\v 14 Perinde ac si per caliginem judicet, et quum sit in nubium latebra, non cernat, in orbe coelesti ambulans.
+\v 15 Observastine priscos mores, quibus vixere mortales scelerati?
+\v 16 Qui immaturo tempore perditi sunt, eorum fundamento fluctibus offuso:
+\v 17 Qui Deo dicebant: Abi hinc, quid fecerit eis Omnipotens,
+\v 18 Qui eorum domos implevisset bonis? et me praeterit impiorum consilium?
+\v 19 Hoc viso laetantur boni, illosque derident innocentes,
+\v 20 Quippe qui fuerint ex rerum natura sublati, quorumque reliquias ignis consumpserit.
+\v 21 Compone cum illo (mihi crede) et salvus eris, atque ita fiet ut tibi bene eveniat,
+\v 22 Accipe ex ejus ore legem, et ejus verba in animum reconde.
+\v 23 Si te ad Omnipotentem converteris, reficieris, remota ex tabernaculo tuo nequitia:
+\v 24 Et humi tantum auri Ophirisque pones, quanta sunt fluviatilia saxa,
+\v 25 Et auri vim immensam, et argenti cumulos habebis.
+\v 26 Tunc enim te Omnipotente oblectabis, et ad Deum vultum attolles,
+\v 27 Isque te orantem exaudiet, et vota tua solves:
+\v 28 Quamque rem decreveris, rata erit, tuasque vias splendor illustrabit.
+\v 29 Deprimuntur enim quos tu dicis elatos, et ille modestos conservat.
+\v 30 Regionem liberat innocens, eaque tuarum manuum puritate liberatur.
+\c 23
+\cd Jobi timor de Judicis mente, atque sententia: se purgat idem, non dare se poenas dignas.
+\p
+\v 1 ET Jobus: Etiamnum tristis est oratio mea, inquit,
+\v 2 Ingravescit meum vulnus meo gemitu.
+\v 3 Vtinam illum sciam ac inveniam: venirem ad ejus sedem,
+\v 4 Agerem apud eum causam, et os plenum haberem argumentis:
+\v 5 Cognoscerem quibus ille verbis mihi responderet, et quid mihi diceret, considerarem.
+\v 6 Vtrum numerosis copiis mecum decertaret, an potius ipse me invaderet?
+\v 7 Ibi probus cum eo disceptaret, tandemque meum judicem evaderem.
+\v 8 Sed sive orientem versus eam, nusquam est: sive retro, non animadvertam eum:
+\v 9 Ad sinistram si quid faciet, non cernam: si se ad dextram abdet, non videbo.
+\v 10 Quum autem mores juxta mecum noverit, si me exploret aureus exibo.
+\v 11 In ejus vestigiis pedes meos continui, ejus viam tenui,
+\v 12 Nec ab ejus labiorum praeceptione deflexi, nec meum mutavi institutum, quin ejus oris dicta recondita habui.
+\v 13 Sed ipse ita uniusmodi est ut retrahi nequeat, quo minus quod animo concupivit id faciat.
+\v 14 Perficiet enim quod de me decretum est, qualia multa sunt in eo.
+\v 15 Itaque perturbarer ejus praesentia, et vel ipsa contemplatione eum pertimescerem,
+\v 16 Meumque cor molliret Deus, et me turbaret Omnipotens.
+\v 17 Nec enim a tenebris abessem, nec ille meo conspectui caliginem subduceret.
+\c 24
+\cd Jobi peccatum in Jovae providentiam, quod gaudeant mali. Divini judicii altitudo ex brevi malorum laetitia, poenisque perpetuis.
+\p
+\v 1 CVR ab omnipotente non sunt occultata tempora, ita ut qui eum norunt, non viderent ejus dies?\f + \fr 24:1 \fq Cur ab Omnipotente non sunt, etc. \ft Dei tempora et dies vocat ea, quae quoque tempore et die facit Deus: et loquitur in hanc sententiam: Impii et in vita fortunati sunt, et in morte non diu torquentur: quod dum vident pii (est enim manifestius, quam ut negari possit) torquentur, ut habetur Psalm. 73, 3. Itaque praestitisset (ut videtur) haec latere pios.\f*
+\v 2 Summoventur limites: rapti pascuntur greges:
+\v 3 Pupillorum abiguntur asini: viduae bos pignori capitur:
+\v 4 Evertuntur suis fortunis pauperes, adeo ut latitare cogantur terrarum inopes.
+\v 5 Ecce autem prodeunt in sylvas onagri, ex professo invigilantes praedae, quibus solitudo victum suppeditat ad pueros.
+\v 6 Ruri suam metunt farraginem, vineasque vindemiant impii,
+\v 7 Ita ut illi nudi vestis defectu pernoctent, nec habeant in frigore tegumentum,
+\v 8 Et montanis imbribus uvidi, penuria perfugii cautes amplexentur.
+\v 9 Diripiunt perniciosi pupillos, et inopum damno pignerantur.
+\v 10 Nudos ire cogunt sine vestitu, et famelicos portare mergites.
+\v 11 Qui intra eorum parietes oleum exprimunt, et calcant torcularia, sitiunt.
+\v 12 Per urbem conqueruntur mortales, et caesorum quiritantur animae, et Deus nihil designat absurde?
+\v 13 Quum illi aperte contumaces nec ejus vias agnoscant, nec in ejus versentur semitis?
+\v 14 Luce surgit homicida, qui inopes et pauperes interficit, et est noctu furi similis.
+\v 15 Tum adulteri oculus observat crepusculum, eo consilio ne quis se oculis aspiciat, et larvam adhibet.
+\v 16 Perfodiunt in tenebris domos, quas sibi interdiu notarunt,
+\v 17 Nesciunt lucem, nam eis et matutinum pro tetra nocte, et agnosci pro tetrae noctis horroribus est.
+\v 18 Celeres sunt in humore, celer est eorum in terra conditio, neque spectant vinearum naturam.\f + \fr 24:18 \fq Celeres sunt in humore. \ft Similes sunt stirpibus in humore et uligine crescentibus, quae cito pereunt, ut juncus: neque spectant vinearum naturam, hoc est, non sunt vitis similes, quae etiam sine uligine vivit in arido loco. Atque hoc dico, felicitatis esse, cito mori, non diu languere, ut solent boni. Impii cito pereunt, ut nivalis aqua aestu absumitur: et ita pereunt, ut eos obliviscatur uterus: hoc est, ut fiant perinde ac si nunquam ex utero prodiissent, et nati fuissent: id quod eis suave est, extingui postquam feliciter vixerunt, et se maleficiis oblectarunt, corrumpendo foetus in utero stupratarum a se mulierum, ne flagitium pateret, et viduis malefaciendo (adulteros notat, et violentos) et in homines quamvis generosos grassando, caedendo, prodendo, insidiando. Postquam aliquandiu ita viguerunt, non dant poenas: sed moriuntur ut omnes, et cito pereunt. Atque haec sunt apertiora, quam ut possint refelli.\f*
+\v 19 Vt aestus calorque nivales aquas, sic orcus peccantes depopulatur,
+\v 20 Eos obliviscitur uterus, eis dulcis est putredo, nulla superstite eorum memoria: ac velut lignum franguntur improbi,
+\v 21 Qui foeminas reddunt steriles ut non pariant, nec viduis prosunt,
+\v 22 Trahuntque generosos vi sua, et ita insurgunt ut illi de vita diffidant.
+\v 23 Opprimunt eos tutos atque securos, oculis in illorum vias conversis.
+\v 24 Vbi aliquandiu viguerunt, pereunt, et omnium more depressi compescuntur, quasi quaedam capita spicarum decisi.
+\v 25 Quod si non ita est, convincat sane aliquis me mendacii, meamque confutet orationem.
+\c 25
+\cd Baldadus in Jobum. Neminem esse coram Deo probum.
+\p
+\v 1 AD haec Baldadus Suhita respondit hujusmodi verbis:
+\v 2 Quum illius sit potentatus atque terror, qui praestat in suo fastigio pacem:
+\v 3 Quum ejus et agmina sint innumera, et lux in nullum non oriatur,
+\v 4 Scilicet innocens sit homo apud Deum? scilicet purus sit foemina natus?
+\v 5 Quum in ejus oculis ne luna quidem splendeat, neque sidera niteant,
+\v 6 Nedum mortalis et homine natus, pui putredo et vermis est.
+\c 26
+\cd Irrisus a Jobo Baldadus. Jovanae providentiae contemplatio.
+\p
+\v 1 CVi Jobus: Quemnam tu adjuvas? inquit:
+\v 2 Imbecillum credo defendis, invalidi lacerti.
+\v 3 Cuinam consulis? insipienti videlicet, et multum acuminis ostendis.
+\v 4 Cui orationem exponis? et apud quem verba facis?
+\v 5 Quem manes eorumque contermini sub aquis contremiscunt,
+\v 6 Apud quem nudus est orcus, et sine tegimine Pluto.
+\v 7 Qui septentrionem extendit super inane, et terram super nihil suspendit.
+\v 8 Qui aquam suis in nubibus ita cohibet, ut sub ea non rumpantur nubes.
+\v 9 Qui solii faciem tenet, id sua nube consternens.
+\v 10 Terminum definivit aquis duraturum, donec lux simul et tenebrae deficiant:
+\v 11 Quo increpante labefiunt attonitae coeli columnae.
+\v 12 Cujus vi dissilit mare, cujus prudentia altum percellitur.
+\v 13 Qui suo spiritu coelum ornavit, sua manu teretem formavit anguem.
+\v 14 Atque haec sunt ejus operum pars, et quantula portio ejus audita est? et quis ejus virtutum tonitru perspicit?
+\c 27
+\cd Jobi de se defensio, quod sit innocens. Accusatus a Jobo Jova. Sceleratorum aerumnae. Locupletum calamitas, vanaque spes.
+\p
+\v 1 TVm sententiam persequens Jobus:
+\v 2 Per Deum immortalem, inquit, qui me meo jure privavit, per Omnipotentem, qui mihi conciliavit animi dolorem,
+\v 3 Quandiu durabit in me flatus, et in naso divinum habebo spiritum,
+\v 4 Nihil iniquum labiis eloquar, nihil lingua fraudulentum effabor.
+\v 5 Absit a me ut a vobis jus esse fatear: citius animam agam, quam mihi integritatem detraham.
+\v 6 Innocentiam meam tenebo, nec remittam: nec unquam donec vivam, mihi mens erit irreligiosa.
+\v 7 Sit hoc inimicorum et adversariorum meorum, ut injusti sint et iniqui.
+\v 8 Quid enim sperandum erit simulatori qui quaestum fecerit, quum ei Deus animam eripiet?\f + \fr 27:8 \fq Quid enim sperandum erit simulatori, etc. \ft Si simulator et impurus essem, periisset mihi spes una cum re: nec enim exaudiret me Deus invocantem. Nunc religiosus sum, et ideo meliora spero. Hoc enim differt inter probos et improbos; quod improbi tandem funditus intereunt, nec eis spes ulla superest: at probis superest. Hanc spem vos non spectatis, in quo estis sane futiles, qui tamen vultis oracula dicere videri. Hoc enim etiam atque etiam urgetis, me, nisi improbus fuissem, non fuisse futurum in malis: ego dico etiam probos affligi, et quidem saepe gravius quam impios, sed spe non destitui.\f*
+\v 9 Num ejus clamorem exaudiet Deus, quum ei contigerint adversa?
+\v 10 Aut sese Omnipotente delectabit, Deum jugiter invocans?
+\v 11 Docebo vos divinitus, et ea quorum autor est Omnipotens non celabo.
+\v 12 Nam vos quidem, si quidem omnes fatidici estis, cur vos tam futiles praebetis?
+\v 13 Haec est hominum impiorum a Deo conditio, et haereditas, quam ab Omnipotente consequuntur feroces,
+\v 14 Quod si liberis abundant, pereunt ferro, eorumque progenies non habet victum ad saturitatem.
+\v 15 Eorum superstites sepeliuntur mortui, viduis non plorantibus.
+\v 16 Si argenti congesserit quanta humus est, et tantum vestis comparaverit quanta est argilla,
+\v 17 Quod comparaverit induet aliquis justus, argentique particeps erit innocens.
+\v 18 Construit tinearum more domum suam, aut sicut umbraculum facit custos.
+\v 19 Jacet dives intumulatus, et intra oculi momentum perit.
+\v 20 Eum invadunt undatim terrores, et nocturna surripit tempestas.
+\v 21 Aufert abeuntem Eurus, et ex suo loco abripit.
+\v 22 Eum Deus nihil parcens urget, nec is illius manum effugit.
+\v 23 Ille eum manibus explodit, et ex suo exibilat loco.
+\c 28
+\cd Jobus de arcana Jovae sapientia.\f + \fr 28 \ft Est autem ea spes in ea religione (ut dixi) posita, quae religio est vera sapientia, omnium quae expetuntur rerum preciosissima, et maxime expetenda. Sed ea quaerenda non est, ubi quaeruntur quae solent a mortalibus expeti, qui summo labore et diligentia gemmas et aurum rimantur penitus in visceribus terrae. Sapientia in suo cuique animo quaerenda est. Hoc est totius capitis argumentum: quod si clare vis intelligere, lege Plin. lib. 33. cap. 4. nihil erit quod ad hujus Jobi loci declarationem requiras. Nos tamen paucis exponemus. Inveniunt (inquit) homines metalla, argentum, aurum, ferrum ex humo erutum, et ex lapide aes. Hoc Plinius docet lib. 34. cap. 1. Tenebris imponitur finis, penetrant sub terras, ubi tenebrae sunt, eoque lumen inferunt, et ad lucernarum lumina abditas in tenebris perscrutantur gemmas. Derivantur ex peregrino solo flumina, scilicet ad irrigandam egestam terram, in qua aurum quaeritur: quae flumina vocant corrugos, a corrivando. Et ignorata pedibus, et quae caruerant hominibus vagantur, scilicet flumina: hoc est, aqua quae sub terris fluebat, quam nulli accolebant homines, elicitur hominum labore, et docetur alium tenere cursum: ut est in Plin. 33. cap. 6. Tellus quasi igne evertitur. Agunt per magna spacia cuniculos, et terram subeunt, non secus ac ignis facit, ut in Aetna et Vesuvio. Quin etiam occursantes sub terra silices, igni rumpunt et aceto, dum illic gemmas et aurum quaerunt homines, quo nunquam ullae, quantumvis agrestes, aut ferae penetraverant bestiae: sed ne aspexerant quidem perspicacissimae.\f*
+\p
+\v 1 ESt quidem argentum invenire, et locus unde confletur aurum.
+\v 2 Ferrum ex humo petitur, et fundit aes lapis.
+\v 3 Tenebris imponitur finis, et quicquid perfectum est rimantur, caliginis et atrae noctis gemmas.
+\v 4 Derivantur ex peregrino solo flumina, et ignorata pedibus, et quae caruerant hominibus, vagantur.
+\v 5 Tellus ex qua victus oritur, subter quasi incendio evertitur.
+\v 6 Sapphiri locus est in ejus lapidibus, habetque pulveres auri,
+\v 7 Quam viam neque noverant alites, neque vulturis aspexerat oculus,
+\v 8 Neque trucium ferarum genus calcaverat, neque pervaserant leones.
+\v 9 Cautibus afferunt manus, evertunt a stirpe montes,
+\v 10 Excindunt in rupibus amnes, et rarissima quaeque aspiciunt oculis.
+\v 11 Ex lacryma perscrutantur fluvios, et abdita proferunt in lucem.\f + \fr 28:11 \fq Ex lacryma perscrutantur fluvios. \ft Vbi rupes lacrymare vident, eas excavant, ad corrugos eliciendos.\f*
+\v 12 Sed sapientia unde invenietur? et ubinam prudentiae locus est?
+\v 13 Nescit homo quanti sit aestimanda, nec ea in viventium terra invenitur.
+\v 14 Eam negat profundum in se, negat mare apud se esse.
+\v 15 Ea non auro comparatur, non argenti precio rependitur.
+\v 16 Non auro compensatur Ophireo, non onyche precioso, non sapphiro.
+\v 17 Non eam aurum, non murrha aequiparat, non est cum obrizo permutabilis.
+\v 18 Ramot et gabis memoranda non sunt, gemmas praeponderat sapientia.
+\v 19 Non eam topazius aequiparat Aethiopicus, non est cum puro compensanda auro.
+\v 20 Vnde autem veniet sapientia? aut ubi tandem prudentiae locus est?
+\v 21 Ea vero et omnium mortalium latet oculos, et aereis abdita volucribus est.
+\v 22 Pluto lethumque dicunt se ejus quidem audivisse famam.
+\v 23 Qua sit adeunda, et quo sit in loco, novit Deus,
+\v 24 Vtpote qui ad extrema terrarum conspiciat, videns quod toto sub coelo est,
+\v 25 Is qui et vento pondus facit, et aquam mensura condit,
+\v 26 Qui et pluviae legem, et fulgentibus tonitruis viam praescribit.
+\v 27 Is eam olim et vidit et declaravit, eam et condidit et pervestigavit,
+\v 28 Hominique dixit, Domini metum esse sapientiam, et maleficii declinationem prudentiam.
+\c 29
+\cd Jobus de transacta prosperitate. Gratitudo ejusdem in Deum.
+\p
+\v 1 HAec fatus Jobus sententiis uti perrexit in hunc modum:
+\v 2 O si eo statu essem quo mensibus praeteritis, quo me tempore custodiebat Deus,
+\v 3 Quum caput meum collustraret illius lucerna, cujus ad lumen incederem per tenebras,
+\v 4 Qualis eram mei veris tempore, quum meo tabernaculo familiaris esset Deus,\f + \fr 29:4 \fq Qualis eram mei veris tempore. \ft Hyemis, in Hebraeo legitur. Sed quum dividant Hebraei annum in hyemem et aestatem, fit ut veris pars prior hyemi tribuatur, sicut posterior aestati, ut est Matth. 24. Est enim veris initium, finis hyemis. Eum autem de vere suo, hoc est, de adolescentia loqui, patet ex tota sententia.\f*
+\v 5 Quum adhuc et mihi adesset Omnipotens, et me mei stiparent famuli.
+\v 6 Quum quidem mea butyro lavabam vestigia, et apud me fundebat rupes rivos olei.
+\v 7 Quum in curiam per urbem proficiscebar, aut in foro meam sedem parabam,
+\v 8 Videntes me juvenes abdebant sese, et senes assurgebant atque stabant.
+\v 9 Principes a verbis abstinebant admota ad os manu.
+\v 10 Latebat procerum vox, et palato adhaerebat lingua,
+\v 11 Quippe quum me quae auris audiebat, beatum ferret, et qui spectabat oculus, de me testaretur.
+\v 12 Nam et conquerentes inopes liberabam, et adjutore carentes pupillos.
+\v 13 Mihi gratias agebant periclitantes, et viduarum mentes exhilarabam.
+\v 14 Indutus eram justicia, et aequitate tanquam toga et tiara vestitus.
+\v 15 Eram ego et caecis oculorum, et claudis pedum loco.
+\v 16 Ego et pauperibus pater eram, et nihil ad me pertinentes causas indagabam,
+\v 17 Et iniquorum molares rumpebam, eisque praedam extorquebam ex dentibus.
+\v 18 Itaque cogitabam me in meo expiraturum nido, et tandiu prorogaturum aetatem quam numerosa est arena.
+\v 19 Mea radix erat in humorem explicata, et in mea manebat segete ros.
+\v 20 Mihi et honos perpetuabatur, et arcus in manu vigescebat.
+\v 21 Me audientes suspiciebant, ad meam sententiam taciti,
+\v 22 Nec mea dicta retractabant, perfundente eos oratione mea.
+\v 23 Me tanquam pluviam suspiciebant, oribus sicut ad serotinum imbrem hiantes.
+\v 24 Si quando cum eis ludebam, non credebant, neque vultus mei lumen dejiciebant.
+\v 25 Si cum eis versari placebat, sedebam supremus, et tanquam in agmine rex habitabam, perinde ac qui lugentes consolaretur.
+\c 30
+\cd Jobi querelae contra hominum acerbitatem, et insolentiam, contra Jovae iram. Mortem cunctos excipere tandem.
+\p
+\v 1 AT nunc me derident minores me natu, quorum ego patres dedignatus essem cum meis pecuariis ponere canibus,
+\v 2 Nihil eorum manuum viribus indigens, quibus periisset vigor aetatis.
+\v 3 Qui prae egestate atque fame loca senta, obscura, vasta squalentiaque sectabantur,
+\v 4 Carpentes apud arbusta malvas, et juniperinis radicibus vescentes.
+\v 5 Pellebantur e medio, et eis tanquam furibus occlamitabatur,
+\v 6 Itaque in torrentium scrobibus in terrae et scopulorum cavernis habitabant,
+\v 7 Inter virgulta mussantes, et se sub rusco contrahentes, homines et insani et inglorii, mortalium infimi.
+\v 8 At nunc eis dicterio, eis fabula sum.
+\v 9 Me abominantes recedunt a me, nec se a mea facie conspuenda continent.
+\v 10 Quoniam Deus laxato nervo me afflixit,
+\v 11 Adolescentes abjecto erga me freno, consurgentes ad dextram, meos pedes labefaciunt, et in me perniciosi feruntur.
+\v 12 Impediunt meos aditus, collatis ad evertendum me viribus, cui nullus subveniat.\f + \fr 30:12 \fq Cui nullus subveniat. \ft למו sicut Gen. 9. positum est pro לו, interposita litera מ: sicut Ose. 12. in עמנו literam נ interjectam docuimus: alioquin frigeret sententia.\f*
+\v 13 Me ceu per latam muri labem adoriuntur, subter ruinam ruentes.
+\v 14 Versi terrores in me, praestantiam salutemque meam, quasi quidam ventus nubesque pervadens, persequuntur.
+\v 15 Itaque versat sese meus animus: me misera invasere tempora.
+\v 16 Noctu mihi perfodiuntur artus, infestorque sine ulla intermissione.
+\v 17 Tanta me vis tanquam meae tunicae ora circumcingit,
+\v 18 Ut mea vestis tentetur, illo me in lutum redigente, ita ut sim perinde ac humus atque pulvis.
+\v 19 Ad te si queror, non exaudis me: sin sto, contemplaris me: mihi crudelis factus es, et robore tuae manus adversaris.
+\v 20 Me sublatum vento imposuisti, et ne proficiam dissolvisti.
+\v 21 Sed futurum scio ut me mors et cunctis destinata mortalibus domus recreet.
+\v 22 Et certe non afferet ille manum tumulis,
+\v 23 Carebuntque quos dederit exitio querimonia.
+\v 24 Equidem eos deflevi quorum erant dura tempora:
+\v 25 Pauperum vicem animo dolui.
+\v 26 Sed quum bonum sperarem, venit malum, et lucem expectanti venit caligo,
+\v 27 Intestina mihi sine intermissione fervent, mihi misera acciderunt tempora.
+\v 28 Ater nec tamen insolatus dego, et stans in coetu quiritor.
+\v 29 Germanus sum draconum, et struthionum familiaris.
+\v 30 Mihi prae aestu et pellis nigrat, et membra aestuant:
+\v 31 Mea cithara in luctum, mea instrumenta musica sunt in vocem conversa flebilem.
+\c 31
+\cd Jobus de propria puritate. Desiderium ejusdem de scriptore suae causae.
+\p
+\v 1 PActionem feci cum meis oculis nequaquam aspicere virgines.
+\v 2 Nam quae me sors et conditio ab omnipotente Deo superne maneret?
+\v 3 Nimirum pernicies et interitus improbos manet et maleficos.
+\v 4 Nimirum videt ipse meas vias, omnesque meos gressus numeratos habet.
+\v 5 Si me gessi nequiter, et ad fraudem pedibus festinavi,
+\v 6 Ponderet me justa statera, cognoscatque Deus integritatem meam.
+\v 7 Si gressu de via deflexi, et oculos meos mente sequutus sum, aut adhaesit manibus meis macula,
+\v 8 Quod seminavero comedant alii, meique foetus eradicentur.
+\v 9 Si mentem habui ad mulieres proclivem, aut pro foribus alterius insidiatus sum,
+\v 10 Molat mea conjux alteri, eique incubent alii.
+\v 11 Est enim hoc flagitium crimenque puniendum,
+\v 12 Est inquam ignis ad interitum usque edax, qui omnem meum proventum extirparet.
+\v 13 Si servi aut ancillae meae jus detrectavi, quum mecum contenderent,
+\v 14 Ecquid agam quum surget Deus, quumque inquiret, quid ei referam?
+\v 15 Quum idem illum, qui me, fecerit in ventre, idem nos condiderit in utero?
+\v 16 Si tenuibus quae cuperent negavi, aut viduarum oculos confeci,
+\v 17 Meumque cibum solus comedi, ita ut non comederent ex eo pupilli:
+\v 18 Ac non mecum adolevit misericordia, eamque ex utero meae matris eduxi:
+\v 19 Si vidi vestis penuria pereuntem et carentem tegumento pauperem:
+\v 20 Si non mihi bene precata sunt ejus latera, ac non concaluit ovium vellere mearum:
+\v 21 Si attuli pupillo manus, quod viderem habere me praesidium in senatu,
+\v 22 Excidat mihi ex humero scapula, meumque brachium ab ulna abrumpatur.
+\v 23 Nam mihi terrori fuit a Deo periculum, contra cujus excellentiam nihil possem.
+\v 24 Non in auro spem mihi collocavi, aut in obryzo fiduciam statui.
+\v 25 Non sum laetatus habere me multas opes, grandemque facultatem comparasse.
+\v 26 Si splendentem solem, si praeclare incedentem lunam vidi,
+\v 27 Non sum animo clam ita deceptus, ut ore manum meam oscularer.
+\v 28 Nam et id vindicandum crimen est: negassem enim supremum Deum.
+\v 29 Non sum laetatus inimici mei infortunio, nec exultavi quod ei malum contigisset,
+\v 30 Neque commisi ut ita meo palato peccarem, illius ut vitae imprecarer,
+\v 31 Quamvis mei contubernales illius carnem insatiabiliter exoptarent.
+\v 32 Foris non pernoctavere peregrini: fores meas viatoribus patefeci.
+\v 33 Non celavi sicut Adamus, meum peccatum, meum crimen occultans in meo sinu,
+\v 34 Quod turbae frequentiam reformidarem, et vulgi contumelia deterritus silerem, nec extra fores prodirem.
+\v 35 Vtinam ille me audiat: mea quidem cupiditas est ut mecum disputet Omnipotens, codicem scribente ipso adversario meo:\f + \fr 31:35 \fq Mea quidem cupiditas est. \ft תוי pro תאותי contracto vocabulo positum est, sicut Esa. 43. בי pro בוית. Hoc enim cogit fateri sententia, quae alioqui inepta est. Adde quod vertit vetus interpres, Desiderium.\f*
+\v 36 Nae ego eum humeris circumferrem, eo pro corona redimitus.
+\v 37 Illi meorum passuum numerum exponerem, cum eo principaliter congressus.
+\v 38 Si de me mea terra conqueritur, simulque plorant ejus sulci:
+\v 39 Si vires ejus sine pecunia comedi, aut ejus dominorum animos vexavi,
+\v 40 Pro tritico tribulus, pro hordeo oriatur ebulus. Hactenus Jobi sermo.
+\c 32
+\cd In alios amicos Elius, quod inepti sint. Jovanum spiritum prudentem facere, non aetatem.
+\p
+\v 1 HIc quum tres illi viri cum Jobo disputare desiissent, quoniam sibi innocens esse videretur,
+\v 2 Indignatus est Elius Barachelis filius Buzita, ex cognatione Ramia, et indignatus est tum in Jobum, qui suam causam justiorem esse contenderet quam Dei:
+\v 3 Tum in tres ejus amicos, qui quod contradicerent non invenirent, quo damnarent Jobum.
+\v 4 Sustinuerat autem Elius loquentem Jobum, quod essent illi aetate se povectiores.
+\v 5 Sed quum videret Elius Barachelis filius Buzita, illos tres viros nihil habere quod contradicerent, indignatus sic contra verba fecit.
+\v 6 Ego natu minimus, vos grandiores estis, quae causa fuit ut dubitaverim, veritus meam vobis aperire sententiam.
+\v 7 Cogitabam grandaevitatis esse loqui, et tot annorum exerere sapientiam.
+\v 8 Verum afflatu aguntur homines, eosque Praepotentis aura reddit intelligentes.
+\v 9 Non sapiunt magistri, non senes rationem perspiciunt.
+\v 10 Quapropter audi me, inquam, dum meam et ipse sententiam profero.
+\v 11 Equidem expectavi vestra verba, vestra argumenta auscultans, dum conquiritis orationem.
+\v 12 Sed dum vos attendo, nullus vestrum Jobum refellit, aut ad ejus dicta respondet,
+\v 13 Ne forte dicatis invenisse vos sapientiam, eum a Deo persequendum esse, non ab hominibus.
+\v 14 Nec ipse in me direxit orationem, nec ego ei vestris respondebo verbis.
+\v 15 Territi nihil jam contradicunt, verbis supersedent.
+\v 16 Et quia sic ut expectabam non loquuntur, sed cessantes nihil jam contradicunt,
+\v 17 Contradicam ego quoque pro mea parte, afferam et ipse meam sententiam.
+\v 18 Nam oratione plenus mei spiritu pectoris urgeor.
+\v 19 Meum quidem pectus incluso vino simile, crepat ut utres novi.
+\v 20 Loquar ut habendo sermone et contradicendo recreer.
+\v 21 Neque vero cujusquam rationem habebo, nec ulli homini indulgebo, quippe indulgendi nescius:
+\v 22 Alioqui periculum esset ne me tolleret meus creator.
+\c 33
+\cd Jobi peccata per Elium detecta. Non disceptandum cum Jova, neque ipsius opera curiosius indaganda.
+\p
+\v 1 CAEterum audi Jobe meam orationem, meaque verba omnia ausculta.
+\v 2 En ego meum os aperio, loquitur in meo palato mea lingua.
+\v 3 Mea mens recta dictabit verba, et labra puram eloquentur sententiam.
+\v 4 Me omnipotentis Dei spiritus afflatusque fecit, ac vita donavit.
+\v 5 Si potes, responde mihi, mecumque congressus consiste.
+\v 6 Ecce me pro Deo, sicuti postulabas, qui quum et ipse sim ex luto fictus:
+\v 7 Neque te mei terror perturbabit, neque premet autoritas.
+\v 8 Dixisti sane in meis auribus, audiente me orationis tuae vocem,
+\v 9 Licet a peccato et culpa purus mundusque sis, eum occasiones invenisse contra te,
+\v 10 Et te pro hoste habere, tuosque pedes in cippum conjecisse, et tuas observare vias omnes.
+\v 11 Injuste tu quidem istud, ut tibi contradicam.
+\v 12 Nam si major est homine Deus, cur cum eo contendis, qui nullius rerum suarum rationem reddat?\f + \fr 33:12 \fq Si major est homine Deus. \ft Inepte facis, qui velis disputare cum Deo, tanquam sis ei par. Est enim hoc eorum, qui inter se aequales sunt, inter sese disputare, et invicem rationes audire. Sed Deus tanto est homine major, ut indignum sit, eum homini reddere omnium rationem quae faciat. Nam rationem reddere, ejus est, de cujus facto rectum necne sit, dubitari potest. Deus is est, de quo dicendum est, Ipse dixit: estque ejus autoritas pro ratione habenda. Itaque semel quod pronunciavit, non iterat. Interim homines per somnia monet, et eorum poenam concludit: hoc est, ostendit non esse disputandum, cur ita malis afficiantur: sed poenam esse certam atque fixam, et ejus autoris, a quo non sit exigenda ratio. Quod dum facit, detrahit homini facta: hoc est, ostendit eum nocentem esse, et ea fecisse ac peccasse, propter quae non sit superbiendum, sed oranda venia. Ita fit, ut homo Dei magnitudinem animadvertens, sese submittat, atque ita veniam salutemque obtineat. Vide eadem pene cap. 36.\f*
+\v 13 Siquidem semel loquutus Deus, iterare nescit.
+\v 14 Per nocturni somnii visum, cum sopore oppressi steterunt homines in cubili,
+\v 15 Tum eis patefacit aures, eorum poenam concludens,
+\v 16 Vt homini facta detrahat, faciatque ut absit a viro superbia.
+\v 17 Ejus animam vitamque retrahit ab interitu ne per tela transeat.
+\v 18 Cum vehementi dolore mulctatur in cubili suo per quotquot habet membra,
+\v 19 Animo et appetitu omnem quamvis delicatum cibum et escam abhorrente,
+\v 20 Et carne sic tabente ut non appareat, et artubus ita depopulatis ut non extent,
+\v 21 Adeo ut prope intereat, animamque agat,
+\v 22 Si quis ei adsit orator angelus vel unus ex mille, qui homini suum ostendat officium,
+\v 23 Deus ejus misertus jubet eum a descendendo in interitum vindicari, sese invenisse mulctam.
+\v 24 Fit ejus corpus juvenili delicatius, reversum ad ejus adolescentiae tempora.
+\v 25 Exoratus Deus ei favet, et ejus vultum ovantis aspicit, hominique suam reddit innocentiam.
+\v 26 Et ille homines intuens fatetur se peccasse, illum autem aequum esse:
+\v 27 Se improbe fecisse, illum non sibi par retulisse, qui suam animam ne iret in interitum vindicaverit, ita ut vitae lumen aspiciat.
+\v 28 Hoc prorsus modo agit non parum saepe cum homine Deus,
+\v 29 Ejus animam ab interitu revocans, eumque vitali luce collustrans.
+\v 30 Attende Jobe, audi me tacitus, dum ego loquar:
+\v 31 Si suppetit oratio, responde mihi:
+\v 32 Loquere: nam equidem te insontem esse cupio:
+\v 33 Sin minus, audi tu me tacitus, et te sapienter docebo.
+\c 34
+\cd Elius argumentatur iniquum non esse judicem Jovam. Amicus in Jobum, quod merito vexetur. Regna mutari Jovae nutu, Eodem volente malum esse magistratum.
+\p
+\v 1 TVm loqui pergens Elius:
+\v 2 Audite sapientes, inquit, orationem meam, et intelligentes auscultate mihi.
+\v 3 Nam auris est orationem probare, ut palati, de cibi sapore judicare.
+\v 4 Agamus ex aequo, videamus inter nos quid sit bonum.
+\v 5 Dicit Jobus se insontem a Deo jure suo privatum esse, sibi in suo jure injuriam fieri,
+\v 6 Se telis saeviter peti nullum ob peccatum.
+\v 7 Quis homo est cum Jobo conferendus? qui nugis abunde imbutus est,
+\v 8 Et maleficis socium se praebens, versatus est cum hominibus impiis,
+\v 9 Et tamen dicit nihil profecturum hominem, si cum Deo cursu contendat.
+\v 10 Quare viri cordati audite me: absit ut injustus Deus, ut iniquus sit Omnipotens,
+\v 11 Quin homines pro merito remuneratur, et ut dignum est cujusque moribus afficit.
+\v 12 Certe quidem non agit injuste Deus, non jus evertit Omnipotens.
+\v 13 Qui homini terram commisit, et orbem condidit universum.
+\v 14 Idem si animum induceret, suum spiritum flatumque ad se recipere,
+\v 15 Expirarent universa corpora, et in pulverem redirent homines.
+\v 16 Quod si quid est ingenii, audi hoc, ausculta meis dictis.
+\v 17 Fierine potest, ut qui tam recte curat quae agit, is sit juris inimicus?\f + \fr 34:17 \fq Fierine potest, ut qui, etc. \ft Quod interpretor, Recte curat quae agit: id verbum in Hebraeo significat vulnus fasciis involvere, et mederi. Et quia medici est, morbos non solum abigere, sed etiam arcere, fit ut id verbum ad alia translatum, significet non solum mederi praesenti malo, sed etiam ita aliquid agere, ut malum absit, bonumque adsit: quod Graece uno verbo dici potest, κατορθοῦν. Est autem hic sensus: Si injustus esset Deus, non posset quae curat et facit, recte facere. Nec enim dici hoc potest, eum peccare metu. Sit hoc hominum proprium, ut potentiorum metu delinquant: Deo adeo nullus est potentior, ut etiam reges pro nihilo ducat. Atqui mundum recte administrat: est ergo justus,\f*
+\v 18 Tune excellentem illum insontem damnabis?
+\v 19 Qui reges nebulones, qui primates appellat impios, qui nullam habet principalium personarum rationem,
+\v 20 Nec locupletem anteponit tenui: quippe qui sint utrique ejus manuum opus.
+\v 21 Repente moriuntur, et vel media nocte commoti decedunt homines, tollunturque generosi, nulla adhibita vi.
+\v 22 Habet enim conjectos in hominum mores oculos, eorumque gressus omnes videt.
+\v 23 Nullae tenebrae, nulla tam atra nox est, ubi lateant malefici.
+\v 24 Non enim hoc jam homini permittet, ut cum Deo jure experiatur.
+\v 25 Frangit excellentes infinitos, et in eorum locum subrogat alios.
+\v 26 Igitur eorum opera nota facit, dum vertente nocte contunduntur,
+\v 27 Eo illos ut impios percutiente in conspicuo loco, propterea quod ab eo sequendo declinaverint:
+\v 28 Neque se prudenter in omnibus traditis ab eo vivendi rationibus gesserint,
+\v 29 Afferendo ei tenuium querelas, et efficiendo ut inopum querimonias audiret.
+\v 30 Eo quidem quietum reddente quis damnabit?
+\v 31 Eo faciem vel genti vel homini cuipiam subtrahente, quis eum aspiciet?
+\v 32 Qui facit ut regnet spurcus homo ad populi detrimenta.
+\v 33 Nam Dei est dicere: Condono, non perimam.
+\v 34 Si quid me latuit, tu submone me: si quid improbe feci, non amplius faciam.
+\v 35 An id a te perficietur, ut tu improbes, tu idem probes, ego non item? quod si quid scis, dicito.
+\v 36 Cordatus sapiensque vir mecum colloqueretur, et me vicissim audiret.
+\v 37 Jobus indocte loquitur, et parum prudenter verba facit.
+\v 38 Volo Jobum eousque exerceri, dum recantet apud homines improbos.
+\v 39 Alioquin addet suo delicto peccatum: plaudens inter nos, et in Deum garriens.
+\c 35
+\cd Improbitas non Deo, sed improbo damnosa: itidem pietas.
+\p
+\v 1 DEinde disserere pergens Elius:
+\v 2 Hoccine aequum esse arbitraris, inquit, quod dixisti te justiorem habere causam quam Deum,
+\v 3 Negans tibi prodesse aut conducere innocentiam?
+\v 4 Ad quae ego tibi respondebo, et tuis amicis una tecum.
+\v 5 Suspice et intuere coelum, et aspice quanto sit aether sublimior te.
+\v 6 Sive delinquas et multa pecces, quid illi facies, aut officies? sive sis justus, quid illi conferes?
+\v 7 Aut quid accipiet ex tua manu?
+\v 8 Tuae conditionis hominem et homine natum tua vel impietas attingit, vel virtus.
+\v 9 Quum multorum vi et injuriis opprimuntur homines, clamant illi quidem et quiritantur, sed non dicunt:
+\v 10 Vbi est Deus creator noster? qui noctu cantare dat,
+\v 11 Qui nos et bestiis terrestribus, et aereis volucribus doctiores fecit ac sapientiores?
+\v 12 Igitur tum de malorum superbia quiritantes non exaudit,
+\v 13 Vtpote quum nequitiam non exaudiat Deus, non aspiciat Omnipotens.
+\v 14 Enimvero quamvis, ut dicis, visurus eum non sis, est tamen apud eum juris obtinendi locus, modo eum expectes.
+\v 15 Nunc quum non irate animadvertat, nec sciat esse vehementior,
+\v 16 Jobus temere verba facit, et garrulitate utitur indocta.
+\c 36
+\cd Elius Jovanam aperit justitiam. Cur castiget, ac percutiat Jova. Simulatorum judicium nil nisi desperatio.
+\p
+\v 1 TVm orationem continuans Elius:
+\v 2 Sustine me paulisper, inquit, dum tibi edissero: habet enim Deus adhuc quod dicat.
+\v 3 Longe petam meam sententiam, et justitiam conditori meo tribuam.
+\v 4 Nam profecto non falsa est oratio mea: tecum agitur sinceris sententiis.
+\v 5 Quum sit Deus excellens, quum sit inquam et excellens et magnanimus,
+\v 6 Non est tam dissolutus ut vel impios conservet, vel jus inopibus non concedat.
+\v 7 Adeo viris bonis non subtrahit oculos suos, ut etiam eos cum regibus in duraturo solio collocet ac evehat.
+\v 8 Quod si catenis vincti et calamitosis capti funibus fuerint,
+\v 9 Declarat eis opera ipsorum, et quam vehementia sint eorum peccata,
+\v 10 Eisque aurem vellit, et ut se corrigant, atque ab improbitate recedant, admonet.
+\v 11 Si obediunt ac obsequuntur, bene et eleganter transigunt aetatem annosque suos:
+\v 12 Sin minus obediunt, pereunt armis, et imprudentes intereunt.
+\v 13 Et simulatores supplicii sui causa sunt, qui ab eo vincti non implorent eum.
+\v 14 Vita defunguntur ac moriuntur in juventa inter effoeminatos,
+\v 15 Quum interim inopes liberet ille in eorum miseria: et eis in calamitate aures vellat.
+\v 16 Te quoque ex angusto eripiet in latum spacium, cui nullum suberit periculum, ita ut mensam habeas et quietam et adipe scatentem.
+\v 17 Si injusto judicio fungeris, te judicium atque jus tenebunt.
+\v 18 Nam ita saevietur ut te nec rerum copia eripiat, nec mulctae magnitudo asserat.
+\v 19 Nihili fient opes tuae aut aurum, aut quicquid denique viribus pollet.
+\v 20 Noli anhelare noctem, qua evestigio tolluntur homines:
+\v 21 Cave ne te convertas ad nequitiam, quod eam prae miseria approbes.
+\v 22 Deus quidem doctor incomparabilis, major est viribus quam ut ab eo quisquam facti rationem exigat, aut eum inique fecisse dicat.
+\v 23 Memento ut ejus opus extollas, quem mortales suspiciunt,
+\v 24 Quem omnes homines intuentur, quem mortales procul spectant.
+\v 25 Deus quidem praestantior est quam ut id intelligamus, et annis est infinitus.
+\v 26 Nam eo aquae guttas eliciente, funditur ex ejus vapore pluvia,
+\v 27 Adeo ut manans aether defluat in plurimos homines.
+\v 28 Jam vero quis nubium distensiones perspiciat?
+\v 29 Quae sunt ejus umbraculi elationes, in quas quidem suum lumen explicans maris radices tegit.\f + \fr 36:29 \fq In quas quidem suum lumen explicans, maris radices tegit. \ft Quum nubilum est coelum, lux excepta late nubibus, et impedita, non potest in inferiora penetrare. Ita maris radices teguntur: hoc est, lux impeditur nubium tegumento, quo minus in maris fundum penetret: sic enim appellat radices, imam partem. Per nubes autem Deus et populos ulciscitur, dum sata nimio aut intempestivo imbre corrumpit: et victum copiose largitur, dum modice et tempestive pluendo fruges alit. Lucem palmis tegit: hoc est nubibus, quae sunt quasi Dei palmae sedentis in aethere, Curatque ut luci occurratur: hoc est, ut eam impediant nubes: quas dum luci nunciat Deus, hoc est, excitat adversus lucem, irascitur lux adversus ascendentes nubes, quae sibi obstent. Vide cap.38. de mari.\f*
+\v 30 Per eas autem et populos ulciscitur, et victum copiose largitur.
+\v 31 Lucem palmis tegit, curatque ut ei occurratur,
+\v 32 Cui dum nunciat alteram, accedit adversus ascendentem ira.
+\c 37
+\cd Elius admirabilem demonstrat sapientiam, judiciumque Dei ex operibus ejusdem.
+\p
+\v 1 AD hoc quoque expavescit mihi cor ex suo commotum loco.
+\v 2 Audite ejus horribilem sonum, et prodeuntem ex ejus ore fragorem,
+\v 3 Quem sub toto jaculatur coelo, collustrante ejus luce, tractus terrae.
+\v 4 Post lucem strepit sonitus, dum ille sua superba voce intonat, nec caetera differt, audita sua voce.
+\v 5 Intonat Deus sua voce mirifice: majora facit quam ut ea perspicere possimus.
+\v 6 Jubet enim nivi ut sit in terris, et nimbosa pluvia suae potentiae concludit omnes homines,
+\v 7 Vt intelligant mortales omnes ejus opera,
+\v 8 Subeuntque latibula ferae, et in suis lustris degunt.
+\v 9 Ab austro venit tempestas, et ab aquilone frigus.
+\v 10 Ad Dei flatum existit glacies, aqua late concreta.
+\v 11 Ejus quoque splendor atque lux nubes urget et dissipat,
+\v 12 Eaeque illius industria sese circumagunt atque versant, efficientes quicquid eis imperaverit in orbem terrae,
+\v 13 Sive in nationem eas, sive in nationis territorium, sive beneficii gratia immiserit.
+\v 14 Hoc ausculta Jobe, sta et Dei contemplare miracula.
+\v 15 Nostine quando incumbat eis Deus, et suae nubis lumine fulgeat?
+\v 16 Nostine diversitatem nubium, miracula perfectae scientiae?
+\v 17 Aut quo pacto tua vestimenta caleant, illo terras ab austro quietas reddente?
+\v 18 An aethera cum eo diduxisti, ita firmum ut concretus esse videatur?
+\v 19 Praemonstra nobis quid ei simus dicturi, qui propter tenebras sumus impares.
+\v 20 Scilicet illi exponetur si loquar, aut fabitur homo quum fuerit absorptus?
+\v 21 Quum ne fulgentem quidem lucem aspicere possint homines, quae est in aethere,
+\v 22 Quem praeteriens ventus expurgavit, veniente a septentrionibus auro. Dei terribilis est majestas.
+\v 23 Omnipotens is est, quem invenire non possimus. viribus, aequitate, et justitiae praestantia tantus, ut respondere non debeat.
+\v 24 Quare metuant eum homines, quem nullus vel animo sagacissimorum videt.
+\c 38
+\cd Ad Jobum Jova. Dei justitia patens ex operibus ejusdem.
+\p
+\v 1 TVm Jova Jobo ex turbine sic respondit,
+\v 2 Quis iste est, qui tam indocta oratione prudentiam abolet?
+\v 3 Accingere sane ut virum decet, et mihi quae te interrogabo declarato.
+\v 4 Vbi eras fundante me terram? expone, si ea eruditione es.
+\v 5 Quis ei dimensiones adhibuit, si nosti? quis in eam regulam intendit?
+\v 6 In quam rem insertae sunt ejus bases? aut quis ejus angularem lapidem demisit,
+\v 7 Ovantibus pariter matutinis sideribus, universoque divorum genere laetum personante?
+\v 8 Quis foribus mare conclusit, quum egressum erupisset ex utero?
+\v 9 Quum quidem id ego nubis amictu texi, et caliginis fascia obligavi,
+\v 10 Ac meo circumscriptum decreto, repagulis et foribus cohibui, dicens:
+\v 11 Hucusque non ulterius venies: et hic ponet tuorum fluctuum altitudo.
+\v 12 An aetate tua matutino praecepisti? suum aurorae locum assignasti?
+\v 13 Vt alas terrarum obtineat, et ab ea disjiciantur impii?\f + \fr 38:13 \fq Et ab ea dijiciantur impii, etc. \ft Adulteri, fures, latrones, proditores et caeteri, quos hic vocat impios, noctu suis flagitiis invigilant: iidem adveniente die, lucifugi diffugiunt: et mutato tanquam rubricae sigillo, hoc est, discussa nocte, quae eos tegit ac concludit, sicuti rubricae aut cujusvis rei sigillum, operit ea quae eo signata sunt: fiunt vestis similes, sese contrahunt, et quasi vestes complicant, ac in latebras conjiciunt: et sua luce privantur impii: quemadmodum cap. 24. dixit Jobus, impiis matutinum esse pro tetra nocte: quod ut caeteri homines mane ad opus prodeunt, sic illi tum sese recipiunt: ita hic Deus impiorum lucem appellat noctem, quod noctu agant, et noctuarum ritu diem pro nocte, et noctem pro die habeant. Sublimesque lacerti franguntur: impii orta luce vires amittunt, et audaciam, et sese pavidi recipiunt, qui alioquin noctu sunt feroces.\f*
+\v 14 Qui impii mutato tanquam rubricae sigillo fiunt vestis similes,
+\v 15 Et sua luce privantur, sublimesque lacerti franguntur.
+\v 16 An in maris fundum pervenisti, et in penitissimo profundo ambulasti?
+\v 17 Num tibi patefactae sunt lethi portae, et tetrae noctis ostia vidisti?
+\v 18 Num ipsam adeo terrae amplitudinem perspexisti? indica, si hoc totum nosti.
+\v 19 Quanam via est eo ubi lux habitat? aut tenebrarum ubinam locus est?
+\v 20 Vt eas finibus suis comprehendas, et quibus ad earum domicilium semitis iri possit teneas?
+\v 21 Sciebasne futurum ut tum nascereris, et diu aetatem degeres?
+\v 22 Nunquid in nivis cellas pervenisti, grandinisque cellas vidisti,
+\v 23 Quam ego in adversorum tempus reservo, in conflictus pugnaeque diem?
+\v 24 Vbinam via est qua dividitur lux, Eurum dispergens in terram?
+\v 25 Quis nimbis aditum, quis intonanti fulguri viam aperit,
+\v 26 Pluendo in desertam terram, in qua nulli sint homines?
+\v 27 Inculta vastaque satiando, et terrae redditum germinando?
+\v 28 Habetne patrem pluvia? aut quis roris guttas gignit?
+\v 29 Cujus ex ventre prodit glacies? aut coelestem pruinam quis generat?
+\v 30 Aqua lapidea delitescit, undarum superficie constricta.
+\v 31 An tu vel Vergiliarum delicias cohibere, vel Orionis rigores aperire potes?
+\v 32 Num Luciferum suo tempore depromere, et Arcturum cum suis filiis educere?
+\v 33 Num coeli leges nosti, aut ejus rationem exponere potes in terris?
+\v 34 Possisne efficere, ut si ad nubes vocem tollas, aquae copia te operiat?
+\v 35 Nam te mittente ferentur fulgura, et se tibi praesto exhibebunt?
+\v 36 Quis in pectoribus sapientiam posuit? quis collocavit in praecordiis prudentiam?
+\v 37 Quis aetheris rationem tam sapienter explicavit, et coeli fluxiones quis coercuit,
+\v 38 Quum densata concresceret humus, et glebae coalescerent?
+\c 39
+\cd Ex pullis corvorum confidentiam in Deum agnoscimus. Ejusdem sanctitas ex mirandis actionibus, atque creaturis.
+\p
+\v 1 NVm tu leaenae praedam venaberis, et juvenum leonum appetitum explebis,
+\v 2 Quum cubant in lustris, manentes in tesquis ad insidias?
+\v 3 Quis suam corvo escam suppeditat, ejus pullis ad Deum vociferantibus, dum sine pastu vagantur?
+\v 4 An tempus nosti partionis rupicaprarum, aut parturientes cervas observasti?
+\v 5 Numerasti earum graviditatis menses, earumque pariendi tempus nosti?
+\v 6 Quum procumbentes excludunt foetus suos, suis defungentes doloribus?
+\v 7 Gliscunt earum pulli farre crescentes, et digressi non revertuntur ad eas.
+\v 8 Quis onagrum dimisit liberum, et sylvestrem asinum quis vinculis solvit?
+\v 9 Cui ego solitariam domum, cui salsas assignavi mansiones.
+\v 10 Ridet oppidanam turbam, nec agasonis clamores audit.
+\v 11 Explorati montes praebent ei pabulum, omnesque sectatur virentes herbas.
+\v 12 Num tibi servire volet unicornis, aut ad tua praesepia manebit?
+\v 13 Num tu unicornem subjugio ligabis in sulcis, ut post te liras occet?
+\v 14 Tune ei, qui sit magni roboris, confides, aut laborem tuum committes?
+\v 15 An credes fore ut tibi sata referat, et in tuam comportet aream?
+\v 16 Vtrum generosiores sunt alae struthiocameli, an pennae plumaeque ciconiae?
+\v 17 At ille ad terram sua relinquit ova, eaque fovet humi,
+\v 18 Non cogitans ea pedibus conculcatum et a terrestribus bestiis comminutum iri:
+\v 19 Tam durus in suos pullos, quam si sui non essent, nihil formidans ne inutilis sit suus labor.
+\v 20 Nam privavit eum sapientia Deus, nec ei prudentiam impertivit.
+\v 21 Si quando alte se tollit, et equum deludit et equitem.
+\v 22 Tune equo robur dedisti, aut ejus clamosam cervicem induisti?
+\v 23 Tune eum ceu locustam commovebis, quum terror sit ejus naribus decorus?
+\v 24 Cavat scrobem, exultat fortiter, adversus arma prodit.
+\v 25 Pavenda ridet imperterritus, nec gladio cedit.
+\v 26 Stridente adversus eum pharetra, micante hasta atque lancea,
+\v 27 Fervens fremensque terram dissipat, nec id habet pro tubae sonitu.
+\v 28 Ad tubae clangorem gestit, et eminus pugnam, strepitum clamoremque ducum odoratur.
+\v 29 Tuane prudentia volat accipiter, alis austrum petentibus?
+\v 30 An arbitratu tuo sublime petit aquila,
+\v 31 Et in alto nidulata, in rupe habitat, et in praerupti scopuli arce degit?
+\v 32 Inde pabulum rimatur, oculis procul intuens,
+\v 33 Lambendumque suis pullis sanguinem praebet: et ubi sunt cadavera, ibi adest.
+\v 34 Tum Jobum alloquens Jova: An qui cum Omnipotente contendit, inquit, eum coarguet?
+\v 35 Qui contra Deum argumentatur, ei contradicet?
+\v 36 At Jobus Jovae respondens: Tam vilis ego, inquit, quid tibi respondeam?
+\v 37 Meam manum meo ori admoveo:
+\v 38 Semel loquutus non contradicam, nec idem amplius iterabo.
+\c 40
+\cd Humanae infirmitatis et Jovanae omnipotentiae collatio per Dei opera.
+\p
+\v 1 ET Jova Jobum ex turbine alloquens:
+\v 2 Accingere sane, ut viro dignum est, inquit, et mihi quae ex te quaeram declarato.
+\v 3 Tune mihi jus meum extorquebis? me condemnabis ut absolvaris ipse?
+\v 4 Quod si lacertos habes ut Deus: et voce tonas ut idem,
+\v 5 Ornare sane excelsitate ac sublimitate, et majestatem atque decus indue.
+\v 6 Sparge irae tuae saevitiam, et omnes aspiciens elatos deprime,
+\v 7 Aspiciens elatos omnes deturba, et impios contunde protinus.
+\v 8 Eos humi simul obrue, eorum facies in obscurum demerge.
+\v 9 Ita fatebor ego tua te posse dextra teipsum tueri,
+\v 10 Ecce tibi elephas quem una tecum feci, qui foeno boum ritu pascitur,
+\v 11 Is inquam vires et robur habet in lateribus, et ventris umbilico.
+\v 12 Stringit caudam tanquam cedrum, ramosis summae caudae nervis.\f + \fr 40:12 \fq Ramosis summae caudae nervis. \ft Candam hic appellat promuscidem. פחד autem est summa caudae pars, adhaerens spinae dorsi, quae a pavore ideo vocatur, quod bestiae dum metuunt, solent eam contrahere. Atque eodem modo Graece vocatur ὀῤῥός unde fit ὀῤῥωδεῖν, reformidare. Deum autem de cauda hic loqui, patet ex eo, quod ante comparavit caudam cedro: quam sententiam quum, ut solet, iterare vellet, jam non cedrum vocat, sed (quod proximum est) ramosos nervos.\f*
+\v 13 Ejus membra tubi sunt aenei, ossa vectes ferrei,
+\v 14 Denique is est opificii divini caput, eumque armis aggredi solus is audeat qui condidit.
+\v 15 Nam ei pabulum ferunt montes, ludentibus ibi cunctis bestiis terrestribus.
+\v 16 Sub umbrosis cubat arboribus, in arundinis latebra ac palude,
+\v 17 Vmbra tectus opacarum arborum, fluvialibusque circumfusus salicibus:
+\v 18 Adeoque flumen sorbet intrepidus, ut se Jordanem faucibus hausturum confidat,
+\v 19 Tantum abest ut se capi cernat nare laqueis perforata.
+\v 20 An tu balaenam hamo trahes, aut ejus linguam fune comprimes?
+\v 21 Scilicet ejus rostro uncum admovebis, et buccam cuspide perforabis?
+\v 22 Scilicet multis illa tibi supplicabit, aut te molliter alloquetur?
+\v 23 Paciscetur credo tecum, ut tu eam in aeternum servitium abducas:
+\v 24 Ludes videlicet ea quasi avicula, eamque tuis ligabis puellis:
+\v 25 Eam socii mercatores concident atque divident.
+\v 26 Scilicet ejus pelle everriculum, et capite nassam replebis piscatoriam.
+\v 27 Consere cum ea manum, memineris non repetendum praelium,
+\v 28 Adeoque spes tua fallax erit, ut vel ad ejus conspectum consternere.\f + \fr 40:28 \fq Adeoque spes tua sit fallax. \ft In Hebraeo est, Spes ejus. Sed quum prius usus esset secunda persona pro quavis, nempe, Consere cum ea manum, pro, Si quis cum ea congrediatur: volui obscuritatem evitare, quae fuisset in tertia persona. Est autem hic sensus: frustra speres eam posse vinci: ne aspectum quidem ferre possis.\f*
+\c 41
+\cd Ex balaenae naturae manifesta Jovae majestas.
+\p
+\v 1 NEmo tam ferox est ut illam excitet, tantum abest ut mihi resistere quis possit.
+\v 2 Quis me officiis antevertit, ut ei gratiam referam? quod usquam sub coelo est, meum est.
+\v 3 Non silebo ejus membra, viriumque rationem, et compositionis elegantiam.
+\v 4 Quis ejus summum vestitum patefaciat? quis geminum rostrum subeat?
+\v 5 Faciei fores quis aperiat? ejus dentibus formidine circundatis.
+\v 6 Superbe clypeata squamis est, arcta compagine conclusis,
+\v 7 Quae inter sese commissae ne aurae quidem pervia junctura,
+\v 8 Adeo aliae aliis compactim cohaerent, ut sint indissolubiles.
+\v 9 Ejus sternutatio splendore collucet, oculique sunt tanquam aurorae lumina.
+\v 10 Ex faucibus prodeunt faces, absilientibus, tanquam stricturis igneis.
+\v 11 Ex naribus prodit fumus tanquam aheni ferventis ac undantis.
+\v 12 Flatus ardet carbonibus, manante ex ejus ore flamma.
+\v 13 Collo tanta vis inest, ut ab ea quaevis difficultas perrumpatur.
+\v 14 Corporis toros habet immobili soliditate compactos.
+\v 15 Cor et saxo et inferiore mola firmius.
+\v 16 Ea se commovente formidant divi, fractique labefactantur.
+\v 17 Ejus congressum non enses sustinent, non hastae, non missilia, non loricae.
+\v 18 Ferrum pro palea, chalybem pro putri ligno ducit.
+\v 19 Non eam fugaverint sagittae, ei vertuntur in stipulam fundarum silices.
+\v 20 Pro stipulis habentur catapultae, ridetque vibratam lanceam.
+\v 21 Sub ea sunt aculeati murices, prosternit in limum scopulos.
+\v 22 Fervefacit ollae ritu gurgites, utens mari pro mortario,
+\v 23 Post se relinquit lucidum vestigium, ut pelagi canos putes esse.
+\v 24 Ei nihil par est in terris, facta est impavida.
+\v 25 Altissima quaeque despicit, ea regina est in omne genus ferarum.
+\c 42
+\cd Jobus ad sanitatem rediens. Amici tres a Deo increpati. Jobus orans pro necessariis. Fortunatus iterum a Jova Jobus.
+\p
+\v 1 HIc Jovae respondens Jobus:
+\v 2 Scio te omnia posse, inquit, et esse tuos conatus ineluctabiles.
+\v 3 Qui providentiam tollit, imperitus est: itaque quae ego exposui, non intelligebam: et majora sunt quam pro meo captu miracula.
+\v 4 Audi quaeso quae ego dicam, et mihi quae ex te sciscitabor exponito.
+\v 5 De te aurium auditione acceperam, sed nunc hisce oculis te video.
+\v 6 Itaque mihi displiceo, meque humi in pulvere poenitet.
+\p
+\v 7 Postquam hujusmodi verbis Jobum affatus est Jova: Elipham Themanitam sic alloquitur: Irascor tibi tuisque duobus amicis, quoniam de me non recte loquuti estis, sicut meus Jobus.
+\v 8 Quamobrem sumite septem tauros, et totidem arietes, et Jobum meum adite, ac sacrificium pro vobis facite, et Jobus meus pro vobis orabit, et ego in ejus gratiam non agam vobiscum ut vestra meretur insania, qui non recte de me loquuti sitis sicut meus Jobus.
+\v 9 Igitur iverunt Eliphas Themanita, Baldadus Suhita, et Sophar Naamathita, et Jovae mandatum exequuti sunt.
+\v 10 Et Jova Jobo pro amicis supplicanti exoratus, ab eo calamitatem depulit, pro suis amicis deprecato, eique omnia quae habuerat conduplicavit.
+\v 11 Atque ad eum venerunt omnes ejus cognati et cognatae, et antea noti, et cum eo in ejus domo epulati sunt, ejusque vicem dolentes, eum super tot malis, quae ei Deus invexerat, consolati sunt, eique singulas quessitas, singulasque aureas armillas donarunt.
+\v 12 Jova autem Jobum postea fortunatiorem fecit quam fuerat antea, ita ut habuerit quatuordecim balantum millia, camelorum sex millia, mille boum juga, et mille asinas.
+\v 13 Habuit et septem filios et tres filias,\f + \fr 42:13 \fq Habuit et septem filios, et tres filias. \ft Atqui paulo ante dicitur Deus ei omnia conduplicasse: quod quum fiat in pecore, in liberis non fit: habuerat enim totidem. Sed hic intelligendum est, latere mysterium resurrectionis. Nam quum pecora Jobo periissent, liberi hac vita defuncti non perierant: vivunt enim omnes Deo. Quod si ei duplex liberum numerus redditus fuisset, habuisset triplicem numerum. Hanc rem me docuit Italus quidam.\f*
+\v 14 Quarum unam Jeminam nominavit, alteram Cassiam, tertiam Querenappucam, quibus Jobi filiabus pulchritudine pares nullae in orbe extabant.
+\v 15 Iis pater haereditatem tribuit inter ipsarum germanos.
+\v 16 Vixit autem Jobus postea annos centum quadraginta, viditque suos natos et nepotes ad quartum genus,
+\v 17 Atque ita senex Jobus et plena aetate mortuus est.
