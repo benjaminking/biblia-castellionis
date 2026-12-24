@@ -19,6 +19,7 @@ The text is given in stages, each a folder of USFM files with the same names:
 | [usfm/1_transcribed/](usfm/1_transcribed/) | The text as the 1697 edition prints it, misprints included. |
 | [usfm/2_corrected/](usfm/2_corrected/) | The same text with its errors corrected to what the author meant. |
 | [usfm/3_standardized/](usfm/3_standardized/) | The corrected text in modern Latin spelling, capitals, punctuation and quotation marks. All 83 files. The folder is also a Paratext project (see [Paratext](#paratext)). |
+| [usfm/4_formatted/](usfm/4_formatted/) | The standardized text laid out as a modern Bible: shorter paragraphs, poetry set as verse, letters and lists set off, the words of Jesus marked. Also a Paratext project. |
 
 **2_corrected** corrects:
 - misprints and punctuation slips in the 1697;
@@ -50,13 +51,23 @@ wording:
 
 Proper names keep Castellio's forms, one spelling for each person and place. The verse numbering is the 1697's.
 
+**4_formatted** changes only the layout of 3_standardized. With the markers taken out, every word and mark is the
+same, with one exception: a speech that runs on into a new paragraph or stanza gets an opening quotation mark there, as
+modern Bibles print it. The layout follows the practice of modern English Bibles (the NIV, and the NRSV for the
+Apocrypha), applied to the Latin rather than copied:
+- paragraphs at the turns of the text, alongside every paragraph the 1697 prints;
+- poetry as verse, with lines and stanzas (`\q1`, `\q2`, `\b`), psalm titles (`\d`) and *Sela* (`\qs`);
+- letters, decrees, prayers and other quoted documents set off (`\pm`, `\pmo`, `\pmc`, `\pmr`), and lists (`\li1`, `\li2`);
+- the words of Jesus marked (`\wj`);
+- in the Josephus texts and the *Defensio*, paragraphs only. The indexes are as in 3_standardized.
+
 The files carry no list of corrections. To see them, compare the two folders:
 
 ```bash
 git diff --no-index --word-diff usfm/1_transcribed/46ROM.usfm usfm/2_corrected/46ROM.usfm
 ```
 
-The `\id` line of each file shows which stage the file belongs to. In 2_corrected it ends "transcribed from page images and corrected".
+The `\id` line of each file shows which stage the file belongs to. In 2_corrected it ends "transcribed from page images and corrected"; in 4_formatted, "corrected, standardized and formatted".
 
 ## Files
 
@@ -191,8 +202,8 @@ Greek and Hebrew, which appear mostly in the notes, are in their own scripts, wi
 breathings and vowel points as printed. Jeremiah 10:11 is in Italian in the print, because Castellio
 rendered the verse, which is Aramaic in the original, in another living language. It is kept as printed.
 
-**Marginal notes** (Castellio's lettered glosses, cross-references and topic notes) are in 2_corrected and
-3_standardized. 1_transcribed leaves them out.
+**Marginal notes** (Castellio's lettered glosses, cross-references and topic notes) are in 2_corrected,
+3_standardized and 4_formatted. 1_transcribed leaves them out.
 
 **Left out:** running heads, page numbers, signatures and
 catchwords; the paragraph sign ¶, which starts a new paragraph (`\p`) instead; and Castellio's
@@ -227,6 +238,9 @@ The Paratext project's custom versification maps these numbers to the standard o
 To open it, copy the folder into your Paratext projects folder and name the copy `CAST1697`. Paratext then lines it
 up verse by verse with Bibles that use other numberings.
 
+[usfm/4_formatted/](usfm/4_formatted/) is a second project, CAST1697F, with the same three files and the same
+versification. Name its copy `CAST1697F`.
+
 ## USFM
 
 The files are USFM 3.0, UTF-8, with LF line endings. Each file begins with `\id`, `\usfm` and
@@ -257,10 +271,15 @@ printed title), `\toc2` and `\toc3` (Castellio's own abbreviation, *Gen*, *Matth
 | `\cls` | Closing lines: subscriptions to the epistles (*Ad Galatas scripta est Roma.*), *NOVI TESTAMENTI FINIS.*, *Hactenus verba Jeremiae.* |
 | `\periph` | The divisions of `FRT` and `INT` |
 | `\tr`, `\tc1`, `\tcr2` | The *Ordo librorum* table in `FRT` |
+| `\q1`, `\q2`, `\q4`, `\b` | In 4_formatted, poetry: lines, indented lines, a closing *inquit Iova* on its own line, and stanza breaks. Also `\qr`, `\qc` (refrains), `\qa` (the letters of Psalm 119), `\qs` (*Sela*) |
+| `\pm`, `\pmo`, `\pmc`, `\pmr`, `\pi` | In 4_formatted, a letter, decree, prayer or other document quoted within the text: its body, opening, closing and responses; `\pi` for a few indented passages |
+| `\li1`, `\li2` | In 4_formatted, lists |
+| `\sp` | In 4_formatted, the four speakers the 1697 names in the Song of Songs |
+| `\wj` | In 4_formatted, the words of Jesus |
 | `\k`, `\xt` | Index entries: the keyword and the references, in Castellio's abbreviations (*4 Reg. 19, 1*, *ibid.*; *4 Reg. 19:1* in 3_standardized). In 3_standardized they have targets, like the cross-references |
 
 ## Copyright
 
 Castellio's translation and the 1697 edition are in the public domain. The transcription,
-corrections and standardization in this repository are dedicated to the public domain too, under
+corrections, standardization and formatting in this repository are dedicated to the public domain too, under
 [CC0 1.0 Universal](LICENSE): anyone may copy, change and use them, for any purpose, without asking.

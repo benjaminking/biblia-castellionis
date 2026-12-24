@@ -31,11 +31,10 @@
 \v 15 De Gadina Eliasaphus Duelis.
 \v 16 De Nephthaliana Achira Enanis.”
 \v 17 Hi sunt ex multitudine delecti suarum tribuum principes, copiarum Israeliticarum duces.
+\s3 Israelitarum militum numerus
 \p
 \v 18 Adhibuerunt igitur Moses et Aharon homines hos, qui sunt suis nominibus appellati;
 \v 19 convocataque omni multitudine prima die mensis secundi,
-\s3 Israelitarum militum numerus
-\m
 \v 20 eos qui vicesimum annum excesserant generatim per familias suo quemque nomine censuerunt; habuitque Moses censum in solitudine Sina, sicut Iova ei praeceperat.
 \v 21 Fuerunt ergo a Rubene, Israelis natu maximo, orti generatim, et per familias nominatim et viritim recensiti, omnes mares viginti annis maiores, quicumque arma ferre possent:
 \v 22 Rubenis, inquam, tribus summa fuit quadraginta sex milia quingenti.
@@ -448,9 +447,10 @@
 \p
 \v 1 Sed accidit populum improbe in auribus Iovae quiritari; quibus auditis irato Iova, exarsit eius ignis in illos
 \v 2 iamque extrema castrorum consumebat, cum populus ad Mosem clamavit;
+\v 3 quo Iovam precato, consedit ignis.
 \s3 Tabera locus
 \m
-\v 3 quo Iovam precato, consedit ignis. Estque locus Tabera vocatus, quod illic Iovae ignis in eos exarsisset.
+Estque locus Tabera vocatus, quod illic Iovae ignis in eos exarsisset.
 \v 4 Tum autem promiscuum vulgus, quod erat inter eos, necnon Israelitae cupiditate ducti, rursum fleverunt, ita dicentes:
 \s3 Desideratur Aegypti cibus
 \m
@@ -647,13 +647,13 @@
 \v 27 Sin autem unus aliquis per imprudentiam peccaverit, capellam anniculam piaculum ducito,
 \v 28 et sacerdos pro homine illo qui errore peccaverit apud Iovam supplicato, ut ea supplicatione ei veniam exoret.
 \v 29 Atque Israelitarum indigenarum et degentium inter eos peregrinorum eandem legem habetote, qui per errorem fecerit.
-\v 30 Qui vero volens \f a \fr 15:30 \ft crimen alioquin capitale commiserit.\f*fecerit, sive sit is indigena sive peregrinus, Iovam despicatus est; de suorum numero exscinditor,
 \s3 Qui volens peccaverit
 \m
+\v 30 Qui vero volens \f a \fr 15:30 \ft crimen alioquin capitale commiserit.\f*fecerit, sive sit is indigena sive peregrinus, Iovam despicatus est; de suorum numero exscinditor,
 \v 31 quoniam Iovae dictum contempsit eiusque praeceptum violavit; is de medio tollitor et culpam suam luito.”
-\v 32 Ceterum interea dum sunt Israelitae in solitudine, deprehensus est quidam die sabbati lignans;
 \s3 Qui sabbatum lignando violavit
 \m
+\v 32 Ceterum interea dum sunt Israelitae in solitudine, deprehensus est quidam die sabbati lignans;
 \v 33 quem qui deprehenderunt, adduxerunt ad Mosem et Aharonem omnemque multitudinem.
 \v 34 Atque illi eum in custodiam dederunt, propterea quod non constabat quid esset eo faciendum.
 \v 35 Et Iova iussit Mosi ut ille moreretur et ab universa multitudine extra castra lapidaretur.
@@ -1250,7 +1250,7 @@
 \v 11 Sin autem domi viri sui voverit aut se iurisiurandi religione obstrinxerit,
 \v 12 si vir eius rem auditam silentio tulerit neque prohibuerit, tum omnia illius vota omnisque, qua sese obstrinxit, religio rata sunto.
 \v 13 Sin vir rem auditam dissolverit, tum quidquid illa vovendo seque obstringendo pronuntiaverit, irritum esto, utpote a viro dissolutum et illi a Iova ignoscendum.
-\v 14 \x - \xo 30:14 \xt Lev. 5:4.|link-href="LEV 5:4"\xt*\x*Omne votum omnemque iurati ieiunii religionem vir eius vel ratam vel irritam faciet;
+\v 14 Omne votum omnemque iurati ieiunii religionem vir eius vel ratam vel irritam faciet;
 \v 15 qui si indies nihil contradixerit, omnia illius vota omnemque, qua illa obstricta est, religionem confirmabit ratamque faciet, quoniam rem auditam silentio tulerit.
 \v 16 Sin ea \f a \fr 30:16 \ft non statim, sed cum iam id silentio comprobasset.\f*postea dissolverit quam audiverit, illius culpam sustinebit.”
 \p
@@ -1355,7 +1355,7 @@
 \v 31 Cui Gadini et Rubenitae ita responderunt: “Ut nobis Iova praecipit, ita faciemus;
 \v 32 nos armati coram Iova in Chananaeam traiciemus et patrimonii nostri possessionem cis Iordanem retinebimus.”
 \p
-\v 33 \x - \xo 32:33 \xt Deut. 3:12 sqq.|link-href="DEU 3:12"\xt*\x*\x - \xo 32:33 \xt Ios. 13:8.|link-href="JOS 13:8"\xt* \xt 22:4.|link-href="JOS 22:4"\xt*\x*Ita dedit eis Moses, videlicet Gadinis, Rubenitis et dimidiae tribui Manassis Iosephi filii, regna Sehonis Amorraeorum et Ogi Basanae regum, scilicet terram cum suis oppidis, quam longe lateque eorum fines patebant.
+\v 33 \x - \xo 32:33 \xt Ios. 13:8.|link-href="JOS 13:8"\xt* \xt 22:4.|link-href="JOS 22:4"\xt*\x*\x - \xo 32:33 \xt Deut. 3:12 sqq.|link-href="DEU 3:12"\xt*\x*Ita dedit eis Moses, videlicet Gadinis, Rubenitis et dimidiae tribui Manassis Iosephi filii, regna Sehonis Amorraeorum et Ogi Basanae regum, scilicet terram cum suis oppidis, quam longe lateque eorum fines patebant.
 \v 34 Igitur instaurarunt Gadini Dibonem, Atarotha, Aroer,
 \v 35 Atrotha, Sophanem, Iazer, Iogbaam,
 \v 36 Bethnemram et Betharanem, oppida munita, et pecudum caulas.
@@ -1419,9 +1419,9 @@
 \v 48 inde in campo Moabitico apud Iordanem Hierichuntium;
 \v 49 atque apud Iordanem castra habuerunt a Bethiesimothis ad planitiem Sittimorum in campo Moabitico.
 \v 50 Quo in campo Iova cum Mose apud Iordanem Hierichuntium locutus est in hunc modum:
-\v 51 “Colloquere cum Israelitis eisque manda
 \s3 Chananaei iubentur exscindi
 \m
+\v 51 “Colloquere cum Israelitis eisque manda
 \v 52 ut, cum traiecto Iordane in Chananaeam terram venerint, omnes incolas exterminent, omnia simulacra, omnia conflata signa disperdant, omnia sacella devastent terramque populati incolant
 \v 53 (nam ego eam ipsis occupandam dedi) et sorte generatim ducta ita possessionem adeant,
 \v 54 ut quo quique vel plures vel pauciores erunt, eo vel plus vel minus teneant possidendo;

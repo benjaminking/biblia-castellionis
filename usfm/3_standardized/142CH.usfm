@@ -84,10 +84,11 @@
 \v 16 Has columnas ante templi cellam erigebat, alteram a dextra, alteram a sinistra; dextra Iachin, sinistra Boaz nominata.
 \c 4
 \cd Ara, lacus, lavacra et candelabra, mensa, utensilia, columnae.
-\s3 Lacus fusilis
 \s3 Ara
 \p
 \v 1 Faciebat et aram aeream viginti cubitos longam, totidem latam, decem cubitos altam.
+\s3 Lacus fusilis
+\m
 \v 2 \x - \xo 4:2 \xt 3 Reg. 7:23.|link-href="1KI 7:23"\xt*\x*Item lacum fusilem, undique rotundum, distante altera labri parte ab altera decem cubitos, altum quinque cubitos, quem triginta cubitorum linea circumdaret.
 \v 3 Hunc lacum subtus undique cingebant boum simulacra, in singulorum cubitorum spatio dena, duplici ordine, eiusdem cum lacu conflaturae.
 \v 4 Lacus duodecim bubus superincumbebat, ita subiectis, ut eorum tres spectarent ad septentriones, tres ad occidentem, tres ad meridiem et tres ad orientem, posterioribus omnibus partibus intro spectantibus.
@@ -339,10 +340,9 @@
 \v 23 Ac quos ex illa, quam quaesiverat, uxorum multitudine tot filios habuit, eos per omnes Iudaeae et Beniamitidis fines, per omnia munita oppida distribuit eisque ingentem commeatuum copiam dedit.
 \c 12
 \cd Sesaci Aegyptii in Iudaeam expeditio. Ad Iudaeos vates Semeias. Direptio templi. Roboami gestorum scriptores. Inter Roboamum ac Ieroboamum bella perpetua.
+\s3 Sesaci Aegyptii regis expeditio in Iudaeam
 \p
 \v 1 Sed cum eius regno confirmato atque stabilito, Iovae legem ipse simul et omnes Israelitae deseruissent,
-\s3 Sesaci Aegyptii regis expeditio in Iudaeam
-\m
 \v 2 anno eius regni quinto Sesacus Aegypti rex cum mille ducentis quadrigis et sexaginta milibus equitum et innumerabili militum multitudine Libyum, Troglodytarum et Aethiopum, qui sunt eum ex Aegypto comitati,
 \v 3 expeditionem in Hierosolymitanos, qui a Iova defecerant, fecit.
 \v 4 Captisque Iudaeae munitis oppidis, ad Hierosolymam pervenit.
@@ -364,9 +364,9 @@
 \p
 \v 1 Postquam Roboamus ad manes concessit et in urbe Davidis sepultus est, successit ei in regnum Abias eius filius, qui, Ieroboamo annum duodevicesimum regnante, regnare coepit in Iudaea.
 \v 2 Regnavit Hierosolymis annos tres. Matrem habuit nomine Michaiam Urielis filiam, Gabaensem.
-\v 3 \x - \xo 13:3 \xt 3 Reg. 15:7.|link-href="1KI 15:7"\xt*\x*Cum esset autem bellum inter Abiam et Ieroboamum, Abias, directis in aciem quadraginta milibus lectorum militum (cum Ieroboamus contra eum in aciem instruxisset octoginta militum item egregiorum milia),\f + \fr 13:3 \fq Quadraginta militum item egregiorum milia. \ft In Hebraeo est ‘quadringenta’, itemque mox ‘octingenta’, et in victoria ‘quingenta milia’. Sed cum sit hic numerus incredibilis, sequi malui Graecum et Latinum interpretem et Iosephum, qui omnes in hoc conveniunt.\f*
 \s3 Abias cum Ieroboamo congressurus, orationem habet ad Israelitas
 \m
+\v 3 \x - \xo 13:3 \xt 3 Reg. 15:7.|link-href="1KI 15:7"\xt*\x*Cum esset autem bellum inter Abiam et Ieroboamum, Abias, directis in aciem quadraginta milibus lectorum militum (cum Ieroboamus contra eum in aciem instruxisset octoginta militum item egregiorum milia),\f + \fr 13:3 \fq Quadraginta militum item egregiorum milia. \ft In Hebraeo est ‘quadringenta’, itemque mox ‘octingenta’, et in victoria ‘quingenta milia’. Sed cum sit hic numerus incredibilis, sequi malui Graecum et Latinum interpretem et Iosephum, qui omnes in hoc conveniunt.\f*
 \v 4 surrexit ex monte Semaraimo in montanis Ephraimitarum sito et in hunc modum orationem habuit:
 \v 5 \x - \xo 13:5 \xt 3 Reg. 11.|link-href="1KI 11"\xt*\x*“Audite me, Ieroboame et omnes Israelitae. Hoc vobis sciendum est: Iovam Israelitarum Deum Davidi eiusque posteris regnum in Israelitas \f a \fr 13:5 \ft inviolabili.\f*salito foedere dedisse sempiternum.
 \v 6 Sed exstitit Ieroboamus Nabati filius, Solomonis Davidis filii servus, qui in dominum suum rebellionem fecit. Ad quem sese aggregaverunt homines nequam et improbi, qui contra Roboamum Solomonis filium conspirarunt.
@@ -686,9 +686,9 @@
 \v 1 \x - \xo 24:1 \xt 4 Reg. 12:1.|link-href="2KI 12:1"\xt*\x*Agebat autem Ioas annum septimum, cum regnum iniit; regnavit Hierosolymis annos quadraginta, matre Bersabensi nomine Sebia.
 \v 2 Is Ioas Iovae, toto Ioiadae pontificis tempore, paruit.
 \v 3 Ioiada ei duas uxores locavit, ex quibus utriusque sexus liberos sustulit.
-\v 4 Postea cum haberet in animo Ioas templum Iovae reficere,
 \s3 Ioas templum reficiendum curat
 \m
+\v 4 Postea cum haberet in animo Ioas templum Iovae reficere,
 \v 5 congregavit sacerdotes Levitas eisque praecepit ut in oppida Iudaeae profecti redigerent ab omnibus Israelitis pecuniam quotannis ad ipsorum Dei templum instaurandum, eamque rem celeriter exsequerentur.
 \v 6 Sed cum non properassent Levitae, rex, vocato Ioiada praesule, questus est quod is a Levitis non postulasset ut ex Iudaeis et Hierosolymitanis et ex Israelitarum civitate in oraculi tabernaculum inferrent statutum a Mose Iovae cultore honorarium.
 \v 7 Nam impiae illius Athaliae filii non solum fanum dissipaverant, sed etiam omnia templi Iovae sacra ad Baales transtulerant.
@@ -838,10 +838,9 @@
 \v 27 De reliquis eius rebus omnibusque factis amplissime scriptum exstat in libro Regum Iudaeae et Israelitarum.
 \c 29
 \cd Ezechiae religio pura. Templi lustratio. Sacrificia.
+\s3 Ezechias Iudaeae rex
 \p
 \v 1 Achazo vita defuncto et in urbe Hierosolyma sepulto (neque enim in sepulcra regum Israelitarum illatus est),
-\s3 Ezechias Iudaeae rex
-\m
 \v 2 successit in regnum Ezechias eius filius, annum aetatis agens vicesimum quintum.
 \v 3 \x - \xo 29:3 \xt 4 Reg. 18:1.|link-href="2KI 18:1"\xt*\x*Regnavit Hierosolymis annos undetriginta, matre Abia Zachariae filia.
 \v 4 Paruit autem Iovae, Davidem conditorem suum imitatus, atque anno regni sui primo, mense primo, templi Iovae valvas aperuit ac refecit.
@@ -968,9 +967,9 @@
 \v 17 scriptis a Senacheribo litteris, quibus de Iova Israelitarum Deo detrahens atque maledicens affirmabat quemadmodum dii gentium ceterarum terrarum suos ab ipso non defendissent, sic Ezechiae Deum non esse suos ab ipso defensurum.
 \v 18 Itaque illi magna voce Iudaice clamarunt ad Hierosolymitanos qui erant in muris, ut eis perterritis atque perturbatis urbem caperent,
 \v 19 non aliter in Hierosolymorum Deum locuti quam in ceterarum orbis nationum deos hominum manu factos.
-\v 20 Sed cum super ea re precati Ezechias rex et Esaias Amosi filius vates ad caelum questi essent,
 \s3 Senacheribi exercitus clades
 \m
+\v 20 Sed cum super ea re precati Ezechias rex et Esaias Amosi filius vates ad caelum questi essent,
 \v 21 misit Iova angelum, qui omnes in castris regis Assyriae milites ducesque et principes interfecit. Qua ille accepta ignominia patriam repetiit. Ubi dei sui templum ingressus, ab iis ipsis qui ex eius visceribus exierant, ferro trucidatus est.
 \v 22 Ita, cum Iova Ezechiam et Hierosolymitanos cum ab omnibus aliis, tum a Senacheribo Assyriae rege tutatus esset, illis undique abactis,
 \v 23 \x - \xo 32:23 \xt 4 Reg. 20:1.|link-href="2KI 20:1"\xt* \xt Esa. 38:1.|link-href="ISA 38:1"\xt*\x*multi et Iovae munera et Ezechiae Iudaeae regi strenas Hierosolymam afferebant, atque ita apud omnes gentes dignitate auctus est.
@@ -1038,14 +1037,14 @@
 \s3 Iosias Iudaeae rex
 \p
 \v 1 \x - \xo 34:1 \xt 4 Reg. 22:1.|link-href="2KI 22:1"\xt*\x*Iosias regnum anno aetatis suae octavo adeptus, regnavit Hierosolymis annum unum et triginta.
-\s3 Iosias templum reficiendum curat
-\m
 \v 2 Is Iovae paruit et, Davidis conditoris sui facta imitatus, nec ad dextram nec ad sinistram deflexit.
 \v 3 Atque anno regni sui octavo, puer adhuc, coepit Davidis auctoris sui Deo studere. Anno autem duodecimo coepit Iudaeos et Hierosolymitanos a sacellis, lucis, simulacris aut sculptis aut conflatis purgare.
 \v 4 Dirutisque praesente se Baalum aris, imposita eis simulacra discerpsit; lucos et sculpta conflataque simulacra perfregit atque comminuit et in eorum sepulcra, qui eis sacrificaverant, sparsit.
 \v 5 Ossaque sacrificorum in ipsorum cremavit altaribus et Iudaeam ac Hierosolymam expurgavit.
 \v 6 In Manassensium quoque et Ephraimiticorum Simeoniorumque usque ad Nephthalenses oppidorum desertis circumquaque locis, aras et lucos evertit;
 \v 7 signa minutatim contudit et, discerptis omnibus totius Israelitarum regionis simulacris, Hierosolymam rediit.
+\s3 Iosias templum reficiendum curat
+\m
 \v 8 Anno autem regni sui duodevicesimo, terra temploque purificato, misit Saphanem Asaliae filium et Maaseiam praetorem urbanum et Ioham Ioachazi filium commentariensem, ad Iovae Dei sui templum reficiendum.
 \v 9 Atque hi, ad Helciam pontificem maximum profecti, accepta pecunia quam in Iovae templo provenientem Levitae liminis custodes ex Manassensibus et Ephraimitis et ex omnibus Israelitarum reliquiis exque omnibus Iudaeis et Beniamitis redegerant,
 \v 10 Hierosolymam reverterunt eamque tradiderunt operis curatoribus Iovae templo praepositis, quam porro operis curatores in opere templi Iovae occupati impenderent ad sarciendum reficiendumque templum in fabros et structores,
@@ -1128,7 +1127,7 @@
 \s3 Ioachin Iudaeae rex
 \p
 \v 9 Ei successit in regnum Ioachin eius filius, annum aetatis agens \f a \fr 36:9 \ft octavum decimum.\f*octavum.
-\v 10 \x - \xo 36:10 \xt Ierem. 37:1.|link-href="JER 37:1"\xt*\x*\x - \xo 36:10 \xt 4 Reg. 24:8.|link-href="2KI 24:8"\xt*\x*Is cum contra Iovae voluntatem vivens regnavisset Hierosolymis menses tres et dies decem, ineunte vere misit rex Nabuchodonosor qui eum Babylonem cum elegantiore templi Iovae supellectile abducerent; et eius fratrem Sedeciam Iudaeae et Hierosolymae regem constituit.
+\v 10 \x - \xo 36:10 \xt 4 Reg. 24:8.|link-href="2KI 24:8"\xt*\x*\x - \xo 36:10 \xt Ierem. 37:1.|link-href="JER 37:1"\xt*\x*Is cum contra Iovae voluntatem vivens regnavisset Hierosolymis menses tres et dies decem, ineunte vere misit rex Nabuchodonosor qui eum Babylonem cum elegantiore templi Iovae supellectile abducerent; et eius fratrem Sedeciam Iudaeae et Hierosolymae regem constituit.
 \v 11 \x - \xo 36:11 \xt Ierem. 52:1.|link-href="JER 52:1"\xt*\x*Sedecias anno aetatis suae vicesimo primo regnum adeptus, regnavit Hierosolymis annos undecim,
 \v 12 et, contra Iovae Dei sui voluntatem agens, non se Ieremiae vati summisit, a quo ex Iovae mandato monebatur,
 \v 13 sed contra regem Nabuchodonosorem, cui Deum iuraverat, rebellavit et ad Iovam Israelitarum Deum non redire offirmata cervice et pertinaci animo perseveravit.
@@ -1136,13 +1135,13 @@
 \p
 \v 15 Cumque ad eos Iova eorum patrius Deus mandata per suos nuntios sedulo missitaret, quod suo populo et domicilio parcebat,
 \v 16 illi Dei et nuntios deridebant et dicta contemnebant et vatibus illudebant,
+\v 17 donec tandem concitus in suos Iova ira irremediabili immisit eis Chaldaeorum regem, qui eorum pubem in ipsorum sacrarii domo armis trucidavit, non iuvenibus, non virginibus, non senibus aut decrepitis parcens.
 \s3 Nabuchodonosor Hierosolymam depopulatur
 \m
-\v 17 donec tandem concitus in suos Iova ira irremediabili immisit eis Chaldaeorum regem, qui eorum pubem in ipsorum sacrarii domo armis trucidavit, non iuvenibus, non virginibus, non senibus aut decrepitis parcens.
 \v 18 Omnibusque in eius potestatem traditis, omnia fani maiora minoraque vasa, omnes templi Iovae regisque et eius procerum thesauros Babylonem deportavit.
 \v 19 Fanum igni crematum est; muri Hierosolymae diruti; omnia splendida aedificia combusta, omniaque elegantia vasa corrupta sunt.
 \v 20 Si qui ferro superfuerant, hi, ab illo Babylonem in captivitatem ducti, ei eiusque filiis serviverunt, donec viguit regnum Persicum,
 \v 21 ut id eveniret quod Iova Ieremiae voce minatus erat, id est ut interea terra suis frueretur sabbatis, quae quidem tamdiu feriata est quamdiu deserta fuit, ad peragendos annos septuaginta.
 \p
-\v 22 \x - \xo 36:22 \xt 1 Esdr. 1:1.|link-href="EZR 1:1"\xt*\x*\x - \xo 36:22 \xt Ierem. 25:13|link-href="JER 25:13"\xt* \xt et 29:10.|link-href="JER 29:10"\xt*\x*Anno autem primo Cyri Persarum regis, ut accideret id quod Iova Ieremiae ore praedixerat, Cyrus Persarum rex, instinctu Iovae, edictum in toto imperio suo promulgavit, idque scriptum hoc modo:
+\v 22 \x - \xo 36:22 \xt Ierem. 25:13|link-href="JER 25:13"\xt* \xt et 29:10.|link-href="JER 29:10"\xt*\x*\x - \xo 36:22 \xt 1 Esdr. 1:1.|link-href="EZR 1:1"\xt*\x*Anno autem primo Cyri Persarum regis, ut accideret id quod Iova Ieremiae ore praedixerat, Cyrus Persarum rex, instinctu Iovae, edictum in toto imperio suo promulgavit, idque scriptum hoc modo:
 \v 23 “Sic dicit Cyrus Persarum rex: ‘Omnia mihi regna orbis terrarum dedit Iova Deus caelestis, idemque mihi construendum sibi templum Hierosolymis in Iudaea mandavit. Si quis omnino in vobis est qui sit ex illius populo, proficiscatur sane, secundo Iova eius Deo.’”

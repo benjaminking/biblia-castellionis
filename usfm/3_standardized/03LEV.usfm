@@ -766,7 +766,7 @@
 \v 5 ipse ego tum ei tum eius cognationi infestum me praebebo, et eum et omnes qui eius exemplo Molocho prostiterint de suorum numero exstirpabo;
 \v 6 quique vel ad ventriloquos vel ad magos defecerit, ut se eis prostituat, eum ego, infensus ei, de suorum numero auferam.
 \v 7 Quare sanctitati operam datote sanctique estote; nam Iova sum Deus vester.
-\v 8 \x - \xo 20:8 \xt Exod. 21:17.|link-href="EXO 21:17"\xt*\x*\x - \xo 20:8 \xt 1 Pet. 1:16.|link-href="1PE 1:16"\xt*\x*Igitur instituta mea servatote eisque paretote. Iova sum, vestrae sanctitatis auctor.
+\v 8 \x - \xo 20:8 \xt 1 Pet. 1:16.|link-href="1PE 1:16"\xt*\x*\x - \xo 20:8 \xt Exod. 21:17.|link-href="EXO 21:17"\xt*\x*Igitur instituta mea servatote eisque paretote. Iova sum, vestrae sanctitatis auctor.
 \v 9 \x - \xo 20:9 \xt Matt. 15:4.|link-href="MAT 15:4"\xt*\x*Quisquis parentum alterutri maledixerit, capitale esto; parenti maledixit, poenas luito.
 \s3 Illicitae Veneris poena
 \m
@@ -809,9 +809,8 @@
 \p
 \v 13 \x - \xo 21:13 \xt Ezec. 44:22.|link-href="EZK 44:22"\xt*\x*“Idem uxorem quae virgo sit ducito.
 \v 14 Viduam aut repudiatam aut impudicitia pollutam ne ducito, sed tantum virginem suam popularem ducito,
-\s3 Vitiosi ne sacris operentur
-\m
 \v 15 ne progeniem suam in populo suo profanet. Nam Iova sum, qui eum sacravi.
+\s3 Vitiosi ne sacris operentur
 \p
 \v 16 “Tum haec Aharoni,” inquit, “dicito:
 \v 17 ‘Si quis erit de tua in posterum stirpe in quo insit vitium, is ad dapem Deo suo faciendam ne accedito.
@@ -886,9 +885,9 @@
 \v 9 Atque haec item Mosi Iova dixit:
 \v 10 “Haec ita Israelitis exponito: ‘Cum in terram, quam ego vobis daturus sum, introducti eius messem feceritis, vestrae messis primitiarum manipulum ad sacerdotem affertote,
 \v 11 qui eum ante Iovam ad favorem vobis conciliandum porriciat idque sabbati postridie faciat.
-\v 12 Quo die autem manipulum porricietis, agnum integrum hornum Iovae solido sacrificio facitote,
 \s3 Agnus succidaneus
 \m
+\v 12 Quo die autem manipulum porricietis, agnum integrum hornum Iovae solido sacrificio facitote,
 \v 13 una cum eius ferto, videlicet duabus siliginis in oleo subactae decimis, Iovae rem divinam ad odoris suavitatem, tum vini libamine, videlicet quadrante hinis.
 \v 14 Neve panem neve tostas fruges neve polentam gustatote ad hunc ipsum diem, hoc est donec Deo vestro libaveritis; qui mos perpetuus esto vobis in posterum, ubicumque degetis.
 \s3 Septimanalia
@@ -981,9 +980,10 @@
 \p
 \v 8 “Porro ubi annorum sabbata septem numero confeceritis, id est annos septies septem, qui anni efficiuntur novem et quadraginta,
 \v 9 tum mensis septimi die decima, quae dies erit propitiatoria,
+\v 10 annum quinquagesimum in omnibus finibus vestris edito tubae clangore consecratote libertatemque per regionem omnibus incolis edicitote.
 \s3 Iubile
 \m
-\v 10 annum quinquagesimum in omnibus finibus vestris edito tubae clangore consecratote libertatemque per regionem omnibus incolis edicitote. Hoc Iubile vobis esto, et suam quisque in possessionem atque gentilitatem revenitote.
+Hoc Iubile vobis esto, et suam quisque in possessionem atque gentilitatem revenitote.
 \v 11 Eo, inquam, anno, qui erit quinquagesimus, Iubile habebitis: sementim ne facitote neu sua sponte restibilia demetitote neu vindemiam facitote,
 \v 12 sed sacrum hoc Iubile habentes, ruris \f b \fr 25:12 \ft scilicet superioris anni.\f*frugibus vivitote.
 \v 13 Huius, inquam, Iubilis anno in suam cuique possessionem postliminium esto.
@@ -1046,7 +1046,7 @@
 \c 26
 \cd Idola, piorum praemia, malorum calamitas. Emendatorum beatitas.
 \p
-\v 1 \x - \xo 26:1 \xt Deut. 5:8.|link-href="DEU 5:8"\xt*\x*\x - \xo 26:1 \xt Exod. 20:4.|link-href="EXO 20:4"\xt*\x*“Deastros vobis ne facitote neve signa aut statuas erigitote neve saxa figurata in finibus vestris ponitote ad venerationem; nam ego Iova sum Deus vester.
+\v 1 \x - \xo 26:1 \xt Exod. 20:4.|link-href="EXO 20:4"\xt*\x*\x - \xo 26:1 \xt Deut. 5:8.|link-href="DEU 5:8"\xt*\x*“Deastros vobis ne facitote neve signa aut statuas erigitote neve saxa figurata in finibus vestris ponitote ad venerationem; nam ego Iova sum Deus vester.
 \s3 Deo oboedientium felicitas
 \m
 \v 2 Sabbata mea servatote meumque sanctuarium reveremini. Iova sum.
@@ -1092,10 +1092,9 @@
 \v 39 “Reliqui ex vobis in hostili terra non solum ob sua, verum etiam ob maiorum suorum crimina contabescent.
 \v 40 Ita fiet ut tum suam tum maiorum suorum culpam confiteantur, quorum scelere, dum mihi repugnant, factum fuerit
 \v 41 ut ego vicissim eis adversans, eos in hostilem terram deportaverim.
+\s3 Redeuntibus ad sanitatem Deus est propitius
 \p
 “Tum demum perdomitis eorum impuris animis eisque culpae veniam petentibus,
-\s3 Redeuntibus ad sanitatem Deus est propitius
-\m
 \v 42 recordabor foedus quod mihi cum Iacobo, quod cum Isaaco, quod cum Abrahamo intercedit.
 \v 43 Recordabor et terrae; nam et terra ipsa ab eis derelicta et inculta sabbatis suis erit defuncta, et ipsi culpae suae veniam petent, qui iura mea repudiaverint et instituta reiecerint;
 \v 44 ipsi tamen a me in hostili terra agentes, non ita repudiati aut reiecti ut, rupto foedere quod mihi cum eis intercedit, consumpti fuerint, ut qui Iova sim Deus eorum;

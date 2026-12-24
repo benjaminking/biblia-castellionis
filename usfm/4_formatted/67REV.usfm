@@ -1,0 +1,879 @@
+\id REV Biblia sacra, Sebastiano Castellione interprete - 1697 edition, transcribed from page images, corrected, standardized and formatted
+\usfm 3.0
+\ide UTF-8
+\rem Source: Biblia sacra ex Sebastiani Castellionis interpretatione ... Frankfurt/Leipzig: Fritsch, 1697 (folio); MDZ bsb10212493, images 1011, 1012, 1013, 1014, 1015, 1016, 1017, 1018, 1019, 1020, 1021, 1022.
+\rem Standardized (stage 3) following docs/standardization-policy.md: modern spelling (Oxford Latin Dictionary families, Lewis & Short), i for j, u/v by sound, modern capitals, punctuation and quotation marks; no diacritics or ligatures.
+\h Apocalypsis
+\toc1 Apocalypsis Iohannis Theologi, hoc est, patefactio
+\toc2 Apocalypsis
+\toc3 Apoc
+\mt1 Apocalypsis Iohannis Theologi, hoc est, patefactio
+\is Annotatio interpretis
+\ip De huius auctore libri dubitatur. Titulus Iohannem Theologum nominat. Quis fuerit aut quando fuerit, non magis sum sollicitus quam de vini dolio aut tempore, dum vinum sit bonum. Fuisse quidem huius libri auctorem verum vatem Deique discipulum persuasum habeo; nec de eo magis dubito quam de Iohannis Evangelio. Et tamen huius libri vix millesimam partem intellego.
+\is Argumentum Athanasii in Apocalypsin Iohannis
+\ip Hoc nomine vocatur hic liber, propterea quod hanc revelationem ipse Iohannes evangelista et theologus in Patmo insula dicta dominico die vidit, iussusque conscripsit, ut ad septem ecclesias mitteret, videlicet istas: Ephesum, Smyrnam, Pergamum, Thyatiram, Sardensem, Philadelphiam et Laodiceam.
+\ip Quae vero in hac visione vidit, multa sunt ac differentia. Circa finem perditionem etiam Antichristi cum diabolo vidit. Iubetur autem primum scribere singulis praedictarum ecclesiarum angelis secundum cuiusque actiones. Multas itaque et admirabiles visiones vidit, utpote septem candelabra aurea et in medio illorum similem Filio hominis, et interpretationem accepit candelabra illa esse septem ecclesias et eum qui in medio erat esse Dominum. Deinde ianuam vidit apertam in caelo et Dominum in throno sedentem et viginti quattuor seniores sedentes super thronos et adorantes Dominum. Vidit etiam septem sigilla aperiri, et unoquoque aperto visio quaedam apparebat. Vidit item septem angelos habentes septem tubas, et unoquoque illorum clangente fiebat signum; septimo vero clangente audivit dicentes: “Regnum mundi, Domini factum est.” Et arcam testamenti vidit in caelo.
+\ip Deinde mulierem parturientem vidit et draconem ignitum, qui illam persequebatur. Mulier quidem servata est in solitudine, draco vero abiectus in ignem. Post ista bestiam vidit habentem cornua decem et capita septem, et diadema eius blasphemia plenum erat. Nomen vero eius non patefecit, sed numerum nominis eius, nempe sescenti sexaginta sex. Et virgines audivit canentes et Agnum sequentes. Vidit etiam angelum per medium caeli volantem, et post hunc alterum, post alterum tertium quoque; deinde et nubem candidam vidit et insidentem illi similem Filio hominis, in capite coronam auream habentem et in manu sua falcem acutam. Denique septem angelos vidit habentes septem plagas novissimas et phialas aureas plenas ira Dei.
+\ip Posthaec ablatus est spiritu in solitudinem, et vidit mulierem sedentem super bestiam coccinam habentem capita septem, et indicatum est ei ex hac futurum esse Antichristum. Vidit etiam caelum apertum et equum album ac insidentem illi, et nomen eius, Verbum Dei. Deinde vidit bestiam ac reges terrae bellum facere volentes cum eo qui sedebat super equum album. Et apprehensa est bestia et cum ipso pseudopropheta, qui est Antichristus, et vidit eos abici in stagnum ignis. Post ista vidit angelum descendentem de caelo et abicientem Satanam cum his qui characterem ipsius habebant in abyssum et claudentem superne, ne posthac amplius seducat gentes, donec consumpti sint mille anni. Martyres deinde vidit cum gloria in Christo regnantes, et quod Satanas post mille annos solvendus sit et abiciendus in stagnum ignis cum Antichristo in saecula saeculorum. Posthaec vidit caelum novum, terram novam ac Ierusalem novam, et fluvium aquae vivae, ac servos Dei contemplantes faciem eius et habentes nomen eius in frontibus suis.
+\ip Cum haec vidisset Iohannes, procidit volens adorare angelum, qui sibi haec omnia ostenderat, at angelus prohibuit illius conatum dicens: “Non me sed Deum adora; ego enim conservus tuus sum.” Postquam autem ista vidit, audivit ab ipso nostro Domino Iesu quod exsistens sit et idem ipse sit Verbum Dei, quod posterioribus temporibus propter nos caro factum est. Homo, inquam, perfectus factus est et Filius hominis vocatus est.
+\ip Sunt et alii quidem libri varii praeter praedictos utriusque tum Veteris tum Novi Instrumenti, quorum aliis contradicitur, alii apocryphi vocantur.
+\c 1
+\cd Indicat doctrinae genus quod hic tractatur, nempe illius qui est principium et finis. Deinde septem candelabrorum et stellarum mysterium explicat.
+\p
+\v 1 Iesu Christi \f a \fr 1:1 \ft oraculum.\f*patefactio, quam dedit ei Deus, ut servis suis ostenderet quae brevi futura sunt, et misso angelo suo per eum significavit servo suo Iohanni,
+\v 2 qui Dei sermonem et Iesu Christi testimonium ac quaecumque vidit testatus est.
+\v 3 Felix qui legit quique oraculi dicta audiunt et quae in eo scripta sunt exsequuntur; nam tempus instat.
+\s3 Iohannes septem Asianis ecclesiis
+\p
+\v 4 \x - \xo 1:4 \xt Infra 22:6.|link-href="REV 22:6"\xt*\x*Iohannes septem Asianis ecclesiis gratiam et pacem ab eo qui est et qui fuit et qui venturus est, et a septem spiritibus qui sunt ante eius solium,\f + \fr 1:4 \fq Ab eo qui est et qui fuit. \ft ἀπὸ τοῦ ὁ ὢν καὶ ὁ ἦν pro ἀπὸ τοῦ ὄντος, etc. Sed quia ab imperfecto ἦν (quod pro praeterito poni solet) nullum ducitur participium, ipso verbo usus est pro participio, id quod ab Hebraeis fit nonnumquam. Quod ad soloecismum attinet (qualis paulo post sequitur, ἀπὸ Ἰησοῦ χριστοῦ ὁ μάρτυς, pro τοῦ μάρτυρος), noli moveri. Talia saepe occurrunt etiam in Paulo. Tu a bonis mores et a disertis sermonem discito.\f*
+\v 5 et a Iesu Christo, teste illo fideli, primogenito ex mortuis et regum terrae principe.
+\b
+\p
+\v 6 \x - \xo 1:6 \xt 1 Cor. 15:2.|link-href="1CO 15:2"\xt* \xt Coloss. 1:10.|link-href="COL 1:10"\xt* \xt Hebr. 9:14.|link-href="HEB 9:14"\xt* \xt Zach. 12:10.|link-href="ZEC 12:10"\xt* \xt Infra 22.|link-href="REV 22"\xt*\x*Ei qui nos amavit suoque sanguine a peccatis abluit et reges ac sacerdotes Deo et Patri suo fecit, ei gloria et imperium in perpetua saecula. Amen.
+\q1 \v 7 Venturus est cum nubibus,
+\q2 eumque cernet omnis oculus
+\q1 et qui eum compunxerunt,
+\q2 deque eo plangent omnes terrarum nationes.
+\q4 Etiam profecto.
+\p
+\v 8 “Ego sum α et ω, principium et finis,” inquit Dominus, qui est, qui fuit et qui venturus est, Omnipotens.
+\p
+\v 9 Ego Iohannes, qui et frater sum vester et socius in calamitate inque regno et patientia Iesu Christi, cum in insula nomine Patmo propter Dei sermonem propterque Iesu Christi testimonium essem,
+\v 10 divinitus afflatus die dominico, audivi post me magnam quasi tubae vocem dicentis:
+\v 11 \wj “Ego sum α et ω, primus et ultimus. Tu quod cernis, scribe in libro et mitte Asianis ecclesiis, Ephesum et Smyrnam et Pergamum et Thyatira et Sardes et Philadelphiam et Laodiceam.”\wj*
+\p
+\v 12 Tum ego me converti, ut viderem quae vox esset allocuta me, conversusque vidi septem aurea candelabra
+\v 13 et in medio septem candelabrorum similem hominis Filio indutum veste talari et ad mammas cinctum aureo cingulo.
+\v 14 Eius autem caput et crines erant albi ut alba lana aut nix; oculi ut ignis flamma;
+\v 15 pedes chalcolibano similes, tamquam in fornace igniti. Vox eius qualis est aquarum multarum vox.
+\v 16 Habebat in sua manu dextra septem stellas, exque eius ore gladius anceps acutus prodibat. Eius aspectus erat qualis micat \f b \fr 1:16 \ft tum cum maxime splendet.\f*cum sua virtute sol.
+\p
+\v 17 \x - \xo 1:17 \xt Esa. 44:4|link-href="ISA 44:4"\xt* \xt et 41:11.|link-href="ISA 41:11"\xt*\x*Eum conspicatus ego ad eius pedes paene mortuus cecidi. At ille dextra sua manu mihi imposita dixit: \wj “Ne metue; ego sum primus et ultimus, qui vivo.\wj*
+\v 18 \wj Et fui mortuus, et iam sum vivus in perpetua saecula. Ita est. Et habeo Orci claves atque mortis.\wj*
+\p
+\v 19 \x - \xo 1:19 \xt Esa. 22:19.|link-href="ISA 22:19"\xt*\x*\wj “Scribe quae videris quaeque sunt et quae sunt posthac futura.\wj*
+\v 20 \f c \fr 1:20 \ft id quod stellae obscure indicant.\f*\wj Arcanum septem stellarum, quas in mea dextera vidisti, et septem aureorum candelabrorum est hoc: septem stellae angeli sunt septem ecclesiarum; septem autem candelabra quae vidisti septem ecclesiae sunt.”\wj*
+\c 2
+\cd Iubetur Iohannes scribere quae Dominus necessaria noverat ecclesiis Ephesiorum, Smyrnensium, Pergamenorum, Thyatirensium, ut quae ab apostolis acceperunt, teneant.
+\s3 Litterae ad Ephesinum angelum
+\p
+\v 1 \wj “Ephesinae ecclesiae angelo sic scribito:\wj*
+\b
+\pi
+\wj ‘Haec dicit qui septem stellas sua dextera tenet, qui in medio septem aureorum candelabrorum ambulat:\wj*
+\v 2 \wj “Novi tua facta, laborem et patientiam, utque malos ferre nequeas et eos exploraveris qui se profitentur apostolos nec sunt, quos tu falsos deprehendisti;\wj*
+\v 3 \wj et tolerasti patientiaque uteris et propter meum nomen laboras indefessus.\wj*
+\pi
+\v 4 \wj Sed habeo de te quod expostulem, quod caritatem tuam pristinam omisisti.\wj*
+\v 5 \wj Quamobrem memento unde excideris et ad sanitatem redi ac priora opera facito. Alioquin adoriar te brevi tuumque candelabrum ex suo loco transmovebo, nisi ad sanitatem redieris.\wj*
+\v 6 \wj Quamquam id habes, quod Nicolaitarum facta odisti, quae ego quoque odi.\wj*
+\pi
+\v 7 \wj Qui habet aurem, audiat quid Spiritus dicat ecclesiis. Victori dabo vesci arbore vitae, quae in medio est divini pomarii.”’\wj*
+\s3 Ad Smyrnaeum
+\p
+\v 8 \wj “Item angelo ecclesiae Smyrnaeorum scribito:\wj*
+\b
+\pi
+\wj ‘Haec dicit primus et ultimus, qui fuit mortuus et revixit:\wj*
+\v 9 \wj “Novi tua facta et calamitatem ac pauperiem (cum tamen dives sis) eorumque impium dictum qui se Iudaeos esse dicunt nec sunt, sed Satanae caterva.\wj*
+\v 10 \wj Noli metuere quae passurus es. Daturus est quidem diabolus vestrum nonnullos in custodiam, ut exploremini, feretisque decem dierum afflictionem. Esto fidelis ad mortem usque, et tibi dabo coronam vitae.\wj*
+\v 11 \wj Qui habet aurem, audiat quid Spiritus dicat ecclesiis. Qui vicerit, non laedetur a secunda morte.”’\wj*
+\s3 Ad Pergamensem
+\p
+\v 12 \wj “Item Pergamensis ecclesiae angelo scribito:\wj*
+\b
+\pi
+\wj ‘Haec dicit qui gladium habet ancipitem, acutum:\wj*
+\v 13 \wj “Novi tua facta et ubi habites, ubi Satanae solium est; tenesque meum nomen nec meam fidem negasti, etiam iis temporibus quibus Antipas, fidus ille testis meus, apud vos interfectus est, ubi Satanas habitat.\wj*
+\pi
+\v 14 \x - \xo 2:14 \xt Num. 24:14.|link-href="NUM 24:14"\xt* \xt 25:1 et|link-href="NUM 25:1"\xt* \xt 31.|link-href="NUM 31"\xt*\x*\wj Sed habeo contra te pauca, quod habes istic qui Balaami doctrinam teneant, qui propter Balacum docebat Israelitis detrimentum afferre, quo immolata deastris vescerentur ac scortarentur.\wj*
+\v 15 \wj Item habes tu idem qui Nicolaitarum doctrinam teneant, id quod ego odi.\wj*
+\v 16 \wj Corrige te; alioquin aggrediar te brevi et cum istis oris mei gladio depugnabo.\wj*
+\pi
+\v 17 \wj Qui habet aurem, audiat quid Spiritus dicat ecclesiis. Victori dabo occulto manna vesci; eique dabo calculum album et in calculo novum nomen scriptum, quod nullus novit nisi qui accipit.”’\wj*
+\s3 Ad Thyatirensem
+\p
+\v 18 \x - \xo 2:18 \xt Apoc. 1:14.|link-href="REV 1:14"\xt*\x*\wj “Item angelo Thyatirensis ecclesiae scribito:\wj*
+\b
+\pi
+\wj ‘Haec dicit Dei Filius, qui oculos habet igneae flammae similes, cuiusque pedes similes sunt chalcolibano:\wj*
+\v 19 \wj “Novi tua facta et caritatem et administrationem et fidem et patientiam et postrema plura prioribus.\wj*
+\pi
+\v 20 \wj Sed habeo contra te pauca, quod mulierem Iezabelem, quae se vatem esse dicit, docere sinis servosque meos decipi et scortari et deastris immolata vesci.\wj*
+\v 21 \wj Cui cum ego tempus dederim quo ab impudicitia sua recederet, non vult recedere.\wj*
+\v 22 \wj Ego vero eam in lectum et cum ea adulterantes in magnam calamitatem prosternam, nisi a suis operibus destiterint.\wj*
+\v 23 \x - \xo 2:23 \xt Ier. 11:17.|link-href="JER 11:17"\xt* \xt 20:10.|link-href="JER 20:10"\xt* \xt Psal. 7:10.|link-href="PSA 7:10"\xt* \xt 1 Reg. 16:7.|link-href="1SA 16:7"\xt*\x*\wj Eiusque liberos morte multabo, et efficiam ut intellegant omnes ecclesiae eum esse me qui renes et corda scruter, et vos pro suis quemque factis remunerabor.\wj*
+\pi
+\v 24 \wj Vobis autem dico reliquisque Thyatirensibus, quotquot hanc disciplinam non habent et qui Satanae calliditates non norunt, ut aiunt: non imponam vobis aliud onus.\wj*
+\v 25 \wj Ac quod habetis, tenete, donec veniam.\wj*
+\pi
+\v 26 \wj Qui vero vicerit\wj* \f a \fr 2:26 \ft quae ego iubeo fecerit.\f*\wj operaque mea ad extremum retinuerit, huic ego dabo in gentes eam potestatem,\wj*
+\v 27 \x - \xo 2:27 \xt Psal. 2:9.|link-href="PSA 2:9"\xt*\x*\wj ut eos virga ferrea pascat, quomodo fictilia vasa conteruntur, ut et ego a Patre\wj* \f b \fr 2:27 \ft scilicet potestatem in gentes.\f*\wj meo accepi,\wj*
+\v 28 \wj eique stellam dabo matutinam.\wj*
+\v 29 \wj Qui habet aurem, audiat quid Spiritus dicat ecclesiis.”’”\wj*
+\c 3
+\cd Sequitur epistula quinta ad pastores ecclesiae Sardensium, Philadelphiensium et Laodicensium, ne trepidi sint, sed gloriae Dei promovendae operam dent.
+\s3 Ad Sardensem
+\p
+\v 1 \wj “Item angelo Sardensis ecclesiae scribito:\wj*
+\b
+\pi
+\wj ‘Haec dicit qui septem Dei spiritus et septem stellas habet: “Novi tua facta, qui, cum viventis nomen habeas, mortuus es.\wj*
+\v 2 \wj Praesta te vigilantem et cetera moritura confirma. Non enim inveni tua opera erga Deum officiosa.\wj*
+\v 3 \x - \xo 3:3 \xt 1 Thess. 5:2.|link-href="1TH 5:2"\xt* \xt 2 Pet. 3:10.|link-href="2PE 3:10"\xt*\x*\wj Reminiscere igitur quomodo\wj* \f a \fr 3:3 \ft institutus fueris.\f*\wj acceperis audiverisque, et\wj* \f b \fr 3:3 \ft tene quam accepisti doctrinam.\f*\wj serva ad frugemque redi. Quod nisi vigilaveris, adoriar te ut fur, neque scies qua te adoriar hora.\wj*
+\pi
+\v 4 \x - \xo 3:4 \xt Luc. 12:8.|link-href="LUK 12:8"\xt*\x*\wj Sed habes pauca\wj* \f c \fr 3:4 \ft homines.\f*\wj nomina etiam Sardis quae sua vestimenta non contaminarunt; ii mecum in albis vestibus ambulabunt, utpote digni.\wj*
+\v 5 \wj Qui vicerit, is albis induetur vestibus, nec eius nomen ex libro vitae delebo, et eius nomen coram meo Patre coramque eius angelis confitebor.\wj*
+\v 6 \wj Qui habet aurem, audiat quid Spiritus dicat ecclesiis.”’\wj*
+\s3 Ad Philadelphiensem
+\p
+\v 7 \x - \xo 3:7 \xt Esa. 22:19.|link-href="ISA 22:19"\xt*\x*\wj “Item angelo Philadelphiensis ecclesiae scribito:\wj*
+\b
+\pi
+\wj ‘Haec dicit Sanctus, Verus, qui Davidis clavem habet, quo aperiente nullus claudit, claudente nullus aperit:\wj*
+\v 8 \wj “Novi tua facta. Ego tibi apertam proposui portam, quam claudere nullus queat, quoniam exiguas vires habens meis dictis paruisti neque meum nomen negasti.\wj*
+\v 9 \wj Ego cogam nonnullos ex Satanae caterva, qui se Iudaeos esse dicunt nec sunt, sed mentiuntur; eos, inquam, eo adigam ut te ante pedes tuos veneratum veniant teque mihi carum esse intellegant.\wj*\f + \fr 3:9 \fq Ego cogam nonnullos. \ft δίδωμι Hebraico more dictum אתן, quod idem paulo post dicit, ποιήσω αὐτοὺς ἵνα, etc.\f*
+\v 10 \wj Quoniam meum\wj* \f d \fr 3:10 \ft quo adversa patienda docui.\f*\wj patientiae sermonem conservasti, ego quoque te adversus temptationis horam conservabo, eventuram toti orbi, quo temptentur incolae terrarum.\wj*
+\pi
+\v 11 \wj Ego brevi venturus sum; tene quod habes, ne quis tibi coronam praeripiat.\wj*
+\v 12 \wj Qui vicerit, eum ego columnam faciam in templo Dei mei, quae deinceps inde non exibit; eique Dei mei nomen inscribam et nomen urbis Dei mei, novae Hierosolymae, de caelo a Deo meo descendentis, itemque meum nomen novum.\wj*
+\v 13 \wj Qui habet aurem, audiat quid Spiritus dicat ecclesiis.”’\wj*
+\s3 Ad Laodicensem
+\p
+\v 14 \wj “Item angelo Laodicensis ecclesiae scribito:\wj*
+\b
+\pi
+\wj ‘Haec dicit\wj* \f e \fr 3:14 \ft hoc est fidus atque verus, ut mox declarat.\f*\wj Amen, testis fidus atque verus, opificii Dei caput:\wj*\f + \fr 3:14 \fq Opificii Dei caput. \ft Hoc est, omnium Dei operum excellentissimum atque primum. ἀρχὴ Hebraismus est a ראשית, ut \+xt Iob 40|link-href="JOB 40"\+xt* dicitur de elephanto, הוא ראשית דרכי אל, hoc est ‘praecipuum operum Dei’; et ut Galli loquuntur, un chef doeuure, ‘caput operis’, hoc est summum et praestantissimum opus.\f*
+\v 15 \wj “Novi tua facta, qui neque frigidus sis neque fervidus. Utinam aut frigidus esses aut fervidus!\wj*
+\v 16 \wj Ergo quia tepidus es, neque frigidus neque fervidus, evomam te ex ore meo.\wj*
+\v 17 \wj Quoniam te divitem ditatumque esse dicis nec ulla re indigere, neque scis te esse aerumnosum et miserum et pauperem et caecum et nudum,\wj*
+\v 18 \wj suadeo tibi ut a me aurum igne candens emas, quo ditescas, et vestimenta candida, quo induare, ne appareat tuae nuditatis obscenitas; et collyrio illine tuos oculos, ut cernas.\wj*
+\pi
+\v 19 \x - \xo 3:19 \xt Prov. 3:12.|link-href="PRO 3:12"\xt* \xt Hebr. 12:5.|link-href="HEB 12:5"\xt*\x*\wj Ego quos amo, arguo et castigo. Quamobrem vehementior esto teque corrige.\wj*
+\v 20 \wj Equidem pro foribus asto atque pulso. Si quis audita voce mea ianuam aperuerit, ingrediar ad eum et cum eo cenabo, et ipse mecum.\wj*
+\pi
+\v 21 \wj Qui vicerit, ei dabo mecum in meo sedere solio, ut ego quoque victor consedi cum meo Patre in eius solio.\wj*
+\v 22 \wj Qui habet aurem, audiat quid Spiritus dicat ecclesiis.”’”\wj*
+\c 4
+\cd Alia narratur visio, divinae maiestatis gloriam continens, quae a quattuor animalibus et viginti quattuor senioribus celebratur.
+\p
+\v 1 Postea animadverti apertam in caelo portam, voxque illa prima (quam, perinde ac si mecum tuba loqueretur, audiveram) dixit: \wj “Ascende huc, et tibi ostendam quae posthac futura sunt.”\wj*
+\s3 Deus in solio sedens
+\m
+\v 2 \x - \xo 4:2 \xt Supr. 1.|link-href="REV 1"\xt*\x*Hic ego continuo divinitus afflatus, video positum in caelo solium et in solio sedentem quendam,
+\v 3 qui sedens aspectu similis erat iaspidi gemmae et sardio. Solium circumdabat iris, aspectu smaragdum referens.
+\v 4 Idemque solium circumstabant viginti quattuor solia, in quibus soliis vidi sedentes viginti quattuor senatores vestibus indutos candidis, qui in capitibus coronas habebant aureas.
+\v 5 Ex solio prodibant fulgura et tonitrua et fragores et septem faces igneae et ante solium ardentes, quae sunt septem Dei spiritus.
+\s3 Quattuor animalia
+\p
+\v 6 Ante solium erat mare vitreum, crystalli simile; et in medio solii circumque solium quattuor animalia, oculis et a fronte et a tergo referta.
+\v 7 Primum animal erat leoni simile; alterum animal erat vitulo simile; tertium animal faciem habebat hominis; quartum animal simile erat aquilae volanti.
+\v 8 \x - \xo 4:8 \xt Esa. 6:3.|link-href="ISA 6:3"\xt*\x*Haec quattuor animalia habebant singula senas alas per circuitum, et intus erant oculis referta. Ea sine ulla intermissione dies et noctes dicunt:
+\q1 “\sc Sanctus, sanctus, sanctus\sc*
+\q1 Dominus Deus armipotens,
+\q2 qui fuit, qui est et qui venturus est.”
+\m
+\v 9 Cum autem tribuunt animalia gloriam et honorem et gratiarum actionem sedenti in solio, viventi in perennia saecula,
+\v 10 procumbunt viginti quattuor senatores ante sedentem in solio et adorant viventem in perennia saecula abiciuntque suas coronas ante solium dicentes:
+\q1 \v 11 \x - \xo 4:11 \xt Infr. 5:12.|link-href="REV 5:12"\xt*\x*“Dignus es, Domine,
+\q2 qui gloriam et honorem et potestatem accipias,
+\q1 quoniam tu omnia condidisti,
+\q2 eaque tua voluntate et sunt et condita sunt.”
+\c 5
+\cd Librum septem sigillis obsignatum, quem nemo aperire poterat, Agnus ille Dei, dignus qui aperiat, omnium caelestium decantatur voce.
+\s3 Liber obsignatus
+\p
+\v 1 Item vidi ad sedentis in solio dexteram librum intus et extra scriptum, septem sigillis obsignatum.
+\v 2 Vidique validum angelum magna voce pronuntiantem: “Quis dignus est qui librum aperiat et eius sigilla resignet?”
+\v 3 Sed nullus nec in caelo nec in terra nec sub terra librum aperire aut inspicere poterat.
+\v 4 Ego vero multum plorare, quod nullus inventus esset dignus qui librum aperiret et legeret aut inspiceret.
+\v 5 Tum senatorum quidam me alloquens: “Ne plora,” inquit. “En vicit leo qui est ex tribu Iudae, Davidica stirps, qui librum aperiat eiusque septem sigilla reseret.”
+\s3 Agnus mactatus
+\p
+\v 6 Tum ego aspiciens animadverti in medio solii et quattuor animalium inque medio senatorum astantem Agnum, tamquam mactatum, habentem septem cornua septemque oculos, qui sunt septem Dei spiritus in omnes dimissi terras.
+\v 7 Is venit accepitque librum de dextera sedentis in solio.
+\v 8 Postquam is librum accepit, quattuor animalia et viginti quattuor senatores procidere ante Agnum, habentes singuli citharas aureasque phialas suffimentorum plenas, quae sunt sanctorum supplicationes.
+\v 9 Novumque carmen canere dicentes:
+\q1 “Dignus es qui librum accipias
+\q2 eiusque sigilla resolvas,
+\q1 quoniam mactatus es
+\q2 nosque Deo sanguine tuo comparasti
+\q2 ex omni natione, lingua, populo, gente.
+\q1 \v 10 Nosque fecisti Deo nostro reges et sacerdotes
+\q2 regnaturos in terra.”
+\p
+\v 11 \x - \xo 5:11 \xt Daniel 7.|link-href="DAG 7"\xt* \xt 1 Pet. 2:9.|link-href="1PE 2:9"\xt*\x*Deinde aspiciens audivi multorum angelorum vocem, circum solium, et animalium ac senatorum, quorum numerus erat distributus in millies centena milia et decies centena milia,\f + \fr 5:11 \fq Quorum numerus erat distributus in millies centena milia. \ft μυριὰς μυριάδων sunt millies centena milia, μυριάδες μυριάδων (ut hic scribitur) est hic numerus in plurali numero. Quod si, verbi gratia, essent τρεῖς μυριάδες μυριάδων, vertissem ‘ter millies centena milia’. Sed quia, quoties hic numerus ponendus sit, certo non scribitur, ego ita verti, ne putaretur hic numerus semel dumtaxat ponendus, sed hoc intellegeretur: illos Dei laudatores fuisse distributos in classes, quarum aliae constarent singulae ex millies centenis milibus, aliae ex decies centenis milibus. Quot autem essent eae classes, non additur. Atque hanc eandem rationem intellege in \+xt Daniele, cap. 7|link-href="DAG 7"\+xt*.\f*
+\v 12 qui magna voce dicebant:
+\q1 “Dignus est mactatus Agnus
+\q2 qui potestatem accipiat et divitias et sapientiam et vim
+\q2 et honorem et gloriam et laudem!”
+\p
+\v 13 Tum omnem rerum naturam quae in caelo est et in terra et sub terra et in mari, haec et quae in eis sunt omnia, audivi dicere:
+\q1 “Sedenti in solio et Agno
+\q2 laus et honos et gloria et imperium
+\q2 in sempiterna saecula.”
+\m
+\v 14 Et quattuor animalia dixerunt: “Amen.” Et viginti quattuor senatores procubuerunt et viventem in sempiterna saecula venerati sunt.
+\c 6
+\cd Aperit Agnus primum libri sigillum, secundum, tertium, quartum, quintum et sextum. Quibus apertis caedes, fames, pestis, sanctorum querela, terrae motus et varia caeli prodigia oriuntur.
+\p
+\v 1 Deinde aspiciens, cum aperuisset Agnus unum de septem sigillis, audivi unum de quattuor animalibus dicens quasi voce tonitrui: “Veni spectatum.”
+\s3 Quattuor grassatores equites
+\m
+\v 2 Ego aspiciens animadverti equum album, cui qui insidebat arcum habebat, eique data corona est; isque prodiit vincens et ut vinceret.
+\p
+\v 3 Deinde ubi sigillum secundum aperuit, audivi secundum animal dicens: “Veni spectatum.”
+\v 4 Tum prodiit alius equus rufus, quem insidenti commissum est ut ex terris auferret pacem, ita ut alii alios necarent; eique datus est magnus gladius.
+\p
+\v 5 Postquam tertium aperuit sigillum, audivi tertium animal dicens: “Veni spectatum.” Hic ego aspicio nigrum equum, cui qui insidebat libram habebat in manu.
+\v 6 Audivique vocem in medio quattuor animalium dicentem: “Choenix tritici denario, et tres choenices hordei denario; et oleum et vinum ne laeseris.”
+\p
+\v 7 Ubi quartum aperuit sigillum, audivi vocem quarti animalis dicentem: “Veni spectatum.”
+\v 8 Animadvertique pallidum equum, cui qui insidebat nomen habet Mors, quam simul comitatur Orcus. His data potestas est interficiendi ad quartam partem terrae, gladio, fame, leto ferisque terrestribus.
+\p
+\v 9 Deinde ubi quintum aperuit sigillum, vidi sub ara animas necatorum propter Dei sermonem propterque testimonium quod habebant.
+\v 10 \x - \xo 6:10 \xt Infra 19.|link-href="REV 19"\xt* \xt 4 Esd. 15:6.|link-href="2ES 15:6"\xt*\x*Qui ingenti voce sic clamabant: “Quousque tandem, o Domine sancte atque vere, non ulcisceris ac vindicas sanguinem nostrum de terrae incolis?”
+\v 11 Sed eis singulis datae sunt albae stolae, eisque dictum est ut quiescerent adhuc paulisper, donec plenus esset numerus etiam conservorum eorum atque fratrum qui interficiendi essent, ut et ipsi.
+\s3 Sextum sigillum aperitur
+\p
+\v 12 Deinde aspiciente me, ubi sextum sigillum aperuit, exstitit magnus terrae motus, factusque est sol tam ater quam est saccus cilicinus, et luna facta est sanguinea,
+\v 13 et caeli stellae ceciderunt ad terram, sicut ficus abicit suas grossos, cum vehementi vento quatitur.
+\v 14 Et caelum recessit, perinde ac si scida convolvatur, omnesque et montes et insulae ex suis locis motae sunt.
+\p
+\v 15 \x - \xo 6:15 \xt Esa. 2:19.|link-href="ISA 2:19"\xt* \xt Ose. 10:8.|link-href="HOS 10:8"\xt* \xt Luc. 23:30.|link-href="LUK 23:30"\xt*\x*Et terrarum reges et summates et divites et tribuni et potentes et omnes tum servi tum liberi se ipsos in specus rupesque montium abdere
+\v 16 et montibus rupibusque dicere: “Obruite nos et abdite ex conspectu sedentis in solio et ab ira Agni,
+\v 17 quoniam venit magna dies eius irae, quam quis possit subsistere?”
+\c 7
+\cd Grassantes in orbe angeli inhibentur, donec electi Domini ex omnibus tribubus signentur. Deinde eorum qui Christi causa persecutionem sustinuerunt felicitas et gaudium describitur.
+\p
+\v 1 Postea vidi quattuor angelos stantes ad quattuor terrae angulos, tenentes quattuor terrae ventos, ne ventus terram aut mare aut ullam arborem afflaret.
+\v 2 Item vidi alium angelum ab ortu solis ascendentem, habentem viventis Dei sigillum, qui ad quattuor angelos (quibus ut terram et mare laederent commissum erat) magna voce clamavit his verbis:
+\v 3 “Ne laeditote terram nec mare nec arbores, donec Dei nostri servos in eorum frontibus consignemus.”
+\s3 Consignatorum numerus
+\p
+\v 4 Audivi autem consignatorum numerum, qui consignati erant centum quadraginta quattuor milia ex omnibus Israelitarum tribubus.
+\b
+\li1 \v 5 Ex tribu Iudae consignata erant duodecim milia.
+\li1 Ex Rubenis, duodecim milia.
+\li1 Ex Gadi, duodecim milia.
+\li1 \v 6 Ex Aseris, duodecim milia.
+\li1 Ex Nephthalis, duodecim milia.
+\li1 Ex Manassis, duodecim milia.
+\li1 \v 7 Ex Simeonis, duodecim milia.
+\li1 Ex Levis, duodecim milia.
+\li1 Ex Issacharis, duodecim milia.
+\li1 \v 8 Ex Zabulonis, duodecim milia.
+\li1 Ex Iosephi, duodecim milia.
+\li1 Ex Beniaminis, duodecim milia.
+\b
+\p
+\v 9 \x - \xo 7:9 \xt 4 Esd. 2:20.|link-href="2ES 2:20"\xt*\x*Postea animadverti tantam turbam, ut eam numerare nullus posset, ex omnibus gentibus, nationibus, populis et linguis, qui ante solium et Agnum stabant, stolis amicti candidis, palmas gestantes in manibus,
+\v 10 et magna voce clamantes in hunc modum:
+\q1 “Salus sedenti in solio Dei nostri
+\q1 et Agno!”
+\m
+\v 11 Omnes autem angeli, solium senatoresque et quattuor animalia circumstantes, procubuerunt ante solium proni Deumque venerati sunt
+\v 12 dicentes:
+\q1 “Amen.
+\q1 Faustitas et gloria
+\q1 et sapientia et gratiarum actio et honos
+\q1 et potentia et vires
+\q1 Deo nostro in perpetua saecula.
+\q1 Amen.”
+\p
+\v 13 Tum unus de senatoribus sic me affatus est: “Hi stolis albis amicti quinam sunt, et unde venerunt?”
+\p
+\v 14 Cui ego: “Domine, tute scis.”
+\p
+Et ille: “Hi sunt,” inquit, “qui ex magna calamitate veniunt stolasque suas Agni sanguine perluerunt ac dealbarunt.
+\q1 \v 15 “Propterea sunt ante Dei solium
+\q2 eumque dies et noctes in eius templo colunt,
+\q1 apud eosque deget is qui sedet in solio.
+\q1 \v 16 \x - \xo 7:16 \xt Esa. 49:10.|link-href="ISA 49:10"\xt*\x*Non amplius esurient
+\q2 nec amplius sitient
+\q1 nec eos sol aut ullus aestus feriet,
+\q1 \v 17 \x - \xo 7:17 \xt Esa. 25:8.|link-href="ISA 25:8"\xt*\x*\x - \xo 7:17 \xt Infra 21:4.|link-href="REV 21:4"\xt*\x*quoniam Agnus, qui est inter solium,
+\q2 pascet eos
+\q1 et ad vivos aquae fontes ducet,
+\q2 abstergetque Deus ex eorum oculis omnem lacrimam.”
+\c 8
+\cd Septimo sigillo aperto offeruntur sanctorum preces per suffitus. Procedunt septem angeli cum tubis, et quattuor primis clangentibus ignis decidit, mare turbatur, aquae amarescunt et stellae obtenebrantur.
+\s3 Septimum sigillum aperitur
+\p
+\v 1 Ut autem septimum aperuit sigillum, exstitit in caelo silentium fere dimidiam horam.
+\p
+\v 2 Vidique septem angelos qui in Dei conspectu astiterant, quibus septem tubae datae sunt.
+\p
+\v 3 Alius item angelus venit et ad aram constitit, turibulum habens aureum, eique data sunt multa suffimenta, ut sanctorum omnium supplicationes ad auream aram ante solium positam obmoveret.\f + \fr 8:3 \fq Ut sanctorum omnium supplicationes, etc. \ft ἵνα δώσῃ ταῖς προσευχαῖς, opinor τὰς προσευχὰς legendum, et huius errati causam fuisse, quod mox sequitur, ταῖς προσευχαῖς, arbitrato scriba idem utrobique legendum esse.\f*
+\v 4 Ascenditque fumus suffimentorum supplicationum sanctorum ex angeli manu in Dei conspectum.\f + \fr 8:4 \fq Suffimentorum supplicationum sanctorum. \ft ταῖς προσευχαῖς. Hebraico more pro τῶν προσευχῶν dictum est; de quo vide animadversa in Epistulam ad \+xt Colossenses, cap. 2|link-href="COL 2"\+xt*.\f*
+\v 5 Deinde sumpsit angelus turibulum et altaris igne replevit ad terramque deiecit; et exstiterunt fragores et tonitrua et fulgura et terrae motus.
+\s3 Angeli clangunt
+\p
+\v 6 Itemque septem angeli qui septem tubas habebant sese ad clangendum pararunt.
+\s3 Primus
+\p
+\v 7 Cumque primus angelus clanxisset, exstitit grando et ignis permixta sanguini. Quibus ad terram deiectis tertia pars arborum combusta est, et omnes virentes herbae conflagrarunt.
+\s3 Secundus
+\p
+\v 8 Deinde ubi secundus clanxit angelus, quidam quasi mons ingens, igni flagrans, in mare deiectus est, conversaque est pars tertia maris in sanguinem,
+\v 9 et mortua est tertia pars rerum quae in mari animatae sunt, tertiaque navium pars corrupta.
+\s3 Tertius
+\p
+\v 10 Ut tertius clanxit angelus, cecidit de caelo magna stella, facis in morem ardens, qua in tertiam fluviorum partem et in aquarum fontes delapsa
+\v 11 (est autem stellae nomen Absinthium) conversa est tertia pars in absinthium, multique hominum ab aquis interierunt, quod amarae factae essent.
+\s3 Quartus
+\p
+\v 12 Ad quarti angeli clangorem icta est solis tertia pars et lunae tertia pars et stellarum tertia pars, adeo ut, offuscata eorum parte tertia, dies tertia parte sui non luceret, itidemque nox.
+\p
+\v 13 Tum aspiciens audivi quendam angelum volantem per medium caeli magna voce dicentem: “Vae, vae, vae terrae habitatoribus a reliquis tubarum sonis trium angelorum, qui iam clangent!”
+\c 9
+\cd Quinto angelo clangente locustae vastatrices prodeunt. Sextus autem clangens equites producit, humanum genus devastantes.
+\s3 Quintus
+\p
+\v 1 Tum ubi clanxit quintus angelus, vidi stellam de caelo delapsam ad terram, cui data clavis est putei Tartari.
+\v 2 \x - \xo 9:2 \xt Infr. 14:10|link-href="REV 14:10"\xt* \xt et 19:3.|link-href="REV 19:3"\xt*\x*Qua postquam Tartareum puteum aperuit, exhalavit ex puteo talis fumus qualis est magnae fornacis, quo putei fumo sol est et aer obscuratus.
+\s3 Locustae
+\m
+\v 3 Ex eo fumo prodierunt in terram locustae, quibus talis est data vis qualem habent terrestres scorpii.
+\v 4 Eisque praeceptum est ne terrestres herbas laederent neve ullam viriditatem ullamve arborem, sed solos homines qui Dei signum in frontibus suis non haberent.
+\v 5 Est autem mandatum eis ne eos interficerent, sed ut quinque menses cruciarentur, ita ut essent eorum cruciatus qualis scorpii cruciatus est, cum hominem punxit.
+\v 6 \x - \xo 9:6 \xt Supr. 6:16.|link-href="REV 6:16"\xt* \xt Esaiae 2:19.|link-href="ISA 2:19"\xt* \xt Oseae 2:18.|link-href="HOS 2:18"\xt* \xt Sapien. 6:9.|link-href="WIS 6:9"\xt*\x*Atque illa tempestate quaerent homines mortem nec invenient; cupientque mori, et eos fugiet mors.
+\p
+\v 7 Erat autem locustarum ea species, ut similes essent equis ad proelium paratis; erantque in earum capitibus quaedam quasi coronae, auri similes. Vultus erant ut vultus hominum.
+\v 8 Capillos habebant muliebrium similes; dentes erant quales sunt leonum.
+\v 9 Habebant et loricas cuiusmodi sunt ferreae loricae; eratque earum alarum sonitus qualis est curruum sonitus multorum equorum ad pugnam currentium.
+\v 10 Caudas habebant scorpiorum similes et in caudis erant aculei. Earum potestas est homines laedere per quinque menses.
+\v 11 Habentque sibi praefectum regem, angelum Tartari, cui nomen est Hebraice \f a \fr 9:11 \ft perditor.\f*Abbadon. Graeco autem sermone Apollyon.
+\p
+\v 12 Una miseria praeteriit; venturae sunt adhuc posthac duae miseriae.
+\s3 Sextus angelus clangit
+\p
+\v 13 Deinde ubi sextus clanxit angelus, audivi ex quattuor altaris aurei cornibus, ante Deum positi, vocem quandam
+\v 14 dicentem sexto angelo, qui tubam habebat: “Solve quattuor angelos ad magnum flumen Euphratem colligatos.”
+\v 15 Itaque soluti sunt quattuor angeli, qui ad horam et diem et mensem et annum parati erant ad hominum tertiam partem necandam.
+\v 16 Erat autem exercitus equitum numerus bis millies centena milia, eorumque numerum audivi.
+\p
+\v 17 Atque ita visus sum videre equos et in eis equitantes, qui loricas habebant igneas et hyacinthinas ac sulfureas. Equorum capita erant leoninorum capitum similia, exque eorum oribus manabat ignis et fumus et sulfur.
+\v 18 Ab his tribus cladibus interfecta est hominum pars tertia, videlicet igne et fumo et sulfure quae prodibant ex eorum oribus.
+\v 19 Potestas enim eorum in ore eorum erat; siquidem eorum caudae erant anguium similes, capita habentes quibus nocerent.
+\p
+\v 20 Reliqui hominum, qui his calamitatibus occisi non sunt, non destiterunt a suis actionibus, ne daemonia venerarentur et simulacra aurea, argentea, aerea, lapidea, lignea, quae nec videre possunt nec audire nec ingredi.
+\v 21 \x - \xo 9:21 \xt Psal. 115:4.|link-href="PSA 115:4"\xt*\x*Nec sua homicidia nec veneficia nec stupra nec furta omiserunt.
+\c 10
+\cd Alius apparet angelus amictus nube, libellum apertum tenens. Inclamat et Iohanni oraculi iussu devorandum tradit.
+\s3 Angelus in mari et in terra stans
+\p
+\v 1 Deinde vidi alium angelum validum de caelo descendentem, indutum nube, cuius capiti iris incumbebat. Facies erat soli similis, pedes ut igneae columnae. Habebat autem in manu libellum apertum, posuitque pedem suum dextrum in mari, sinistrum in terra,
+\v 2 et magna voce clamavit, quomodo rugit leo. Postquam clamavit, locuta sunt septem tonitrua suas voces.
+\v 3 Quibus septem tonitruis suas voces locutis, cum ego scripturus essem, audivi vocem dicentem mihi: “Consigna quae locuta sunt septem tonitrua et ea ne scripseris.”
+\p
+\v 4 \x - \xo 10:4 \xt Dan. 12:7.|link-href="DAG 12:7"\xt*\x*Tum angelus quem in mari et in terra stantem videram, sublata in caelum sua manu,
+\v 5 iuravit per viventem in perpetua saecula, qui caelum et caelestia, terram et terrestria, mare et marina condidit, futurum esse ut tempus deinceps non sit,
+\v 6 videlicet diebus vocis septimi angeli, cum clanxerit peractumque fuerit arcanum Dei, ut suis servis vatibus nuntiavit.
+\p
+\v 7 Atque eadem vox quam de caelo audiveram rursus mecum locuta est in hunc modum: “I, sume libellum apertum, qui est in manu angeli in mari terraque stantis.”
+\p
+\v 8 \x - \xo 10:8 \xt Ezech. 3:9.|link-href="EZK 3:9"\xt* \xt 4 Esd. 14:10.|link-href="2ES 14:10"\xt*\x*Tum ego angelum aggressus: “Da mihi libellum,” inquam.
+\p
+Et ille: “Accipe,” inquit, “eumque degluti, et tibi ventrem amaritudine torquebit, quamquam in ore tuo erit tam dulcis quam est mel.”
+\s3 Iohannes libellum deglutit
+\m
+\v 9 Hic ego sumptum de angeli manu libellum deglutivi, qui mihi in ore quidem tam dulcis fuit quam est mel, sed ubi id comedi, amaruit mihi venter.
+\p
+\v 10 Et ille me alloquens: “Vaticinandum tibi rursus est,” inquit, “super populis et gentibus et linguis regibusque multis.”
+\c 11
+\esb
+\p Templum metiri iubetur. Dominus testes duos excitat, quos a bestia laniatos nemo terrae mandat; Deus autem in vitam revocatos ad caelum evocat. Terrentur impii. Et septimi angeli tuba, resurrectionis et iudicii nuntia, describitur.
+\esbe
+\s3 Dei templum
+\p
+\v 1 Tum datus est mihi calamus virgae similis. Et angelus stans: “Surge,” inquit, “et Dei metire templum aramque et adorantes in eo.
+\v 2 Ac exterius atrium templi foris exclude neque id metire, quippe datum extraneis, qui sanctam urbem conculcabunt menses quadraginta duos.
+\s3 Duo Dei testes
+\m
+\v 3 “Mandaboque duobus meis testibus ut vaticinentur dies mille ducentos sexaginta, centonibus amicti.”
+\p
+\v 4 Hi sunt olivae duae duoque candelabra in conspectu Dei terrae stantia.
+\v 5 Quod si quis eos laedere vult, manat ex eorum ore ignis, qui eorum hostes conficit; et si quis eos laedere vult, sic interficiendus est.
+\v 6 Hi potestatem habent claudendi caeli, ne pluat imber tempore suae vaticinationis; habentque in aquas potestatem eas in sanguinem convertendi et terrae quamlibet cladem infligendi, quoties velint.
+\p
+\v 7 \x - \xo 11:7 \xt Dan. 7:2.|link-href="DAG 7:2"\xt*\x*Cum autem suum testimonium peregerint, bestia ex tartaro ascendet, quae eos aggressa bello vincet ac interficiet;
+\v 8 iacebuntque eorum corpora in urbis magnae foro, quae vocatur \f a \fr 11:8 \ft cum aliud dicit, aliud intellegendum est, quae allegoria vocatur.\f*spiritualiter Sodoma et Aegyptus, ubi etiam Dominus noster crucifixus est.
+\v 9 Et aspicient homines de populis et nationibus linguisque et gentibus eorum corpora tres dies et dimidium, nec sinent eorum corpora monumentis mandari.
+\v 10 Gaudebunt autem terrae incolae super eis, laetique dona mittent inter sese, quod hi duo vates cruciaverint incolas terrae.
+\p
+\v 11 Verum post dies tres et dimidium, vitali spiritu a Deo in eos ingresso, constiterunt in pedes suos, magno timore correptis iis qui eos spectabant.
+\v 12 Audivique vocem magnam de caelo dicentem eis: “Ascendite huc.” Atque illi in caelum in nube ascenderunt, spectantibus eos hostibus eorum.
+\p
+\v 13 Ac eadem hora tantus exstitit terrae motus, ut collapsa sit urbis pars decima, occisis in eo motu humanorum capitum septem milibus. Reliqui timore perculsi tribuerunt caelesti Deo gloriam.
+\p
+\v 14 Miseria secunda praeteriit; ecce tertia miseria mox aderit.
+\s3 Septimus angelus clangit
+\p
+\v 15 Deinde septimus clanxit angelus, exstiteruntque magnae voces in caelo dicentes:
+\q1 “Facta sunt mundi regna
+\q2 Domini nostri eiusque Christi,
+\q2 qui regnabit in omnem perpetuitatem!”
+\m
+\v 16 Et viginti quattuor senatores, ante Deum suis in soliis sedentes, proni procubuerunt Deumque venerati sunt
+\v 17 dicentes:
+\q1 “Agimus tibi gratias, Domine Deus omnipotens,
+\q2 qui es, qui fuisti quique futurus es,
+\q1 quod magnam tuam potestatem adeptus
+\q2 regnum iniisti,
+\q1 \v 18 et gentes iratae sunt,
+\q2 et venit ira tua
+\q1 tempusque quo mortui iudicentur
+\q2 et merces detur tuis servis vatibus
+\q1 et sanctis tuumque nomen reverentibus,
+\q2 tum parvis tum magnis,
+\q1 et corrumpantur corruptores terrae.”
+\p
+\v 19 Tum aperto Dei templo in caelo, visa est arca foederis in eius templo, exstiteruntque fulgura et sonitus et tonitrua et terrae motus et magna grando.
+\c 12
+\cd Mulieris parturientis signum apparet, cuius filio insidiatur draco, qui a Michaele devictus deicitur. Et quo magis vincendus excluditur, eo acrius suas non desinit multiplicare versutias.
+\s3 Mulier amicta sole
+\p
+\v 1 Visumque est ostentum ingens in caelo: mulier amicta sole, eius pedibus subiecta luna, capiti autem imposita duodecim stellarum corona.
+\v 2 Ea in alvo gestans vociferabatur et parturiens pariendi doloribus cruciabatur.
+\s3 Draco
+\m
+\v 3 Item conspectum est aliud ostentum in caelo: draco erat ingens, rufus, habens septem capita et decem cornua et in capitibus diademata septem.
+\v 4 Cuius cauda tertiam caelestium siderum partem detraxit ad terramque deiecit. Is draco stetit ante mulierem, quae paritura erat, ut, cum ea suum filium peperisset, ipse eum devoraret.
+\v 5 Peperit autem filium marem, qui gentes omnes ferreo sceptro recturus est. Qui eius filius raptus est ad Deum eiusque solium.
+\v 6 Mulier autem fugit in solitudinem, ubi locum habet a Deo paratum, ut illic alatur dies mille ducentos sexaginta.
+\p
+\v 7 Factum est autem in caelo proelium: Michael et eius angeli adversus draconem pugnabant.
+\v 8 Et draco eiusque angeli pugnantes victi sunt, nec ullus exstitit iam eorum locus in caelo.
+\v 9 Itaque deiectus est draco ille magnus, serpens antiquus, qui Diabolus et Satanas appellatur, qui totum orbem decipit; deiectus est, inquam, ad terram, eiusque angeli deiecti sunt.
+\p
+\v 10 Deinde magnam vocem audivi dicentem:
+\q1 “In caelo nunc facta est salus et potestas
+\q2 et regnum, Dei nostri,
+\q2 et potentia Christi eius,
+\q1 quoniam deiectus est fratrum nostrorum accusator,
+\q2 qui eos apud Deum nostrum dies et noctes accusabat.
+\q1 \v 11 Eum illi Agni sanguine suique testimonii sermone vicerunt,
+\q1 animamque suam usque adeo non amarunt,
+\q2 ut mortem oppetierint.
+\q1 \v 12 Propterea laetamini, caeli
+\q2 et caelicolae.
+\q1 Vae terrae et maris incolis,
+\q2 quandoquidem descendit diabolus ad vos,
+\q1 magno furore percitus,
+\q2 sciens habere se breve tempus!”
+\p
+\v 13 Ubi draco se ad terram deiectum vidit, mulierem persecutus est, quae marem pepererat.
+\v 14 \x - \xo 12:14 \xt Dan. 7:20.|link-href="DAG 7:20"\xt*\x*Sed mulieri datae sunt alae duae ingentis aquilae, ut in solitudinem in locum suum avolaret, illic alenda tempus et tempora et dimidium temporis, ad vitandum serpentem.
+\v 15 Iecit autem serpens post mulierem ex ore suo aquam fluminis instar, quo eam flumine summergeret.
+\v 16 Verum terra mulieri succurrit, apertisque suis faucibus flumen hausit quod draco ore suo eiaculatus erat.
+\v 17 Tum iratus mulieri draco ivit illatum bellum reliquis eius seminis, qui Dei praeceptis oboedirent et Iesu Christi testimonium haberent.
+\c 13
+\cd Describitur bestia illa multiceps, quae maximam mundi partem in idololatriam seducit, quae ab alia bestia ascendente confirmatur.
+\s3 Bestia septiceps
+\p
+\v 1 Ego in maris harena stans vidi ascendentem ex mari bestiam, habentem capita septem et cornua decem et in cornibus diademata decem et super capita nomen contumeliosum.
+\v 2 Erat autem bestia quam vidi pardali similis, pedibus ursinis, ore leonino simili. Ei draco suas vires suumque solium et magnam dedit potentiam.
+\v 3 Deinde vidi unum eius capitum paene morte exstinctum, sed cuius letiferum vulnus sanatum est. Itaque tantae fuit per totam terram admirationi bestia,
+\v 4 ut draconem venerarentur, qui potentiam dedisset bestiae, et bestiam item venerarentur dicentes: “Quis par est bestiae? Quis cum ea pugnare possit?”
+\p
+\v 5 Ei autem datum est os magna et infanda loquens et potestas agendi menses quadraginta duos.
+\v 6 Eaque os suum aperuit in contumeliam adversus Deum, in eius nomen inque tabernaculum et caelicolas contumeliose loquens.
+\v 7 Item ei datum est bellum cum sanctis gerere eosque vincere; eidemque potestas est data in omnes nationes et linguas atque gentes,
+\v 8 \x - \xo 13:8 \xt Matt. 26:10.|link-href="MAT 26:10"\xt*\x*ita ut eam adoraturi sint omnes terrarum incolae quorum nomina ab orbe condito scripta non sunt in vitae libro Agni mactati.
+\p
+\v 9 Si quis aurem habet, audiat.
+\q1 \v 10 Si quis captivos abigit,
+\q2 in captivitatem abit.
+\q1 Si quis gladio occiderit,
+\q2 eum gladio oportet occidi.
+\m Hic est patientia fidesque sanctorum.
+\p
+\v 11 Item vidi aliam bestiam ex terra ascendentem, quae duo cornua habebat agni similia et loquebatur ut draco.
+\v 12 Ea omnem prioris bestiae potestatem exercebat in eius conspectu, efficiebatque ut terra et eius incolae priorem bestiam, cuius mortiferum vulnus erat sanatum, venerarentur.
+\v 13 Magnaque ostenta faciebat, adeo ut etiam ignem de caelo ad terram devocaret in hominum conspectu,
+\v 14 et terrae incolas ostentis (quae ei in bestiae conspectu facere datum erat) fallebat, iubens terrae incolis ut simulacrum facerent bestiae, quae gladio vulnerata revaluerat.
+\v 15 Atque ei datum est spiritu donare simulacrum bestiae, adeo ut loqueretur simulacrum bestiae efficeretque ut quicumque non venerarentur bestiae simulacrum, occiderentur.
+\v 16 Atque eo adigebat omnes, parvos iuxta ac magnos, divites ac pauperes, liberos ac servos, ut eorum manui dexterae aut frontibus notam inureret,
+\v 17 neve cui emere liceret aut vendere, nisi qui notam aut nomen haberet bestiae aut eius nominis numerum.
+\s3 Bestiae numerus
+\p
+\v 18 Hic est acumen. Qui habet ingenium, computet bestiae numerum; numerus enim hominis est, estque eius numerus sescenti sexaginta sex.
+\c 14
+\esb
+\p Agno stante super montem Sion una cum castis suis cultoribus, angelus unus evangelium nuntiat. Alius Babylonis casum praedicit. Tertius bestiam vitari monet; vox e caelo beatos illos pronuntiat qui Domini causa moriuntur. Mittitur postea falx Domini in messem et in vindemiam.
+\esbe
+\s3 Agnus stans in Sione
+\p
+\v 1 Deinde animadverti Agnum stantem in Sione monte et cum eo centum quadraginta quattuor milia, Patris eius nomen in suis frontibus scriptum habentia.
+\v 2 Audivique de caelo sonitum qualis multarum aquarum ingentisque tonitrui sonitus est; itemque vocem audivi citharoedorum citharis suis canentium,
+\v 3 qui veluti novum carmen canebant ante solium et ante quattuor animalia ac senatores, quod carmen nullus discere poterat nisi illa centum quadraginta quattuor milia redempti a terra.
+\v 4 Hi sunt qui cum feminis non sunt polluti; sunt enim virgines. Hi sunt qui Agnum, quocumque vadat, sequuntur. Hi ex hominibus redempti sunt, primitiae Deo et Agno,
+\v 5 quorum in ore nulla reperta fraus est; sunt enim inculpati coram Dei solio.
+\p
+\v 6 Vidi item alium angelum medio caelo volantem, evangelium aeternum habentem, quod terrae incolas gentesque et nationes et linguas et populos omnes doceret,
+\v 7 dicentem magna voce: “Timete Deum eique gloriam tribuite; nam venit hora eius iudicii; et adorate caeli, terrae, maris et fontium aquarum conditorem.”
+\s3 Cecidit Babylon
+\p
+\v 8 \x - \xo 14:8 \xt Esa. 21:9.|link-href="ISA 21:9"\xt* \xt Hier. 51:1.|link-href="JER 51:1"\xt*\x*Item alius angelus secutus est dicens: “Cecidit, cecidit Babylon, urbs illa magna, quoniam saevo impudicitiae suae vino gentes omnes potionavit.”
+\p
+\v 9 Item tertius angelus eos secutus est magna voce dicens: “Si quis bestiam et eius imaginem veneratur notamque in frontem manumve suam admittit,
+\v 10 is etiam saevum Dei vinum mixtum merumque potabit in eius irae poculo, et igne ac sulfure torquebitur in sanctorum angelorum Agnique conspectu;
+\v 11 eorumque tormenti fumus exhalabit in omnem perpetuitatem, nec ullam die nocteve requietem habebunt qui bestiam et eius imaginem venerantur, aut si quis eius nominis notam accipit.”
+\v 12 Hic est sanctorum patientia; hic sunt qui Dei praecepta Iesuque fidem tuentur.
+\s3 Beati qui in Domino moriuntur
+\p
+\v 13 Tum vocem audivi de caelo dicentem mihi: “Scribe: ‘Beati mortui qui in Domino moriuntur.’”
+\p
+“Ii deinceps,” affirmat Spiritus, “a suis requiescent laboribus, et sua eos comitantur opera.”
+\p
+\v 14 Praeterea animadverti nubem candidam et nubi insidentem quendam Filio hominis similem, habentem in capite coronam auream et in manu falcem acutam.
+\v 15 Tum alius angelus exiit ex fano, magna voce clamans ad eum qui nubi insidebat: “Immitte falcem tuam et mete; nam tibi venit hora metendi, quandoquidem aruit terrae seges.”
+\s3 Metitur terrae seges
+\m
+\v 16 Itaque immisit, qui in nube sedebat, falcem suam in terram, messaque terra est.
+\p
+\v 17 Item alius prodiit ex fano, quod in caelo erat, angelus, habens et ipse falcem acutam.
+\v 18 \x - \xo 14:18 \xt Ioel 3:13.|link-href="JOL 3:13"\xt* \xt Mat. 13:39.|link-href="MAT 13:39"\xt*\x*Et alius prodiit angelus ex ara, ignipotens, qui magna voce clamans eum qui falcem habebat sic allocutus est: “Inice tuam istam falcem acutam et terrae uvas vindemia, quoniam eius maturuerunt racemi.”
+\v 19 Ita angelus ille, sua falce in terram iniecta, terrae vineam vindemiavit et uvas in ingens saevitiae Dei torcular coniecit.
+\v 20 Quo torculari extra urbem calcato, manavit ex torculari sanguis usque ad frenos equorum per mille sescenta stadia.
+\c 15
+\cd Apparent septem angeli habentes plagas septem ultimas. Victores bestiae Deum laudant. Angelis septem septem dantur divini furoris phialae.
+\p
+\v 1 Vidi et aliud in caelo ostentum ingens ac mirabile: angelos septem habentes septem clades ultimas, in quas Dei saevitia absumatur.
+\s3 Mare vitreum
+\p
+\v 2 Itemque vidi quasi mare vitreum igne mixtum, et ex bestia eiusque simulacro et nota et nominis numero victores, stantes super mare vitreum, divinas habentes citharas,
+\v 3 \x - \xo 15:3 \xt Psal. 46:6.|link-href="PSA 46:6"\xt*\x*et Mosis Dei servi carmen Agnique carmen ita cantantes:
+\q1 “Magna et mirabilia sunt opera tua,
+\q2 Domine Deus omnipotens;
+\q1 iusta veraque sunt instituta tua,
+\q2 sanctorum rex.
+\q1 \v 4 \x - \xo 15:4 \xt Ier. 10:7.|link-href="JER 10:7"\xt*\x*Quis te non metuat, Domine,
+\q2 tuumque nomen celebret?
+\q1 Nam tu solus sanctus;
+\q1 nam te gentes omnes coram adoratum venient,
+\q1 quod tua iura patefacta sint.”
+\p
+\v 5 Postea vidi fanum aperiri oracularis tabernaculi in caelo
+\v 6 et ex fano prodire septem angelos, septem ultimas clades habentes, puro nitidoque vestitos lino et pectora cingulis aureis cinctos.
+\s3 Septem angeli septem ultimarum cladum
+\m
+\v 7 His septem angelis dedit unum quattuor animalium septem phialas aureas, plenas saevitia Dei viventis in omnem saeculorum seriem.
+\v 8 Estque fanum tanto fumo, prae Dei splendore atque potentia, completum, ut nullus posset in fanum intrare, donec septem angelorum septem clades peractae forent.
+\c 16
+\cd Effundunt angeli septem commissas sibi furoris divini phialas, quibus effusis variae plagae in orbe terrarum exoriuntur ad terrendos improbos et magnae urbis incolas.
+\p
+\v 1 Tum magnam ex fano vocem audivi dicentem septem angelis: “Ite, effundite phialas saevitiae Dei in terram.”
+\s3 Primus angelus suam phialam effundit
+\p
+\v 2 Itaque primus abiit et phialam suam in terram effudit, diroque et taetro vulnere affecti sunt homines bestiae notam habentes et eius simulacrum colentes.
+\s3 Secundus
+\p
+\v 3 Deinde secundus angelus effudit suam phialam in mare; idque in cruorem, qualis mortuorum esse solet, mutatum est, omnesque animantes mortuae sunt in mari.
+\s3 Tertius
+\p
+\v 4 Item tertius angelus phialam suam in fluvios et aquarum fontes effudit, iique mutati sunt in sanguinem.
+\v 5 Tum aquarum angelum audivi dicentem:
+\q1 “Iustus es, Domine,
+\q2 qui es quique fuisti quique sanctus es,
+\q2 qui haec ita facienda iudicaveris,
+\q1 \v 6 ut qui sanctorum vatumque sanguinem effundebant,
+\q2 eis sanguinem potandum dederis, ut digni sunt.”
+\m
+\v 7 Deinde alium audivi ex ara dicentem:
+\q1 “Etiam, Domine Deus omnipotens,
+\q2 vera iustaque sunt tua iudicia.”
+\s3 Quartus
+\p
+\v 8 Item quartus angelus effudit phialam suam in solem, eique mandatum est ut homines igne ureret.
+\v 9 Itaque magno ardore usti sunt homines Deique nomini contumeliam dixerunt, qui haberet in eas clades potestatem; nec ad frugem redierunt, ut ei gloriam tribuerent.
+\s3 Quintus
+\p
+\v 10 Deinde quintus angelus phialam suam effudit in bestiae solium; adeoque obscuratum est eius regnum, ut ipsi suas prae dolore linguas manderent
+\v 11 caelique Deo prae doloribus vulneribusque suis conviciarentur nec a suis actionibus desisterent.
+\s3 Sextus
+\p
+\v 12 Deinde sextus angelus phialam suam effudit in magnum flumen Euphratem, et aruit eius aqua, ut pararetur via regum qui essent a solis ortu.
+\v 13 Item vidi ex ore draconis et ex ore bestiae et ex ore falsi vatis tres spiritus immundos, ranarum similes.
+\v 14 Sunt autem daemonum spiritus, qui spiritus efficiunt ut edantur ostenta ad terrarum et totius orbis reges, quo eos congregent in proelium illius magnae diei omnipotentis Dei.
+\p
+\v 15 \x - \xo 16:15 \xt Supra 3:3.|link-href="REV 3:3"\xt* \xt Mat. 24:44.|link-href="MAT 24:44"\xt* \xt Lucae 12:39.|link-href="LUK 12:39"\xt*\x*\wj “Venturus sum ut fur. Felix qui vigilat suaque vestimenta servat, ne nudus incedat eiusque obscena cernantur.”\wj*
+\p
+\v 16 Congregavit autem eos in locum qui Hebraice vocatur \f a \fr 16:16 \ft mons eximius.\f*Armageddon.
+\s3 Septimus
+\p
+\v 17 Deinde septimus angelus phialam suam in aerem effudit, et prodiit magna vox ex caeli fano, ex solio dicens: “Factum est!”
+\v 18 Exstiteruntque sonitus et tonitrua ac fulgura; tantusque terrae motus factus est, ut post homines in terris natos tantus, tam ingens terrae motus nullus exstiterit.
+\v 19 \x - \xo 16:19 \xt Ier. 25:15.|link-href="JER 25:15"\xt*\x*Divisaque est urbs magna in tres partes, et gentium urbes corruerunt; et Babylon magna Deo venit in mentem, ut ei poculum daret vini suae saevae iracundiae.
+\v 20 Et omnes insulae fugerunt, et montes nusquam exstiterunt.
+\v 21 Et ingens grando ad talenti magnitudinem de caelo delata est in homines, feceruntque homines convicium Deo ob grandinis cladem; tam gravis erat illa clades grandinis.
+\c 17
+\cd Describitur meretrix illa magna, cum qua reges terrae scortantur, ebria piorum sanguine, et bestia quae portat illam, mysterium utriusque et exitium, postremo Agni victoria.
+\p
+\v 1 Venit autem unus septem angelorum septem phialas habentium, qui me sic allocutus est: “Ades, ostendam tibi supplicium meretricis magnae, sedentis in multis aquis,
+\v 2 cum qua scortati sunt reges terrae cuiusque impudicitiae vino inebriati sunt incolae terrae.”
+\s3 Magna meretrix
+\p
+\v 3 Deinde me divino afflatu abstulit in solitudinem, ubi mulierem vidi insidentem beluae coccinae, nefariis nominibus plenae, habenti septem capita et decem cornua.
+\v 4 Erat ea mulier induta purpura et coccino, auroque deaurata et gemmis ac margaritis, habens aureum poculum in sua manu, flagitiis et turpitudine eius stuprorum refertum,
+\v 5 et inscriptum suae fronti nomen: “\sc Mysterium Babylon magna, meretricum flagitiorumque terrae mater\sc*.”
+\v 6 Eam ego mulierem vidi sanguine sanctorum testiumque Iesu ebriam.
+\p
+Qua visa, cum vehementer admirarer, angelus sic mecum loquitur:
+\v 7 “Quid miraris? Ego tibi mulieris mysterium eloquar et portantis eam beluae, habentis septem capita et cornua decem.
+\s3 Meretricis interpretatio
+\m
+\v 8 “Belua quam vidisti fuit et non est, et ascensura est ex Tartaro et in perniciem abitura; mirabunturque terrae incolae quorum nomina in vitae libro ab orbe condito scripta non sunt, videntes beluam fuisse nec esse, tametsi est.
+\p
+\v 9 “Hic est sententia quae acumen habet. Septem capita septem sunt montes in quibus sedet mulier; septemque reges sunt.
+\v 10 Quorum quinque ceciderunt, et unus est; alius nondum venit, et cum venerit, paululum duraturus est.
+\v 11 Bestia autem quae fuit et non est, is est octavus et ex septem est inque perniciem abit.
+\p
+\v 12 “Decem autem quae vidisti cornua decem reges sunt, qui regnum nondum adepti sunt, sed potestatem, ut reges, eadem hora adipiscentur cum belua.
+\v 13 Ii eundem animum habebunt suasque vires ac potestatem beluae tradent.
+\v 14 \x - \xo 17:14 \xt Infra 19:10.|link-href="REV 19:10"\xt*\x*Ii cum Agno bellum gerent, eosque vincet Agnus, utpote dominorum Dominus et regum Rex; necnon vocati cum eo electique ac fidentes.”
+\p
+\v 15 “Quas autem aquas vidisti,” inquit me alloquens, “ubi sedet meretrix, populi sunt et plebes et gentes et linguae.
+\v 16 Item decem cornua quae super belua vidisti, ii meretricem oderint eamque desertam ac nudam reddent et eius carnes comedent et eam igne comburent.
+\v 17 Eis enim Deus eam mentem iniecit ut eius sententiam exsequantur eodemque animo agant et regnum suum beluae tradant, donec Dei mandata peragantur.
+\v 18 Mulier autem quam vidisti est urbs magna, regnum in reges terrae obtinens.”
+\c 18
+\cd Horrendum Babylonis excidium proponitur; lugent negotiatores terrae qui ex pompa et luxu ipsius ditati sunt. Exsultant vero omnes electi ex tam iusta Dei ultione.
+\s3 Babylonis supplicium
+\p
+\v 1 Postea vidi alium angelum de caelo descendentem, magna potestate praeditum, cuius splendore collustrata terra est.
+\v 2 \x - \xo 18:2 \xt Esa. 21:9.|link-href="ISA 21:9"\xt* \xt Hier. 15:2.|link-href="JER 15:2"\xt* \xt Supr. 14:8.|link-href="REV 14:8"\xt*\x*Is vehementer magna voce clamans dixit:
+\q1 “Cecidit, cecidit magna Babylon,
+\q2 factaque est daemonum domicilium
+\q1 et omnium impurorum spirituum
+\q2 omniumque obscenarum et invisarum volucrum custodia,
+\q1 \v 3 quoniam taetro stuprorum suorum vino gentes omnes potionavit,
+\q1 regesque terrarum cum ea scortati sunt,
+\q2 et terrarum mercatores eius deliciarum copia locupletati!”
+\p
+\v 4 Item aliam vocem audivi de caelo dicentem:
+\q1 “Migrate ex ea, mi populus,
+\q2 ne sitis eius peccatorum participes
+\q2 neve eius cladibus afficiamini,
+\q1 \v 5 quoniam eius peccata ad caelum usque pertigerunt
+\q2 eiusque scelera recordatur Deus.
+\q1 \v 6 Afficite eam ut et ipsa vos affecit,
+\q2 eique duplicem pro eius factis gratiam referte;
+\q2 eodem poculo quo miscuit, miscete ei duplum.
+\q1 \v 7 \x - \xo 18:7 \xt Esa. 47:8.|link-href="ISA 47:8"\xt*\x*Quantum ipsa se honoravit et luxuriata est,
+\q2 tantum ei cruciatum luctumque date,
+\q1 quoniam ipsa sic cum animo suo cogitat:
+\q2 ‘Sedeo regina,
+\q1 neque vidua futura sum
+\q2 neque luctu afficiar.’
+\q1 \v 8 Propterea uno die venient eius clades,
+\q2 mors, luctus, fames,
+\q1 eaque igni cremabitur,
+\q2 quoniam potens est Dominus Deus, qui eam ulciscetur.
+\p
+\v 9 “Eamque terrarum reges, qui cum ea scortati luxuriatique fuerint, deplorabunt ac lamentabuntur, cum eius incendii fumum videbunt,
+\v 10 \x - \xo 18:10 \xt Hier. 51:1.|link-href="JER 51:1"\xt*\x*procul metu eius cruciatus absistentes ac dicentes:
+\q1 “‘Eheu, urbs illa magna Babylon,
+\q2 urbs illa potens,
+\q1 cuius supplicium una venit hora!’
+\p
+\v 11 “Item eam terrarum mercatores deflebunt ac lugebunt, quod eorum mercem nemo iam emet,
+\v 12 mercem auri et argenti et gemmarum et margaritarum et byssi et purpurae et serici et coccini, et omnis generis lignum thyinum eburneaque, et ex pretiosissimis lignis confecta vasa et aere et ferro et marmore,
+\v 13 et cinnamomum et odores et unguentum et tus et vinum et oleum et similam et triticum et iumenta et oves, et \f a \fr 18:13 \ft scilicet mercem.\f*equorum et raedarum et corporum, et animas hominum.
+\p
+\v 14 “Discesserunt a te cupita animo tuo poma; omnia denique opima et praeclara a te discesserunt, nec ea amplius invenies.
+\v 15 Horum mercatores ab ea locupletati, procul, prae eius cruciatus metu, astabunt plorantes ac lugentes
+\v 16 et ita dicentes:
+\q1 “‘Heu, heu, urbs illa magna,
+\q2 induta byssino et purpureo et coccino,
+\q2 et auro deaurata gemmisque et margaritis!
+\q1 Una hora depopulatae sunt tantae opes.’
+\p
+\v 17 “Item omnes navicularii omnisque copia navalis et nautae et quicumque in mari negotiantur, procul astiterunt,
+\v 18 et eius incendii fumum spectantes ita vociferari institerunt: ‘Ecquae par fuit urbi illi magnae?’
+\v 19 Tum sparso super capita sua pulvere, flentes ac lugentes ita quiritari:
+\q1 “‘Heu, heu, urbs magna,
+\q2 in qua omnes habentes in mari navigia
+\q2 ditati sunt eius pretiis!
+\q1 Ea una hora depopulata est.’
+\b
+\q1 \v 20 “Laetare super ea, caelum,
+\q2 sanctique apostoli atque vates,
+\q1 quoniam Deus vestras iniurias in eam ultus est.”
+\p
+\v 21 \x - \xo 18:21 \xt Ier. 51:12.|link-href="JER 51:12"\xt*\x*Deinde sustulit robustus quidam angelus saxum ingens ut molam et in mare deiecit dicens:
+\q1 “Tali impetu iacietur Babylon, urbs illa magna,
+\q2 nec amplius exstabit,
+\q1 \v 22 nec amplius in te citharoedorum et musicorum et tibicinum et tubicinum vox audietur,
+\q1 nec amplius in te ullius artis artifex exstabit,
+\q1 nec amplius in te molae sonus audietur,
+\q1 \v 23 nec amplius in te lucernae lumen lucebit,
+\q1 nec amplius in te sponsi sponsaeve vox audietur.
+\q1 Tui mercatores erant hominum optimates;
+\q2 tuis veneficiis deceptae sunt gentes omnes,
+\q1 \v 24 et in eadem te vatum sanctorumque cruor inventus est,
+\q2 et omnium in terris occisorum.”
+\c 19
+\esb
+\p Laudant caelestes Deum, quod vindicavit sanguinem suorum e manu meretricis. Beati describuntur qui ad cenam nuptiarum Agni vocati sunt. Angelus adorari se prohibet. E caelo summus ille Rex regum apparet. Bellum oritur in quo apprehenditur bestia et in stagnum ardens deicitur.
+\esbe
+\s3 Halleluia
+\p
+\v 1 Postea audivi magnam ingentis multitudinis vocem in caelo dicentis:
+\q1 “Halleluia!
+\q1 Salus et gloria et honos et potestas Domino Deo nostro,
+\q2 \v 2 cuius vera iustaque sint iudicia,
+\q1 qui magnam illam meretricem (quae terram impudicitia sua corrumpebat) damnaverit
+\q1 et ab ea poenas sanguinis suorum repetiverit.”
+\p
+\v 3 Iterumque dixerunt:
+\q1 “Halleluia!
+\q1 Eius autem fumus exhalat in omnia saecula.”
+\p
+\v 4 \x - \xo 19:4 \xt Sup. 9|link-href="REV 9"\xt* \xt et 14.|link-href="REV 14"\xt*\x*Tum viginti quattuor senatores et quattuor animalia procubuerunt Deumque in solio sedentem venerati sunt dicentes:
+\q1 “Amen, Halleluia!”
+\p
+\v 5 Et vox ex solio prodiit dicens:
+\q1 “Laudate Deum nostrum,
+\q2 omnes eius servi
+\q1 eumque metuentes,
+\q2 parvi iuxta ac magni.”
+\p
+\v 6 Item audivi quasi ingentis multitudinis vocem quasique multarum aquarum et vehementium tonitruorum sonitum, qui dicebant:
+\q1 “Halleluia!
+\q2 Regnum enim adeptus est Dominus Deus omnipotens.
+\q1 \v 7 Gaudeamus et exsultemus
+\q2 eique gloriam tribuamus,
+\q1 quoniam Agni venerunt nuptiae
+\q2 eiusque coniunx sese paravit,
+\q1 \v 8 eique datum est byssino puro splendidoque vestiri.
+\q1 Est autem byssinum virtutes sanctorum.”
+\p
+\v 9 \x - \xo 19:9 \xt Matt. 22:2.|link-href="MAT 22:2"\xt* \xt Luc. 14.|link-href="LUK 14"\xt*\x*“Scribe,” inquit me alloquens, “‘Beati qui ad nuptiarum Agni cenam vocati sunt.’” “Haec sunt,” inquit mihi, “vera dicta Dei.”
+\s3 Non vult adorari se angelus
+\p
+\v 10 \x - \xo 19:10 \xt Infr. 22.|link-href="REV 22"\xt*\x*Hic ego ei ad pedes accidi eius venerandi gratia. Sed ille: “Cave,” inquit, “ne facias; conservus tuus sum tuorumque fratrum Iesu testimonium habentium. Deum venerator; nam Iesu testimonium oraculi spiritus est.”
+\p
+\v 11 Deinde vidi apertum caelum, et ecce albus equus, cui qui insidebat vocatur Fidelis et Verus, iusteque et iudicat et belligerat.
+\v 12 \x - \xo 19:12 \xt Apoc. 1:2.|link-href="REV 1:2"\xt*\x*Eius oculi sunt igneae flammae similes; in capite insunt multa diademata; habet nomen scriptum, quod nullus novit nisi ipse.
+\s3 Sermo Dei
+\m
+\v 13 Indutus est pallio tincto sanguine, et nomine vocatur Sermo Dei.
+\v 14 \x - \xo 19:14 \xt Esa. 63:1.|link-href="ISA 63:1"\xt*\x*\x - \xo 19:14 \xt Supr. 1.|link-href="REV 1"\xt*\x*Eumque sequuntur in equis albis exercitus, candido mundoque byssino induti.
+\v 15 \x - \xo 19:15 \xt Psal. 2:9.|link-href="PSA 2:9"\xt*\x*Ex eius ore prodit gladius acutus, quo gentes feriat, quas ipse ferreo baculo reget; idemque calcabit torcular vini saevitiae iraeque Dei omnipotentis.
+\v 16 Habet autem in pallio et femore suo scriptum nomen: “\sc Regum Rex et dominorum Dominus\sc*.”
+\p
+\v 17 \x - \xo 19:17 \xt 1 Tim. 6:16.|link-href="1TI 6:16"\xt*\x*\x - \xo 19:17 \xt Supr. 17:14.|link-href="REV 17:14"\xt*\x*Praeterea vidi alium angelum in sole stantem, qui magna voce clamans omnes medio caelo volantes aves sic allocutus est: “Adeste et coite ad magni Dei cenam,
+\v 18 ut regum, ut tribunorum, ut potentum, ut equorum equitumque, ut omnium tum liberorum tum servorum tum parvorum tum magnorum carnes comedatis.”
+\p
+\v 19 Vidi et beluam terraeque reges et eorum exercitus congregatos ad bellum gerendum cum equi equite ac eius exercitu.
+\v 20 Verum comprehensa est belua, et cum ea falsus vates, qui in eius conspectu fecerat ostenta quibus deceperat eos qui bestiae notam acceperant quique eius venerabantur imaginem. Duo illi vivi coniecti sunt in stagnum ignis ardens sulfure.
+\v 21 Reliqui gladio necati sunt sedentis in equo, qui gladius ex eius ore prodibat, eorumque carnibus satiatae sunt omnes alites.
+\c 20
+\esb
+\p Angelus Satanam vinculis constringit ad mille annos, quibus solutus Gog et Magog, id est occultos et apertos hostes, in sanctos concitat. Sed Domini vindicta coercet illorum insolentiam. Aperiuntur libri, ex quibus iudicantur mortui.
+\esbe
+\p
+\v 1 Deinde vidi angelum de caelo descendentem, clavem habentem Tartari et ingentem catenam in manu sua.
+\s3 Satanas mille annos vinctus
+\m
+\v 2 Is cepit draconem, serpentem antiquum, qui est Diabolus et Satanas, eumque colligavit in mille annos
+\v 3 et in Tartarum coniecit conclusitque et insuper obsignavit, ne deinceps gentes deciperet, donec peracti forent mille anni, post quos solvendus est ad exiguum tempus.
+\p
+\v 4 Tum sellas vidi in quibus consessum est, illisque iudicium datum est; itemque vidi animas decollatorum propter Iesu testimonium propterque Dei sermonem, et qui neque bestiam aut eius imaginem venerati sunt neque notam in suam frontem aut manum acceperunt, eae revixerunt et cum Christo mille annos regnarunt.
+\v 5 Reliqui mortuorum non revixerunt, donec transacti forent mille anni. Haec est prima resurrectio.
+\v 6 Felices sanctique sunt qui sunt primae resurrectionis compotes. In eos secunda mors potestatem non habet, quin erunt Dei et Christi sacerdotes et cum eo regnabunt mille annos.
+\p
+\v 7 Peractis iis mille annis solvetur Satanas ex suo carcere
+\s3 Gog et Magog
+\m
+\v 8 \x - \xo 20:8 \xt Ezech. 38:14|link-href="EZK 38:14"\xt* \xt et 39:1.|link-href="EZK 39:1"\xt*\x*et proficiscetur ad decipiendas gentes quae quattuor terrae angulis continebuntur, Gogum et Magogum, ut eos ad bellum convocet. Quorum tantus erit numerus quantus est harenae maris.
+\v 9 Hi facta, \f a \fr 20:9 \ft tanto militum numero, ut terram omnem occuparent.\f*quam late tellus patet, expeditione, sanctorum castra et urbem amatam circumsederunt.
+\v 10 Sed eos delapsus a Deo ignis de caelo confecit, et diabolus, qui eos decipiebat, deiectus est in igneum sulfureumque stagnum, ubi erat belua falsusque vates; cruciabunturque dies et noctes in omnem perennitatem.
+\p
+\v 11 Item vidi solium album, ingens, et quendam in eo sedentem, cuius ex conspectu terra caelumque fugit, nec ullo iam loco exstiterunt.
+\v 12 \x - \xo 20:12 \xt Supr. 3:5.|link-href="REV 3:5"\xt* \xt Infr. 21:27.|link-href="REV 21:27"\xt* \xt Phil. 4:3.|link-href="PHP 4:3"\xt*\x*Vidi item mortuos, parvos iuxta ac magnos, ante Deum astantes, apertique sunt libri, et alius liber apertus est, qui est vitae liber, et iudicati sunt mortui ex librorum scriptis pro suis factis.
+\v 13 Reddiditque mare suos mortuos, et mors et Orcus mortuos reddidere suos; de quibus ut erant cuiusque facta, ita iudicatum est.
+\v 14 Mors autem et Orcus coniecti sunt in stagnum igneum. Haec est secunda mors.
+\v 15 Quod si quis in vitae libro scriptus inventus non est, is in igneum stagnum coniectus est.
+\c 21
+\cd Novam Ierusalem descendentem e caelo, sponsam uxorem Agni, ac illius structuram describit pretiosis lapidibus ornatam, cuius templum est Agnus.
+\s3 Novum caelum
+\p
+\v 1 Vidi autem novum caelum novamque terram; nam prius caelum priorque terra perierat, nec usquam iam erat mare.
+\v 2 \x - \xo 21:2 \xt Esa. 66:17|link-href="ISA 66:17"\xt* \xt et 66:22.|link-href="ISA 66:22"\xt* \xt 2 Pet. 3:13.|link-href="2PE 3:13"\xt*\x*Ego Iohannes vidi urbem sanctam, Hierosolymam novam, a Deo de caelo descendentem, paratam ut sponsam viro suo ornatam.
+\v 3 \x - \xo 21:3 \xt Ezech. 43:4.|link-href="EZK 43:4"\xt*\x*Audivique magnam vocem de caelo dicentem: “Ecce Dei apud homines tabernaculum, qui apud eos habitabit, et ipsi eius populus erunt, et ipse Deus erit apud eos Deus eorum,
+\v 4 \x - \xo 21:4 \xt Esa. 25:7.|link-href="ISA 25:7"\xt* \xt 2 Cor. 5:17.|link-href="2CO 5:17"\xt*\x*\x - \xo 21:4 \xt Esa. 44:2.|link-href="ISA 44:2"\xt* \xt Infr. 22:13.|link-href="REV 22:13"\xt*\x*abstergetque Deus omnem lacrimam ex eorum oculis, nec amplius mors erit neque luctus neque quiritatus neque labor erit amplius, quod \f a \fr 21:4 \ft superior rerum status.\f*priora abierint.”
+\p
+\v 5 “Ego,” inquit is qui in solio sedebat, “facturus sum omnia nova.” Tum me alloquens: “Scribe,” inquit, “haec dicta vera fidaque esse.”
+\p
+\v 6 Tum mihi dixit: “Factum est. Ego sum α et ω, principium et finis; ego sitienti dabo de fonte aquae vitae gratis.
+\v 7 Victor possidebit omnia, eique ego Deus ero, et ipse mihi filius erit.
+\v 8 Sed ignavos et infideles et exsecrabiles et homicidas et impudicos et veneficos et deastricolas et omnes mendaces, hos, inquam, sua sors manet in stagno quod igni ardet et sulfure, quae secunda mors est.”
+\p
+\v 9 Tum venit ad me unus septem angelorum qui septem phialas habebant, septem postremarum cladum plenas, qui me sic allocutus est: “Ades, monstrabo tibi sponsam, Agni uxorem.”
+\s3 Sancta Hierosolyma
+\m
+\v 10 Deinde me divino afflatu in magnum arduumque montem sustulit et mihi monstravit urbem magnam, sanctam Hierosolymam, de caelo a Deo descendentem,
+\v 11 divina gloria praeditam. Eius luminare simile erat lapidi pretiosissimo, velut iaspidi crystallum imitanti.
+\v 12 Habebatque murum ingentem et altum et portas duodecim superque portis angelos totidem et inscripta nomina, videlicet duodecim Israeliticarum tribuum.
+\v 13 Ab oriente tres erant portae, a borea tres, ab austro tres, ab occidente tres.
+\v 14 Urbis murus habebat fundamenta duodecim, et in eis nomina duodecim apostolorum Agni.
+\p
+\v 15 Qui autem mecum loquebatur, calamum habebat aureum quo urbem eiusque portas et murum metiretur.
+\v 16 Cuius urbis is situs erat, ut esset quadrata, tanta longitudine quanta latitudine. Hanc urbem calamo dimensus est ad stadiorum duodecim milia, pari longitudine et latitudine ac altitudine.
+\v 17 Eius murum centum quadraginta quattuor cubitis dimensus est hominis, hoc est angeli, mensura.
+\v 18 Eius muri structura erat ex iaspide; urbs ipsa ex auro puro, puri vitri similis.
+\v 19 Muri urbis fundamenta omnibus ornata gemmis. Primum fundamentum erat iaspis, alterum sapphirus, tertium chalcedon, quartum smaragdus,
+\v 20 quintum sardonyx, sextum sardius, septimum chrysolithus, octavum beryllus, nonum topazium, decimum chrysoprasus, undecimum hyacinthus,
+\v 21 duodecimum amethystus. Duodecim portae duodecim erant uniones, ex singulis unionibus singulae constantes. Urbis area erat aurum purum, pellucida ut vitrum.
+\p
+\v 22 In ea fanum non vidi; nam Dominus Deus omnipotens eius fanum est, et Agnus.
+\v 23 \x - \xo 21:23 \xt Esa. 60:19.|link-href="ISA 60:19"\xt*\x*Urbs sole non eget neque luna, qui in ea luceant; nam Dei splendor eam collustrat, eiusque lucerna Agnus est.
+\v 24 Atque in eius urbis lumine gentes servatorum ingredientur, in eamque conferent terrarum reges gloriam suam ac honorem;
+\v 25 nec eius portae claudentur interdiu (nam nox quidem illic nulla erit)
+\v 26 \x - \xo 21:26 \xt Esa. 60:13.|link-href="ISA 60:13"\xt*\x*et in eam conferetur gentium gloria et honos;
+\v 27 \x - \xo 21:27 \xt Phil. 4:3.|link-href="PHP 4:3"\xt* \xt Supr. 3:5.|link-href="REV 3:5"\xt* \xt 20:12.|link-href="REV 20:12"\xt*\x*nec in eam intrabit quidquam profanum quodve scelus committat aut mendacium, sed dumtaxat scripti in Agni libro vitae.
+\c 22
+\esb
+\p Ostenditur aquae vivae fluvius et arbor vitae. Sequitur prophetiae huius conclusio, in qua Iohannes ostendit verissima esse quae hic continentur. Et iam tertio repetit dictata haec omnia ab eo esse qui est A et O.
+\esbe
+\s3 Vitae fluvius
+\p
+\v 1 Deinde mihi monstravit vitalis aquae purum fluvium, limpidum ut crystallum, ex Dei et Agni solio manantem,
+\v 2 et in medio eius areae et fluvii hinc atque hinc vitae arborem, fructus duodecim parientem, singulis mensibus suum fructum edentem. Arboris folia ad gentium curationem pertinent.
+\v 3 In ea nec ulla deinceps erit devotio, et Dei Agnique solium erit, eumque sui servi colent et eius faciem videbunt
+\v 4 \x - \xo 22:4 \xt Esa. 60:19.|link-href="ISA 60:19"\xt*\x*et eius nomen gestabunt in suis frontibus.
+\v 5 Nec erit ibi nox, nec lucerna solisve lumine indigebunt, quippe quos collustrabit Dominus Deus, et regnabunt in omnia saecula.
+\p
+\v 6 “Haec sunt,” inquit me alloquens, “certa veraque dicta; et Dominus, sanctorum vatum Deus, angelum suum misit ad monstrandum suis servis quae brevi futura sunt.”
+\p
+\v 7 \wj “Ego brevi venturus sum. Felix qui verbis paret oraculi huius libri.”\wj*
+\p
+\v 8 Ego vero Iohannes, qui haec et aspexi et audivi, cum audivissem aspexissemque, angelo qui haec mihi monstrabat ad pedes accidi, ut eum venerarer.
+\v 9 \x - \xo 22:9 \xt Supr. 19:10.|link-href="REV 19:10"\xt* \xt Act. 10:26.|link-href="ACT 10:26"\xt* \xt 14:15.|link-href="ACT 14:15"\xt*\x*Sed ille: “Cave ne facias,” inquit, “tuus enim conservus sum tuorumque fratrum vatum et eorum qui istius libri dictis parent. Deum venerator.”
+\p
+\v 10 Tum illud addidit: “Oraculi istius libri dicta ne obsignato; nam tempus in propinquo est.
+\v 11 Qui nocet, nocentior fiat; et qui sordet, sordidior fiat; et iustus iustior fiat; et sanctus sanctior fiat.”
+\p
+\v 12 \x - \xo 22:12 \xt Rom. 2:6.|link-href="ROM 2:6"\xt*\x*\wj “Equidem brevi venturus sum, meam mecum mercedem ferens, ut pro suo quemque merito remunerer.\wj*
+\v 13 \x - \xo 22:13 \xt Esa. 41:4|link-href="ISA 41:4"\xt* \xt et 44:6.|link-href="ISA 44:6"\xt* \xt Supr. 1:8|link-href="REV 1:8"\xt* \xt et 2:6.|link-href="REV 2:6"\xt*\x*\wj Ego sum α et ω, principium et finis, primus et ultimus.\wj*
+\p
+\v 14 \x - \xo 22:14 \xt 1 Cor. 6:7.|link-href="1CO 6:7"\xt* \xt Gal. 5:10.|link-href="GAL 5:10"\xt*\x*\wj “Beati qui eius praecepta obeunt, ut potestatem habeant in arborem vitae et per portas intrent in urbem.\wj*
+\v 15 \wj Foris quidem erunt canes et venefici et impudici et homicidae et deastricolae et quisquis falsa amat atque facit.\wj*
+\p
+\v 16 \wj “Ego Iesus meum angelum misi, qui vobis haec super ecclesiis testaretur. Ego sum Davidis stirps atque genus, stella clara et matutina.”\wj*
+\p
+\v 17 Et Spiritus et sponsa dicunt: “Veni.” Et qui audit, dicat: “Veni.” Et qui sitit, veniat; et qui vult, sumat aquam vitae gratis.
+\p
+\v 18 \x - \xo 22:18 \xt Esa. 55:1.|link-href="ISA 55:1"\xt*\x*Testificor autem omnibus oraculi huius libri dicta audientibus: si quis ad haec addiderit, addet ei Deus clades in hoc libro scriptas.
+\v 19 Et si quis de verbis libri huius oraculi ademerit, adimet Deus sortem eius de libro vitae deque sacra urbe et scriptis in hoc libro.
+\p
+\v 20 Dicit qui haec testatur: \wj “Etiam, veniam brevi.”\wj*
+\p
+Amen. Etiam, veni, Domine Iesu.
+\p
+\v 21 Domini nostri Iesu Christi gratia adsit vobis omnibus. Amen.
+\cls Novi Testamenti finis.
+\cls Habes, lector, quae nos in praesentia potuimus. Quod si quid bene dictum est, Deo tribui laus debet, omnium bonorum datori; sin quid erratum est, ignosce nobis, ut ipse tibi velles ignosci. Deinceps, si voluerit Deus ut plura et meliora discamus, plura et meliora dabimus, volente Deo.
