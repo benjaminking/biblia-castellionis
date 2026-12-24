@@ -1251,9 +1251,9 @@
 \v 13 cessere, cessere copiarum reges, et domi resides spolia partiuntur.
 \v 14 Etiamsi iacueritis inter cortinas, similes columbinarum eritis alarum, argentei coloris, plumis in aurum virentibus.
 \v 15 Profligatis quidem in ea ab Omnipotente regibus erit ipsa nivoso Salmone candidior.
-\v 16 Mons Dei, mons est fertilis, mons tumidus, mons est fertilis
 \s3 Ecclesiae excellentia
 \m
+\v 16 Mons Dei, mons est fertilis, mons tumidus, mons est fertilis
 \v 17 (cur insolescitis, montes tumidi?), mons in quo Deus amat habitare, quem ipse Iova incolet in perpetuum.
 \v 18 Iovae quadrigae sunt non semel decem milia, multiplicia milia, in quibus est Dominus Sinaiensis in fano.
 \s3 Christi in caelos ascensus
@@ -1526,7 +1526,7 @@
 \m
 \v 13 Qui quidem apud eorum maiores mira fecerat in Aegypti agro Tanensi.
 \v 14 \x - \xo 78:14 \xt Exod. 13:18|link-href="EXO 13:18"\xt* \xt et 14:21.|link-href="EXO 14:21"\xt*\x*Eos mare partitus traduxerat, aquis quasi in acervum congestis.
-\v 15 \x - \xo 78:15 \xt Exod. 17:6.|link-href="EXO 17:6"\xt*\x*\x - \xo 78:15 \xt Psal. 105:42.|link-href="PSA 105:42"\xt*\x*Et per nubem interdiu totasque noctes per lumen ignis duxerat.
+\v 15 \x - \xo 78:15 \xt Psal. 105:42.|link-href="PSA 105:42"\xt*\x*\x - \xo 78:15 \xt Exod. 17:6.|link-href="EXO 17:6"\xt*\x*Et per nubem interdiu totasque noctes per lumen ignis duxerat.
 \v 16 Tum disclusis in solitudine cautibus, undas eis affatim dederat ad bibendum.
 \v 17 Et prolectis ex rupe laticibus, quasi fluviorum corrivaverat aquas.
 \v 18 \x - \xo 78:18 \xt Num. 11:4.|link-href="NUM 11:4"\xt*\x*At illi in eum peccare, Supremum irritare in desertis perrexerunt.
@@ -1535,9 +1535,9 @@
 \v 21 \x - \xo 78:21 \xt Num. 20:11.|link-href="NUM 20:11"\xt*\x*Esto, cautem percussit, manatque lympha et exundant flumina; num et panem suppeditare poterit aut carnis copiam suis facere?”
 \v 22 Itaque ea re audita, indignato Iova, exarsit in Iacobidas ignis et in Israelitas saevitum est,
 \v 23 qui Deo diffisi eius tutelae non confidissent.
-\v 24 Ergo ille sublimi imperavit aetheri, apertisque caeli foribus,
 \s3 Manna
 \m
+\v 24 Ergo ille sublimi imperavit aetheri, apertisque caeli foribus,
 \v 25 \x - \xo 78:25 \xt Exod. 16:15.|link-href="EXO 16:15"\xt* \xt Ioh. 6:31.|link-href="JHN 6:31"\xt* \xt 1 Cor. 10:3.|link-href="1CO 10:3"\xt* \xt Num. 11:7.|link-href="NUM 11:7"\xt*\x*eis mannam ad vescendum depluit et caeleste dedit frumentum.
 \v 26 Tam nobilem panem comederunt homines, misso eis ab illo commeatu ad satietatem.\f + \fr 78:26 \fq Tam nobilem panem comederunt homines. \ft Ad verbum est ‘panem nobilium’, ut \+xt Iud. 5|link-href="JDG 5"\+xt* ‘phiala nobilium’ pro nobili phiala dicitur, et \+xt Zachar. 9:9|link-href="ZEC 9:9"\+xt* asinus vocatur ‘filius asinarum’, hoc est, asinarius aut asina natus.\f*
 \v 27 Tum acto per caelum Euro immissoque vi sua Austro,
@@ -2148,9 +2148,10 @@
 \v 16 Deinde cum in ea regione famem excitasset, fracto omni alimentorum adminiculo,
 \v 17 praemisit illis hominem, in servitutem venditum Iosephum.
 \v 18 \x - \xo 105:18 \xt Gen. 37:28|link-href="GEN 37:28"\xt* \xt et 39:20|link-href="GEN 39:20"\xt* \xt et 40:15.|link-href="GEN 40:15"\xt*\x*Cuius pedes compedibus vexati, cuius anima temptata ferro est,
+\v 19 \x - \xo 105:19 \xt Gen. 41:14.|link-href="GEN 41:14"\xt*\x*usque ad id tempus quo venit quod erat de eo decretum.
 \s3 Pharao
 \m
-\v 19 \x - \xo 105:19 \xt Gen. 41:14.|link-href="GEN 41:14"\xt*\x*usque ad id tempus quo venit quod erat de eo decretum. Eumque Iovae iussu exploratum
+Eumque Iovae iussu exploratum
 \v 20 rex, hominum dominator, eruendum solvendumque curavit, et domus suae dominum omniumque suarum facultatum gubernatorem constituit,
 \v 21 ut et proceres eius arbitratu suo cogeret et senatores \f c \fr 105:21 \ft facienda praescriberet.\f*erudiret.
 \v 22 \x - \xo 105:22 \xt Gen. 46:6.|link-href="GEN 46:6"\xt*\x*Ergo venit Israel in Aegyptum, peregrinatus est Iacobus in terra \f d \fr 105:22 \ft Chamus pater fuit Misraimi, a quo Aegyptii.\f*Chamea.
@@ -2169,8 +2170,8 @@
 \v 35 \x - \xo 105:35 \xt Exod. 12:29.|link-href="EXO 12:29"\xt*\x*Occidit et omnia in eorum regione primogenita, omnis eorum virilitatis primordium.
 \v 36 Atque ita suos aurum argentumque ferentes eduxit, nemine in eorum tribubus impedito,
 \v 37 gaudentibus eorum emigratione Aegyptiis, utpote eorum terrore perculsis.
-\v 38 \x - \xo 105:38 \xt Exod. 13:22.|link-href="EXO 13:22"\xt*\x*\x - \xo 105:38 \xt Exod. 13:21.|link-href="EXO 13:21"\xt*\x*Ille nubem explicuit in operimentum ignemque ad noctu praelucendum.
-\v 39 \x - \xo 105:39 \xt Exod. 16:12.|link-href="EXO 16:12"\xt*\x*\x - \xo 105:39 \xt Psal. 78:14.|link-href="PSA 78:14"\xt*\x*Petentibus coturnices invexit eosque caelesti pane satiavit.
+\v 38 \x - \xo 105:38 \xt Exod. 13:21.|link-href="EXO 13:21"\xt*\x*\x - \xo 105:38 \xt Exod. 13:22.|link-href="EXO 13:22"\xt*\x*Ille nubem explicuit in operimentum ignemque ad noctu praelucendum.
+\v 39 \x - \xo 105:39 \xt Psal. 78:14.|link-href="PSA 78:14"\xt*\x*\x - \xo 105:39 \xt Exod. 16:12.|link-href="EXO 16:12"\xt*\x*Petentibus coturnices invexit eosque caelesti pane satiavit.
 \v 40 \x - \xo 105:40 \xt Num. 20:11.|link-href="NUM 20:11"\xt*\x*Cautem disclusit, unde scatente lympha manavit per deserta fluvius.
 \v 41 \x - \xo 105:41 \xt Genes. 22:16.|link-href="GEN 22:16"\xt*\x*Meminerat enim quid Abrahamo cultori suo sancte promisisset.
 \v 42 Igitur populum suum cum laetitia, delectos suos cum cantu eduxit;
@@ -2256,9 +2257,9 @@
 \v 1 Haleluia. Celebrate Iovam, qui bonus, qui aeterna est clementia.
 \v 2 Dicant hoc Iovae clientes, quos ille vindicat ex periculis
 \v 3 et diversis ex terris, ex oriente, occidente, septentrione atque mari colligit.
-\v 4 Qui per silvas et avia loca errant, oppidum quod incolatur non invenientes,
 \s3 Errantes
 \m
+\v 4 Qui per silvas et avia loca errant, oppidum quod incolatur non invenientes,
 \v 5 famelici et sitibundi, animoque anxii, si in ea angustia Iovam invocant, ille eos liberat ex periculis.
 \v 6 Rectaque via eo deducit, ut in \f a \fr 107:6 \ft Hebraea vox communis est urbis, oppidi, vici et pagi.\f*oppidum veniant quod habitetur.
 \v 7 Celebrent illi Iovae clementiam et miracula apud hominum genus,

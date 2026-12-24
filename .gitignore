@@ -1,5 +1,5 @@
 # Only the USFM text, the README and the LICENSE are committed: usfm/<stage>/*.usfm, README.md, LICENSE,
-# and the Paratext project files of usfm/3_standardized (Settings.xml, custom.vrs, BookNames.xml).
+# and the Paratext project files of usfm/3_standardized and usfm/4_formatted (Settings.xml, custom.vrs, BookNames.xml).
 # Everything else stays local: work/ (pipeline, page images, transcripts, notes) and .claude/.
 /*
 !/.gitignore
@@ -12,3 +12,6 @@
 !/usfm/3_standardized/Settings.xml
 !/usfm/3_standardized/custom.vrs
 !/usfm/3_standardized/BookNames.xml
+!/usfm/4_formatted/Settings.xml
+!/usfm/4_formatted/custom.vrs
+!/usfm/4_formatted/BookNames.xml

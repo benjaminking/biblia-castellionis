@@ -1,0 +1,27 @@
+<ScriptureText>
+  <Versification>1</Versification>
+  <Name>CAST1697F</Name>
+  <FullName>Biblia sacra, Sebastiano Castellione interprete (1697), formatted (stage 4)</FullName>
+  <Language>Latin</Language>
+  <LanguageIsoCode>la:::</LanguageIsoCode>
+  <Encoding>65001</Encoding>
+  <DefaultFont>Times New Roman</DefaultFont>
+  <DefaultFontSize>12</DefaultFontSize>
+  <StyleSheet>usfm.sty</StyleSheet>
+  <Editable>T</Editable>
+  <Guid>3347fbd67d80396bfb86adbc239aa754f033a9f5</Guid>
+  <FileNamePrePart />
+  <FileNamePostPart>.usfm</FileNamePostPart>
+  <FileNameBookNameForm>41MAT</FileNameBookNameForm>
+  <Naming PrePart="" PostPart=".usfm" BookNameForm="41MAT" />
+  <BooksPresent>111111111111111101111111110111111111111111111111111111111111111111111111100011001100000000001111000100000010010100000000000</BooksPresent>
+  <RangeIndicator>-</RangeIndicator>
+  <SequenceIndicator>,</SequenceIndicator>
+  <ChapterVerseSeparator>:</ChapterVerseSeparator>
+  <ChapterRangeSeparator>-</ChapterRangeSeparator>
+  <BookSequenceSeparator>; </BookSequenceSeparator>
+  <ChapterNumberSeparator>; </ChapterNumberSeparator>
+  <BookSourceForMarkerXt>Abbreviation</BookSourceForMarkerXt>
+  <BookSourceForMarkerR>ShortName</BookSourceForMarkerR>
+  <MinParatextVersion>8.0.100.76</MinParatextVersion>
+</ScriptureText>

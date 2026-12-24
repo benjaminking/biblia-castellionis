@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<BookNames>
+  <book code="GEN" abbr="Gen" short="Genesis" long="Genesis" />
+  <book code="EXO" abbr="Exod" short="Exodus" long="Exodus" />
+  <book code="LEV" abbr="Lev" short="Leviticus" long="Leviticus" />
+  <book code="NUM" abbr="Num" short="Numeri" long="Numeri" />
+  <book code="DEU" abbr="Deut" short="Deuteronomium" long="Deuteronomium" />
+  <book code="JOS" abbr="Ios" short="Iosua" long="Iosua" />
+  <book code="JDG" abbr="Iudic" short="Iudices" long="Iudices" />
+  <book code="RUT" abbr="Ruth" short="Rutha" long="Rutha" />
+  <book code="1SA" abbr="1 Reg" short="Regum liber I" long="Regum liber I" />
+  <book code="2SA" abbr="2 Reg" short="Regum liber II" long="Regum liber II" />
+  <book code="1KI" abbr="3 Reg" short="Regum liber III" long="Regum liber III" />
+  <book code="2KI" abbr="4 Reg" short="Regum liber IV" long="Regum liber IV" />
+  <book code="1CH" abbr="1 Par" short="Paralipomenon liber I" long="Paralipomenon, qui Hebraeis annales dicuntur, liber primus" />
+  <book code="2CH" abbr="2 Par" short="Paralipomenon liber II" long="Paralipomenon liber secundus" />
+  <book code="EZR" abbr="1 Esd" short="Esdrae liber I" long="Esdrae liber I" />
+  <book code="NEH" abbr="2 Esd" short="Esdrae liber II" long="Esdrae liber II" />
+  <book code="JOB" abbr="Iob" short="Iobus" long="Iobus" />
+  <book code="PSA" abbr="Ps" short="Psalterium" long="Psalterium" />
+  <book code="PRO" abbr="Prov" short="Proverbia" long="Solomonis proverbia" />
+  <book code="ECC" abbr="Eccl" short="Ecclesiastes" long="Ecclesiastes, hoc est, contionator" />
+  <book code="SNG" abbr="Cant" short="Canticum canticorum" long="Canticum canticorum" />
+  <book code="ISA" abbr="Esa" short="Esaias" long="Esaias" />
+  <book code="JER" abbr="Ier" short="Ieremias" long="Ieremias" />
+  <book code="LAM" abbr="Lam" short="Ieremiae lamentationes" long="Ieremiae lamentationes" />
+  <book code="EZK" abbr="Ezech" short="Ezechiel" long="Ezechiel" />
+  <book code="HOS" abbr="Os" short="Osea" long="Osea" />
+  <book code="JOL" abbr="Ioel" short="Ioel" long="Ioel" />
+  <book code="AMO" abbr="Am" short="Amosus" long="Amosus" />
+  <book code="OBA" abbr="Abd" short="Abdias" long="Abdias" />
+  <book code="JON" abbr="Ion" short="Ionas" long="Ionas" />
+  <book code="MIC" abbr="Mich" short="Michaeas" long="Michaeas" />
+  <book code="NAM" abbr="Nah" short="Nahumus" long="Nahumus" />
+  <book code="HAB" abbr="Hab" short="Habacucus" long="Habacucus" />
+  <book code="ZEP" abbr="Soph" short="Sophonias" long="Sophonias" />
+  <book code="HAG" abbr="Hagg" short="Haggaeus" long="Haggaeus" />
+  <book code="ZEC" abbr="Zach" short="Zacharias" long="Zacharias" />
+  <book code="MAL" abbr="Mal" short="Malachias" long="Malachias" />
+  <book code="MAT" abbr="Matth" short="Evangelium auctore Matthaeo" long="Evangelium auctore Matthaeo" />
+  <book code="MRK" abbr="Marc" short="Evangelium auctore Marco" long="Evangelium auctore Marco" />
+  <book code="LUK" abbr="Luc" short="Evangelium auctore Luca" long="Evangelium auctore Luca" />
+  <book code="JHN" abbr="Ioh" short="Evangelium auctore Iohanne" long="Evangelium auctore Iohanne" />
+  <book code="ACT" abbr="Act" short="Acta apostolorum" long="Acta apostolorum" />
+  <book code="ROM" abbr="Rom" short="Pauli epistula ad Romanos" long="Pauli epistula ad Romanos" />
+  <book code="1CO" abbr="1 Cor" short="Pauli epistula I ad Corinthios" long="Pauli apostoli epistula prima ad Corinthios" />
+  <book code="2CO" abbr="2 Cor" short="Pauli epistula II ad Corinthios" long="Pauli apostoli epistula secunda ad Corinthios" />
+  <book code="GAL" abbr="Gal" short="Pauli epistula ad Galatas" long="Pauli apostoli epistula ad Galatas" />
+  <book code="EPH" abbr="Eph" short="Pauli epistula ad Ephesios" long="Pauli apostoli epistula ad Ephesios" />
+  <book code="PHP" abbr="Phil" short="Pauli epistula ad Philippenses" long="Pauli apostoli epistula ad Philippenses" />
+  <book code="COL" abbr="Col" short="Pauli epistula ad Colossenses" long="Pauli apostoli epistula ad Colossenses" />
+  <book code="1TH" abbr="1 Thess" short="Pauli epistula I ad Thessalonicenses" long="Pauli apostoli epistula prima ad Thessalonicenses" />
+  <book code="2TH" abbr="2 Thess" short="Pauli epistula II ad Thessalonicenses" long="Pauli apostoli epistula secunda ad Thessalonicenses" />
+  <book code="1TI" abbr="1 Tim" short="Pauli epistula I ad Timotheum" long="Pauli apostoli epistula prima ad Timotheum" />
+  <book code="2TI" abbr="2 Tim" short="Pauli epistula II ad Timotheum" long="Pauli apostoli epistula secunda ad Timotheum" />
+  <book code="TIT" abbr="Tit" short="Pauli epistula ad Titum" long="Pauli apostoli epistula ad Titum" />
+  <book code="PHM" abbr="Philem" short="Pauli epistula ad Philemonem" long="Pauli apostoli epistula ad Philemonem" />
+  <book code="JAS" abbr="Iac" short="Iacobi epistula" long="Iacobi apostoli epistula" />
+  <book code="1PE" abbr="1 Petr" short="Petri epistula I" long="Petri apostoli epistula prima" />
+  <book code="2PE" abbr="2 Petr" short="Petri epistula II" long="Petri apostoli epistula secunda" />
+  <book code="1JN" abbr="1 Ioh" short="Iohannis epistula I" long="Iohannis apostoli epistula prima" />
+  <book code="2JN" abbr="2 Ioh" short="Iohannis epistula II" long="Iohannis apostoli epistula secunda" />
+  <book code="3JN" abbr="3 Ioh" short="Iohannis epistula III" long="Iohannis apostoli epistula tertia" />
+  <book code="JUD" abbr="Iudae" short="Iudae epistula" long="Iudae apostoli epistula" />
+  <book code="HEB" abbr="Hebr" short="Epistula ad Hebraeos" long="Epistula ad Hebraeos" />
+  <book code="REV" abbr="Apoc" short="Apocalypsis" long="Apocalypsis Iohannis Theologi, hoc est, patefactio" />
+  <book code="TOB" abbr="Tob" short="Tobias" long="Tobias" />
+  <book code="JDT" abbr="Iudith" short="Iuditha" long="Iuditha" />
+  <book code="ESG" abbr="Est" short="Estera" long="Estera" />
+  <book code="WIS" abbr="Sap" short="Sapientia" long="Solomonis sapientia" />
+  <book code="SIR" abbr="Eccli" short="Ecclesiasticus" long="Ecclesiasticus, sive Sapientia Iosuae Sirachi filii" />
+  <book code="BAR" abbr="Bar" short="Baruchus" long="Baruchus" />
+  <book code="LJE" abbr="Ep Ier" short="Ieremiae epistula" long="Ieremiae epistula" />
+  <book code="1MA" abbr="1 Mach" short="Machabaeorum liber I" long="Machabaeorum liber I" />
+  <book code="2MA" abbr="2 Mach" short="Machabaeorum liber II" long="Machabaeorum liber II" />
+  <book code="1ES" abbr="3 Esd" short="Esdrae liber III" long="Esdrae liber III" />
+  <book code="2ES" abbr="4 Esd" short="Esdrae liber IV" long="Esdrae liber IV" />
+  <book code="XXA" abbr="Ioseph I" short="Historiae continuatio ex Iosepho I" long="Historiae continuatio ex Iosepho" />
+  <book code="XXB" abbr="Ioseph II" short="Historiae continuatio ex Iosepho II" long="Quae post Machabaeos gesta sunt" />
+  <book code="XXC" abbr="Delin" short="Delineatio rei publicae Iudaicae" long="Mosis institutio rei publicae ex Iosepho desumpta" />
+  <book code="XXD" abbr="Def" short="Castellionis defensio" long="Sebastiani Castellionis defensio suarum translationum Bibliorum, et maxime novi foederis" />
+  <book code="TDX" abbr="Ind" short="Index rerum et verborum" long="Index rerum et verborum" />
+  <book code="DAG" abbr="Dan" short="Daniel" long="Daniel" />
+</BookNames>

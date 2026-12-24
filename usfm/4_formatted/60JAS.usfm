@@ -1,0 +1,171 @@
+\id JAS Biblia sacra, Sebastiano Castellione interprete - 1697 edition, transcribed from page images, corrected, standardized and formatted
+\usfm 3.0
+\ide UTF-8
+\rem Source: Biblia sacra ex Sebastiani Castellionis interpretatione ... Frankfurt/Leipzig: Fritsch, 1697 (folio); MDZ bsb10212493, images 990, 991, 992, 993.
+\rem Standardized (stage 3) following docs/standardization-policy.md: modern spelling (Oxford Latin Dictionary families, Lewis & Short), i for j, u/v by sound, modern capitals, punctuation and quotation marks; no diacritics or ligatures.
+\h Iacobi epistula
+\toc1 Iacobi apostoli epistula
+\toc2 Iacobi epistula
+\toc3 Iac
+\mt1 Iacobi apostoli epistula
+\is Argumentum Athanasii in epistulam Iacobi
+\ip Ab auctoribus suis et ipsae nomina sortitae sunt Epistulae Catholicae. Hanc enim Iacobus ad dispersas duodecim tribus in Christum credentes scripsit.
+\ip Scripsit autem eam more et genere docendi, docens eas de temptationum discrimine, quaenam a Deo, quae vero ex proprio cuiusque mortalium corde sint, et quod non verbis tantum, sed et ipso opere ostendenda sit fides, quodque non auditores legis, sed factores iustificentur. Praecipit etiam de divitibus ne illi pauperibus in ecclesiis praeferantur, sed magis increpentur, tamquam superbi. Tandem, ubi afflictos consolatus et ad tolerantiam usque ad iudicis adventum servandum adhortatus est deque patientia, ex iis quae Iob acciderunt, admonuit, praecipit ut seniores vocentur ad aegrotos, studeaturque quomodo errantes ad veritatem convertantur, eo quod merces huius apud Dominum sit remissio peccatorum; atque ita terminat epistulam.
+\c 1
+\cd Disserit de patientia, de fide, de animi modestia ad divites. Deinde ostendit temptationes ad malum non ex Deo esse, cum omnis boni auctor sit. Qualiter recipiendus sit sermo vitae.
+\p
+\v 1 Iacobus, Dei et Domini Iesu Christi servus, duodecim tribubus ultro citroque dispersis salutem.
+\b
+\p
+\v 2 Summopere gaudendum existimate, fratres mei, cum in varias inciditis periclitationes,
+\v 3 \x - \xo 1:3 \xt Roman. 5:3.|link-href="ROM 5:3"\xt*\x*intellegentes fidei vestrae exploratione patientiam gigni.
+\v 4 Patientia autem perfectum opus habeat, ut perfecti integrique nulla re careatis.
+\v 5 Quod si quis vestrum sapientia caret, postulet a Deo, qui omnibus plane donat nec exprobrat, et ei donabitur.
+\v 6 Postulet autem cum fiducia, nihil dubitans. Qui enim dubitat, similis est fluctui maris ventis acto ac excito.
+\v 7 Neque vero se putet is homo quidquam a Domino impetraturum,
+\v 8 homo duplicis animi, in omnibus suis actionibus inconstans.
+\p
+\v 9 Glorietur autem frater humilis in sublimitate sua,
+\v 10 et dives in humilitate sua; nam ut herbae flos, sic peribit.
+\v 11 \x - \xo 1:11 \xt Esaia 40.|link-href="ISA 40"\xt*\x*Ut enim exortus cum ardore sol herbam arefacit eiusque et flos decidit et decora species interit, ita dives cum suis copiis marcescet.\f + \fr 1:11 \fq Cum suis copiis. \ft πορίαις, non πορείαις legendum videtur, ut divitis opes cum herbae flore comparentur, non itinera.\f*
+\p
+\v 12 \x - \xo 1:12 \xt Eccl. 14:18.|link-href="SIR 14:18"\xt*\x*Felix homo qui temptationem sustinet; approbatus enim vitae coronam accipiet, quam promisit Dominus suis amatoribus.
+\p
+\v 13 Nemo, dum temptatur, dicat a Deo temptari se; Deus enim nec malis umquam temptatur nec temptat ipse quemquam.
+\v 14 Sed a sua quisque cupiditate allectus ac inescatus temptatur.
+\v 15 Deinde cupiditas conceptum parit peccatum; peccatum porro perpetratum gignit mortem.
+\p
+\v 16 Nolite errare, mei fratres carissimi.
+\v 17 Omne bonum donum omneque perfectum munus superne est, descendens a Patre luminum, apud quem nulla est mutatio aut ulla conversionis \f a \fr 1:17 \ft species.\f*umbra.
+\v 18 Is consulto nos genuit \f b \fr 1:18 \ft evangelio.\f*veritatis oratione, ut essemus quaedam quasi primitiae suorum operum.
+\p
+\v 19 \x - \xo 1:19 \xt Prov. 17:27.|link-href="PRO 17:27"\xt*\x*Proinde, mei fratres carissimi, esto omnis homo ad audiendum celer, ad loquendum tardus, ad iram tardus.
+\v 20 Nam hominis ira divinae iustitiae non paret.
+\v 21 Quamobrem, fratres, omnibus vitiorum sordibus excrementisque depositis, comiter accipite sativum sermonem, qui vestras animas servare potest.
+\p
+\v 22 \x - \xo 1:22 \xt Rom. 2:13.|link-href="ROM 2:13"\xt*\x*Este autem ii qui sermoni pareatis, non eum dumtaxat audiatis; alioquin vos ipsos decipitis.
+\v 23 Nam si quis sermonem audit nec exsequitur, is perinde est ac si quis corporis sui faciem contempletur in speculo,
+\v 24 deinde se ipsum speculatus abeat ac protinus qualis sit obliviscatur.
+\v 25 \x - \xo 1:25 \xt Matt. 5.|link-href="MAT 5"\xt* \xt 1 Petr. 3.|link-href="1PE 3"\xt*\x*Qui vero in perfectam \f c \fr 1:25 \ft quae liberos facit.\f*libertatis legem penitus introspexerit et in ea manserit, is, qui non sit obliviosus auditor, sed operis effector, suo facto beatus erit.
+\p
+\v 26 Si quis sibi videtur esse religiosus apud vos neque tamen linguam suam frenat, sed animum suum fallit, huius vana est religio.
+\v 27 Religio pura et impolluta apud Deum et Patrem haec est: curam gerere pupillorum et viduarum in eorum calamitate et intaminatum se custodire a mundo.
+\c 2
+\cd Personarum acceptiones discrepare dicit a Christi fide, quam non satis est verbis profiteri, nisi et operibus misericordiae et caritatis praestemus eandem, Abrahae exemplo.
+\p
+\v 1 Fratres mei, nolite ita fidem habere in glorioso Domino nostro Iesu Christo collocatam, ut personarum habeatis rationem.
+\v 2 Nam si quis aureos gestans anulos, in veste splendida, in vestrum conventum ingrediatur eodemque intret etiam pauper in obsoleta veste,
+\v 3 et vos in eum qui vestem gestat splendidam intueamini eique dicatis: “Tu sede hic pulchre,” pauperi autem dicatis: “Tu istic sta aut hic sub meo subsellio sede,”
+\v 4 nonne \f a \fr 2:4 \ft personarum rationem habuistis et male iudicastis.\f*discrimen apud vos fecistis et male cogitantes iudices fuistis?
+\p
+\v 5 Audite, mei fratres carissimi: nonne Deus elegit huius mundi pauperes, fide divites heredesque regni, quod suis promisit amatoribus?
+\v 6 Et vos pauperem despicatui habetis? Nonne divites vobis imperant et iidem vos in ius trahunt?
+\v 7 Nonne iidem pulchro nomini maledicunt, a quo vos nuncupamini?
+\p
+\v 8 Si quidem legi paretis regiae, quae sic litteris est prodita: “Alterum ut te ipsum diligito,” recte facitis.
+\v 9 \x - \xo 2:9 \xt Gal. 5:14.|link-href="GAL 5:14"\xt* \xt Mat. 22:39.|link-href="MAT 22:39"\xt*\x*Sin personis indulgetis, peccatum committitis et a lege, ut qui contra eam faciatis, arguimini.
+\v 10 Qui enim, quamvis alioquin totam legem observet, tamen in uno delinquit, is omnibus tenetur.\f + \fr 2:10 \fq Qui in uno delinquit, is omnibus tenetur. \ft Hoc est, aeque damnatur ac si in omnibus deliquisset; nec ei prodest in aliis oboedivisse quominus eius peccati det poenas, nec possunt eius virtutes id abolere peccatum. Ut si quis regi fideliter servierit, si quid capitale committat, det severo regi poenas non minus quam si multa peccasset. Vide \+xt Ezech. 3|link-href="EZK 3"\+xt* et \+xt 33|link-href="EZK 33"\+xt*.\f*
+\v 11 Nam qui dixit: “Ne adulterato,” idem dixit: “Ne occidito.” Quod si non adulteras, sed occidis, contra legem committis.
+\p
+\v 12 Sic loquimini et sic agite ut libertatis lege iudicandi.
+\v 13 Nam iudicium erit inclemens in eum qui pietatem non exercuerit; at pietas \f b \fr 2:13 \ft iudicium non metuit, utpote innocentia tuta adversum poenas.\f*iudicio insultat.
+\p
+\v 14 Quae est utilitas, mei fratres, si quis se fidem habere dicat et opera non habeat? Num potest eum servare fides?
+\v 15 \x - \xo 2:15 \xt 1 Ioh. 3:17.|link-href="1JN 3:17"\xt*\x*Si frater aut soror nudi sint cottidianoque alimento destituti,
+\v 16 et eos vestrum aliquis bona cum pace abire calefierique et satiari iubeat nec eis detis quae corpus requirit, quid prodest?
+\v 17 Ita fides eiusmodi per se est, ut, si opera non habeat, mortua sit.
+\p
+\v 18 Itaque dicet aliquis: “Tu fidem habes, ego opera habeo; ostende mihi tuam fidem sine tuis operibus, ego tibi ex meis operibus fidem meam ostendam.”\f + \fr 2:18 \fl Fides sine operibus \fq Ostende mihi tuam fidem sine tuis operibus. \ft χωρὶς τῶν ἔργων recte legitur in quibusdam, et ita legit vetus, ut sit haec sententia: tu habes fidem, ut dicis; ego opera habeo. Fateor me, si fide carens opera habeam, non satis habere. Sed dico me, cum opera habeam, habere etiam fidem. Cum enim a fide proficiscantur opera, necesse est, in quo sint haec opera, in eodem esse fidem; alioquin unde proficiscerentur? At tu, qui fidem iactas et operibus cares, ne fidem quidem habes. Cum enim fides opera pariat et sine eis mortua sit, necesse est te, qui operibus careas, fide quoque carere. Alioquin ostende eam sine operibus. Non potes. Ergo ea nulla est, nisi adsint opera.\f*
+\v 19 Tu Deum unum esse credis; recte facis. Et daemones credunt atque horrent.
+\p
+\v 20 Vis autem intellegere, o homo vane, fidem sine operibus mortuam esse?
+\v 21 Abrahamus, parens ille noster, nonne operibus factus est iustus, Isaaco filio suo in ara libando?
+\v 22 \x - \xo 2:22 \xt Gen. 22:10|link-href="GEN 22:10"\xt* \xt et 15:6.|link-href="GEN 15:6"\xt* \xt Rom. 4:3.|link-href="ROM 4:3"\xt* \xt Gal. 3:6.|link-href="GAL 3:6"\xt*\x*Vides ut fides eius opera adiuverit utque operibus fides perfecta fuerit.
+\v 23 Atque ita comprobatum est scriptum illud quod sic habet: “Credidit Abrahamus Deo, idque ei iustitiae ductum est,” et Dei amicus est appellatus.
+\v 24 Videtis ergo operibus iustum reddi hominem, non solum fide.
+\p
+\v 25 \x - \xo 2:25 \xt Ios. 2:1.|link-href="JOS 2:1"\xt*\x*Itidem Rachaba meretrix, nonne operibus iustificata est, admissis nuntiis et alia via emissis?
+\v 26 Ut enim corpus absque spiritu mortuum est, ita fides sine operibus mortua est.
+\c 3
+\cd Ut doceat linguam homini Christiano esse coercendam fidei et caritatis sanctae repagulis, commoda et incommoda quae ab ea proveniunt ostendit et quid humana sapientia a caelesti distet.
+\p
+\v 1 \x - \xo 3:1 \xt Matth. 23.|link-href="MAT 23"\xt*\x*Nolite multi esse magistri, fratres mei, scientes \f a \fr 3:1 \ft Magistros, si suo officio non fungantur.\f*nos graviores esse poenas daturos.
+\v 2 Multa enim delinquimus omnes. Si quis in verbis non delinquit, is perfectus homo est, qui possit etiam totum frenare corpus.
+\s3 De lingua
+\m
+\v 3 Frenos quidem equorum oribus adhibemus, ut nobis pareant, eorumque totum corpus agimus.
+\v 4 Itemque tantae naves, tam vehementibus impulsae ventis, tantulo gubernaculo, quocumque vult gubernatoris impetus, aguntur.
+\v 5 Sic et lingua, quae parvum membrum est, magnas vires habet. En quantulus ignis quantam materiam incendit!
+\v 6 Et lingua ignis est, scelerum \f b \fr 3:6 \ft Fons et mater: ut si dicas scelerum mare, scelerum Oceanus.\f*mundus. Sic se habet in nostris membris lingua, totum corpus contaminans et aevi cursum inflammans et ipsa a gehenna inflammanda.\f + \fr 3:6 \fq Aevi cursum inflammans. \ft τροχός ‘rota’ est, a verbo τρέχειν ‘currere’. Hic ‘vitae orbis et cursus’ est; γένεσις autem proprie est ‘nativitas’ aut ‘origo’. Sed ut Hebraei ילדים sive בנים, hoc est ‘natos’ sive ‘filios’, vocant homines, ita hoc loco γένεσις pro hominis aetate dictum est, cum \+xt cap. 1|link-href="JAS 1"\+xt* pro corporis figura et statura positum sit, quae \+xt Matth. 6|link-href="MAT 6"\+xt* ἡλικία dicitur.\f*
+\p
+\v 7 Omnis enim et ferarum natura et volucrum serpentumque et aquatilium humano ingenio domatur domitaque est;
+\v 8 at linguam nemo potest hominum domare, effrenatum malum, mortifero refertam veneno.
+\p
+\v 9 Ea Deum et Patrem collaudamus, eadem homines exsecramur ad Dei similitudinem factos,
+\v 10 prodeunte ex eodem ore laudatione et exsecratione. Non decet, mei fratres, haec ita fieri.
+\v 11 Num fons ex eodem foramine dulci aqua manat et amara?
+\v 12 Potestne, mei fratres, aut ficus oleas aut vitis ficus edere? Sic nullus fons et salsam et dulcem aquam emittere.
+\p
+\v 13 Qui in vobis sapiens est et intellegens, ostendat bonis moribus sua opera cum sapientiae mansuetudine.
+\v 14 Quod si amaram invidiam et simultatem habetis in animo, nolite contra verum \f c \fr 3:14 \ft ita loqui, quasi istis vitiis careatis.\f*iactare vos atque mentiri.
+\v 15 Non ea est ista sapientia quae superne proficiscatur, sed terrestris, humana, daemoniaca.
+\v 16 Ubi enim invidia est et simultas, ibi est inconstantia omnisque vitiosa res.
+\p
+\v 17 At superne oriens sapientia primum casta est, deinde pacifica, aequa, obsequiosa, pietate bonisque referta fructibus, severa et minime simulatrix.
+\v 18 Fructus vero iustitiae in pace seritur colentibus pacem.
+\c 4
+\cd Enumerat incommoda quae ex carnis operibus proveniunt. Animi summissionem subiungit et repurgationem a superbia, detractione et ab oblivione propriae infirmitatis.
+\p
+\v 1 Unde apud vos bella et pugnae? Nonne hinc, ex vestris libidinibus, quae militant in vestris membris?
+\v 2 Concupiscitis nec obtinetis; invidetis et aemulamini nec assequi potestis; pugnatis et belligeratis; non obtinetis, quoniam non postulatis.
+\v 3 Postulatis et non adipiscimini, quia male postulatis, ut in vestras impendatis libidines.
+\p
+\v 4 O degeneres et viri et feminae, nescitis mundi amicitiam Dei esse inimicitias? Qui vult amicus esse mundi, inimicus efficitur Dei.\f + \fr 4:4 \fq Degeneres et viri et feminae. \ft μοιχοὶ καὶ μοιχαλίδες dixit, quomodo Christus, γενεὰ μοιχαλίς. “Quod vitiis indulgetis,” inquit, “estis amici mundi, qui in vitiis demersus est, atque ita degeneratis a Deo et estis eius inimici. At istud quidem non proficiscitur a Sancto Spiritu, qui maius conferre solet beneficium quam ut sit ad invidiam ceteraque quorum mentionem feci vitia pronus et ad ea inducat homines. Ab eo vos degeneratis, cum invidetis nec alios vobis excellere pati potestis, id quod non solum invidiae, sed etiam superbiae est. Superbis autem adversatur Deus; quamobrem summittite vos, ut vobis ille faveat.” Hic vides, lector, hunc locum, δι' ὃ λέγει ὁ θεὸς, etc. non frustra et in Graecis quibusdam et in Latino vetere esse additum. Pertinet enim ad id quod sequitur, ὑποτάγητε.\f*
+\v 5 An putatis illud inaniter esse litteris proditum? Scilicet ad invidiam propensus est is qui in vobis habitat, Spiritus?
+\v 6 \x - \xo 4:6 \xt 1 Petr. 5:5.|link-href="1PE 5:5"\xt*\x*\x - \xo 4:6 \xt Prov. 3:34.|link-href="PRO 3:34"\xt*\x*At maius confert beneficium. Itaque
+\q1 “Deus,” inquit ille, “et superbis adversatur
+\q2 et modestorum fautor est.”
+\p
+\v 7 Quamobrem parete Deo, resistite diabolo, et is vos fugiet.
+\v 8 \x - \xo 4:8 \xt Zachar. 1:3.|link-href="ZEC 1:3"\xt*\x*\x - \xo 4:8 \xt 2 Par. 15:2.|link-href="2CH 15:2"\xt*\x*Accedite Deum, et accedet vos. Purgate manus, o improbi, et animos lustrate.
+\v 9 Qui estis animo duplici, afflictate vos et lugete ac plorate. Risus vester in luctum convertatur et gaudium in maerorem.
+\v 10 \x - \xo 4:10 \xt 1 Petr. 5:6.|link-href="1PE 5:6"\xt*\x*Summittite vos Domino, et vos evehet.
+\p
+Nolite alius alii detrahere. Qui fratri detrahit fratremque suum damnat, legi detrahit legemque damnat.
+\v 11 Quod si legem damnas, non legis exsecutor es, sed condemnator.
+\v 12 \x - \xo 4:12 \xt Rom. 14:4.|link-href="ROM 14:4"\xt*\x*Unus est legislator atque iudex, qui et servare potest et perdere. Tu vero quis es qui alterum damnas?
+\p
+\v 13 Age iam, qui dicitis: “Hodie aut cras proficiscemur in illam urbem et illic unum annum agemus et mercabimur et lucrabimur,”\f + \fr 4:13 \fq Proficiscemur in illam urbem, etc. \ft Et hic πορευσόμεθα ceteraque per o parvum recte legit vetus. Nec enim reprehendendum est si quis dicat ‘eamus’. Sed si quis dicat ‘ibimus’, reprehendendus est, cum incertum sit ei quid sit futurum. Itaque addendum est ἐὰν θεὸς ἐπιτρέπῃ, ut loquitur Paulus ad Corinth., ‘si Deus permiserit’, ‘volente Deo’ et talia.\f*
+\v 14 cum nesciatis quid sit cras futurum. Qualis enim est vita vestra? Vapor est, qui paulisper exstat, deinde evanescit.
+\v 15 \x - \xo 4:15 \xt 1 Cor. 4:19.|link-href="1CO 4:19"\xt*\x*Cum dicere debeatis: “Si volet Dominus et si vivemus, hoc aut illud faciemus.”
+\v 16 Nunc in vestris insolentiis vos iactatis. Omnis eiusmodi iactantia prava est.
+\v 17 Ergo qui recte facere novit neque facit, is in vitio est.
+\c 5
+\cd Divini iudicii severitatem divitibus denuntiat, enumerata eorum superbia, ut pauperes, audientes divitum infelicem exitum, aequo animo afflictiones, ut Iob, etiam cum infirmantur, ferant.
+\p
+\v 1 Iam vero, o divites, plorate, eiulantes ob vestras miserias vobis eventuras.
+\v 2 Divitiae vestrae putruerunt; vestimenta vestra a tineis erosa sunt;
+\v 3 aurum et argentum aeruginosum, eorumque aerugo contra vos testimonium dicet vestrasque carnes ignis in morem consumet. Poenam vobis congessistis in ultimum tempus.
+\v 4 Merces ipsa mercenariorum qui vestros messuerunt agros, a vobis retenta, quiritatur, messorumque querelae in Domini armipotentis aures penetrarunt.
+\v 5 Luxuriastis ac lasciviistis in terris; genio indulsistis tamquam ad lanienae diem.
+\v 6 Condemnastis, occidistis insontes, vobis non resistentes.
+\p
+\v 7 Quamobrem durate, fratres, usque ad Domini adventum. Ipse agricola exspectat eximium terrae fructum, et quidem in eo durat, dum primorem serotinamque pluviam accipiat.
+\v 8 Durate vos quoque, roborate vestros animos; nam Domini adventus instat.
+\v 9 Nolite alius adversus alium gemere, fratres, ne damnemini. En iudex pro foribus adest.
+\p
+\v 10 Exemplum capite, fratres mei, tolerantiae ac patientiae, de vatibus, qui Domini nomine locuti sunt.
+\v 11 Equidem beatos iudicamus eos qui patiuntur. Iobi patientiam audivistis, et quem ei finem Dominus (quippe misericors et clemens) dederit, vidistis.
+\p
+\v 12 \x - \xo 5:12 \xt Matth. 5:34.|link-href="MAT 5:34"\xt*\x*Imprimis autem, mei fratres, ne iuratote neque caelum neque terram nec aliud ullum iusiurandum, sed \f a \fr 5:12 \ft simpliciter constanterque et vera affirmate et falsa negate.\f*esto eiusmodi sermo vester, ut ‘etiam’ sit ‘etiam’ et ‘non’ ‘non’, ne in simulationem cadatis.
+\p
+\v 13 Affligitur vestrum aliquis, supplicet. Laetus est quis, psallat.
+\v 14 Aegrotat vestrum aliquis, advocet ecclesiae seniores, qui eum in Domini nomine ungant oleo pro eoque supplicent,
+\v 15 et fidei supplicatio laborantem servabit, eumque allevabit Dominus, et si peccata commiserit, ignoscentur ei.
+\v 16 Confitemini invicem delicta et supplicate alius pro alio, ut sanemini. Multum valet efficitque iusti precatio.
+\p
+\v 17 \x - \xo 5:17 \xt 3 Reg. 17:1.|link-href="1KI 17:1"\xt*\x*\x - \xo 5:17 \xt Luc. 4:25.|link-href="LUK 4:25"\xt*\x*Elias homo erat iisdem quibus nos obnoxius, et tamen, cum precibus petiisset ne plueret, non pluit in terram per annos tres et sex menses.
+\v 18 \x - \xo 5:18 \xt 3 Reg. 18:1.|link-href="1KI 18:1"\xt*\x*Eodem rursum precato, et caelum dedit imbrem et terra suum fructum germinavit.
+\p
+\v 19 Fratres, si quis vestrum a vero aberraverit et eum quispiam revocaverit,
+\v 20 intellegat eum qui sontem ab erroris sui via revocaverit animam ex morte vindicasse \f b \fr 5:20 \ft in causa fuisse ut illi multa peccata ignoscantur.\f*multitudinemque texisse peccatorum.

@@ -1,0 +1,101 @@
+\id 2PE Biblia sacra, Sebastiano Castellione interprete - 1697 edition, transcribed from page images, corrected, standardized and formatted
+\usfm 3.0
+\ide UTF-8
+\rem Source: Biblia sacra ex Sebastiani Castellionis interpretatione ... Frankfurt/Leipzig: Fritsch, 1697 (folio); MDZ bsb10212493, images 996, 997, 998.
+\rem Standardized (stage 3) following docs/standardization-policy.md: modern spelling (Oxford Latin Dictionary families, Lewis & Short), i for j, u/v by sound, modern capitals, punctuation and quotation marks; no diacritics or ligatures.
+\h Petri epistula II
+\toc1 Petri apostoli epistula secunda
+\toc2 Petri epistula II
+\toc3 2 Petr
+\mt1 Petri apostoli epistula secunda
+\is Argumentum Athanasii in epistulam posteriorem Petri
+\ip Pari modo et ista, ab eodem conscripta, eiusdem nomen praefert. Nam idem Petrus et hanc ad eos scripsit qui iam crediderant. Est autem haec epistula refricatio priorum. Cum enim cognovisset cito futuram corporis sui resolutionem, diligenter hoc egit ut omnes admonerentur eorum de quibus antea per evangelii doctrinam erant instructi.
+\ip Et primum quidem de fide disserit et ostendit quod a prophetis illa sit annuntiata et quod prophetiae de salvatore non sint humanae, sed a Deo praenuntiatae. Deinde denuntiat illis ne seductores attendant, illorum perditionem futuram praedicens, quemadmodum et de angelis transgressoribus poena sumpta est. Significat autem hac epistula futuros dies quibus illusores passim circuituri sint conaturique ut aliquos seducant, dicentes quod inaniter a nobis praedicatur adventus servatoris futurus, eo quod is, cum semper praedicatur, nondum tum venerit. Ab his igitur abstinere praecipit, docens ne morae gratia animum despondeamus, propterea quod nihil tarditatis universum tempus gignat apud Dominum, uno die instar mille annorum exsistente et mille annis instar unius diei. Affirmat simul et declarat cito futurum Domini diem, praecipitque omnibus ut ad illius adventum parati sint in bonis operibus, et amplectantur quae ab apostolo Paulo scripta sunt, nec aures accommodent his qui ea calumniantur, quandoquidem iidem et universas divinas scripturas calumnientur. Postquam igitur quosvis admonuit ac docuit ut ista futura sciant, hortatur ne quisquam a fideli scopo aberret, atque ita finit epistulam.
+\c 1
+\cd Postquam Dei bonitatem et fidei bona commemoravit, sanctitatem vitae illis commendat; et, quo plus ponderis habeat monitio, se iam morti vicinum indicat. Insuper etiam oculatum testem se esse asserit.
+\p
+\v 1 Simon Petrus, Iesu Christi servus et apostolus, iis qui parem nostrae fidem per Dei nostri et servatoris Iesu Christi iustitiam sortiti sunt,
+\v 2 gratiam et pacem plurimam dicit in Dei et Iesu Domini nostri cognitione,
+\v 3 ut \f a \fr 1:3 \ft Dei.\f*cuius divina potentia omnia nobis ad vitam et pietatem largita sit per \f b \fr 1:3 \ft Christi.\f*eius cognitionem qui nos sua gloria et virtute vocavit,
+\v 4 propter \f c \fr 1:4 \ft Christum.\f*quem \f d \fr 1:4 \ft Pater.\f*ille nos eximiis maximisque promissis donavit, ut per ea fiatis divinae participes naturae et mundanam cupiditatis corruptelam effugiatis.
+\b
+\p
+\v 5 Vos vero in hoc omni studio incumbite, acquirentes in fide vestra virtutem, in virtute scientiam,
+\v 6 in scientia temperantiam, in temperantia patientiam, in patientia pietatem,
+\v 7 in pietate fraternum amorem, in amore fraterno caritatem.
+\v 8 Haec enim si in vobis inerunt et abundabunt, non otiosos vos aut inertes efficient ad Domini nostri Iesu Christi cognitionem.
+\v 9 Cui vero non adsunt haec, caecus est, caecutiens, oblivione captus expiationis veterum suorum peccatorum.
+\p
+\v 10 Proinde magis studete, fratres, recte factis ratum efficere vestri vocatum ac electionem. Haec enim facientes numquam delinquetis.
+\v 11 Ita enim vobis large suppetet aditus ad aeternum Domini nostri servatorisque Iesu Christi regnum.
+\p
+\v 12 Itaque non neglegam vos semper de his commonefacere, quamquam gnaros et in praesenti veritate fixos.
+\v 13 Verumtamen aequum esse iudico, quamdiu sum in hoc \f a \fr 1:13 \ft corpore.\f*domicilio, excitare vos admonitione,
+\v 14 sciens brevi fore ut meum domicilium deponam, quemadmodum mihi Dominus noster Iesus Christus significavit.
+\v 15 Verum dabo operam ut vos post meum discessum assiduam horum mentionem facere valeatis.
+\p
+\v 16 \f f \fr 1:16 \ft cum sapientiae specie fictas.\f*Non enim sciolas secuti fabulas, potentiam vobis et adventum Domini nostri Iesu Christi declaravimus, sed ipsi eius maiestatem contemplati,
+\v 17 \x - \xo 1:17 \xt Matt. 3:17.|link-href="MAT 3:17"\xt*\x*quippe qui a Deo Patre honorem acceperit et gloriam, voce delata ad eum huiusmodi a \f g \fr 1:17 \ft a glorioso Deo.\f*magnifica gloria.
+\v 18 Hanc nos vocem audivimus de caelo delatam, cum una cum eo essemus in sacro monte: “Hic est meus carissimus Filius, in quo me oblecto.”
+\p
+\v 19 \x - \xo 1:19 \xt 2 Tim. 3:16.|link-href="2TI 3:16"\xt*\x*Adde quod habemus \f h \fr 1:19 \ft scil. ad persuadendum hominibus Christum.\f*firmiorem fatidicum sermonem, in quem recte facitis quod estis intenti, tamquam in lucentem in obscuro loco lucernam, donec dies illucescat et lucifer oriatur in cordibus vestris,
+\v 20 dum tamen hoc primum intellegatis: nullum fatidicum scriptum privatae explanationis esse.
+\v 21 Non enim hominis voluntate editum est umquam oraculum, sed Sancti Spiritus instinctu locuti sunt homines divini.
+\c 2
+\esb
+\p Exponit cur haec monuerit superius, nimirum propter falsos doctores, quorum nefandas artes ac interitum describit. Brutis animalibus et fontibus sine aqua eos comparat, quod homines Deo consecratos ad pristinam immunditiem retrahant.
+\esbe
+\p
+\v 1 Fuerunt autem et falsi vates in populo, ut etiam in vobis erunt falsi magistri, qui perniciosas sectas introducent, vindicemque suum erum abnegantes, celerem sibi perniciem conciliabunt.
+\v 2 Eorumque perniciem multi subsequentur, per quos veri institutio male audiet,
+\v 3 quique vos per avaritiam ficticiis verbis nundinabuntur; quorum supplicium iam diu non otiatur neque pernicies dormitat.
+\p
+\v 4 Nam si Deus angelis qui peccaverant non pepercit, quin eos in tartarearum tenebrarum catenas praecipitatos coniecit ad iudicium custodiendos;\f + \fr 2:4 \fq Nam si Deus angelis, etc. \ft Imperfecta oratio. Nihil enim sequitur quod voci ‘si’ respondeat, quasi auctore post enumerata tot exempla oblito. Sed in eo propterea nihil est incommodi, quod facile intellegitur haec sententia: si Deus illis non pepercit, ne istis quidem parcet.\f*
+\v 5 \x - \xo 2:5 \xt Gen. 7:1.|link-href="GEN 7:1"\xt*\x*et antiquo generi adeo non pepercit, ut, octavo Noa iustitiae praecone conservato, impiorum generi diluvium invexerit;
+\v 6 \x - \xo 2:6 \xt Gen. 19:13.|link-href="GEN 19:13"\xt*\x*et Sodomorum Gomorraeque urbes in cinerem redactas eversione punivit, documentum statuens eorum qui impii essent futuri;
+\v 7 et iustum Lotum, qui a libidinosis nefariorum moribus vexabatur, tutatus est.
+\v 8 Nam iustus ille inter eos habitans, iustum \f a \fr 2:8 \ft animum cruciabat, hoc est, ei cruciabatur animus.\f*animum noctes et dies scelestorum operum et aspectu cruciabat et auditu.
+\v 9 Scit Dominus et pios ex periculis eripere et iniustos ad iudicii diem cruciandos custodire,
+\v 10 maxime qui corpori obsequentes in obscenis cupiditatibus degunt dominatumque contemnunt, audaces, insolentes, qui de dignitatibus maledicere non horrent,
+\v 11 \f b \fr 2:11 \ft Vide Iudae epist. de Mosis corpore.\f*cum angeli, viribus et potestate maiores, non ferant contra eos apud Dominum maledicam sententiam.
+\p
+\v 12 At isti, similes animalibus rationis expertibus, naturaliter in praedam interitumque natis, de \f c \fr 2:12 \ft religione Christiana.\f*eis quae ignorant maledicunt, in sua corruptela perituri
+\v 13 et iniustitiae praemium laturi, qui voluptatem in cottidianis ponant deliciis, labes et maculae, qui de vobis \f d \fr 2:13 \ft putantes vos errare, cum errent ipsi.\f*in suis erroribus convivantes iocantur,
+\v 14 oculos habentes degeneris perpetuique peccati plenos, inescantes infirmas animas, animum rapinis exercitatum habentes, homines intestabiles,\f + \fr 2:14 \fq Degeneris perpetuique peccati plenos. \ft ‘Degener peccatum’ vocat, hominum degenerum. ἀκαταπαύστου autem in genetivo recte legit vetus, et ita habet exemplar Colinaei.\f*
+\v 15 \x - \xo 2:15 \xt Num. 22:25.|link-href="NUM 22:25"\xt*\x*qui relicta recta via errant, Balaami Bosoris filii viam secuti, qui sceleris praemium amavit suique criminis convictus est.
+\v 16 Iumentum mutum, humana voce locutum, inhibuit vatis amentiam.
+\p
+\v 17 \x - \xo 2:17 \xt Iudae 12,13.|link-href="JUD 1:12-13"\xt*\x*Ii sunt fontes aridi, actae procella nubes, quibus tenebrarum caligo sempiterna reservatur.
+\v 18 Nam praetumida vanaque loquendo inescant libidinosi corporis cupiditatibus eos qui propemodum effugerant eos qui in errore versantur,\f + \fr 2:18 \fq Libidinosi corporis. \ft σαρκὸς ἀσελγείας, ‘corporis libidinis’, legendum puto. Alioquin parum quadrat, si ἀσελγείαις legas in dativo plurali. Tale est quod legitur in Epistula Iudae, σαρκὸς ἑτέρας, pro ἑταίρας.\f*\f + \fr 2:18 \fq Propemodum effugerant. \ft ὀλίγως et Colinaei exemplar habet et legit vetus. Quod si ὄντως mavis (ut est in aliis), sic interpretare: ‘qui vere effugissent’.\f*
+\v 19 \x - \xo 2:19 \xt Iohan. 1:24.|link-href="JHN 1:24"\xt*\x*libertatem eis pollicentes, ipsi servi interitus. Siquidem quo quis victus est, ei emancipatus est.
+\v 20 \x - \xo 2:20 \xt Hebr. 6:4.|link-href="HEB 6:4"\xt*\x*Si enim, ex mundanis foeditatibus Domini et servatoris Iesu Christi cognitione elapsi, iisdem rursus implicati vincuntur, fit eorum posterior condicio priore deterior.
+\v 21 Satius enim fuisset eis iustitiae viam non cognovisse quam, ea cognita, a tradita sibi sancta disciplina retro recessisse.
+\v 22 \x - \xo 2:22 \xt Prov. 26:11.|link-href="PRO 26:11"\xt*\x*Eisque accidit quod est in illo vero proverbio: “Canis ad suum vomitum regressus, et lota sus ad caeni volutabrum.”
+\c 3
+\esb
+\p Ostendit non frustra haec repeti, quia saepius excitandi sint ob periculum quod ab illusoribus illis impendet. Itaque pios monet ne ex carnis sensu diem Domini metiantur, sed quasi praesentem sibi statuant. In qua doctrina Paulum facit sibi socium et suffragatorem.
+\esbe
+\p
+\v 1 Has iam alteras vobis, carissimi, scribo litteras, in quibus vestram sinceram mentem admonitione excito,
+\v 2 ut vetera dicta sanctorum vatum et nostram, qui Domini servatorisque legati sumus, disciplinam recordemini,
+\v 3 hoc imprimis scientes: venturos esse postremis temporibus illusores, suis cupiditatibus obsequentes,
+\v 4 \x - \xo 3:4 \xt 1 Tim. 4:1.|link-href="1TI 4:1"\xt* \xt 2 Tim. 2:1.|link-href="2TI 2:1"\xt* \xt Iuda 1:18.|link-href="JUD 1:18"\xt* \xt Ezech. 12:25.|link-href="EZK 12:25"\xt*\x*qui dicant: “Ubi est eius promissus adventus? Nam ex quo maiores obdormiverunt, omnia eodem in statu manent ab orbe condito.”
+\v 5 Illud enim eos volentes praeterit: caelos olim terramque et ex aqua et in aqua Dei iussu constitisse,\f + \fr 3:5 \fq Caelos olim terramque et ex aqua et in aqua constitisse. \ft Hoc est, tantam fuisse aquae eluvionem ut et caelum, hoc \fl Diluvium \ft est aer, et terra nihil aliud essent quam aqua, hoc est, aqua summergerentur, adeo ut sola aqua exstaret; quod Sibylla sic dixit: “Nabit humus, nabunt montes, innabit et aether; omnia pontus erit, corrumpet et omnia pontus.” δι' ὕδατος dixit pro ἐν ὕδατι, sicut et nos alibi de διὰ scripsimus; et Latine ‘per montes’ idem est quod ‘in montibus’. συνεστῶσα participium repetendum est, ut sint οὐρανοὶ, συνεστῶτες et γῆ συνεστῶσα. Atque hoc verbum pro ‘esse’ positum est, ut apud Ciceronem De amicitia ‘constare’ verbum sic ponitur: “Quae in omni rerum natura totoque mundo constarent, ea contrahere amicitiam, dissipare discordiam.” δι' ὧν, ‘quibus rebus’, hoc est, qua eluvione.\f*
+\v 6 quibus rebus illius temporis mundus aqua inundatus perierit.\f + \fr 3:6 \fq Illius temporis mundus. \ft Hoc est, homines et cetera animalia. Est autem haec Petri argumentatio: putabunt impii homines semper duraturum hunc rerum statum, sicut semper idem videtur fuisse. Sed nec idem semper fuit nec idem semper erit; nam aliquando et aqua periit mundus et idem igni peribit.\f*
+\v 7 Item qui nunc sunt caeli et terra, eodem eius iussu condita reservantur igni ad iudicii et impiorum hominum exitii diem.
+\p
+\v 8 \x - \xo 3:8 \xt Psal. 90:4.|link-href="PSA 90:4"\xt*\x*Hoc autem unum ne lateat vos, carissimi: unum diem apud Dominum perinde esse ac mille annos et mille annos perinde ac unum diem.
+\v 9 \x - \xo 3:9 \xt Rom. 2.|link-href="ROM 2"\xt* \xt 1 Tim. 2:4.|link-href="1TI 2:4"\xt* \xt 1 Thess. 5:2.|link-href="1TH 5:2"\xt* \xt Apoc. 3:3.|link-href="REV 3:3"\xt*\x*Non tardat Dominus promissum, ut nonnulli tarditatem interpretantur, sed lentus est erga nos, nolens quemquam perire, sed omnes ad sanitatem redire.
+\p
+\v 10 Veniet autem Domini dies ut fur noctu, in qua caeli perniciter interibunt, elementa ardentia dissolventur, et tellus et quae sunt in ea res conflagrabunt.
+\p
+\v 11 Quod cum sint haec omnia dissipanda, quales decet esse vos in sanctis moribus ac pietatibus, exspectantes properantesque diei adventum Dei,
+\v 12 \x - \xo 3:12 \xt Apoc. 21:1.|link-href="REV 21:1"\xt*\x*per quam et caeli incendio peribunt et elementa ardentia consumentur?
+\v 13 Novos autem caelos terramque novam ex eius promisso exspectamus, in quibus habitet iustitia.
+\p
+\v 14 Quapropter, carissimi, his exspectandis date operam ut ei impolluti inculpatique cum pace reperiamini,
+\v 15 et Domini nostri lentitudinem pro salute ducite, quemadmodum noster carissimus frater Paulus, pro ea qua donatus est sapientia, vobis scripsit,
+\v 16 ut in omnibus epistulis, de hisce rebus in eis loquens. In quibus insunt obscura quaedam, quae indocti infirmique, ut et cetera scripta, in suam perniciem detorquent.
+\p
+\v 17 Vos igitur, carissimi, id praecognoscentes, cavete ne in nefariorum errorem abducti excidatis ex vestra firmitate.
+\v 18 Et crescite in beneficio ac cognitione Domini nostri servatorisque Iesu Christi, cui gloria et nunc et in diem sempiternam. Amen.
