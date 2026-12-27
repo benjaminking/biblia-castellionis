@@ -69,6 +69,19 @@ git diff --no-index --word-diff usfm/1_transcribed/46ROM.usfm usfm/2_corrected/4
 
 The `\id` line of each file shows which stage the file belongs to. In 2_corrected it ends "transcribed from page images and corrected"; in 4_formatted, "corrected, standardized and formatted".
 
+## PDFs
+
+[pdf/4_formatted/](pdf/4_formatted/) holds 4_formatted typeset for reading on screen (A4, LuaLaTeX): one PDF for each
+USFM file, with the same name (`01GEN.pdf`), and three that join them in the order of the volume:
+- `Bible.pdf`, the whole volume, with the *Ordo librorum* as its table of contents: each entry is a link to its book,
+  and the page numbers are this PDF's pages;
+- `OldTestament.pdf` and `NewTestament.pdf`, each with its half of the *Ordo librorum*.
+
+Scripture is set in two columns, with the margin's cross-references and topic notes beside them. Castellio's notes
+are footnotes, and a long one runs on to the next page. The three notes too long for any page's foot (Romans 9:12,
+Deuteronomy 33:2, Psalm 68:2) are set at the end of their books, marked with a dagger (†) that links to them.
+`A0FRT.pdf` leaves out the *Ordo librorum*, which is in `Bible.pdf`.
+
 ## Files
 
 Each file is named with its Paratext book number and USFM book code (`46ROM.usfm`). Sorted by
