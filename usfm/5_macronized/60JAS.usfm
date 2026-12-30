@@ -1,0 +1,171 @@
+\id JAS Biblia sacra, Sebastiano Castellione interprete - 1697 edition, transcribed from page images, corrected, standardized and formatted
+\usfm 3.0
+\ide UTF-8
+\rem Source: Biblia sacra ex Sebastiani Castellionis interpretatione ... Frankfurt/Leipzig: Fritsch, 1697 (folio); MDZ bsb10212493, images 990, 991, 992, 993.
+\rem Standardized (stage 3) following docs/standardization-policy.md: modern spelling (Oxford Latin Dictionary families, Lewis & Short), i for j, u/v by sound, modern capitals, punctuation and quotation marks; no diacritics or ligatures.
+\h Iacōbī epistula
+\toc1 Iacōbī apostolī epistula
+\toc2 Iacōbī epistula
+\toc3 Iac
+\mt1 Iacōbī apostolī epistula
+\is Argūmentum Athanāsiī in epistulam Iacōbī
+\ip Ab auctōribus suīs et ipsae nōmina sortītae sunt Epistulae Catholicae. Hanc enim Iacōbus ad dispersās duodecim tribūs in Chrīstum crēdentēs scrīpsit.
+\ip Scrīpsit autem eam mōre et genere docendī, docēns eās dē temptātiōnum discrīmine, quaenam ā Deō, quae vērō ex propriō cuiusque mortālium corde sint, et quod nōn verbīs tantum, sed et ipsō opere ostendenda sit fidēs, quodque nōn audītōrēs lēgis, sed factōrēs iūstificentur. Praecipit etiam dē dīvitibus nē illī pauperibus in ecclēsiīs praeferantur, sed magis increpentur, tamquam superbī. Tandem, ubi afflīctōs cōnsōlātus et ad tolerantiam usque ad iūdicis adventum servandum adhortātus est dēque patientiā, ex iīs quae Iōb accidērunt, admonuit, praecipit ut seniōrēs vocentur ad aegrōtōs, studeāturque quōmodo errantēs ad vēritātem convertantur, eō quod mercēs huius apud Dominum sit remissiō peccātōrum; atque ita terminat epistulam.
+\c 1
+\cd Disserit dē patientiā, dē fidē, dē animī modestiā ad dīvitēs. Deinde ostendit temptātiōnēs ad malum nōn ex Deō esse, cum omnis bonī auctor sit. Quāliter recipiendus sit sermō vītae.
+\p
+\v 1 Iacōbus, Deī et Dominī Iēsū Chrīstī servus, duodecim tribubus ultrō citrōque dispersīs salūtem.
+\b
+\p
+\v 2 Summopere gaudendum exīstimāte, frātrēs meī, cum in variās inciditis perīclitātiōnēs,
+\v 3 \x - \xo 1:3 \xt Roman. 5:3.|link-href="ROM 5:3"\xt*\x*intellegentēs fideī vestrae explōrātiōne patientiam gignī.
+\v 4 Patientia autem perfectum opus habeat, ut perfectī integrīque nūllā rē careātis.
+\v 5 Quod sī quis vestrum sapientiā caret, postulet ā Deō, quī omnibus plānē dōnat nec exprobrat, et eī dōnābitur.
+\v 6 Postulet autem cum fīdūciā, nihil dubitāns. Quī enim dubitat, similis est flūctuī maris ventīs āctō ac excitō.
+\v 7 Neque vērō sē putet is homō quidquam ā Dominō impetrātūrum,
+\v 8 homō duplicis animī, in omnibus suīs āctiōnibus incōnstāns.
+\p
+\v 9 Glōriētur autem frāter humilis in sublīmitāte suā,
+\v 10 et dīves in humilitāte suā; nam ut herbae flōs, sīc perībit.
+\v 11 \x - \xo 1:11 \xt Esāiā 40.|link-href="ISA 40"\xt*\x*Ut enim exortus cum ārdōre sōl herbam ārefacit eiusque et flōs dēcidit et decōra speciēs interit, ita dīves cum suīs cōpiīs marcēscet.\f + \fr 1:11 \fq Cum suīs cōpiīs. \ft πορίαις, nōn πορείαις legendum vidētur, ut dīvitis opēs cum herbae flōre comparentur, nōn itinera.\f*
+\p
+\v 12 \x - \xo 1:12 \xt Eccl. 14:18.|link-href="SIR 14:18"\xt*\x*Fēlīx homō quī temptātiōnem sustinet; approbātus enim vītae corōnam accipiet, quam prōmīsit Dominus suīs amātōribus.
+\p
+\v 13 Nēmō, dum temptātur, dīcat ā Deō temptārī sē; Deus enim nec malīs umquam temptātur nec temptat ipse quemquam.
+\v 14 Sed ā suā quisque cupiditāte allectus ac inēscātus temptātur.
+\v 15 Deinde cupiditās conceptum parit peccātum; peccātum porrō perpetrātum gignit mortem.
+\p
+\v 16 Nōlīte errāre, meī frātrēs cārissimī.
+\v 17 Omne bonum dōnum omneque perfectum mūnus supernē est, dēscendēns ā Patre lūminum, apud quem nūlla est mūtātiō aut ūlla conversiōnis \f a \fr 1:17 \ft speciēs.\f*umbra.
+\v 18 Is cōnsultō nōs genuit \f b \fr 1:18 \ft ēvangeliō.\f*vēritātis ōrātiōne, ut essēmus quaedam quasi prīmitiae suōrum operum.
+\p
+\v 19 \x - \xo 1:19 \xt Prov. 17:27.|link-href="PRO 17:27"\xt*\x*Proinde, meī frātrēs cārissimī, estō omnis homō ad audiendum celer, ad loquendum tardus, ad īram tardus.
+\v 20 Nam hominis īra dīvīnae iūstitiae nōn pāret.
+\v 21 Quamobrem, frātrēs, omnibus vitiōrum sordibus excrēmentīsque dēpositīs, cōmiter accipite satīvum sermōnem, quī vestrās animās servāre potest.
+\p
+\v 22 \x - \xo 1:22 \xt Rom. 2:13.|link-href="ROM 2:13"\xt*\x*Este autem iī quī sermōnī pāreātis, nōn eum dumtaxat audiātis; aliōquin vōs ipsōs dēcipitis.
+\v 23 Nam sī quis sermōnem audit nec exsequitur, is perinde est ac sī quis corporis suī faciem contemplētur in speculō,
+\v 24 deinde sē ipsum speculātus abeat ac prōtinus quālis sit oblīvīscātur.
+\v 25 \x - \xo 1:25 \xt Matt. 5.|link-href="MAT 5"\xt* \xt 1 Petr. 3.|link-href="1PE 3"\xt*\x*Quī vērō in perfectam \f c \fr 1:25 \ft quae līberōs facit.\f*lībertātis lēgem penitus intrōspexerit et in eā mānserit, is, quī nōn sit oblīviōsus audītor, sed operis effector, suō factō beātus erit.
+\p
+\v 26 Sī quis sibi vidētur esse religiōsus apud vōs neque tamen linguam suam frēnat, sed animum suum fallit, huius vāna est religiō.
+\v 27 Religiō pūra et impollūta apud Deum et Patrem haec est: cūram gerere pūpillōrum et viduārum in eōrum calamitāte et intāminātum sē custōdīre ā mundō.
+\c 2
+\cd Persōnārum acceptiōnēs discrepāre dīcit ā Chrīstī fidē, quam nōn satis est verbīs profitērī, nisi et operibus misericordiae et cāritātis praestēmus eandem, Ābrahae exemplō.
+\p
+\v 1 Frātrēs meī, nōlīte ita fidem habēre in glōriōsō Dominō nostrō Iēsū Chrīstō collocātam, ut persōnārum habeātis ratiōnem.
+\v 2 Nam sī quis aureōs gestāns ānulōs, in veste splendidā, in vestrum conventum ingrediātur eōdemque intret etiam pauper in obsolētā veste,
+\v 3 et vōs in eum quī vestem gestat splendidam intueāminī eīque dīcātis: “Tū sedē hīc pulchrē,” pauperī autem dīcātis: “Tū istīc stā aut hīc sub meō subselliō sedē,”
+\v 4 nōnne \f a \fr 2:4 \ft persōnārum ratiōnem habuistis et male iūdicāstis.\f*discrīmen apud vōs fēcistis et male cōgitantēs iūdicēs fuistis?
+\p
+\v 5 Audīte, meī frātrēs cārissimī: nōnne Deus ēlēgit huius mundī pauperēs, fidē dīvitēs hērēdēsque rēgnī, quod suīs prōmīsit amātōribus?
+\v 6 Et vōs pauperem dēspicātuī habētis? Nōnne dīvitēs vōbīs imperant et iīdem vōs in iūs trahunt?
+\v 7 Nōnne iīdem pulchrō nōminī maledīcunt, ā quō vōs nuncupāminī?
+\p
+\v 8 Sī quidem lēgī pārētis rēgiae, quae sīc litterīs est prōdita: “Alterum ut tē ipsum dīligitō,” rēctē facitis.
+\v 9 \x - \xo 2:9 \xt Gal. 5:14.|link-href="GAL 5:14"\xt* \xt Mat. 22:39.|link-href="MAT 22:39"\xt*\x*Sīn persōnīs indulgētis, peccātum committitis et ā lēge, ut quī contrā eam faciātis, arguiminī.
+\v 10 Quī enim, quamvīs aliōquin tōtam lēgem observet, tamen in ūnō dēlinquit, is omnibus tenētur.\f + \fr 2:10 \fq Quī in ūnō dēlinquit, is omnibus tenētur. \ft Hoc est, aequē damnātur ac sī in omnibus dēlīquisset; nec eī prōdest in aliīs oboedīvisse quōminus eius peccātī det poenās, nec possunt eius virtūtēs id abolēre peccātum. Ut sī quis rēgī fidēliter servierit, sī quid capitāle committat, det sevērō rēgī poenās nōn minus quam sī multa peccāsset. Vidē \+xt Ezech. 3|link-href="EZK 3"\+xt* et \+xt 33|link-href="EZK 33"\+xt*.\f*
+\v 11 Nam quī dīxit: “Nē adulterātō,” īdem dīxit: “Nē occīditō.” Quod sī nōn adulterās, sed occīdis, contrā lēgem committis.
+\p
+\v 12 Sīc loquiminī et sīc agite ut lībertātis lēge iūdicandī.
+\v 13 Nam iūdicium erit inclēmēns in eum quī pietātem nōn exercuerit; at pietās \f b \fr 2:13 \ft iūdicium nōn metuit, utpote innocentiā tūta adversum poenās.\f*iūdiciō īnsultat.
+\p
+\v 14 Quae est ūtilitās, meī frātrēs, sī quis sē fidem habēre dīcat et opera nōn habeat? Num potest eum servāre fidēs?
+\v 15 \x - \xo 2:15 \xt 1 Ioh. 3:17.|link-href="1JN 3:17"\xt*\x*Sī frāter aut soror nūdī sint cottīdiānōque alimentō dēstitūtī,
+\v 16 et eōs vestrum aliquis bonā cum pāce abīre calefierīque et satiārī iubeat nec eīs dētis quae corpus requīrit, quid prōdest?
+\v 17 Ita fidēs eiusmodī per sē est, ut, sī opera nōn habeat, mortua sit.
+\p
+\v 18 Itaque dīcet aliquis: “Tū fidem habēs, ego opera habeō; ostende mihi tuam fidem sine tuīs operibus, ego tibi ex meīs operibus fidem meam ostendam.”\f + \fr 2:18 \fl Fidēs sine operibus \fq Ostende mihi tuam fidem sine tuīs operibus. \ft χωρὶς τῶν ἔργων rēctē legitur in quibusdam, et ita legit vetus, ut sit haec sententia: tū habēs fidem, ut dīcis; ego opera habeō. Fateor mē, sī fidē carēns opera habeam, nōn satis habēre. Sed dīcō mē, cum opera habeam, habēre etiam fidem. Cum enim ā fidē proficīscantur opera, necesse est, in quō sint haec opera, in eōdem esse fidem; aliōquin unde proficīscerentur? At tū, quī fidem iactās et operibus carēs, nē fidem quidem habēs. Cum enim fidēs opera pariat et sine eīs mortua sit, necesse est tē, quī operibus careās, fidē quoque carēre. Aliōquin ostende eam sine operibus. Nōn potes. Ergō ea nūlla est, nisi adsint opera.\f*
+\v 19 Tū Deum ūnum esse crēdis; rēctē facis. Et daemonēs crēdunt atque horrent.
+\p
+\v 20 Vīs autem intellegere, ō homō vāne, fidem sine operibus mortuam esse?
+\v 21 Ābrahamus, parēns ille noster, nōnne operibus factus est iūstus, Isaacō fīliō suō in ārā lībandō?
+\v 22 \x - \xo 2:22 \xt Gen. 22:10|link-href="GEN 22:10"\xt* \xt et 15:6.|link-href="GEN 15:6"\xt* \xt Rom. 4:3.|link-href="ROM 4:3"\xt* \xt Gal. 3:6.|link-href="GAL 3:6"\xt*\x*Vidēs ut fidēs eius opera adiūverit utque operibus fidēs perfecta fuerit.
+\v 23 Atque ita comprobātum est scrīptum illud quod sīc habet: “Crēdidit Ābrahamus Deō, idque eī iūstitiae ductum est,” et Deī amīcus est appellātus.
+\v 24 Vidētis ergō operibus iūstum reddī hominem, nōn sōlum fidē.
+\p
+\v 25 \x - \xo 2:25 \xt Ios. 2:1.|link-href="JOS 2:1"\xt*\x*Itidem Rachaba meretrīx, nōnne operibus iūstificāta est, admissīs nūntiīs et aliā viā ēmissīs?
+\v 26 Ut enim corpus absque spīritū mortuum est, ita fidēs sine operibus mortua est.
+\c 3
+\cd Ut doceat linguam hominī Chrīstiānō esse coercendam fideī et cāritātis sānctae repāgulīs, commoda et incommoda quae ab eā prōveniunt ostendit et quid hūmāna sapientia ā caelestī distet.
+\p
+\v 1 \x - \xo 3:1 \xt Matth. 23.|link-href="MAT 23"\xt*\x*Nōlīte multī esse magistrī, frātrēs meī, scientēs \f a \fr 3:1 \ft Magistrōs, sī suō officiō nōn fungantur.\f*nōs graviōrēs esse poenās datūrōs.
+\v 2 Multa enim dēlinquimus omnēs. Sī quis in verbīs nōn dēlinquit, is perfectus homō est, quī possit etiam tōtum frēnāre corpus.
+\s3 Dē linguā
+\m
+\v 3 Frēnōs quidem equōrum ōribus adhibēmus, ut nōbīs pāreant, eōrumque tōtum corpus agimus.
+\v 4 Itemque tantae nāvēs, tam vehementibus impulsae ventīs, tantulō gubernāculō, quōcumque vult gubernātōris impetus, aguntur.
+\v 5 Sīc et lingua, quae parvum membrum est, magnās vīrēs habet. Ēn quantulus ignis quantam māteriam incendit!
+\v 6 Et lingua ignis est, scelerum \f b \fr 3:6 \ft Fōns et māter: ut sī dīcās scelerum mare, scelerum Ōceanus.\f*mundus. Sīc sē habet in nostrīs membrīs lingua, tōtum corpus contāmināns et aevī cursum īnflammāns et ipsa ā gehennā īnflammanda.\f + \fr 3:6 \fq Aevī cursum īnflammāns. \ft τροχός ‘rota’ est, ā verbō τρέχειν ‘currere’. Hīc ‘vītae orbis et cursus’ est; γένεσις autem propriē est ‘nātīvitās’ aut ‘orīgō’. Sed ut Hebraeī ילדים sīve בנים, hoc est ‘nātōs’ sīve ‘fīliōs’, vocant hominēs, ita hōc locō γένεσις prō hominis aetāte dictum est, cum \+xt cap. 1|link-href="JAS 1"\+xt* prō corporis figūrā et statūrā positum sit, quae \+xt Matth. 6|link-href="MAT 6"\+xt* ἡλικία dīcitur.\f*
+\p
+\v 7 Omnis enim et ferārum nātūra et volucrum serpentumque et aquātilium hūmānō ingeniō domātur domitaque est;
+\v 8 at linguam nēmō potest hominum domāre, effrēnātum malum, mortiferō refertam venēnō.
+\p
+\v 9 Eā Deum et Patrem collaudāmus, eādem hominēs exsecrāmur ad Deī similitūdinem factōs,
+\v 10 prōdeunte ex eōdem ōre laudātiōne et exsecrātiōne. Nōn decet, meī frātrēs, haec ita fierī.
+\v 11 Num fōns ex eōdem forāmine dulcī aquā mānat et amārā?
+\v 12 Potestne, meī frātrēs, aut fīcus oleās aut vītis fīcūs ēdere? Sīc nūllus fōns et salsam et dulcem aquam ēmittere.
+\p
+\v 13 Quī in vōbīs sapiēns est et intellegēns, ostendat bonīs mōribus sua opera cum sapientiae mānsuētūdine.
+\v 14 Quod sī amāram invidiam et simultātem habētis in animō, nōlīte contrā vērum \f c \fr 3:14 \ft ita loquī, quasi istīs vitiīs careātis.\f*iactāre vōs atque mentīrī.
+\v 15 Nōn ea est ista sapientia quae supernē proficīscātur, sed terrestris, hūmāna, daemoniaca.
+\v 16 Ubi enim invidia est et simultās, ibi est incōnstantia omnisque vitiōsa rēs.
+\p
+\v 17 At supernē oriēns sapientia prīmum casta est, deinde pācifica, aequa, obsequiōsa, pietāte bonīsque referta frūctibus, sevēra et minimē simulātrīx.
+\v 18 Frūctus vērō iūstitiae in pāce seritur colentibus pācem.
+\c 4
+\cd Ēnumerat incommoda quae ex carnis operibus prōveniunt. Animī summissiōnem subiungit et repūrgātiōnem ā superbiā, dētractiōne et ab oblīviōne propriae īnfirmitātis.
+\p
+\v 1 Unde apud vōs bella et pugnae? Nōnne hinc, ex vestrīs libīdinibus, quae mīlitant in vestrīs membrīs?
+\v 2 Concupīscitis nec obtinētis; invidētis et aemulāminī nec assequī potestis; pugnātis et belligerātis; nōn obtinētis, quoniam nōn postulātis.
+\v 3 Postulātis et nōn adipīsciminī, quia male postulātis, ut in vestrās impendātis libīdinēs.
+\p
+\v 4 Ō dēgenerēs et virī et fēminae, nescītis mundī amīcitiam Deī esse inimīcitiās? Quī vult amīcus esse mundī, inimīcus efficitur Deī.\f + \fr 4:4 \fq Dēgenerēs et virī et fēminae. \ft μοιχοὶ καὶ μοιχαλίδες dīxit, quōmodo Chrīstus, γενεὰ μοιχαλίς. “Quod vitiīs indulgētis,” inquit, “estis amīcī mundī, quī in vitiīs dēmersus est, atque ita dēgenerātis ā Deō et estis eius inimīcī. At istud quidem nōn proficīscitur ā Sānctō Spīritū, quī maius cōnferre solet beneficium quam ut sit ad invidiam cēteraque quōrum mentiōnem fēcī vitia prōnus et ad ea indūcat hominēs. Ab eō vōs dēgenerātis, cum invidētis nec aliōs vōbīs excellere patī potestis, id quod nōn sōlum invidiae, sed etiam superbiae est. Superbīs autem adversātur Deus; quamobrem summittite vōs, ut vōbīs ille faveat.” Hīc vidēs, lēctor, hunc locum, δι' ὃ λέγει ὁ θεὸς, etc. nōn frūstrā et in Graecīs quibusdam et in Latīnō vetere esse additum. Pertinet enim ad id quod sequitur, ὑποτάγητε.\f*
+\v 5 An putātis illud ināniter esse litterīs prōditum? Scīlicet ad invidiam prōpēnsus est is quī in vōbīs habitat, Spīritus?
+\v 6 \x - \xo 4:6 \xt 1 Petr. 5:5.|link-href="1PE 5:5"\xt*\x*\x - \xo 4:6 \xt Prov. 3:34.|link-href="PRO 3:34"\xt*\x*At maius cōnfert beneficium. Itaque
+\q1 “Deus,” inquit ille, “et superbīs adversātur
+\q2 et modestōrum fautor est.”
+\p
+\v 7 Quamobrem pārēte Deō, resistite diabolō, et is vōs fugiet.
+\v 8 \x - \xo 4:8 \xt Zachar. 1:3.|link-href="ZEC 1:3"\xt*\x*\x - \xo 4:8 \xt 2 Par. 15:2.|link-href="2CH 15:2"\xt*\x*Accēdite Deum, et accēdet vōs. Pūrgāte manūs, ō improbī, et animōs lūstrāte.
+\v 9 Quī estis animō duplicī, afflīctāte vōs et lūgēte ac plōrāte. Rīsus vester in lūctum convertātur et gaudium in maerōrem.
+\v 10 \x - \xo 4:10 \xt 1 Petr. 5:6.|link-href="1PE 5:6"\xt*\x*Summittite vōs Dominō, et vōs ēvehet.
+\p
+Nōlīte alius aliī dētrahere. Quī frātrī dētrahit frātremque suum damnat, lēgī dētrahit lēgemque damnat.
+\v 11 Quod sī lēgem damnās, nōn lēgis exsecūtor es, sed condemnātor.
+\v 12 \x - \xo 4:12 \xt Rom. 14:4.|link-href="ROM 14:4"\xt*\x*Ūnus est lēgislātor atque iūdex, quī et servāre potest et perdere. Tū vērō quis es quī alterum damnās?
+\p
+\v 13 Age iam, quī dīcitis: “Hodiē aut crās proficīscēmur in illam urbem et illīc ūnum annum agēmus et mercābimur et lucrābimur,”\f + \fr 4:13 \fq Proficīscēmur in illam urbem, etc. \ft Et hīc πορευσόμεθα cēteraque per ō parvum rēctē legit vetus. Nec enim reprehendendum est sī quis dīcat ‘eāmus’. Sed sī quis dīcat ‘ībimus’, reprehendendus est, cum incertum sit eī quid sit futūrum. Itaque addendum est ἐὰν θεὸς ἐπιτρέπῃ, ut loquitur Paulus ad Corinth., ‘sī Deus permīserit’, ‘volente Deō’ et tālia.\f*
+\v 14 cum nesciātis quid sit crās futūrum. Quālis enim est vīta vestra? Vapor est, quī paulisper exstat, deinde ēvānēscit.
+\v 15 \x - \xo 4:15 \xt 1 Cor. 4:19.|link-href="1CO 4:19"\xt*\x*Cum dīcere dēbeātis: “Sī volet Dominus et sī vīvēmus, hoc aut illud faciēmus.”
+\v 16 Nunc in vestrīs īnsolentiīs vōs iactātis. Omnis eiusmodī iactantia prāva est.
+\v 17 Ergō quī rēctē facere nōvit neque facit, is in vitiō est.
+\c 5
+\cd Dīvīnī iūdiciī sevēritātem dīvitibus dēnūntiat, ēnumerātā eōrum superbiā, ut pauperēs, audientēs dīvitum īnfēlīcem exitum, aequō animō afflīctiōnēs, ut Iōb, etiam cum īnfirmantur, ferant.
+\p
+\v 1 Iam vērō, ō dīvitēs, plōrāte, eiulantēs ob vestrās miseriās vōbīs ēventūrās.
+\v 2 Dīvitiae vestrae putruērunt; vestīmenta vestra ā tineīs ērōsa sunt;
+\v 3 aurum et argentum aerūginōsum, eōrumque aerūgō contrā vōs testimōnium dīcet vestrāsque carnēs ignis in mōrem cōnsūmet. Poenam vōbīs congessistis in ultimum tempus.
+\v 4 Mercēs ipsa mercēnāriōrum quī vestrōs messuērunt agrōs, ā vōbīs retenta, quirītātur, messōrumque querēlae in Dominī armipotentis aurēs penetrārunt.
+\v 5 Luxuriāstis ac lascīviistis in terrīs; geniō indulsistis tamquam ad laniēnae diem.
+\v 6 Condemnāstis, occīdistis īnsontēs, vōbīs nōn resistentēs.
+\p
+\v 7 Quamobrem dūrāte, frātrēs, usque ad Dominī adventum. Ipse agricola exspectat eximium terrae frūctum, et quidem in eō dūrat, dum prīmōrem sērōtinamque pluviam accipiat.
+\v 8 Dūrāte vōs quoque, rōborāte vestrōs animōs; nam Dominī adventus īnstat.
+\v 9 Nōlīte alius adversus alium gemere, frātrēs, nē damnēminī. Ēn iūdex prō foribus adest.
+\p
+\v 10 Exemplum capite, frātrēs meī, tolerantiae ac patientiae, dē vātibus, quī Dominī nōmine locūtī sunt.
+\v 11 Equidem beātōs iūdicāmus eōs quī patiuntur. Iōbī patientiam audīvistis, et quem eī fīnem Dominus (quippe misericors et clēmēns) dederit, vīdistis.
+\p
+\v 12 \x - \xo 5:12 \xt Matth. 5:34.|link-href="MAT 5:34"\xt*\x*Imprīmīs autem, meī frātrēs, nē iūrātōte neque caelum neque terram nec aliud ūllum iūsiūrandum, sed \f a \fr 5:12 \ft simpliciter cōnstanterque et vēra affirmāte et falsa negāte.\f*estō eiusmodī sermō vester, ut ‘etiam’ sit ‘etiam’ et ‘nōn’ ‘nōn’, nē in simulātiōnem cadātis.
+\p
+\v 13 Afflīgitur vestrum aliquis, supplicet. Laetus est quis, psallat.
+\v 14 Aegrōtat vestrum aliquis, advocet ecclēsiae seniōrēs, quī eum in Dominī nōmine ungant oleō prō eōque supplicent,
+\v 15 et fideī supplicātiō labōrantem servābit, eumque allevābit Dominus, et sī peccāta commīserit, ignōscentur eī.
+\v 16 Cōnfitēminī invicem dēlicta et supplicāte alius prō aliō, ut sānēminī. Multum valet efficitque iūstī precātiō.
+\p
+\v 17 \x - \xo 5:17 \xt 3 Reg. 17:1.|link-href="1KI 17:1"\xt*\x*\x - \xo 5:17 \xt Luc. 4:25.|link-href="LUK 4:25"\xt*\x*Ēlīās homō erat iīsdem quibus nōs obnoxius, et tamen, cum precibus petiisset nē plueret, nōn pluit in terram per annōs trēs et sex mēnsēs.
+\v 18 \x - \xo 5:18 \xt 3 Reg. 18:1.|link-href="1KI 18:1"\xt*\x*Eōdem rūrsum precātō, et caelum dedit imbrem et terra suum frūctum germināvit.
+\p
+\v 19 Frātrēs, sī quis vestrum ā vērō aberrāverit et eum quispiam revocāverit,
+\v 20 intellegat eum quī sontem ab errōris suī viā revocāverit animam ex morte vindicāsse \f b \fr 5:20 \ft in causā fuisse ut illī multa peccāta ignōscantur.\f*multitūdinemque tēxisse peccātōrum.

@@ -1,0 +1,868 @@
+\id 2MA Biblia sacra, Sebastiano Castellione interprete - 1697 edition, transcribed from page images, corrected, standardized and formatted
+\usfm 3.0
+\ide UTF-8
+\rem Source: Biblia sacra ex Sebastiani Castellionis interpretatione ... Frankfurt/Leipzig: Fritsch, 1697 (folio); MDZ bsb10212493, images 705, 706, 707, 708, 709, 710, 711, 712, 713, 714, 715, 716, 717, 718, 719, 720.
+\rem Standardized (stage 3) following docs/standardization-policy.md: modern spelling (Oxford Latin Dictionary families, Lewis & Short), i for j, u/v by sound, modern capitals, punctuation and quotation marks; no diacritics or ligatures.
+\h Machabaeōrum liber II
+\toc1 Machabaeōrum liber II
+\toc2 Machabaeōrum liber II
+\toc3 2 Mach
+\mt1 Machabaeōrum liber II
+\is In II. lib. Machabaeōrum argūmentum
+\ip Iūdaeōrum ad populārēs epistula. Antiochī lētum. Ignis puteī. Iōnathan ad Iovam prō Iūdaeīs. Hierosolymītānōrum ā Iēremīā īnstitūtiōnēs. Occultātum ā Iēremīā tabernāculum. Hierosolymītāna pecūnia Apollōniō indicāta. Hēliodōrus ā pecūniā repulsus. In Oniam crīmina. Pontifex Iāsōn improbus. Menelāī pontificis artēs. Oniās interfectus. Andronīcī fīnis. Iāsonis saevitia. Hierosolymae fānīque vāstātiō. Antiochus in Iūdaeōs crūdēlis. Eleazarī pietās et supplicium. Mātris et fīliōrum septem ob pietātem supplicia. In Iūdaeōs Nīcānoris expedītiō. Iūdaeōrum in Nīcānoriānōs victōria. Antiochī tormina. Antiochus ad Iūdaeōs blandus. Urbis Hierosolymae restaurātiō. Machabaeus ā Iovā dēfēnsus. Tīmotheī fugientis mors. In Iūdaeōs Lysiās. Equitis prōdigium. Lysiae lēgātī ad Iūdaeōs dē pāce. Rōmānōrum lēgātī ad Iūdaeōs dē pāce. Iūdaeōrum summersiō. Ioppītārum classis incēnsa. Victī Arabēs ā Iūdā. Iūdae cum Gorgiā duellum. Menelāī supplicium. In Antiochī cōpiās Iūdās. Accūsātus ab Alcimō Iūdās. Nīcānoris et Iūdaeōrum pāx. Iūdae somnium. Iūdae et Nīcānoris congressus. Nīcānoris nex.
+\c 1
+\cd Iūdaeōrum ad populārēs captīvōs epistula. Antiochī mors. Abditus in puteō sacer ignis, Iōnathanis ad Iovam prō suīs precātiō. Locus pūrificātiōnis.
+\s3 Praefātiō
+\pmo \v 1 “Frātribus Iūdaeīs quī sunt in Aegyptō, frātrēs Iūdaeī quī sunt Hierosolymīs et in Iūdaeae fīnibus salūtem et bonam pācem.
+\b
+\pm \v 2 “Bene faciat vōbīs Deus, memorque foederis quod eī cum Ābrahamō, Isaacō et Iacōbō, suīs fīdīs cultōribus, intercēdit,
+\v 3 mentem vōbīs iniciat omnibus colendī suī voluntātemque suam magnō et volentī animō exsequendī,
+\v 4 et mentem vōbīs in lēge ac praeceptīs suīs aperiat, pācem praestet,
+\v 5 vestrās precēs exaudiat vōbīsque reconciliātus vōs adversō tempore nōn dēserat.
+\v 6 Haec nōs vōbīs hīc nunc precāmur.
+\pm \v 7 “Rēgnante Dēmētriō, annō centēsimō sexāgēsimō, nōs Iūdaeī vōbīs scrīpsimus in ipsō rērum adversārum articulō, quae nōbīs accidērunt per hōsce annōs, ex quō Iāsōn eiusque gregālēs ā sacrā terrā et rēgnō dēscīvērunt,
+\v 8 vestibulum combussērunt et innocentem sanguinem effūdērunt. At nōs Deum precantēs exaudītī sumus, hostiāsque et similāginem lībāvimus, lucernās accendimus et pānēs apposuimus.
+\v 9 \x - \xo 1:9 \xt Levit. 23:34.|link-href="LEV 23:34"\xt*\x*Quārē ut diēs umbrāculōrum mēnse Casleu agātis, haec vōbīs scrībimus.”
+\b
+\pmo \v 10 “Annō centēsimō duodēvīcēsimō, quī sunt Hierosolymīs et in Iūdaeā et senātus, et Iūdās, Aristobūlō, Ptolemaeī rēgis magistrō, ex ūnctōrum sacerdōtum genere ortō, et in Aegyptō dēgentibus Iūdaeīs salūtem et sānitātem.
+\b
+\pm \v 11 “Ex magnīs perīculīs ā Deō cōnservātī tantās eī grātiās agimus quantās sī cum rēge dīmicāssēmus,
+\v 12 quippe quī sānctae urbis expugnātōrēs in Persidem extrūserit.
+\v 13 Quō simulac dux ipse cum suō invictō (ut vidēbātur) exercitū pervēnit, obtruncātī sunt in Nanaeae fānō, fraude ūsīs Nanaeae sacerdōtibus.
+\s3 Antiochī mors
+\pm \v 14 “Cum enim Antiochus cum suīs amīcīs in locum illum, tamquam cum eā congressūrus, vēnisset,
+\v 15 ut appositās ā Nanaeae sacerdōtibus pecūniās dōtis nōmine caperet, eō cum paucīs intrā dēlūbrī saeptum prōgressō, illī clausēre fānum; et, ingressō Antiochō,
+\v 16 lapidibus per apertum lacūnāris occultum ōstium, ducem cum suīs obruērunt, iīsque frustulātim cōnscissīs, amputāta capita ad eōs quī forīs erant prōiēcērunt.
+\v 17 Omnibus modīs agendae sunt Deō grātiae, quī sūmpserit dē impiīs supplicium.
+\pm \v 18 “Itaque, āctūrī mēnsis Casleu diē vīcēsimō quīntō fānī expiātiōnem, hoc vōbīs significandum putāvimus, ut et ipsī agātis diem tamquam umbrāculōrum, et ignis quō Nehemiās (exstrūctō fānō et ārā) fēcit rem dīvīnam.
+\s3 Ignis in puteō abditus
+\pm \v 19 “Cum enim in Persiam maiōrēs nostrī dūcerentur, sacerdōtēs religiōsī, quī tum erant, ignem ex ārā sūmptum in quōdam puteī cavō ab aquā āridō clam abdidērunt et ita tūtō collocārunt, ut omnibus esset locus ignōtus.
+\v 20 \x - \xo 1:20 \xt Levit. 6:9|link-href="LEV 6:9"\xt* \xt et 16:2.|link-href="LEV 16:2"\xt*\x*Deinde, praeteritīs aliquot annīs, quandō Deō vīsum est, missus ā rēge Persidis Nehemiās posterōs illōrum sacerdōtum quī ignem abdiderant, mīsit ad eum petendum. Quī cum (ut nōbīs est nārrātum) nōn ignem, sed aquam crassam invēnissent,
+\v 21 iussit ut haustam afferrent; allātīsque iīs quae ad rem dīvīnam pertinērent, iussit sacerdōtibus Nehemiās ut aquā ligna et ea quae erant lignīs imposita perfunderent.
+\v 22 Deinde interpositā morā, ubi sōl, quī anteā nūbibus erat obductus, effulsit, tantus exārsit ignis, ut mīrārentur omnēs.
+\s3 Iōnathan Deum suīs propitium precātur
+\pm \v 23 “Intereā, dum victima cōnsūmitur, supplicātiōnem faciēbant et sacerdōtēs et reliquī, verbīs praeeunte Iōnathane et cum cēterīs tum Nehemiā succinentibus.
+\v 24 Erat autem huiusmodī supplicātiō:
+\pm “‘Domine, Domine Deus, omnium creātor, terribilis, potēns, iūste, misericors,
+\v 25 sōlus rēx et bonus, sōlus mūnificus, sōlus iūstus, omnipotēns, sempiternus, quī Isrāēlītās ab omnī malō tuēris, quī dēlēctōs maiōrēs nostrōs creāstī sānctōsque reddidistī,
+\v 26 macte hōc sacrificiō estō prō ūniversō tuōrum Isrāēlītārum populō; cōnservā et expiā tuam sortem.
+\v 27 Collige nōs dispersōs; līberā eōs quī apud cēterās nātiōnēs serviunt contemptōs et aliīs invīsōs; respice et effice ut discant gentēs esse tē Deum nostrum.
+\v 28 Vexā eōs quī in nōs superbē et contumēliōsē potestātem exercent,
+\v 29 \x - \xo 1:29 \xt Deut. 30:5.|link-href="DEU 30:5"\xt*\x*tuōsque in tuō sacrō locō plantā, quemadmodum fore Mōsēs praedīxit.’
+\pm “Et haec quidem erat supplicātiō.
+\v 30 Sacerdōtēs autem Deī laudēs accinēbant.
+\v 31 Deinde cōnsūmptā victimā, iussit Nehemiās reliquā aquā maiōrēs lapidēs cōnspergī.
+\v 32 Quō factō, flamma exārsit et, lūmine ex altārī contrā refulgente, cōnsūmpta est.
+\v 33 Haec ubi rēs dīvulgāta est et Persārum rēgī nūntiātum quō locō sacerdōtēs quī trānslātī fuerant ignem occuluissent, ibi aquam exstitisse quā Nehemiās rem sacrificam expiāsset,
+\v 34 rēx, explōrātā rē, locum obsaepsit sacrumque fēcit
+\v 35 et ad id multa, et ea magnī pretiī, largītus est atque contulit.
+\v 36 Nōmināvit autem Nehemiās locum Ephthar, id est pūrificātiō, quamquam ā multīs Nephthar vocātur.
+\c 2
+\cd Occultātum ā Iēremīā tabernāculum. Īnstitūta librāria. Dēscrībendae rēs multae.
+\pm \v 1 “Est autem memoriae prōditum Iēremīam vātem iussisse iīs quī trānsferēbantur ut ignem sūmerent, quemadmodum ostēnsum est,
+\v 2 eīsque trāditā lēge praecēpisse nē Dominī iussa oblīvīscerentur nēve aurea et argentea simulācra eōrumque ōrnātum videntēs mentibus errārent,
+\v 3 \x - \xo 2:3 \xt Ierem. 29:4.|link-href="JER 29:4"\xt*\x*atque alia huiusmodī dīcentem monuisse nē lēgem ex animō dēpōnerent.
+\s3 Dē occultātō ā Iēremīā tabernāculō et arcā
+\pm \v 4 \x - \xo 2:4 \xt Deut. 34:1.|link-href="DEU 34:1"\xt*\x*“Est item litterīs mandātum ut īdem Iēremīās vātēs, ōrāculō admonitus, tabernāculum et arcam sē subsequī iusserit, ac, postquam in montem pervēnisset (quō cōnscēnsō Mōsēs Dominī possessiōnem aspexerat),
+\v 5 tabernāculum et arcam et āram suffītōriam in quandam domum cavernōsam, quam illīc invēnisset, intulerit ōstiumque obstrūxerit;
+\v 6 cumque comitum quīdam notandae viae grātiā accessissent neque eam invēnissent,
+\v 7 Iēremīās, cognitā rē, illīs reprehēnsīs dīxerit eum locum ignōtum fore dōnec pācātus Dominus suōrum coetum coēgisset;
+\v 8 \x - \xo 2:8 \xt Exod. 13:21.|link-href="EXO 13:21"\xt* \xt 2 Par. 7:1.|link-href="2CH 7:1"\xt* \xt 3 Reg. 8:5.|link-href="1KI 8:5"\xt* \xt 2 Par. 7:1.|link-href="2CH 7:1"\xt* \xt Levit. 10:16.|link-href="LEV 10:16"\xt*\x*tunc ea ostēnsūrum esse eiusque splendōrem et nūbem appāritūram esse, utī sub Mōse perspicua fuisset, ut etiam Solomō postulāsset ut is locus magnificē cōnsecrārētur.
+\pm \v 9 “Dēclārātur etiam ut īdem Solomō sapientiā praeditus sacrificium fēcerit dēdicātiōnis et perfectiōnis templī;
+\v 10 ac quemadmodum, Mōse Iovam precātō, dēlātus ignis dē caelō victimam cōnsūmpsisset, etiam ad Solomōnis precēs dēlāpsus ignis hostiās absūmpsisset;
+\v 11 utque, cum Mōsēs dīxisset hostiam piāculārem ideō cōnflagrāvisse, quod comēsa nōn esset,
+\v 12 itidem Solomō octō diēbus ēgisset.
+\pm \v 13 “Atque eadem cum in aliīs scrīptīs tum in Nehemiae commentāriīs expōnuntur. Atque, ut ille librāriam īnstituēns rēgum vātumque rēs, et Dāvīdica et rēgum dē dōnāriīs epistulās congessit,
+\v 14 similiter et Iūdās bellō dīlāpsa (quod nōbīs accidit) omnia collēgit, eaque sunt apud nōs.
+\v 15 Itaque quibus egēbitis, ea quī auferant, ad nōs mittite.
+\pm \v 16 “Igitur pūrificātiōnem āctūrī scrīpsimus vōbīs.
+\v 17 Itaque rēctē faciētis, sī diēs obībitis.
+\v 18 Spērāmus autem brevī futūrum ut Deus, quī suōs omnēs cōnservāvit eīsque omnibus possessiōnem et rēgnum et sacerdōtium et sacra (quemadmodum in nostrā disciplīnā prōmīserat) restituit,
+\v 19 nōs, nostrī misertus, ex tōtō orbe terrārum in sacrum locum congreget, quī nōs ex tantīs malīs ēripuerit locumque lūstrāverit.”
+\s3 Prōpositiō
+\p
+\v 20 Cēterum Iūdae Machabaeī eiusque frātrum rēs, magnī templī expiātiōnem, ārae integrātiōnem,
+\v 21 praetereā gesta cum Antiochō Epiphane et eius fīliō Eupatore,
+\v 22 bella et ostēnsa dē caelō signa iīs quī sē Iūdaismī studiō fortiter gessērunt, ita ut paucī tōtam regiōnem pervāserint, barbara fugāverint agmina,
+\v 23 celebrātum tōtō orbe fānum īnstaurāverint, urbem līberāverint, peritūrās Dominī lēgēs restituerint, ipsō ūsī propitiō atque secundō, haec, inquam,
+\v 24 quae ab Iāsone Cȳrēnaeō quīnque librīs dēclārāta sunt, cōnābimur ūnō volūmine perstringere.
+\p
+\v 25 Cōnsīderantēs enim quanta sit in prōlixitāte iactātiō quantumque difficultātis propter argūmentī cōpiam subeat is quī velit in rērum gestārum nārrātiōnibus versārī,
+\v 26 cūrāvimus ut et legere volentium voluptātī et rēs memoriā complectī studentium facilitātī et omnium lēctōrum ūtilitātī cōnsulerēmus.
+\v 27 Ac nōbīs quidem, quī compendiī labōrem suscēpimus, nōn prōnum negōtium est, sed multī labōris et vigiliārum,
+\v 28 quemadmodum convīvium parāre et aliōrum commoditātī īnservīre nōn est facile. Tamen in multōrum grātiam libenter labōrem subībimus
+\v 29 et, scrīptōrī singula exsequī concēdentēs, in sequendā prōpositī compendiī ratiōne ēlabōrābimus.
+\p
+\v 30 Etenim, quemadmodum novae domūs aedificātōrī tōtīus est cōnstrūctiōnis habenda ratiō, eī vērō quī sculpere aut pingere cōnātur, quid ad ōrnātum faciat quaerendum est,
+\v 31 sīc arbitror et dē nōbīs: omnia quidem cōnsectantem dīcere et in singulīs immorārī, auctōris esse, dictiōnis autem brevitātem sequī et operis vītāre accūrātiōnem, eī quī rem in pauca cōnfert, esse concēdendum.
+\v 32 Igitur deinceps nārrātiōnem exōrdiāmur, hāctenus praefātiōnem inhibentēs.
+\v 33 Absurdum est enim ante historiam redundāre et ipsam historiam contrahere.
+\c 3
+\cd Indicāta Hierosolymae pecūnia. Quaestor ablātūrus pecūniam. Urbis dolor. Quaestor dīvīnitus ā rapiendā pecūniā prohibitus.
+\p
+\v 1 Cum urbs sāncta cum summā pāce habitārētur et lēgēs quam optimē servārentur, propter Oniae pontificis pietātem et in improbōs odium,
+\v 2 fīēbat ut ipsī etiam rēgēs eum locum in honōre habērent et fānum praeclārissimīs ōrnārent mūneribus,
+\v 3 adeō ut Seleucus, Asiae rēx, omnēs ad sacrificiōrum prōcūrātiōnem necessāriōs sūmptūs dē suō reditū suppeditāret.
+\s3 Simōn quīdam Apollōniō indicat Hierosolymītānam pecūniam
+\p
+\v 4 Simōn autem quīdam dē tribū Beniaminis, aeditimus, cum dē eīs quae in forī ratiōnibus peccābantur,
+\v 5 cum Oniā pontifice contendisset neque vincere eum posset, adiit Apollōnium Thrasaeae fīlium, eā tempestāte Coelēsyriae et Phoenīciae praesidem,
+\v 6 eīque nūntiāvit Hierosolymae cellam esse ineffābilī pecūniā refertam, quippe cum ad eam innumerābilia dēpenderentur, quae ad sacrificiōrum ratiōnem nōn pertinentia possent sub rēgis potestātem redigī.
+\p
+\v 7 Apollōnius, cum rēge congressus, eī dē hāc indicātā sibi pecūniā ostendit, et rēx Hēliodōrum quaestōrem huic negōtiō praefēcit eumque mīsit cum mandātīs ut suprā dictam pecūniam cūrāret auferendam.
+\v 8 Hēliodōrus prōtinus iter ingressus est, per speciem ille quidem urbēs Coelēsyriae obeundī, sed rē ipsā rēgis exsecūtūrus voluntātem.
+\p
+\v 9 Postquam Hierosolymam pervēnit et ab urbis pontifice cōmiter acceptus est, indicium exposuit et cuius causā adesset dēclārāvit quaesīvitque an vērē haec ita sē habērent.
+\v 10 Cui pontifex ostendit dēpositum esse viduārum et pūpillōrum,
+\v 11 partim etiam Hyrcānī Tōbiae fīliī, hominis maximīs opibus praeditī, nōn ut impius Simōn calumniārētur; summam vērō esse argentī talenta quadringenta, aurī ducenta.
+\v 12 Fraudārī autem eōs quī locī sānctitāte et reverendī tōtō orbe fānī maiestāte et asȳlō cōnfīsī fuissent, id vērō prōrsus esse nefās.
+\p
+\v 13 Sed Hēliodōrus, propter ea quae habēbat ā rēge mandāta, omnīnō eās pecūniās rēgī adiūdicābat.
+\v 14 Itaque cōnstitūtō diē ingressus est, ut cūrāret īnspiciendās.
+\p
+Tum vērō tōtā urbe nōn mediocris erat trepidātiō.
+\v 15 Sacerdōtēs ante āram in vestītū sacerdōtālī prōiectī, ad caelum eum implōrābant quī dē dēpositō lēgem tulisset, ut iīs quī dēposuissent salvās cōnservāret.
+\v 16 Iam vērō quī pontificis faciem vidēret, is animō sauciārētur. Aspectus enim et immūtātus color animī aestum indicābat;
+\v 17 nam circumfūsus erat homō timōre quōdam et horrōre corporis, ex quibus perspicuum cernentibus fieret quis in animō inesset dolor.
+\p
+\v 18 Tum ex domibus gregātim ad pūblicam supplicātiōnem cōnfluere, quod locus in contemptum ventūrus esset,
+\v 19 succīnctaeque centōnēs sub mammīs mulierēs sēmitās implēre, et clausae virginēs partim ad portās concurrere, partim ad mūrōs, aliae per fenestrās prōspicere,
+\v 20 omnēs quidem passīs in caelum manibus precātiōnēs facere,
+\v 21 ut miserābilis esset vulgī ex omnī genere permixtā turbā et vehementer aestuantis pontificis exspectātiō.
+\v 22 Igitur hī ab omnipotente Dominō precibus contendēbant ut sibi concrēdita iīs dīligentissimē salva cōnservāret quī ea crēdidissent.
+\s3 Hēliodōrus ā dēpecūlātiōne pecūniae dīvīnitus repellitur
+\p
+\v 23 Intereā Hēliodōrus quod statūtum erat exsequēbātur. Vērum, eō iam apud pecūniae cellam cum satellitibus īnstante,
+\v 24 maiōrum nostrōrum Dominus et omnium rērum Praepotēns tantum spectrum ēdidit, ut omnēs ausī eō convenīre, Deī potentiā stupefactī, prae metū ferē exanimārentur.
+\v 25 Vīsus est enim eīs quīdam equus terribilem ferēns equitem, pulcherrimō adōrnātus tegmine, quī, impetū incitātus, priōrēs ungulās īnflīxit Hēliodōrō. Is autem quī equō īnsidēbat cernēbātur auream habēns armātūram.
+\v 26 Item aliī duo ante eum iuvenēs appārēbant, rōbore excellentēs, speciē fōrmōsissimī, honestō vestītū, quī Hēliodōrum, utrāque parte astantēs, assiduē verberābant, multās eī incutientēs plāgās.
+\v 27 Ac subitō humī collāpsum et multā cālīgine circumfūsum corripuēre suī, et impositum lectīcae
+\v 28 eum quī modo cum tantō concursū, omnī stīpātus satellitiō, ad eam quam dīximus pecūniae cellam intrāverat, ferēbant, nihil adiuvantibus eum suīs armīs, apertē Deī potentiam agnōscentēs.
+\p
+\v 29 Et ille quidem, dīvīnā mūtus operā et omnī spē salūtis dēstitūtus, iacēbat.
+\v 30 At illī Dominō grātiās agēbant, quī locum suum tantō honōre afficeret, et quod paulō ante metū et perturbātiōne plēnum fuerat templum, id ad omnipotentis Dominī praesentiam gaudiō et voluptāte affluēbat.
+\p
+\v 31 Tum prōtinus quīdam dē familiāribus Hēliodōrī Oniam rogāvērunt ut suprēmum Deum ōrāret, vītam ut illī, prōrsus extrēmum spīritum agentī, largīrētur.
+\v 32 Hic pontifex, veritus nē forte rēx suspicārētur aliquid ā Iūdaeīs esse in Hēliodōrum facinoris commissum, rem dīvīnam prō hominis salūte fēcit.
+\p
+\v 33 Atque eō piāculum prōcūrante, iīdem iuvenēs iterum Hēliodōrō appāruērunt, iīsdem amictī vestibus, et astantēs ita dīxērunt: “Magnam habētō Oniae pontificī grātiam; nam propter eum vītam tibi largītur Dominus.
+\v 34 Tū vērō, dē caelō verberātus, omnibus singulārem Deī potentiam praedicātō.” Haec locūtī ēvānuērunt.
+\p
+\v 35 Hēliodōrus autem, factā Dominō rē dīvīnā et vōtīs maximīs eī nuncupātīs quī sibi vītam tūtātus esset, Oniāque salūtātō, ad rēgem sē cum suīs mīlitibus refert
+\v 36 et omnibus, quae Deī maximī vīdisset opera, testātur.
+\p
+\v 37 Atque ā rēge interrogātus ecquis esset idōneus quī dēnuō Hierosolymam mitterētur,
+\v 38 “Sī quem habēs inimīcum,” inquit, “aut rērum novārum cupidum, eum illūc mittitō, et verberātum accipiēs, sī tamen ēvāserit.
+\v 39 Nam in locō illō vērē quoddam nūmen inest, quīque caeleste domicilium tenet, is eius locī custōs est et dēfēnsor; et eōs quī eō nocendī causā veniunt suppliciō afficit extrēmō.”
+\p
+\v 40 Ac quod ad Hēliodōrum et cellae pecūniāriae dēfēnsiōnem attinet, ita rēs accidit.
+\c 4
+\esb
+\p Simōn patriae prōditor. In Oniam crīmina. Seleucī mors. Oniae frāter Iāsōn pontificātūs ūsurpātor. Populārēs ad Graecismum cōgēns. Menelāus pontificiam potestātem ambiēns et assecūtus. Andronīcus Oniae interfector per fidem datam. Occīsōris mors foeda.
+\esbe
+\s3 Simōn Oniam crīminātur
+\p
+\v 1 At Simōn ille superius nōminātus, pecūniārum et patriae prōditor, Oniam crīminābātur, quasi ipse Hēliodōrum impulisset et malōrum auctor exstitisset;
+\v 2 et bene dē cīvitāte meritum, suōrum cupidum et lēgum studiōsum, audēbat rērum novārum cupidum dīcere.
+\p
+\v 3 Hīs inimīcitiīs eō usque prōcēdentibus, ut etiam per quōsdam Simōnis necessāriōs caedēs fierent,
+\v 4 Oniās, contentiōnis atrōcitātem vidēns et Apollōniī īnsāniam, quī Coelēsyriae et Phoenīciae praetūram gerēns, Simōnis augēbat perversitātem, ad rēgem sē contulit,
+\v 5 nōn ille quidem cīvium accūsātor, sed et pūblicae et singulōrum ūtilitātī cōnsulēns.
+\v 6 Vidēbat enim sine rēgis prōvidentiā fierī nōn posse ut rēs amplius pācātae forent, neque Simōnem fīnem īnsāniae factūrum.
+\s3 Iāsōn pontificātum ūsurpat
+\p
+\v 7 Deinde, Seleucō vītā dēfūnctō et Antiochō, quī Epiphanēs cognōminātus est, rēgnum adeptō, Iāsōn Oniae frāter pontificātum ūsurpāvit,
+\v 8 rēgem aggressus eīque pollicitus argentī talenta sexāgintā suprā trecenta et alterīus cuiusdam reditūs talenta octōgintā,
+\v 9 praetereā pollicitus sēsē alia centum quīnquāgintā scrīptūrum, sī sibi per eum potestās fieret gymnasium eī et ephēbia īnstituendī et ex Hierosolymītānīs Antiochēnōs trānscrībendī.
+\s3 Iāsōn Iūdaeōs ad Graecōrum mōrēs trānsfert
+\p
+\v 10 Itaque prīncipātū, rēge annuente, potītus, continuō suōs populārēs ad Graecōs mōrēs trādūcēbat;
+\v 11 et concessa Iūdaeīs rēgum beneficia per Iōhannem, Eupolemī patrem, eius quī lēgātiōnem apud Rōmānōs dē amīcitiā et societāte obierat, abrogābat, abolēnsque lēgitima reī pūblicae īnstitūta, illicitōs invehēbat mōrēs.
+\v 12 Nam ultrō sub ipsā arce gymnasium ērēxit et adulēscentum praestantissimōs quōsque sub vēlārium pertrahēbat.
+\p
+\v 13 Atque ita hōc impiī et minimē pontificis Iāsonis nefāriō scelere factum est ut Graecus mōs et ascīta peregrīna cōnsuētūdō adeō vigēret,
+\v 14 ut sacerdōtēs nōn iam ārae mūniīs essent addictī, sed, contemptō templō sacrificiīsque neglēctīs, ad fruenda illicita palaestrae spectācula discīque certāmen properārent
+\v 15 et, patriōs honōrēs prō nihilō habentēs, Graecās glōriolās pulcherrimās dūcerent.
+\v 16 Quārum rērum causā gravem calamitātem passī sunt; et quōrum aemulābantur īnstitūta quōrumque similēs omnīnō sē fierī studēbant, hōs ipsōs hostēs et ultōrēs habuēre.
+\v 17 Nam in dīvīnās lēgēs peccāre nōn leve est, sed haec sequēns tempus dēclārābit.
+\p
+\v 18 Cum autem lūdī quīnquennālēs Tyrī ēderentur praesente rēge,
+\v 19 mīsit scelestus Iāsōn spectātōrēs tamquam Hierosolymītānōs Antiochēnōs, ferentēs argentī drachmās trecentās ad Herculis sacrificium.
+\v 20 Quās tamen quī ferēbant, petiērunt nē eae in sacrificium ērogārentur (nōn enim convenīre), sed in alium sūmptum impenderentur.
+\v 21 Ita missae sunt per mittentem quidem ad sacrificandum Herculī, per lātōrēs autem ad trirēmēs cōnficiendās.
+\p
+\v 22 Deinde, missō in Aegyptum Apollōniō Mnesteī fīliō ad eum diem quō Ptolemaeus Philomētor rēx salūtandus erat, Antiochus, cum accēpisset eum esse ā suīs rēbus aliēnātum, dē suārum rērum salūte cōgitābat. Itaque Ioppēn profectus Hierosolymam vēnit
+\v 23 et, magnificē ab Iāsone et cīvitāte exceptus et cum fūnālibus et acclāmātiōnibus admissus, ita in Phoenīciam sē recēpit.
+\p
+\v 24 Post trienniī spatium mīsit Iāsōn Menelāum Simōnis (cuius facta mentiō est) frātrem, quī pecūniam rēgī ferret et dē rēbus necessāriīs commentāriōs faceret.
+\s3 Menelāus pontificātum ad sē trānsfert
+\m
+\v 25 Menelāus vērō, rēgī commendātus eumque venerātus, per speciem potestātis, in sē ipsum trānstulit pontificātum, Iāsonem trecentīs argentī talentīs supergressus, acceptīsque rēgiīs mandātīs rediit, pontificātū quidem dignum nihil afferēns, sed crūdēlis tyrannī spīritūs et immānis ferae habēns īrās.
+\v 26 Et Iāsōn quidem, quī frātrem suum fraudāverat, fraudātus ab alterō, profugus in Ammōnītārum regiōnem pulsus est.
+\p
+\v 27 At Menelāus, prīncipātum adeptus, nihil eōrum quae prōmīserat, rēgī praestābat, quamvīs ea exigeret Sōstratus, arcis praefectus;
+\v 28 nam eius cūrātiōnis erat vectīgālium exāctiō. Quam ob causam ambō sunt ā rēge ēvocātī et, suō mūnere abdicātī,
+\v 29 relīquēre successōrēs: Menelāus suī pontificātūs Lȳsimachum frātrem suum, Sōstratus autem Cratētem, Cypriōrum praefectum.
+\p
+\v 30 Hīs ita cōnstitūtīs, accidit ut Tarsēnsēs et Mallōtae inter sē contenderent, quod erant Antiochidī, rēgis concubīnae, dōnō datī.
+\v 31 Itaque rēx cōnfestim ad rēs sēdandās profectus est, relictō prōcūrātōre Andronīcō, homine dignitāte praeditō.
+\v 32 Tum Menelāus, commodam sē occāsiōnem nactum arbitrātus, aurea quaedam templī vāsa dēpecūlātus, Andronīcō dōnō dedit, et iam alia cum aliīs fīnitimārum cīvitātum hominibus tum Tyriīs vēndiderat.
+\s3 Oniae caedēs
+\p
+\v 33 Quam rem explōrātam habēns Oniās arguēbat, cum quidem sē in asȳlum quendam locum recēpisset apud Daphnēn, quae est ante Antiochīam posita.
+\v 34 Itaque Menelāus Andronīcum seorsum hortātus est ut Oniam interficeret, et Andronīcus ad Oniam vēnit eīque, fraude inductō et dextrā cum iūreiūrandō datā, quamvīs eī suspectus, persuāsit ut ex asȳlō prōdīret; eumque statim, nihil iūstitiam veritus, interēmit.
+\p
+\v 35 Quam ob causam multī etiam aliārum gentium, nēdum Iūdaeī, tam nefāriam hominis caedem graviter et inīquō animō tulērunt.
+\v 36 Ac rēge ex Ciliciae locīs reversō, conquestī sunt apud eum, quī erant in urbe Iūdaeī (Graecīs etiam reī indignitātem accūsantibus) dē tam nefandā caede Oniae.
+\s3 Andronīcī supplicium
+\m
+\v 37 Itaque Antiochus, hūmānō mōre dolōre affectus et ad misericordiam commōtus lacrimātusque propter occīsī temperantiam et modestiam excellentem
+\v 38 et īrā īnflammātus, continuō Andronīcum purpurā exūtum, vestibus lacerātīs, per tōtam urbem circumdūxit ad illum ipsum locum ubi facinus in Oniam patrāverat, et illīc hominem sanguinārium interfēcit, Dominō dignum dē eō sūmente supplicium.
+\s3 Sēditiō in Lȳsimachum
+\p
+\v 39 Cum autem multa essent in urbe per Lȳsimachum, cōnsciō Menelāō, commissa sacrilegia idque fāma dīvulgāsset, coīvit plēbs adversus Lȳsimachum, aureīs vāsīs iam plērīsque dissipātīs.
+\v 40 Cumque turba concitārētur et īra glīsceret, Lȳsimachus, armātīs hominibus ad tria mīlia, coepit iniūstē vim facere, duce quōdam tyrannō, aetāte iuxtā ac mente prōvectō.
+\v 41 At illī, videntēs Lȳsimachī cōnātum, aliī correptōs lapidēs, pars crassās sudēs, nōnnūllī obvium pulverem manibus comprehēnsum, in Lȳsimachiōs et in invādentēs spargere.
+\v 42 Atque ita multōs eōrum vulnerāvēre, nōnnūllōs dēiēcērunt, omnēs in fugam ēgērunt, ipsum sacrilegum apud pecūniae repositōrium interfēcērunt.
+\p
+\v 43 Deinde, iūdiciō dē hīs rēbus contrā Menelāum cōnstitūtō,
+\v 44 cum rēx Tyrum vēnisset, causam ēgērunt apud eum virī trēs ā senātū missī.
+\v 45 Sed Menelāus, iam convictus, Ptolemaeō Dorymenis fīliō multīs prōmissīs persuāsit ut rēgem dē sententiā dīmovēret.
+\v 46 Itaque Ptolemaeus rēgem in quoddam peristȳlium, quasi refrīgerandī causā, sēductum ita immūtāvit,
+\v 47 ut tōtīus malī auctōrem Menelāum crīminibus absolveret, miserōs autem illōs (quī, sī apud Scythās dīcerent, culpā essent līberātī) capite damnāret.
+\p
+\v 48 Itaque cōnfestim immeritās dedērunt poenās, quī cīvitātis et plēbis sacrōrumque vāsōrum causam ēgerant.
+\v 49 Quam ob causam Tyriī quoque sceleris odiō, quae ad illōrum fūnus pertinēbant, magnificē praebuērunt.
+\v 50 Menelāus vērō per avāritiam potentum mānsit in prīncipātū, vitiīs addictus et cīvium īnsidiātor maximus.
+\c 5
+\cd Antiochō rēgnante prōdigia. Iāsonis in suōs crūdēlissima tyrannis, fuga turpis. Urbis atque fānī ruīna Antiochō iubente.
+\s3 Prōdigia
+\p
+\v 1 Sub id tempus, cum Antiochus secundam expedītiōnem in Aegyptum suscēpisset,
+\v 2 accidit tōtā urbe ferē per diēs quadrāgintā
+\v 3 cernī in āere currentēs aureō vestītū equitēs et hastātōrum cohortēs armātās equitumque turmās ōrdinātās, et cōnflīctūs concursūsque utrinque fierī, clipeōrum mōtūs, crēbrās sudēs, gladiōs districtōs, tēlōrum iactūs, aureōrum fulgōrēs armōrum et omnis generis lōrīcās.
+\v 4 Quod ostentum ut faustum esset precābantur omnēs.
+\p
+\v 5 Cum autem rūmor falsus exstitisset, vītā excessisse Antiochum, Iāsōn, contractīs nōn minus mīlle virīs, in urbem dē imprōvīsō impetum fēcit, ac, pulsīs iīs quī erant in mūrīs, cum ad extrēmum iam caperētur urbs, Menelāus in arcem fūgit.
+\s3 Iāsōn in suōs saevit
+\m
+\v 6 At Iāsōn suōrum ipsīus cīvium caedēs faciēbat nēminī parcēns, nōn cōgitāns fēlīcitātem in suōs, īnfēlīcitātem esse maximam, sēque dē hostibus arbitrāns, nōn dē populāribus suīs, trophaea statuere.
+\s3 Iāsōn profugus
+\p
+\v 7 Prīncipātum tamen nōn obtinuit, sed turpī īnsidiārum exitū profugus iterum in fīnēs Ammōnītārum concessit et ad dignum scelerātā vītā exitum pervēnit.
+\v 8 Nam accūsātus apud Aretam, Arabum tyrannum, in aliās atque aliās urbēs fugiēns, omnibus eum īnsectantibus et odiō ut lēgis dēsertōrem prōsequentibus et ut patriae cīviumque carnificem dētestantibus, in Aegyptum compulsus est.
+\v 9 Quīque multōs patriā prīvāverat, is extorris periit, profectus ad Lacedaemoniōs, tamquam sibi praesidiō propter cognātiōnem futūrōs;
+\v 10 et quī multōs īnsepultōs abiēcerat, is nūllī dēflētus est et omnī fūneris honōre patriōque sepulcrō caruit.
+\s3 Antiochus Epiphanēs Hierosolymam et fānum vāstat
+\p
+\v 11 Hīs rēbus intellēctīs, suspicātus est rēx dēficere Iūdaeam. Itaque ex Aegyptō profectus efferātō animō urbem vī cēpit
+\v 12 et mīlitibus ut obviōs quōsque sine ūllā misericordiā trucīdārent et eōs quī sē in domōs reciperent iugulārent, imperāvit.
+\v 13 Itaque tantae iuvenum senumque necēs, tanta virōrum mulierumque et līberōrum occīsiō, tanta virginum et puerōrum facta caedēs est,
+\v 14 ut tribus nōn amplius diēbus octōgintā hominum mīlia perierint. Capta sunt autem quadrāgintā mīlia, nec pauciōrēs interfectīs vēniērunt.
+\p
+\v 15 Nec hīs contentus Antiochus ausus est in augustissimum tōtō orbe fānum, duce Menelāō, lēgum et patriae prōditōre, ingredī,
+\v 16 scelerātīsque manibus sacra vāsa capiēns et aliōrum rēgum dōnāria ad locī ōrnāmentum, glōriam honōremque collāta profānīs dēpecūlāns manibus, distribuere
+\v 17 et interim animō īnsolēscere, nōn vidēns propter urbis incolārum peccāta paulisper īrātum esse Dominum et inde ortam esse locī contemptiōnem.
+\p
+\v 18 Quod nisi illōs multīs tenērī peccātīs contigisset, quemadmodum Hēliodōrus, ā Seleucō rēge missus ad auferendam pecūniam, fuerat repente fūstīgiō ab audāciā repulsus, idem et huic accidisset.
+\v 19 Vērum nōn propter locum, gentem, sed propter gentem, locum Deus ēlēgit.
+\v 20 Itaque locus ipse, quī calamitātum gentis quae accidērunt fuit particeps, posteā fuit et beneficiōrum ā Dominō collātōrum socius; et quī Omnipotentis īrā dērelictus fuit, īdem rūrsum suprēmī Dominī reconciliātiōne cum omnī est glōriā restitūtus.
+\p
+\v 21 Igitur Antiochus, sublātīs ex fānō mīlle octingentīs talentīs, prōtinus Antiochīam sē contulit, putāns sē prae superbiā posse et terram nāvigābilem et pelagus pedibus facere pervium; tantus erat animī fastus.
+\v 22 Relīquit autem praefectōs, quī Iūdaeōrum genus vexārent, Hierosolymīs: Philippum, nātiōne Phrygem, mōribus eō ipsō quī cōnstituerat truciōrem;
+\v 23 in Garizim autem Andronīcum, et praeter eōs Menelāum, quī erat in suōs taeterrimus omnium et hostīlī in Iūdaeōs cīvēs animō.
+\p
+\v 24 Mīsit item flāgitiōsum illum ducem Apollōnium cum mīlitum vīgintī duōbus mīlibus eīque imperāvit ut omnēs adultōs necāret, mulierēs autem et iuvenēs vēnderet.
+\v 25 Is Hierosolymam profectus, pācem simulandō, negōtium ad sacrum diem sabbatī distulit; quō diē, fēriantēs nactus Iūdaeōs, suīs ut arma caperent ēdīxit
+\v 26 et omnēs ad spectāculum ēgressōs obtruncāvit; tum in urbem cum armīs cursū ingressus nōn parvam multitūdinem prōstrāvit.
+\p
+\v 27 At Iūdās Machabaeus cum aliīs novem discessit in sōlitūdinem et in montibus ferārum rītū cum suīs vītam agēbat; herbārumque pāstū vēscēns dūrābat, nē pollūtiōnis esset particeps.
+\c 6
+\cd In Iūdaeōrum religiōnem vīs ab Antiochō rēge. Piōrum supplicia Iūdaeōrum. In Iūdaismō cōnstāns Eleazarus interfectus.
+\s3 Antiochus senem Athēniēnsem mittit, quī Iūdaeōs ā patriīs lēgibus cōgat dēscīscere
+\p
+\v 1 Nōn multō post tempore mīsit rēx senem \f a \fr 6:1 \ft Latīnus habet Antiochēnum.\f*Athēniēnsem, quī Iūdaeōs cōgeret ā patriīs lēgibus dēscīscere dīvīnārumque lēgum ūsum omittere
+\v 2 et templum Hierosolymītānum polluere ac Iovis Olympiī cognōmināre, Garizimum autem, ut erant eius locī incolae, Iovis hospitālis.
+\p
+\v 3 Erat plēbī gravis et trīstis tantī malī status.
+\v 4 Nam templum luxū et cōmissātiōnibus replēbātur ab externīs, nēquitiae inter scorta indulgentibus et intrā sacrōs parietēs cum fēminīs rem habentibus et īnsuper illicita intrō ferentibus.
+\v 5 Āra rēbus erat nefāriīs et lēge vetitīs plēna.
+\v 6 Neque sabbata agere neque patria fēsta servāre neque omnīnō Iūdaeum sē fatērī licēbat.
+\p
+\v 7 Dūcēbantur Iūdaeī acerbā vī, mēnstruālī rēgis nātālī diē, ad vīscerātiōnem, et in Bacchānālibus cōgēbantur hederās ferentēs, orgia celebrāre Līberō.
+\v 8 Praetereā prōmulgātum est ēdictum, auctōre Ptolemaeō, in fīnitimās cīvitātēs Graecās ut ad idem īnstitūtum et ad vīscerandum adigerentur Iūdaeī
+\v 9 ac quī in Graecōrum mōrēs trānsīre recūsārent, iugulārentur.
+\p
+Ergō licēbat praesentem vidēre calamitātem.
+\v 10 Nam duae mulierēs prōductae sunt, quae suōs nātōs circumcīderant, et, suspēnsīs dē mammīs īnfantibus pūblicē per urbem circumductae, dē mūrō praecipitātae sunt.
+\v 11 Aliī, cum in proximās spēluncās cōnfūgissent, ut septimum diem clam agerent, indicātī Philippō, flammīs cremātī sunt, quod sē ipsōs dēfendere propter tam religiōsī diēī opīniōnem verērentur.
+\p
+\v 12 Igitur huius librī lēctōrēs hortor nē propter adversōs cāsūs animum dēspondeant, sed cōgitent poenās nōn ad perniciem, sed ad corrēctiōnem esse nostrī generis;
+\v 13 ac quod nōn diū impūnītī sinantur impiī, sed continuō dent poenās, id esse magnī beneficiī argūmentum.
+\v 14 Nōn enim, quemadmodum in aliīs gentibus patienter exspectat Dominus dōnec ad summum scelerum prōgressōs pūniat,
+\v 15 sīc in nōbīs faciendum esse statuit, nē, sī ad extrēmum peccātōrum venīrēmus, posteā in nōs animadverteret.
+\v 16 Itaque numquam suam nōbīs misericordiam subtrahit, sed suōs adversīs cāsibus castīgandō nōn dērelinquit.
+\v 17 Vērum haec nōbīs paucīs dicta sint admonitiōnis grātiā. Iam ad nārrātiōnem veniendum est.
+\s3 Eleazarus in Iūdaismō persevērāns suppliciō afficitur
+\p
+\v 18 Eleazarus quīdam ex prīmāriīs scrībīs, vir iam aetāte prōvectā et faciē aspectū pulcherrimā, cōgēbātur vī dīductō ōre suillā vēscī.
+\v 19 Sed is, mortem cum glōriā quam vītam cum īnfāmiā mālēns, ultrō ad tympanum accēdēbat, idque spuēns,
+\v 20 quōmodo accēdere oportēbat eōs quī māllent supplicium subīre quam illicita prae vīvendī cupiditāte gustāre.
+\p
+\v 21 Cēterum quī nefāriae vīscerātiōnī praeerant, iī, propter superiōrum temporum virī nōtitiam, sēductum seorsum hortābantur ut carnēs ā sē parātās afferret, quibus eī ūtī fās esset, et interim simulāret sē vēscī iussīs ā rēge carnibus hostiārum,
+\v 22 ut hāc ratiōne mortem ēvītāret et propter veterem quae eī cum ipsīs intercēdēbat amīcitiam hūmānē tractārētur.
+\v 23 At ille honestam ratiōnem secūtus, et aetāte senectūtisque excellentiā, contractāque et īnsignī cānitiē, et optimā iam ā puerīs ēducātiōne dignam, vel potius sānctae et lātae dīvīnitus lēgī convenienter,
+\v 24 statim respondit mālle sē ad īnferōs mittī.
+\p
+“Neque enim aetāte nostrā dignum est,” inquit, “simulāre, ut multī iuvenum, putantēs Eleazarum, hominem nōnāgēnārium, in externōs concessisse rītūs,
+\v 25 ipsī quoque meā simulātiōne et culpā propter brevem cadūcamque vītam errent, atque ita ego meae senectūtī īnfāmiam cōnflem atque maculam.
+\v 26 Nam etiamsī in praesentiā hominum supplicium ēvītāverō, at Omnipotentis quidem manūs neque vīvus neque mortuus effugiam.
+\v 27 Quārē sī nunc generōsē vītam fīnierō, et senectūte dignus vidēbor
+\v 28 et iuvenibus ēgregium relinquam exemplum ad mortem alacriter et generōsē prō tam augustīs sānctīsque lēgibus oppetendam.”
+\p
+Haec locūtus ad tympanum statim vēnit.
+\v 29 Cumque hī quī eum dūcēbant, illam quam paulō ante ostenderant benevolentiam mūtāvissent in malevolentiam propter illam eius ōrātiōnem, quam ipsī dēmentiam interpretābantur,
+\v 30 ipse, iamiam plāgīs vītam fīnītūrus, ingemīscēns ita loquitur: “Dominō sānctam habentī cognitiōnem perspicuum est mē, cum possem mortem ēvādere, dūrōs corpore dolōrēs ferre vāpulantem, sed animō libenter, ipsīus reverentiā, haec perpetī.”
+\p
+\v 31 Hōc ille pactō ex vītā discessit, nōn sōlum iuvenibus, vērum etiam plērīsque aliīs suae gentis suam mortem magnanimitātis exemplum virtūtisque monumentum relinquēns.
+\c 7
+\cd Mātris cum septem fīliīs cruciātus et supplicia religiōnis causā.
+\s3 Dē septem frātribus et mātre suppliciō ob Iūdaismum affectīs
+\p
+\v 1 Accidit autem ut etiam septem frātrēs cum mātre comprehēnsī, quō cōgerentur ā rēge suillam contrā fās gustāre, verberibus lōrīsque cruciārentur.
+\s3 Prīmus
+\p
+\v 2 Quōrum ūnus ita prīnceps locūtus est: “Quid interrogāre et ex nōbīs discere cūnctāris? Sumus enim parātī morī potius quam patriās violāre lēgēs.”
+\p
+\v 3 Hīc rēx, furōre percitus, sartāginēs iussit et lebētēs candefierī, quibus ignītīs
+\v 4 cōnfestim iussit eī quī prīnceps locūtus erat, linguam abscindī, cutem dētrahī, manūs et pedēs amputārī, spectantibus reliquīs frātribus atque mātre,
+\v 5 atque ita prōrsus mutilātum iussit ignī spīrantem admovērī atque frīgī. Cumque sē vapor sartāginis lātē diffunderet, illī inter sēsē cum mātre ad generōsē oppetendum cohortābantur,
+\v 6 \x - \xo 7:6 \xt Deut. 32:43.|link-href="DEU 32:43"\xt*\x*ita dīcentēs: “Videt haec Dominus Deus et rēvērā in nōbīs propitiātur, quemadmodum in illō carmine quod palam contrā Isrāēlītās testimōniō est, dēclārāvit Mōsēs hīs verbīs: ‘Et suīs propitiābitur.’”
+\s3 Secundus
+\p
+\v 7 Hōc pactō cum prīmus occubuisset, illī secundum ad idem supplicium dūxērunt et, cute capitis eius cum capillīs dētractā, interrogābant essetne gustātūrus priusquam eius corpus membrātim dīlaniārētur.
+\v 8 Sed ille patriā vōce factūrum negāvit. Itaque et is ad subsequentem tractus cruciātum, quemadmodum prīmus,
+\v 9 ubi ad extrēmum ventum est spīritum, sīc loquitur: “Tū quidem, ō furiōse, ex hāc vītā nōs laxās, sed mundī rēx nōs prō suīs mortuōs lēgibus in aeternam vītae restitūtiōnem suscitābit.”
+\s3 Tertius
+\p
+\v 10 Post hunc tertius illūditur; et, linguam prōferre iussus, īlicō exseruit manūsque audācter prōtendit,
+\v 11 ita generōsē locūtus: “Ex caelō haec habeō, et propter illīus lēgēs haec contemnō, et ab eōdem haec mē recuperātūrum spērō,”
+\v 12 adeō ut ipse rēx et quī cum eō erant mīrārentur animum adulēscentis, quī dolōrēs nihilī faceret.
+\s3 Quārtus
+\p
+\v 13 Hōc quoque exstīnctō, quārtum itidem torquendō excruciābant, quī, iam mortī proximus, sīc est locūtus:
+\v 14 “Optābile est omittere spēs hūmānās, dīvīnā spē frētōs, ā Deō in vītam revocandōs. Tibi quidem in vītam resurrēctiō nōn erit.”
+\s3 Quīntus
+\p
+\v 15 Deinceps quīntum adductum torquēbant, quī, ad rēgem intuēns,
+\v 16 “Tū quidem,” inquit, “potestātem inter hominēs habēns, mortālis ipse, facis quod libet, sed nōlī arbitrārī genus nostrum ā Deō esse dēstitūtum.
+\v 17 Vērum perge et spectā singulārem eius potentiam, quī tē tuamque prōgeniem suppliciō afficiet.”
+\s3 Sextus
+\p
+\v 18 Post hunc adductus est sextus, quī iamiam moritūrus dīxit: “Nē temere errēs; nōs quidem propter nōs ipsōs, quī in Deum nostrum peccāverīmus, haec patimur, admīrātiōne quidem digna,
+\v 19 sed nōlī tū arbitrārī tibi hoc impūne futūrum, quī cum Deō bellāre cōnātus sīs.”
+\s3 Māter
+\p
+\v 20 Vērum māter suprā modum admīranda et memoriā fēlīcī digna est, quae, pereuntēs ūnīus diēī spatiō septem fīliōs aspiciēns, aequō animō ferēbat propter spēs in Dominō collocātās
+\v 21 et singulōs patriō sermōne cohortābātur, generōsī plēna spīritūs et fēmineum ingenium masculō animō excitāns,
+\v 22 et sīc eōs alloquēns: “Nesciō equidem quō pactō vōs in meō exstiterītis uterō; nec ego vōbīs spīritum et vītam contulī neque cuiusque vestrum prīmōrdia concinnāvī.
+\v 23 Nīmīrum mundī creātor ille, quī genus hūmānum fīnxit et orīginis omnium auctor est, īdem vōbīs spīritum et vītam clēmenter reddet, quī vōs ipsōs nunc propter ipsīus lēgēs contemnātis.”
+\p
+\v 24 Antiochus vērō, putāns sē dēspicī et \f a \fr 7:24 \ft suspicāns ex prōnūntiātiōne mātris (nam ipse Hebraicē nesciēbat) eam sibi maledīcere.\f*exprobrantem vōcem suspectam habēns, cum superesset adhūc nātū minimus, nōn sōlum verbōrum hortātiōne ūtēbātur, sed etiam iūreiūrandō cōnfirmābat sē eum dīvitem et beātum esse factūrum, sī ā patriīs mōribus dēscīsceret, et in amīcīs habitūrum honōrēsque eī mandātūrum.
+\v 25 Cumque nihil iuvenis flecterētur, rēx vocātam mātrem hortābātur ut adulēscentī salūtāre cōnsilium daret.
+\p
+\v 26 At illa, multum ab eō monita, recēpit sē fīliō persuāsūram
+\v 27 et, illum propius aggressa, crūdēlem dērīdēns tyrannum, sīc vernāculō sermōne dīxit: “Fīlī, miserēre meī, quae tē in ventre gessī mēnsēs novem, quae trēs annōs lactāvī, quae ēducāvī et ēnūtrītum ad istam aetātem perdūxī.
+\v 28 Petō ā tē, nāte, ut, caelum intuēns, terramque et omnia quae in eīs īnsunt vidēns, cognōscās haec Deum fēcisse dē nihilō atque ita hominum genus esse conditum.
+\v 29 Nōlī hunc metuere carnificem, sed frātribus dignus admitte mortem, ut ego tē per Deī misericordiam cum tuīs frātribus recipiam.”
+\s3 Septimus
+\p
+\v 30 Haec adhūc eā dīcente, iuvenis ita loquitur: “Quem manētis? Nōn oboediō rēgis praeceptō, sed praeceptiōnem lēgis audiō, maiōribus nostrīs per Mōsem lātae.
+\v 31 Tū vērō, omnis in Hebraeōs sceleris repertor, Deī manūs nōn effugiēs.
+\v 32 Nōs quidem ob nostra ipsōrum peccāta haec patimur.
+\v 33 Quod sī corrēctiōnis et castīgātiōnis grātiā immortālis noster Dominus paulisper īrātus est, at īdem iterum suīs reconciliābitur.
+\v 34 Tū vērō, ō impie et omnium hominum scelerātissime, nōlī incertā spē tumidus efferrī, caelestibus nātīs manūs afferēns;
+\v 35 nōndum enim omnia potentis et videntis Deī iūdicium effūgistī.
+\v 36 Nam nostrī quidem frātrēs, nunc brevem perpessī labōrem, in aeternae vītae dīvīnum foedus vēnērunt. At tū, vindice Deō, iūstās superbiae poenās dabis.
+\v 37 Ego vērō frātrum exemplō et corpus et animam prō patriīs dēdō lēgibus, Deum ōrāns ut gentī nostrae brevī fīat propitius, et tū inter cruciātūs et fūstīgium, eum sōlum Deum esse fateāris,
+\v 38 utque in mē frātribusque meīs sēdētur Omnipotentis īra, quā meritō in ūniversum genus nostrum saevītur.”
+\p
+\v 39 Hīc rēx, īrā percitus, hunc omnium pessimē tractāvit, irrīsiōnem aegrē ferēns.
+\v 40 Et hic igitur pūrē vītam fīnīvit, prōrsum Dominō cōnfīsus,
+\v 41 et ultima fīliōrum māter interiit.
+\p
+\v 42 Ac dē vīscerātiōnibus quidem et immānibus cruciātibus hāctenus dictum estō.
+\c 8
+\esb
+\p Machabaeī Iūdae sociī coāctī. Iūdaeī Iovam rogantēs. Iūdaeōrum gesta praeclārē. Contrā Iūdam Nīcānor. Temerārius Nīcānor impiusque. Cōnfirmāns Iūdās suōs, Nīcānoriānī caesī. Victōrēs in Iovam grātī. Tīmotheus et Bacchidēs fūsī. Nīcānoris fuga.
+\esbe
+\s3 Iūdās cōpiās cōgit
+\p
+\v 1 Iūdās autem Machabaeus et eius sociī, in pāgōs occultē obrēpentēs, cognātōs ascīscēbant; et, assūmptīs hīs quī in Iūdaismō permānserant, coēgērunt ad sex hominum mīlia.
+\v 2 Dominumque ōrābant ut īnfestātum ab omnibus populum respiceret, templī ab impiīs hominibus profānātī misericordiam caperet,
+\v 3 urbis, quae ab omnibus vāstārētur et iam solō aequanda foret, miserērētur, clāmantem ad sē sanguinem exaudīret,
+\v 4 recordārētur nefāriās innocentum caedēs īnfantium et dictārum in nōmen suum contumēliārum iniūriam persequerētur.
+\p
+\v 5 Igitur Machabaeus, factā manū, iam gentibus erat īnsuperābilis, īrā Dominī in misericordiam versā;
+\v 6 et oppida virōsque dē imprōvīsō aggrediēns incendēbat, opportūnaque loca occupāns, nōn paucōs hostium victōs fugābat,
+\v 7 ad tālēs īnsidiās maximē ūtēns adiūmentō noctium.
+\p
+\v 8 Ergō, fāmā virtūtis eius ubīque percrēbēscente, animadvertēns Philippus hominem paulātim prōficere et crēbrō secundīs rēbus prōcēdere, ad Ptolemaeum, Coelēsyriae et Phoenīciae praetōrem, scrīpsit ut rēgis subvenīret rēbus.
+\v 9 Is continuō dēlēctum Nīcānorem Patroclī fīlium, ūnum dē prīmāriīs amīcīs, mīsit, attribūtīs eī dīversārum nātiōnum hominibus, nōn minus vīgintī mīlibus, ad ūniversum Iūdaeōrum genus ēvertendum. Huic etiam Gorgiam adiūnxit, hominem imperandī et reī mīlitāris perītum.
+\s3 Nīcānoris in Iūdaeam expedītiō
+\m
+\v 10 Statuit autem Nīcānor tribūtum Rōmānīs ā rēge pendendum, quod erat talentōrum duo mīlium, ex Iūdaeōrum captīvitāte cōnficere.
+\v 11 Statimque ad maritimās cīvitātēs mīsit, quī ad emenda Iūdaea mancipia hominēs invītārent, prōmittēns sē nōnāgintā corpora talentō addictūrum, nōn exspectāns imminentēs sibi ab Omnipotente poenās.
+\p
+\v 12 Hāc Nīcānoris expedītiōne Iūdae nūntiātā, cum suōs dē exercitūs adventū certiōrēs fēcisset,
+\v 13 timidī et Deī vindictae diffīdentēs diffugiēbant sēque subdūcēbant;
+\v 14 aliī etiam omnia reliqua vēnundabant simulque Dominum ōrābant ut ab impiō Nīcānore vēnditōs antequam captōs tuērētur, sī nōn propter ipsōs,
+\v 15 at propter ea quae ipsī cum eōrum maiōribus foedera intercēderent, quoniamque ipsīus venerandō et augustō nōmine cēnsērentur.
+\s3 Iūdās suōs animat
+\p
+\v 16 Igitur Machabaeus, coāctīs suīs, quī erant numerō sex mīlia, hortātur nē hostēs pertimēscant nēve externōrum ipsōs iniūriā aggredientium multitūdinem timeant, sed animōsē pugnent
+\v 17 et sibi ob oculōs tam nefāriam illōrum in sacrum locum contumēliam et indignissimē vāstātae urbis vexātiōnem et īnsuper antīquae īnstitūtiōnis ēversiōnem prōpōnant.
+\v 18 “Illī quidem et armīs,” inquit, “et audāciā frētī sunt, at nōs omnipotentī Deō (quī potest et eōs quī nōs adoriuntur et tōtum orbem ūnō nūtū dēicere) cōnfīdimus.”
+\p
+\v 19 \x - \xo 8:19 \xt 4 Reg. 19:35.|link-href="2KI 19:35"\xt* \xt Tob. 1:21.|link-href="TOB 1:12"\xt* \xt Eccl. 48:23.|link-href="SIR 48:23"\xt* \xt Esa. 37:36.|link-href="ISA 37:36"\xt*\x*Commemorāvit item eīs lāta maiōribus dīvīnitus auxilia, et illud contrā Senachēribum, quō centum octōgintā quīnque hominum mīlia periissent,
+\v 20 et illud in Babylōniā factum cum ipsīs Gallīs proelium, ubi, cum octō omnīnō mīlia ad rem gerendam vēnissent cum Macedonum mīlibus quattuor et Macedonēs haesitārent, illa octō mīlia, caelestis interventū subsidiī, centum vīgintī hostium mīlia superāssent et incrēdibilia commoda peperissent.
+\p
+\v 21 Hīs exemplīs cum suīs animum auxisset et parātōs prō lēgibus et patriā morī reddidisset,
+\v 22 exercitum quadripartītō dīvīsit et frātrēs suōs, Simōnem, Iōsēphum et Iōnathanem, suae quemque aciēī praeposuit, attribūtīs ūnīcuique mīlitibus mīlle quīngentīs.
+\v 23 Praetereā Eleazarum legendō sacrō librō praefēcit; et, datā tesserā auxiliī dīvīnī, ipse prīmam dūcēns aciem, cum Nīcānore proelium commīsit.
+\s3 Nīcānoriānī ā Iūdaeīs victī
+\p
+\v 24 Atque ita Deī omnipotentis ope interfēcēre Nīcānoriānōrum suprā novem mīlia; vulnerārunt et membrīs mutilāvērunt multō maximam partem; omnēs quidem in fugam coniēcērunt.
+\v 25 Eōrumque facultātēs, quī ad ipsōs vēnerant emendōs, abstulērunt; et, illōs aliquamdiū persecūtī, sēsē recēpērunt,
+\v 26 tempore interclūsī, quod erat prīdiē sabbatī, quam ob causam nōn diū illīs īnstitērunt,
+\v 27 sed, lēctīs hostium armīs spoliīsque dētractīs, sabbatō sē dedērunt, ingentēs Dominō grātiās cum laudibus agentēs, quī ipsōs ad eam diem servāvisset et suae misericordiae specimen eīs praebuisset.
+\p
+\v 28 Post sabbatum praedam cum vexātīs, cum viduīs et pūpillīs partītī, reliqua ipsī cum famulīs dīvīsērunt.
+\v 29 Hīs perāctīs, pūblicam supplicātiōnem fēcērunt, misericordem ōrantēs Dominum ut tandem plācārētur suīs.
+\p
+\v 30 Tīmotheumque et Bacchidem adortī, suprā vīgintī mīlia eōrum interfēcērunt; arduīsque mūnītiōnibus praeclārē potītī maximās praedās dīvīsērunt, quās quidem aequāliter inter sē et damna passōs pūpillōsque et viduās et īnsuper seniōrēs partītī sunt.
+\v 31 Et, captīs hostium armīs, omnia dīligenter locīs idōneīs posuērunt; reliquam praedam Hierosolymam contulērunt,
+\v 32 occīsō Tīmotheānōrum tribūnō, homine scelerātissimō et quī multa damna Iūdaeīs intulerat.
+\v 33 Deinde, victōriam in patriā celebrantēs, eum quī sacrās valvās incenderat, Callisthenem, cremāvērunt, cum in quoddam tugurium perfūgisset. Ita ille dignam tulit impietātis mercēdem.
+\s3 Nīcānoris fuga
+\p
+\v 34 At cōnscelerātus ille Nīcānor, quī mīlle negōtiātōrēs ad Iūdaeōrum vēnditiōnem addūxerat,
+\v 35 is, auxiliō Dominī subāctus ab eīs quī eius erant iūdiciō vīlissimī, dēpositō splendidō vestītū, per mare medium fugitīvī modō, ipse sibi sōlitūdinis auctor, vēnit Antiochīam, rē īnfēlīcissimē gestā, dēlētō exercitū;
+\v 36 et quī sē suscēperat Rōmānīs esse dē captīvīs Hierosolymītānīs tribūtum cōnfectūrum, is nūntiāvit Iūdaeōs habēre prōpugnātōrem et hāc ratiōne laedī nōn posse, quod lātās ab eō sequerentur lēgēs.
+\c 9
+\cd Antiochī foeda ex Perside discessiō. Antiochī impotentiā furentis tormina, putrefactiō. Ad frūgem rediēns rēx in aerumnīs. Ad Iūdaeōs Antiochī litterae blandae.
+\s3 Antiochus Epiphanēs ab urbe Persēpolī repulsus
+\p
+\v 1 Circā id tempus Antiochus foedē ex Persidis locīs discesserat.
+\v 2 Nam in urbem ingressus, quae dīcitur Persēpolis, cōnātus erat fānum dēpecūlārī et urbem occupāre. Quamobrem, vulgō ad armōrum praesidium concitātō, accidit ut pulsus ab incolīs Antiochus turpem discessum faceret.
+\p
+\v 3 Cumque esset ad Ecbatana, nūntium accēpit dē cāsū Nīcānoris et Tīmotheī;
+\v 4 et īrācundiā ēlātus, cōgitābat etiam acceptum ab eīs, ā quibus fugātus erat, dētrīmentum in Iūdaeōs impingere. Itaque iussit aurīgae ut continenter pergēns iter expedīret, caelestibus poenīs vidēlicet eum urgentibus; sīc enim superbē dīxit: “Sepulcrētum Iūdaeōrum Hierosolyma faciam, ubi eō pervēnerō.”
+\s3 Antiochus Epiphanēs torminibus dīvīnitus afficitur
+\p
+\v 5 \x - \xo 9:5 \xt 2 Par. 16:12.|link-href="2CH 16:12"\xt*\x*Sed omnipotēns Dominus, Isrāēlītārum Deus, eum īnsānābilī caecōque morbō affēcit. Nam simulac eam vōcem prōtulit, correptus est vīscerum dolōre irremediābilī et acerbīs intestīnōrum cruciātibus,
+\v 6 et meritissimō, quī tot et tam inaudītīs poenīs aliōrum vīscera torsisset.
+\p
+\v 7 At ille tantum āfuit, ut ferōciendī fīnem faceret, ut etiam superbiā plēnus ignem animō spīrāret in Iūdaeōs iterque celerārī iubēret. Accidit autem ut ex currū, dum rapidē fertur, caderet, gravīque lāpsū laesus, omnibus corporis membrīs discruciārētur.
+\v 8 Ac quī modo hūmānum excēdente modum iactantiā putābat sē maris imperātūrum flūctibus et montium mōlēs in statērā lībrātūrum, is humī dēiectus in gestātōriō ferēbātur, manifestam Deī potentiam omnibus ostendēns,
+\v 9 adeō ut ex impiī corpore vermēs scatērent vīventisque carnēs cum dolōribus et cruciātibus dīlāberentur, tantō fētōre, ut is tōtī exercituī molestus esset;
+\v 10 quīque paulō ante caelestia tangere sīdera vidēbātur, eundem propter intolerābile vīrus odōris gestāre nēmō posset.
+\p
+\v 11 Hic igitur perculsus nimiam dēsinere superbiam et ad suī cognitiōnem venīre coepit, dīvīnae scuticae dolōribus assiduē magis ac magis augēscentibus;
+\v 12 et nē ipse quidem suum odōrem ferre valēns, sīc loquitur: “Aequum est Deō subicī et nōn, mortālis cum sīs, sēsē Deō arroganter aequāre.”
+\p
+\v 13 Ōrābat autem scelestus, iam nōn misertūrum Dominum, ita dīcēns
+\v 14 sēsē urbem sānctam (ad quam tantā cum festīnātiōne contendēbat, eam complānātūrus et in sepulcrētum redāctūrus) līberam esse redditūrum,
+\v 15 et Iūdaeōs (quōs nē sepultūrā quidem dignārī statuerat, sed ālitibus et ferīs, ūnā cum ipsōrum parvulīs, prōicere dēvorandōs) omnēs Athēniēnsibus exaequātūrum,
+\v 16 quodque prius dēpecūlātus erat sacrum templum, pulcherrimīs dōnāriīs ōrnātūrum, et sacra vāsa omnia multiplicāta redditūrum, et necessāriōs ad sacrificia sūmptūs dē suīs esse redditibus suppeditātūrum,
+\v 17 atque īnsuper Iūdaeum sē fore omniaque habitāta loca peragrātūrum, Deī potentiam nūntiantem.
+\v 18 Sed cum haudquāquam dēsinerent dolōrēs (invāserat enim eum iūstum Deī supplicium), dē suīs rēbus dēspērāns, scrīpsit ad Iūdaeōs īnfrā scrīptam epistulam, suppliciter compositam, haec continentem:
+\s3 Antiochī Epiphanis ad Iūdaeōs blandae litterae
+\pmo \v 19 “\sc Bonīs Iūdaeīs cīvibus\sc*, rēx et imperātor Antiochus salūtem plūrimam et bene valēre et bene rem gerere.
+\b
+\pm \v 20 “Sī vōs valētis vestrīque līberī et vestra sē vōbīs ex sententiā habent, maximās agō sānē Deō grātiās, in caelō spem habēns.
+\v 21 Equidem sum īnfirmā valētūdine. Cum ex Persidis tractū rediēns in difficilem morbum incidissem, amīcē recordātus honōris et benevolentiae vestrae, operae pretium exīstimāvī commūnī omnium sēcūritātī cōnsulere,
+\v 22 nōn dē mē quidem dēspērāns; nam magnam habeō spem fore ut ex hōc morbō ēvādam.
+\v 23 Sed cum vidērem etiam patrem meum, quō tempore in superiōrēs regiōnēs expedītiōnem fēcit, cōnstituisse successōrem,
+\v 24 ut, sī quid inexspectātum accidisset aut sinistrum aliquid nūntiātum fuisset, incolae, scientēs cui rērum administrātiō relicta fuisset, nōn perturbārentur,
+\v 25 praetereā cum cōnsīderārem fīnitimōs dynastās et rēgnō vīcīnōs tempora aucupārī, ēventum exspectantēs, Antiochum fīlium rēgem creāvī, quem saepe, in superiōrēs satrapīās recurrēns, plērīsque vestrum committēbam atque commendābam. Scrīpsī autem ad eum quae subiecta sunt.
+\pm \v 26 “Hortor igitur vōs et petō ut, et pūblicōrum et prīvātōrum beneficiōrum memorēs, eam quam quisque habet ergā mē et ergā fīlium benevolentiam retineātis.
+\v 27 Cōnfīdō enim eum, īnstitūtum meum sequentem, modestē vōbīs esse et hūmānē ūsūrum.”
+\p
+\v 28 Igitur homicīda ille et in Deum contumēliōsus, dīra passus, ut aliōs affēcerat, peregrē in montibus miserābilissimō fātō vītam fīnīvit.
+\v 29 Cuius cum corpus, quī cum eō fuerat ēducātus, auferret, veritus Antiochī fīlium, ad Ptolemaeum Philomētorem in Aegyptum sē contulit.
+\c 10
+\cd Urbs ā Iūdaeīs recepta, expiāta, lūstrātum fānum. Venēnō sē vītā prīvāns Macrōn. Contrā Iūdaeōs Gorgiās. Idūmaeōrum expugnātae mūnītiōnēs. Portenta prō Iūdaeōrum salūte. Tīmotheī fuga, nex tandem.
+\s3 Machabaeus templum lūstrat urbemque reficit
+\p
+\v 1 Machabaeus autem et eius sociī, duce Dominō, templum urbemque recēpērunt,
+\v 2 exstrūctās in forō ab externīs ārās itemque dēlūbra dīruērunt,
+\v 3 et expiātō templō, aliam āram fēcērunt; excūsōque dē silicibus igne sacrificium fēcērunt post biennium et sex mēnsēs, suffītumque et lucernās et appositītiōs pānēs cūrārunt.
+\v 4 Atque iīs factīs, prōnī contendērunt ā Dominō nē deinceps in eiusmodī mala inciderent, sed, sī quandō peccāvissent, ab ipsō clēmenter castīgārentur, nōn autem maledicīs in Deum et barbarīs gentibus dēderentur.
+\p
+\v 5 Ac quō diē templum fuerat ab externīs profānātum, accidit ut eōdem diē fieret templī lūstrātiō, eiusdem mēnsis, scīlicet Casleu, diē vīcēsimō quīntō.
+\v 6 Ēgēruntque cum laetitiā diēs octō, rītū fēstī umbrāculōrum, recordantēs ut paulō ante in montibus et spēluncīs mōre ferārum tabernāculōrum fēstum ēgissent.
+\v 7 Itaque thyrsōs virentēsque rāmōs itemque palmās habentēs, eius laudēs carminibus celebrābant, quī eīs suum favōrem ad lūstrandum suum templum accommodāsset.
+\v 8 Sānxērunt autem pūblicō dēcrētō et plēbīscītō ut ūniversa Iūdaeōrum nātiō eōs diēs quotannīs ageret.
+\p
+\v 9 Et Antiochī quidem, quī appellātus est Epiphanēs, obitus sīc sē habuit.
+\s3 Antiochus Eupator
+\p
+\v 10 Iam dē Eupatore Antiochō, illīus impiī fīliō, nārrābimus, continua bellōrum coniūncta bellīs mala paucīs explicantēs.
+\v 11 Is rēgnum adeptus Lysiae cuidam rērum administrātiōnem mandāvit, Coelēsyriae et Phoenīciae imperātōrī summō.
+\s3 Ptolemaeus Macrōn vītā sē prīvat
+\m
+\v 12 Ptolemaeus enim, quī Macrōn vocābātur, studēns ergā Iūdaeōs (quibus tanta facta fuisset iniūria) aequitātem retinēre, cōnābātur pācem cum eīs agere.
+\v 13 Unde cum apud Eupatorem ab amīcīs accūsārētur et subinde prōditor audīret, quod Cyprum sibi ā Philomētore commissam relīquisset et sē ad Antiochum Epiphanem contulisset, cumque nūllam splendidam potestātem habēret, vītā sē prae animī angōre venēnō prīvāverat.
+\s3 Gorgiās
+\p
+\v 14 Gorgiās autem, eōrum locōrum dux factus, mīlitēs condūcēbat et ferē bella contrā Iūdaeōs fovēbat.
+\v 15 Accēdēbat eō quod Idūmaeī, opportūnās mūnītiōnēs obtinentēs, Iūdaeōs exercēbant et, ascītīs hīs quī erant pulsī Hierosolymīs, bellum alere temptābant.
+\s3 Machabaeānī Idūmaeōrum mūnītiōnēs expugnant
+\m
+\v 16 Machabaeānī vērō, factā supplicātiōne ōrātōque Deō ut sibi ferret auxilium, in Idūmaeōrum mūnītiōnēs impetum fēcērunt.
+\v 17 Iīsque locīs fortiter oppugnātīs potītī sunt et, superātīs omnibus quī dē mūrō prōpugnābant, obviōs passim trucīdārunt et nōn minus vīgintī mīlibus occīdērunt.
+\p
+\v 18 Cumque nōn pauciōrēs quam novem mīlia in duo castella mūnītissima et omnia ad tolerandam obsidiōnem habentia cōnfūgissent,
+\v 19 Machabaeus, relictō ad eōrum obsidiōnem Simōne et Iōsēphō et praetereā Zacchaeō cum suīs, ipse ad urgentia magis loca sē contulit.
+\p
+\v 20 At Simōniānī avāritiā inductī, ā quibusdam castellānōrum pecūniā corruptī sunt, acceptīsque septuāgintā drachmārum mīlibus nōnnūllōs dīlābī permīsērunt.
+\v 21 Quā rē Machabaeō nūntiātā, coāctīs exercitūs ducibus illōs accūsāvit quī pecūniā frātrēs vēndidissent, hostēs perīculō eōrum dīmittendō.
+\v 22 Atque illōs quidem quī fuissent prōditōrēs interfēcit, statimque duo castella expugnāvit,
+\v 23 et, armīs fēlīciter ūsus in omnibus, dēlēvit in illīs duābus mūnītiōnibus suprā hominum vīgintī mīlia.
+\p
+\v 24 Tīmotheus vērō, quī prius victus ā Iūdaeīs fuerat, contractō ingentī peregrīnōrum exercitū coāctōque Asiānō equitātū nōn paucō, aderat, ut Iūdaeam subāctūrus armīs.
+\v 25 At Machabaeānī, eō propinquante, ad Deum precandum versī sunt; et capitibus terrā cōnspersīs, centōnibus latera succīnctī,
+\v 26 ad ārae gradum iacentēs ōrābant ut ipsīs propitius hostēs ipsōrum tractāret hostīliter et adversāriīs adversārētur, sīcutī lēx dēclārat.
+\p
+\v 27 Deinde supplicātiōne dēfūnctī, captīs armīs, ab urbe prōcessēre longius; et, ubi prope hostēs ventum est, restitēre.
+\v 28 Deinde simulac orta diēs est, concurrērunt utrīque, hī prō pignore fēlīcitātis et victōriae cum virtūte coniūnctae habentēs in Dominō perfugium, illī certāminum duce ūtentēs furōre.
+\s3 Machabaeus dīvīnitus dēfēnsus
+\p
+\v 29 Igitur commissō ācrī proeliō, vīsī sunt adversāriīs dē caelō in equīs aurō frēnātīs virī quīnque īnsignēs, Iūdaeīs praeeuntēs,
+\v 30 quōrum duo receptum in medium Machabaeum suīs armīs prōtegentēs invulnerātum tuērentur et in adversāriōs tēla iacerent, et fulmina. Itaque cālīgine circumfūsī trucīdābantur, perturbātiōne plēnī.
+\s3 Tīmotheus fugit
+\m
+\v 31 Occīsa sunt autem vīgintī mīlia quīngentī, equitēs vērō sescentī.
+\p
+\v 32 Ipse Tīmotheus aufūgit in praesidium quoddam mūnītissimum, Gazara dictum, cui Chaereās praeerat.
+\v 33 Quod praesidium Machabaeānī alacrēs per quattuor diēs obsēdērunt.
+\v 34 Cumque iī quī intus erant, locī praecipitiō cōnfīsī, immodica convīcia et verba nefanda iactārent,
+\v 35 illūcēscente vīcēsimō quīntō diē, Machabaeānī iuvenēs, animīs propter contumēliās ārdentēs, mūrum fortissimē et ferō animō aggressī, obviōs quōsque caedere.
+\v 36 Item aliī, distractīs eō adversāriōrum cōpiīs, ad interiōrēs ascendere turrēsque incendere, et incēnsīs ignibus maledicōs illōs vīventēs cremāre.
+\s3 Tīmotheus occīditur
+\m
+\v 37 Aliī, refrāctīs portīs admissāque reliquā aciē, oppidum capiunt; et Tīmotheum in quādam specū latentem eiusque frātrem Chaeream et Apollophanem iugulant.
+\v 38 Hīs gestīs, Dominō cum carminibus et laudibus grātiās ēgērunt, quī tantō beneficiō Isrāēlītās affēcisset eīsque victōriam dedisset.
+\c 11
+\cd Contrā Iūdaeam Lysiae impetus. Auxiliantēs Machabaeānī cōnsanguineīs perīclitantibus. Prōdigium equitis caelestis prō Machabaeānīs. Lysiae fuga, lēgātiō ad Iūdaeōs dē pāce. Ad Lysiam Antiochī litterae. Dē compositiōne Rōmānōrum litterae ad Iūdaeōs.
+\s3 Lysiās Iūdaeam invādit
+\p
+\v 1 Perparvō post tempore Lysiās, rēgis prōcūrātor et cognātus rērumque administrātor, eās rēs aegerrimē ferēns,
+\v 2 coāctīs peditibus ad octōgintā mīlia, cum ūniversō equitātū Iūdaeōs aggreditur, in animō habēns ex urbe facere Graecōrum domicilium
+\v 3 templumque quaestuī (sīcutī cētera gentium dēlūbra) et pontificātum vēnālem quotannīs habēre, nihil minus quam dē Deī potentiā cōgitāns.
+\v 4 Igitur equitum magnīs, peditum maiōribus ferōx cōpiīs et elephantīs octōgintā,
+\v 5 Iūdaeam ingressus et Bethsūram aggressus, locum nātūrā mūnītum, ā Hierosolymīs circiter quīnque stadia distantem, oppugnāre coepit.
+\v 6 Eum postquam mūnītiōnēs obsidēre intellēxēre Machabaeānī, Dominum cum querimōniīs et lacrimīs ūnā cum reliquō hominum vulgō obsecrābant ut bonum angelum Isrāēlītīs mitteret ad ipsōrum salūtem.
+\v 7 Ipse prīmus Machabaeus, sūmptīs armīs, aliōs hortātus est ut sēcum perīculum subīrent auxiliandī suīs cōnsanguineīs.
+\s3 Prōdigium
+\p
+\v 8 Ita cum simul alacrēs proficīscerentur nec adhūc procul Hierosolymīs abessent, appāruit praecēdēns eōs eques albā veste, aurea arma quatiēns.
+\v 9 Tum illī ūniversī Deō misericordī grātiās agere et ita animīs cōnfirmārī, ut nōn sōlum hominēs vērum etiam ferōcissimās bēstiās et ferreōs mūrōs essent cōnfodere parātī.
+\v 10 Ita īnstrūctō agmine prōgressī, caelestem adiūtōrem Dominī misericordiā habentēs,
+\v 11 impetū in hostēs leōnum rītū factō prōstrāvēre peditum mīlia ūndecim et equitēs mīlle sescentōs.
+\v 12 Omnēsque in fugam ēgērunt; quōrum plērīque sauciī, nūdī ēvāsērunt.
+\s3 Lysiās fugātus, lēgātōs ad Iūdaeōs dē pāce mittit
+\p
+Ipse Lysiās fugā turpiter ēlāpsus,
+\v 13 homō nōn īnsipiēns, et quod accēperat dētrīmentum apud sē cōnsīderāns et invictōs esse Hebraeōs cōgitāns, prōpugnante prō eīs omnium rērum praepotente Deō, lēgātōs ad eōs mīsit dē compositiōne in quāscumque lēgēs,
+\v 14 prōmittēns sē rēgī persuāsūrum ut eīs fieret amīcus.
+\v 15 Quae omnia Lysiae postulāta Machabaeus concessit, ūtilitātī cōnsulēns. Nam quaecumque Machabaeus postulāta dē Iūdaeīs scrīptō ēdidit Lysiae, iīs assēnsus est rēx.
+\p
+\v 16 Sunt autem scrīptae Iūdaeīs litterae ā Lysiā in hunc modum:
+\pmo “\sc Lysiās\sc* populō Iūdaeō salūtem.
+\b
+\pm \v 17 “Iōhannēs et Absalōmus ā vōbīs missī, postquam nōbīs subscrīpta vestra postulāta trādidērunt, petēbant super eīs quae ibi significābantur respōnsum.
+\v 18 Quae igitur ad rēgem referenda erant, eī exposuī, ac quae licēbat concessit.
+\v 19 Quod sī in rēbus benevolentiam retinueritis, dabō operam ut et in posterum vōbīs bonōrum causa sim.
+\v 20 Sed dē hīs singillātim praecēpī et hīs vestrīs et meīs quae vōbīscum colloquantur.
+\pmc \v 21 “Valēte. Annō centēsimō duodēquīnquāgēsimō, Dioscorī vīcēsimā quārtā.”
+\s3 Antiochī Eupatoris litterae ad Lysiam, quibus concēdit Iūdaeīs lībertātem
+\p
+\v 22 Rēgis autem epistula ita continēbat:
+\pmo “\sc Rēx Antiochus\sc* frātrī Lysiae salūtem.
+\b
+\pm \v 23 “Patre nostrō in deōs relātō, volentēs eōs quī rēgnō subiectī sunt sine perturbātiōne gerere cūram suārum rērum,
+\v 24 audīvimus Iūdaeōs nōn cōnsentīre in factam ā patre in Graecōs mōrēs mūtātiōnem, sed suīs addictōs īnstitūtīs postulāre ut sua sibi iūra concēdantur.
+\v 25 Cupientēs igitur eam quoque gentem sine turbīs esse, dēcernimus ut et fānum eīs restituātur et maiōrum suōrum reī pūblicae īnstitūtiōne ūtantur.
+\v 26 Rēctē igitur fēceris, sī eīs, missīs nūntiīs, fidem dederis, ut, intellegentēs voluntātem nostram, bonō sint animō et libenter suārum rērum administrātiōnem recipiant.”
+\s3 Antiochī litterae ad Iūdaeōs
+\p
+\v 27 Ad gentem autem epistula rēgis tālis erat:
+\pmo “\sc Rēx\sc* Antiochus senātuī Iūdaeōrum et aliīs Iūdaeīs salūtem.
+\b
+\pm \v 28 “Sī valētis, est ut volumus; nōs quoque valēmus.
+\v 29 Dēmōnstrāvit nōbīs Menelāus velle vōs ad vestra remigrāre et ibi esse.
+\v 30 Igitur redeuntibus usque ad diem trīcēsimam Xanticī mēnsis Iūdaeīs licēbit, datā fidē,
+\v 31 sine metū suō vīctū et lēgibus ūtī, ut prius, neque quisquam eīs ūllō pactō ob commissōs errōrēs molestus erit.
+\v 32 Mīsī etiam Menelāum, quī vōs commonefaciat.
+\pmc \v 33 “Valēte. Annō centēsimō duodēquīnquāgēsimō, Xanticī vīcēsimā quīntā.”
+\s3 Rōmānōrum ad Iūdaeōs litterae
+\p
+\v 34 Mīsērunt et Rōmānī ad eōs epistulam in hanc sententiam:
+\pmo “\sc Quīntus\sc* Memmius et Titus Manlius, Rōmānōrum lēgātī, populō Iūdaeō salūtem.
+\b
+\pm \v 35 “Quae Lysiās, rēgis cognātus, vōbīs concessit, nōs quoque approbāmus.
+\v 36 Dē quibus autem ad rēgem referendum iūdicāvit, cōnsultāte super iīs,
+\v 37 et quamprīmum aliquem mittite, ut rem compōnāmus, quemadmodum vōbīs expedit. Nōs enim Antiochīam tendimus.
+\v 38 Quārē properāte et mittite aliquōs, ut et nōs cognōscāmus quae sit vestra sententia.
+\pmc “Valēte.”
+\c 12
+\esb
+\p Ad rēgem suum Lysiās. Ad agrōs Iūdaeī. Summersī Iūdaeī ad ducentōs. Ioppītārum incēnsae classēs. Arabēs ā Iūdā victī. Tīmotheī fuga, captīvitās, ēvāsiō. Cum Gorgiā Iūdae congressus. Prōflīgātī Gorgiānī. Prō mortuīs expiātiō Machabaeī.
+\esbe
+\p
+\v 1 Igitur annō centēsimō quadrāgēsimō octāvō, Xanticī vīcēsimā quīntā, factīs hīs pactiōnibus, Lysiās ad rēgem discessit. Iūdaeī ad agricultūram sē contulērunt.
+\p
+\v 2 Sed regiōnum praesidēs Tīmotheus et Apollōnius Gennaeī fīlius itemque Hierōnymus et Dēmophōn et praeter eōs Nīcānor, Cyprī praetor, eōs tranquillō statū quiētem agere nōn sinēbant.
+\s3 Ioppītae Iūdaeōs summergunt
+\m
+\v 3 Ioppītae quoque huiusmodī facinus admīsērunt. Hortātī inquilīnōs suōs Iūdaeōs ut in scaphās, quās ipsī praebēbant, cōnscenderent cum suīs uxōribus et līberīs, tamquam nūllā inter eōs intercēdente simultāte,
+\v 4 sed cīvitāte ita pūblicē scīscente, cum Iūdaeī cōnsēnsissent, quippe pācem volentēs et nihil suspectum habentēs, illī eōs in altum subductōs summersērunt, nōn minus ducentōs.
+\p
+\v 5 Hāc in suōs populārēs crūdēlitāte cognitā, Iūdās, suīs arma capere iussīs et invocātō iūstō iūdice Deō,
+\v 6 adversum frātrum suōrum interfectōrēs contendit et portum noctū incendit scaphāsque combussit, et quī eō cōnfūgerant, trucīdāvit.
+\v 7 Tum oppidō exclūsus discessit, reversūrus et Ioppītārum cīvitātem ūniversam exstirpātūrus.
+\v 8 Deinde cum intellēxisset Iamnītās quoque idem facinus in inquilīnōs Iūdaeōs cōnārī,
+\v 9 eōs noctū adortus portum cum classe incendit, ita ut incendiī splendor usque ā Hierosolymīs cernerētur, stadiīs ducentīs quadrāgintā.
+\s3 Iūdās vincit Arabēs
+\p
+\v 10 Inde cum stadia novem prōgressus ad Tīmotheum contenderet, invāsērunt eum Arabēs, quōrum erant peditēs nōn minus quīnque mīlia et equitēs quīngentī.
+\v 11 Commissōque ācrī proeliō, cum Iūdaeī dīvīnō auxiliō rem fēlīciter gessissent, victī Nomadēs Iūdam dē dēditiōne ōrāvērunt, prōmittentēs sē et pecora trāditūrōs et in aliīs adiūtūrōs.
+\v 12 Iūdās cōnsīderāns eōs sibi ad multa plānē ūtilēs, pācem eīs concessit; et illī acceptā fidē ad sua tabernācula sē recēpērunt.
+\s3 Iūdās Caspim oppidum capit
+\p
+\v 13 Aggressus est et oppidum quoddam pontibus mūnītum, mūrīs circum saeptum, nōmine Caspim, quod dīversārum nātiōnum incolae tenēbant.
+\v 14 Quī mūrōrum firmitāte congestōque commeātū frētī contumēliōsius in Iūdaeōs agēbant, convīciantēs et maledīcentēs nefandaque dīcentēs.
+\v 15 \x - \xo 12:15 \xt Ios. 6:20.|link-href="JOS 6:20"\xt*\x*Tum Iūdaeī, invocātō summō mundī rēctōre, quī sine arietibus et māchinārum apparātū Hierichūntem Iosuae temporibus dēturbāsset, in moenia ferōcissimē impetum fēcērunt,
+\v 16 et oppidō Deī voluntāte potītī incrēdibilem caedem fēcērunt, adeō ut adiacēns lacus, lātitūdine duo stadia patēns, sanguine, quō cōnspersus erat, plēnus esse vidērētur.
+\p
+\v 17 Illinc profectī, septingentōrum quīnquāgintā stadiōrum itinere expedītō, pervēnērunt in Characem ad eōs Iūdaeōs quī Tūbienī dīcuntur;
+\v 18 et Tīmotheum quidem in eīs locīs nōn offendērunt; nam is īnfectā rē illinc discesserat, relictō validissimō praesidiō in quōdam locō mūnītō.
+\v 19 Quem locum aggressī Dositheus et Sōsipater, quī erant ex Machabaeānōrum ducibus, relictōs illīc ā Tīmotheō dēlēvērunt, hominēs suprā decem mīlia.
+\s3 Machabaeus Tīmotheum persequitur
+\m
+\v 20 Machabaeus autem, īnstrūctō exercitū suō et in cohortēs ōrdinātō, ad Tīmotheum īre contendit, habentem apud sē peditum mīlia centum vīgintī, equitum duo mīlia quīngentōs.
+\p
+\v 21 Tīmotheus, cognitō Iūdae adventū, mulierēs et parvulōs aliaque impedīmenta mīserat in locum quī Carnion appellābātur; et erat oppugnātū aditūque difficilis propter omnium locōrum angustiās.
+\v 22 Sed cōnspectā prīmā Iūdae cohorte, tantus hostēs terror metusque ad Deī omnia videntis adventum pervāsit, ut in fugam versī aliī aliō ferrentur crēbrōque laederentur ā suīs et ēnsium mūcrōnibus cōnfoderentur.
+\v 23 Quōs cupidius īnsecūtus Iūdās et scelerātōs obtruncāns hominum trīgintā mīlia dēlēvit.
+\s3 Tīmotheus captus ēvādit callidē
+\p
+\v 24 Ipse Tīmotheus, ā Dositheō et Sōsipatrō exceptus, magnā cum calliditāte petiit ut salvus dīmitterētur, proptereā quod complūrium parentēs, nōnnūllōrum frātrēs habēret, quī in perīculō futūrī essent, sī ipse mortuus fuisset.
+\v 25 Ita cum ille fidem multīs verbīs fēcisset et sē illōs indemnēs redditūrum esse pepigisset, illī eum propter frātrum suōrum salūtem dēmīsērunt.
+\p
+\v 26 At Machabaeus ad Carnion et Atargatīum profectus hominum vīgintī quīnque mīlia interēmit.
+\s3 Iūdās Ephrōnem oppidum capit
+\m
+\v 27 Iīsque fūsīs atque dēlētīs, exercitum dūxit ad Ephrōnem, oppidum mūnītum, quod Lysiās et magna convenārum multitūdō incolēbat. Et quamvīs iuvenēs rōbustī prō mūrīs stantēs fortiter prōpugnārent et māchinārum tēlōrumque apparātus adesset,
+\v 28 tamen Iūdaeī, invocātō illō rērum Praepotente, quī suā vī hostium vīrēs frangit, oppidum expugnārunt et oppidānōrum ad vīgintī quīnque mīlia trucīdārunt.
+\p
+\v 29 Illinc profectī contendērunt ad Scythopolim, distantem Hierosolymīs stadia sexāgintā.
+\v 30 Sed cum incolae Iūdaeī testātī essent quantā ergā ipsōs Scythopolītae benevolentiā praeditī essent quantāque in ipsōs hūmānitāte adversīs temporibus ūsī fuissent,
+\v 31 \x - \xo 12:31 \xt Supr. 12:31.|link-href="2MA 12:31"\xt*\x*illī, āctīs grātiīs Scythopolītīs eōsque hortātī ut in eādem ergā Iūdaeōrum genus benignitāte persevērārent, Hierosolymam, īnstantibus Septimānālibus, pervēnērunt.
+\s3 Iūdās cum Gorgiā congreditur
+\p
+\v 32 Deinde post fēstum diem quī Pentēcostē vocātur, profectus est Iūdās adversus Gorgiam, Idūmaeae praetōrem,
+\v 33 cum peditum tribus mīlibus et equitibus quadringentīs.
+\v 34 Commissōque proeliō, cum paucōs Iūdaeōrum cadere contigisset,
+\v 35 Dositheus quīdam Bascēnoris fīlius, eques, vir rōbustus, Gorgiae īnstābat et chlamyde prehēnsum magnā vī trahēbat, volēns hominem scelerātum vīvum capere. Vērum cum invectus in eum quīdam Thrāx eques eī umerum abscidisset, effūgit Gorgiās Maresam.
+\p
+\v 36 Sed diūtius pugnantibus Gorgiānīs et iam dēfatīgātīs, Iūdās, Dominum precātus ut sē pugnae adiūtōrem ducemque praebēret,
+\v 37 clāmōrem cum carminibus patriō sermōne exōrsus et Gorgiānōs dē imprōvīsō cum clāmōre aggressus, in fugam vertit.
+\p
+\v 38 Deinde receptum exercitum ad Odollam oppidum dūxit; et īnstante diē septimō, lūstrātī, ut mōs erat, ibi sabbatum ēgērunt.
+\s3 Occīsī propter deastrōrum studium
+\p
+\v 39 Postrīdiē cum Iūdaeī convēnissent ad Iūdam, quemadmodum rēs postulābat, ut caesōrum corpora auferrent et patriīs sepulcrīs cum frātribus mandārent,
+\v 40 \x - \xo 12:40 \xt Deut. 7.|link-href="DEU 7"\xt*\x*invēnērunt sub omnium mortuōrum tunicīs dōnāria Iamnīānīs deastrīs cōnsecrāta, quibus lēx Iūdaeīs interdīcit; ex quō omnibus perspicuum fuit hanc ob causam eōs occubuisse.
+\v 41 Itaque omnēs, iūstum iūdicem Deum collaudantēs, quī occulta redderet aperta,
+\v 42 et ad precēs conversī rogāvērunt nē ipsī propter id commissum peccātum prōrsus dēlērentur. Tum nōbilis ille Iūdās multitūdinem hortātus est ut sē īnsontēs cōnservārent, ante oculōs videntēs ea quae propter occīsōrum peccātum ēvēnissent.
+\p
+\v 43 Deinde stipe coāctā et redāctīs argentī drachmīs ad duo mīlia, eās mīsit Hierosolymam ad sacrificium prō peccātō prōcūrandum, rēctē sānē et honestē faciēns, quī dē resurrēctiōne cōgitāret.
+\v 44 Nisi enim eōs quī occubuerant revīctūrōs spērāret, supervacāneum esset et nūgātōrium prō mortuīs ōrāre.
+\v 45 Praetereā quod sī cōnsīderābat iīs quī piē obdormīvissent optimam esse repositam grātiam, sāncta erat et pia cōgitātiō.
+\v 46 Hanc ob causam prō mortuīs expiātiōnem prōcūrāvit, ut absolverentur ā peccātō.
+\c 13
+\cd In Iūdaeam Antiochī expedītiō. Menelāus ab Antiochō suppliciō affectus. Antiochī castra noctū Iūdās invādēns. Rēs fēlīciter per Iūdaeōs gesta. Facta cum Antiochō pāx.
+\p
+\v 1 Annō autem centēsimō quadrāgēsimō nōnō Iūdae nūntiātur Antiochum Eupatorem adventāre cum cōpiīs in Iūdaeam,
+\v 2 et cum eō Lysiam, prōcūrātōrem et rērum administrātōrem, utrumque Graecās cōpiās habentem, peditum centēnā dēnā mīlia, equitum quīna mīlia trecēnōs, elephantōs vīcēnōs bīnōs, falcātōs currūs trecēnōs.
+\p
+\v 3 Menelāus quoque sē cum eīs coniūnxerat et multā cum simulātiōne hortābātur Antiochum, nōn ob salūtem patriae, sed spē prīncipātūs adipīscendī.
+\s3 Antiochus Eupator Menelāum suppliciō afficit
+\m
+\v 4 Sed rēgum rēx animum Antiochī in scelerātum illum concitāvit; itaque cum Lysiās dēmōnstrāsset eum esse omnium malōrum causam, iussit eum Antiochus Berroeam dūcī et in eō locō, utī mōs erat, interficī.
+\v 5 Erat in eō locō turris quīnquāgintā cubitōrum, plēna cineris, quae māchinam habēbat rotundam, undique in cinerem praecipitem.
+\v 6 Ibi sacrilegiī convictōs aut quōpiam aliō singulārī facinore obstrictōs ūniversī ad necem dētrūdēbant.
+\v 7 Tālī fātō morī contigit nefārium illum Menelāum, nē humātiōnem quidem adeptum.
+\v 8 Et meritō sānē, quī multa in āram facinora patrāvisset, ubi sacer ignis et cinis erat, is in cinere mortem oppetiit.
+\p
+\v 9 Cēterum efferātus animō rēx pergēbat, taeterrima patrātūrus in Iūdaeōs, quālia sub eius patre facta fuerant.
+\p
+\v 10 Quod ubi Iūdās accēpit, multitūdinī dēnūntiāvit Dominum ut diēs noctēsque obsecrārent ut, sī quandō aliās, nunc maximē succurreret iīs quī in perīculum dē lēge, dē patriā, dē sacrō templō venīrent,
+\v 11 nēve populum modo paululum recreātum sineret in īnfandārum gentium venīre potestātem.
+\v 12 Hoc ubi omnēs simul fēcērunt Dominumque misericordem cum plōrātū et ieiūniīs iacentēs humī per diēs trēs obsecrārunt, Iūdās eōs cōnsōlātus iussit ut praestō adessent.
+\p
+\v 13 Ipse seorsum cum senātōribus cōnsilium habuit, ut, priusquam rēgis exercitus Iūdaeam invāderet et urbe potīrētur, ēgressī ope Dominī dē summā rērum dēcernerent.
+\v 14 Deinde commendātō dominātōrī mundī negōtiō, suōs cohortātus ut ēgregiē prō lēgibus, prō sacrīs, urbe, patriā, cīvitāte vel ad mortem usque dēcertārent, castra apud Mōdinum fēcit.
+\s3 Iūdās Antiochī castra noctū invādit
+\p
+\v 15 Datāque suīs tesserā, Deī victōriā, noctū cum dēlēctīs iuvenum praestantissimīs tabernāculum rēgis adortus, perēmit in castrīs ad hominum \f a \fr 13:15 \ft Latīnus quattuordecim.\f*quattuor mīlia et prīncipem elephantum cum familiae turbā cōnfēcit;
+\v 16 et ita, castrīs terrōre et turbārum plēnīs, rē fēlīciter gestā discessit.
+\v 17 Atque hoc illūcēscente iam diē factum est, opitulante eī Dominī praesidiō.
+\p
+\v 18 Tum rēx, hōc audāciae Iūdaeōrum gustū captō, loca arte attemptābat,
+\v 19 et ad Bethsūra, quod erat firmum Iūdaeōrum praesidium, exercitum admōvit. Sed pellēbātur, offendēbat et īnferior erat,
+\v 20 cum interim Iūdās iīs quī intus erant necessāria summīsit.
+\v 21 Quod arcānum ēnūntiāvit hostibus Rhodocus ex Iūdaicō exercitū, quī conquīsītus captusque in vincula coniectus est.
+\v 22 Rēx autem iterum cum Bethsūrēnsibus collocūtus, datā acceptāque fidē, discessit; et cum Iūdā congressus īnferior fuit.
+\s3 Antiochus cum Iūdaeīs pācem facit
+\p
+\v 23 Deinde postquam accēpit dēscīvisse Philippum, quī Antiochīae ad rēs administrandās relictus fuerat, perturbātus Iūdaeōs ōrāvit summissusque quāsvīs in lēgēs iūrāvit; et bellō compositō rem dīvīnam fēcit, templō honōrem habuit,
+\v 24 hūmānitāte in locum ūsus est, cum Machabaeō rediit in grātiam, et Hēgemonide ā Ptolemāide usque ad Gerrēnōs praeside relictō, Ptolemāidem vēnit.
+\p
+\v 25 Cumque Ptolemaēnsēs compositiōnem aegrē ferrent et ita indignārentur, ut condiciōnēs violāre vellent,
+\v 26 Lysiās, cōnscēnsō suggestū, causam ita probābiliter dēfendit, ut illīs persuāserit eōsque pācāverit; atque ita conciliātā eōrum benevolentiā, ille sē Antiochīam recēpit. Hōc sē modō rēgis expedītiō et receptiō habuit.
+\c 14
+\esb
+\p Dēmētrius Antiochum interficiēns. Alcimus iam pontifex ad Dēmētrium. In Iūdam crīminātiōnēs Alcimī. Īnflammātus in Iūdam Dēmētrius. Pāx inter Nīcānorem atque Iūdaeōs. Iūdae coniugium. Contrā Nīcānoris nōmen Alcimus apud Dēmētrium. Razis obitus admīrandus.
+\esbe
+\p
+\v 1 Exāctō trienniō, nūntiātum est Iūdae Dēmētrium Seleucī fīlium Tripolitānō portū cum validīs cōpiīs et classe invectum, regiōne potītum esse,
+\v 2 Antiochō et eius prōcūrātōre Lysiā dē mediō sublātīs.
+\s3 Alcimus Dēmētrium adit ad accūsandum Iūdam
+\p
+\v 3 Alcimus autem quīdam, anteā pontifex, sed quī per ea tempora quibus omnia erant permixta, fuerat suā sponte pollūtus, cōgitāns nūllā sibi iam ratiōne neque ad salūtem neque ad sacram āram patēre aditum,
+\v 4 adiit rēgem Dēmētrium, annō centēsimō quīnquāgēsimō prīmō, afferēns eī corōnam auream et palmam et item dē iīs rāmīs quī in templō solēbant adhibērī. Atque eō quidem diē quiētum sē tenuit.
+\p
+\v 5 Deinde accommodum īnsāniae suae tempus nactus, ā Dēmētriō in concilium vocātus et quō in statū essent quidve cōnārentur Iūdaeī interrogātus,
+\v 6 respondit in hunc modum: “Quī ex Iūdaeīs dīcuntur Asidaeī, quōrum dux est Iūdās Machabaeus, bellum et sēditiōnēs fovent, rēgnum tranquillitāte fruī nōn sinentēs.
+\v 7 Itaque ego, avītā dignitāte (pontificātum dīcō) prīvātus, hūc nunc vēnī,
+\v 8 prīmum rēgis commodīs sincērē studēns, deinde etiam cīvium meōrum ratiōnem habēns. Nam eōrum quōs dīxī importūnitāte ūniversum genus nostrum laeditur nōn mediocriter.
+\v 9 Hīs omnibus perspectīs, tū, rēx, et regiōnī et circumventō generī nostrō prōspicitō prō istīus ergā omnēs hūmānitātis facilitāte.
+\v 10 Nam quamdiū Iūdās supererit, fierī nōn potest ut rēs pāce potiantur.”
+\p
+\v 11 Tālibus ab eō dictīs, continuō reliquī amīcī male in Iūdam animātī, Dēmētrium īnflammārunt.
+\v 12 Itaque statim vocātum Nīcānorem, elephantōrum magistrum, Iūdaeae praesidem facit.
+\v 13 Eumque mittit cum mandātīs ut Iūdam interficiat, eius sociōs prōflīget et Alcimum pontificem statuat summī templī.
+\v 14 Tum extrāneī ā Iūdā ex Iūdaeā fugātī Nīcānorī sē gregātim adiungēbant, Iūdaeōrum īnfēlīcitātēs et calamitātēs suam fore fēlīcitātem putantēs.
+\p
+\v 15 \x - \xo 14:15 \xt Supr. 10:25.|link-href="2MA 10:25"\xt*\x*Hāc Nīcānoris expedītiōne et externōrum cōnātū audītō, illī terrā cōnspersī supplicābant eī quī populum suum in aeternum stabilīvisset suīsque semper suā praesentiā subvēnisset.
+\v 16 Deinde iubente duce, illinc continuō profectī, cum hostibus congressī sunt ad pāgum Dessau,
+\v 17 ubi Simōn Iūdae frāter cum Nīcānore congressus erat et paene propter hostium repentīnum tacitumque adventum lāpsus.
+\p
+\v 18 Tamen audiēns Nīcānor quanta Iūdaeōrum fortitūdō et alacritās esset in certāminibus prō patriā, sanguine dēcernere formīdābat.
+\s3 Nīcānor cum Iūdaeīs pācem compōnit
+\m
+\v 19 Itaque Posīdōnium et Theodotum et Matthathiam mīsit, quī fidem darent et acciperent.
+\v 20 Quibus dē rēbus adhibitā maiōre dēlīberātiōne, cum dux rem ad vulgum retulisset et sententia cōnsentiēns exstitisset, assēnsī sunt compositiōnī,
+\v 21 et diem colloquiō statuērunt, quō diē seorsum eōdem convenīrent. Is diēs postquam advēnit et ab utrōque dīversae positae sunt sellae,
+\v 22 cum Iūdās armātōs disposuisset in locīs opportūnīs parātōs, nē quid fraudis ab hostibus repente nāscerētur, colloquium rīte habuērunt.
+\p
+\v 23 Quō habitō, Nīcānor Hierosolymīs deinceps manēbat neque quidquam reprehendendum committēbat.
+\v 24 Dīmissāque gregāriōrum mīlitum turbā, Iūdam semper in oculīs habēbat.
+\s3 Iūdās līberīs dat operam
+\m
+\v 25 Eumque hūmānē colēns hortātus est ut uxōrem dūceret et līberīs operam daret. Itaque ille dūxit et, tranquillam vītam ingressus, coniugiō sē dedit.
+\p
+\v 26 At Alcimus, animadversā eōrum inter sē benevolentiā et intellēctīs pactiōnibus inter eōs factīs, ad Dēmētrium vēnit eīque retulit Nīcānorem contrā ipsum sentīre, quippe quī eius rēgnī īnsidiātōrem Iūdam successōrem statuisset.
+\s3 Dēmētrius Machabaeum sibi iubet addūcī
+\m
+\v 27 Tum rēx, īrātus et illīus cōnscelerātī calumniīs irrītātus, scrīpsit Nīcānorī, sēsē compositiōnem graviter ferre dīcēns et Machabaeum vīnctum mittī statim Antiochīam iubēns.
+\p
+\v 28 Quō acceptō nūntiō cōnfūsus Nīcānor aegrē ferēbat violanda esse pacta, nūllā ortā ab illō iniūriā.
+\v 29 Sed postquam rēgī contrāvenīre nōn erat commodum, studēbat id astū facere.
+\v 30 At Machabaeus, vidēns austērius sēcum agere Nīcānorem et occurrere solitō truculentiōrem, cōgitāns austēritātem illam nōn ab optimā rē proficīscī, collēctīs suōrum nōn paucīs, Nīcānorī sē subtrāxit.
+\p
+\v 31 Tum ille, intellegēns ēgregiē sē ab homine esse dēceptum, ingressus in summum sānctumque fānum, sacerdōtibus rem dīvīnam rīte facientibus, iussit hominem trādī.
+\v 32 Atque illīs cum iūreiūrandō negantibus scīre sē ubinam esset quī quaerēbātur, ille, porrēctā ad templum dexterā, haec iūrāvit:
+\v 33 \x - \xo 14:33 \xt 1 Mach. 7.|link-href="1MA 7"\xt*\x*“Nisi vōs mihi vīnctum Iūdam trādideritis, ego hoc Deī domicilium in campum redigam, āram exstirpābō et hīc Bacchō īnsigne fānum exstruam.”
+\p
+\v 34 Haec locūtus discessit. Tum sacerdōtēs, passīs in caelum manibus, perpetuum gentis nostrae dēfēnsōrem implōrant, haec dīcentēs:
+\v 35 “Tū, omnium dominātor, nūllīus indigus, voluistī templum tuae habitātiōnis apud nōs fierī.
+\v 36 Quāpropter, ō sāncte, omnis sānctitātis Domine, tuēre in perpetuum intāminātum hoc recēns pūrificātum domicilium, atque ita omnia improba ōra obstrue.”
+\p
+\v 37 Razis autem quīdam, Hierosolymītānus senātor, indicātus est Nīcānorī, vir reī pūblicae amāns et imprīmīs bene audiēns, quī ob benevolentiam pater Iūdaeōrum appellābātur.
+\v 38 Nam superiōribus temporibus, cum Iūdaeī ā cēterārum gentium commerciō abstinērent, causam dīxerat Iūdaismī, et corpus et animam prō Iūdaismō cum summā cōnstantiā exposuerat.
+\s3 Nīcānor Razim capī iubet
+\p
+\v 39 Igitur Nīcānor, volēns perspicuum facere odium quod in Iūdaeōs gerēbat, mīsit suprā quīngentōs mīlitēs ad illum comprehendendum.
+\v 40 Iūdicābat enim, illō captō, rem fore Iūdaeīs calamitōsam.
+\p
+\v 41 Cum mīlitum multitūdō turrim iamiam captūra foret vestibulīque portae vim faceret et ignem admovērī forēsque succendī iubēret, dēprehēnsus Razis incubuit gladiō,
+\v 42 generōsē morī mālēns quam in scelerātōrum venīre manūs et indignam generōsitāte suā contumēliam patī.
+\v 43 Sed cum ob trepidātiōnis aestum vulnus parum rēctē īnflīxisset, turbā iam intrā ōstia irrumpente, in mūrum magnō animō cucurrit et sē ipsum fortiter in turbam praecipitāvit;
+\v 44 et illīs celeriter dissipātīs, datō locō, in media īlia dēlātus est,
+\v 45 atque adhūc spīrāns et animīs īnflammātus ēmicuit, et mānante fonte sanguinis, gravibus affectus vulneribus per turbam cursū penetrāvit,
+\v 46 et in praeruptō quōdam saxō stāns, iam prōrsus exsanguis, prōlāta intestīna et ambābus comprehēnsa manibus in turbam prōiēcit; vītaeque et spīritūs dominātōrem precātus ut ea sibi iterum redderet, hōc modō vītam fīnīvit.
+\c 15
+\cd Contrā Iūdam Nīcānor. Suōs cōnfirmāns Iūdās. Somniō cōpiae Iūdae animātae. Iovam ōrāns Iūdās in hostēs congressūrōs. Hostēs caesī. Nīcānor interfectus. Praefīxum Nīcānoris caput in arce Hierosolymae.
+\s3 Nīcānor Iūdae imminet
+\p
+\v 1 Nīcānor autem audiēns Iūdam cum suīs esse in tractū Samarīae, statuit eōs diē quiētis, adhibitā omnī dīligentiā, invādere.
+\v 2 Cumque Iūdaeī, quī eum coāctī sequēbantur, monērent nē illōs tam inhūmānē et barbarē perderet, sed honōrem tribueret diēī quam omnium spectātor Deus sānctitāte prae cēterīs decorāvisset,
+\v 3 quaesīvit ille cōnscelerātus numquid esset aliquis in caelō rērum praepotēns quī sabbatī diem agī iussisset.
+\v 4 Cumque illī respondissent esse immortālem Dominum, in caelō imperantem, quī diem septimum celebrārī imperāvisset,
+\v 5 “Et ego,” inquit ille, “potēns sum in terrīs, quī arma capere rēgisque negōtia peragere iubeō.” Neque tamen improbitātis suae cōnāta perficere potuit.
+\p
+\v 6 Et Nīcānor quidem cum omnī fastū īnsolēscēns commūne dē Iūdā trophaeum ērigere statuerat.
+\v 7 At Machabaeus perpetuō summā cum spē cōnfīdēbat auxilium sē ā Dominō cōnsecūtūrum.
+\v 8 Suōsque hortābātur nē externōrum adventum reformīdārent, sed memoriā tenentēs auxilia, quibus anteā dē caelō fuissent dēfēnsī, nunc quoque spērārent victōriam sē et auxilium ab omnipotente Deō adeptūrōs.
+\v 9 Deinde eōs lēge et vātibus citandīs cōnsōlāns, commemorātīs etiam certāminibus quibus fuissent perfūnctī,
+\v 10 alacriōrēs reddidit ērēctōsque eōrum animōs incitāvit, simul ostendēns externōrum perfidiam ac periūrium.
+\v 11 Ita singulōs eōrum nōn tam clipeōrum et hastārum mūnīmentō quam bonae ōrātiōnis cōnsōlātiōne armandō, nārrātō etiam somniō fidē dignō, mīrificē dēlectāvit.
+\s3 Iūdae somnium dē Oniā et Iēremīā
+\p
+\v 12 Erat autem somniī vīsum huiusmodī: Oniam eum quī fuerat pontifex, probum honestumque virum, in congressiōnibus gravem, mōribus cōmem, ōrātiōne fācundum et ā puerō in omnibus virtūtis ratiōnibus exercitātum, hunc, inquam, passīs manibus ōrāre prō ūniversō Iūdaeōrum statū.
+\v 13 Deinde ita appāruisse hominem quendam cānitiē et glōriā praestantem, mīrābilī quādam et magnificentissimā praeditum excellentiā.
+\v 14 Tum Oniam ita respondentem dīxisse: “Hic est ille frātrum amātor, quī multa prō populō sānctāque urbe precātur, Iēremīās Deī vātēs.”
+\v 15 Deinde Iēremīam, porrēctā dexterā, trādidisse Iūdae ēnsem aureum et eō trādendō sīc fātum esse:
+\v 16 “Accipe sānctum ēnsem, mūnus ā Deō, quō ēnse frangās adversāriōs.”
+\p
+\v 17 Hāc illī Iūdae ōrātiōne tam pulchrā cōnfirmātī, quae posset ad virtūtem excitāre et iuvenum animōs ērigere, dēcrēvērunt castra nōn facere, sed ēgregiē invehī et cum omnī fortitūdine congressī atque cōnflīgentēs, dē summā rērum dēcernere, quandoquidem et urbs et sacra et fānum perīclitārentur.
+\v 18 Erat enim eīs dē uxōribus et līberīs itemque dē frātribus et cognātīs perīculum minōris mōmentī; maximus vērō et prīmus dē cōnsecrātō templō metus.
+\v 19 Erat et iīs quī urbe continēbantur, nōn mediocris aestus, dē subdiālī cōnflīctū sollicitīs.
+\p
+\v 20 Iamque omnibus futūrum certāmen exspectantibus et iam congressīs hostibus, distēnsōque exercitū et bēluīs opportūnō locō positīs atque equitātū ad cornua ōrdinātō,
+\v 21 animadvertēns Machabaeus multitūdinis incessum armōrumque varium apparātum et bēluārum feritātem, passīs ad caelum manibus invocāvit mōnstrificum illum Dominum spectātōrem, intellegēns nōn in armīs positam esse victōriam, sed illum eam iīs quōs dignōs statuisset, conciliāre.
+\s3 Iūdās cum Nīcānore dīmicātūrus, dīvīnum auxilium implōrat
+\m
+\v 22 \x - \xo 15:22 \xt 4 Reg. 19:35.|link-href="2KI 19:35"\xt* \xt Tōbiae 1:21.|link-href="TOB 1:12"\xt* \xt Eccl. 48:24.|link-href="SIR 48:24"\xt* \xt Esāiae 37:36.|link-href="ISA 37:36"\xt*\x*Invocābat autem verbīs huiusmodī:
+\pm “Tū, Domine, angelum tuum mīsistī, Ezechiā rēgnante in Iūdaeā, quī angelus in castrīs Senachēribī centum octōgintā quīnque hominum mīlia interfēcit.
+\v 23 Nunc, ō caelī Praepotēns, praemitte nōbīs tuum bonum angelum ad hostium timōrem terrōremque; perterrefīant tuī bracchiī magnitūdine,
+\v 24 quī cum impiīs convīciīs tuum sānctum populum adoriuntur.”
+\m
+Hāctenus ille precandī fīnem fēcit.
+\p
+\v 25 Nīcānoriānī vērō cum tubīs et paeānibus accēdēbant.
+\v 26 At Iūdaeī cum Deī invocātiōne et precibus cum hostibus congressī sunt,
+\v 27 et manibus pugnantēs, animīs autem Deum ōrantēs, prōstrāvērunt trīgintā quīnque nōn minus hominum mīlia; adeō Deī praesentiā fuērunt hilarēs.
+\s3 Nīcānoris obitus
+\p
+\v 28 Deinde cum opere dēfūnctī sē cum laetitiā reciperent, Nīcānorem cum armātūrā occubuisse cognōvērunt.
+\v 29 Ortōque clāmōre et tumultū, praepotentī Deō patriā vōce grātiās ēgērunt.
+\v 30 Iussitque ille, prōrsum et corpore et animō prīnceps cīvium prōpugnātor, quī benevolentiam tōtō aevō ergā suōs populārēs cōnservāvit, caput manumque Nīcānoris ūnā cum umerō abscissam ferrī Hierosolymam.
+\p
+\v 31 Ac postquam eō pervēnit, convocātīs suīs populāribus et sacerdōtibus ante āram cōnstitūtīs, iussit arcessī eōs quī erant in arce;
+\v 32 et ostēnsō scelerātī capite Nīcānoris manūque maledicī, quā ille in sānctam Omnipotentis aedem porrēctā verbīs superbīverat,
+\v 33 exsectāque impiī Nīcānoris linguā, dīxit eam sē frustulātim datūrum ālitibus dēmentisque manūs prō templō suspēnsūrum.
+\v 34 Hīc vērō omnēs ad caelum tam nōbilī Dominō grātiās agere et eius laudēs praedicāre, quī locum suum cōnservāsset impollūtum.
+\v 35 Praefīxit autem Nīcānoris caput in arce, ēvidēns omnibus et manifestum auxiliī Dominī indicium.
+\p
+\v 36 Dēcrēvēruntque omnēs commūnī suffrāgiō eum diem nēquāquam ignōbilem sinere,
+\v 37 sed īnsignem habēre, decimum tertium mēnsis duodecimī (Adar Syriacā vōce dīcitur), ūnō diē ante Mardochaicum diem.
+\p
+\v 38 Igitur cum rēs Nīcānoris sīc sē habuerint et ex illīs temporibus Hebraeī urbem tenuerint, ego quoque hīc librum fīniam.
+\v 39 Et sī quidem bene et argūmentō convenienter, hoc est quod voluī; sīn exīliter et ieiūnē, hoc est quod potuī.
+\v 40 Ut enim vīnum seorsim bibere aut rūrsus aquam īnsuāve est, ac quōmodo vīnum aquā temperātum suāve est et grātam efficit dēlectātiōnem, ita contextus ōrātiōnis aurēs legentium dēlectat cōnstrūctiōne. Atque hīc fīnis erit.

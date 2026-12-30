@@ -1,0 +1,553 @@
+\id TOB Biblia sacra, Sebastiano Castellione interprete - 1697 edition, transcribed from page images, corrected, standardized and formatted
+\usfm 3.0
+\ide UTF-8
+\rem Source: Biblia sacra ex Sebastiani Castellionis interpretatione ... Frankfurt/Leipzig: Fritsch, 1697 (folio); MDZ bsb10212493, images 334, 335, 336, 337, 338, 339, 340, 341, 342, 343.
+\rem Standardized (stage 3) following docs/standardization-policy.md: modern spelling (Oxford Latin Dictionary families, Lewis & Short), i for j, u/v by sound, modern capitals, punctuation and quotation marks; no diacritics or ligatures.
+\h Tōbiās
+\toc1 Tōbiās
+\toc2 Tōbiās
+\toc3 Tob
+\mt1 Tōbiās
+\is In Tōbiam praefātiō interpretis
+\ip Hic liber Hebraicē, Graecē et Latīnē exstat. Hebraicē nūper ēditus est; Latīnum ex Chaldaeō sermōne trānstulisse sē testātur Hierōnymus. Historiae summa in hīs tribus linguīs cōnsentit, sed multīs in locīs varietās est. Nōs ex Hebraeō sermōne, quī nōbīs vīsus est vērior, sumus interpretātī. Quās autem sententiās in Graecō aut Latīnō invēnimus ad rem pertinentēs, quae in Hebraeō nōn exstārent, Graecās litterā eius nōminis prīmā, vidēlicet ‘G’, Latīnās litterā ‘L’ significāvimus. Quod sīcubī propter persōnārum mūtātiōnem aut aliquam aliam causam minus cohaerēbant, eās hīs notīs (.) clausimus.
+\is In Tōbiam argūmentum
+\ip Tōbaeus Iovae suam commemorat pietātem. Talenta decem ā Tōbaeō dēposita prō captīvīs. Saeviēns in Iūdaeōs Senachēribus. Istīus nex ā fīliīs. Tōbaeī aerumnae. Sarae discrīmen. Tōbaeus ad fīlium. Angelus cum Tōbiā. Piscis. Tōbiae coniūnx Sara. Senis caecitās. Raphaēl angelus. Amanis impietās.
+\c 1
+\cd Tōbaeus ad Iovam sē laudat. In Mēdiā pecūniae prō captīvīs dēpositum. In Iūdaeōs Ninivītās Senachēribus. Fīliī Senachēribum patrem interficientēs.
+\esb
+\p Tōbaeī liber, ex Nanathiele deinceps per patrem suum Tōbiēlem, Hananeēlem, Ariēlem, Gabeēlem et Asaēlem genus dūcentis, ex tribū Nephthalēnsī, quī Samarīā abductus in captīvitātem est cum iīs quī Ōsēae Ēlae fīliī saeculō abductī sunt, Salmanasaris Assyriae rēgis tempore, cum quidem ex incolīs fuisset oppidī cuiusdam Nephthalēnsis in Galilaeae maritimīs positī. Is igitur Tōbaeus in hunc modum loquitur:
+\esbe
+\s3 Tōbaeus apud Deum suam pietātem commemorat
+\p
+\v 1 Mementō meī, mī Deus, ad ūtilitātem meam, quī mē tibi per omnem vītam bene mōrātum praestiterim multaque in meōs cōnsanguineōs et populārēs, Ninivae in Assyriā exsulēs, benignē fēcerim officiaque contulerim.
+\p
+\v 2 Iam vērō, dum puer eram in Isrāēlītārum terrā, cum omnēs tribūs Nephthalēnsis hominēs ā Dāvīdicā stirpe dēfēcissent et Hierosolymam commeāre dēsiissent, urbem ā Iovā ex omnibus dēlēctam tribubus Isrāēlīticīs, in quā Iovae āra omnibus esset Isrāēlītārum cōnsecrāta tribubus et in eādem exstrūctum Iovae templum, ubi eī ter quotannīs solida et prō salūte fierent sacrificia,
+\v 3 \x - \xo 1:3 \xt 3 Reg. 12:28.|link-href="1KI 12:28"\xt*\x*cum omnēs tribūs Nephthalēnsis hominēs vitulīs aureīs, quōs Ieroboamus Nabatī fīlius Isrāēlītārum rēx fēcerat, apud Bēthēl et Danem victimās immolārent et solida facerent sacrificia,
+\v 4 \x - \xo 1:4 \xt Exod. 22:29.|link-href="EXO 22:29"\xt* \xt Deut. 12:6.|link-href="DEU 12:6"\xt*\x*ego Hierosolymam statīs temporibus ititābam, ut in Iovae lēge Isrāēlītīs lātā praescrībitur, prīmitiāsque et decumās et prīmōgenita sacerdōtibus Aharōne prōgnātīs afferēbam, et frūmentum, vīnum, oleum, fīcūs, māla pūnica, breviter omnium generum terrae frūgēs, Lēvītīs Hierosolymae Iovae operam dantibus,
+\v 5 tum alterās tertiāsque decumās peregrīnīs, pūpillīs et viduīs. Haec, inquam, omnia ferēns Hierosolymam quotannīs petēbam ex Iovae praeceptō et ut mihi Debōra mea ex patre avia praecēperat. Nam pūpillus ab utrōque parente fueram relictus.
+\v 6 Ac postquam adolēvī, uxōrem dūxī meam gentīlem, nōmine Annam, ex quā fīlium sustulī, quem Tōbiam nōmināvī, eumque ā puerīs religiōsum esse et sē ab omnī peccātō abstinēre docuī.
+\p
+\v 7 Postquam autem ex Nephthalēnsī terrā trānslātus sum, habitāvī Ninivae, quae urbs est maxima; meīsque cōnsanguineīs et propinquīs omnibus extrāneōrum cibō vēscentibus, ego Iovam reveritus nē bucceā quidem dapis illōrum mē polluī, sed Iovae memoriam tōtā mente tōtōque animō retinuī.
+\v 8 Itaque tantam mihi Deus apud Salmanasarem Assyriae rēgem grātiam conciliāvit et benevolentiam, ut mihi omnia sua, dōnec mortuus est, concrēderet mihique quōlibet eundī et quidvīs faciendī potestātem concēderet.
+\s3 Dēposita ā Tōbaeō pecūnia in Mēdiā
+\m
+\v 9 Itaque ad omnēs captīvōs ititāns eōs salūtāriter monēbam. Dēposuī autem apud Gabēlem frātrem meum, quem inter multōs cōnsanguineōs meōs egentem vidēbam, quī in Mēdiae prōvinciā Ragēnsī erat, argentī talenta decem, quibus mē rēx dōnāverat.
+\p
+\v 10 Posteā mortuō Salmanasare Assyriae rēge et in eius locō rēgnante Senachēribō eius fīliō, cum interclūsīs Mēdiae viīs propter bella, quae in illīs erant fīnibus, argentum meum ex Mēdiā petere nōn possem, multa tamen inopibus populāribus meīs, quā pūpillīs, quā viduīs, beneficē faciēbam.
+\v 11 Ac quandōcumque interfectōs populārēs meōs in Ninivae vīcīs prōiectōs vīderam, numquam, dōnec eōs sepelīvissem, conquiēscēbam.
+\v 12 Senachēribus enim Assyriae rēx, postquam Ninivēn ex Iūdaeā turpiter reversus est (quod eī Iova Isrāēlītārum Deus propter convīcia et probra, quibus ab eō fuerat affectus, ingentem clādem in Iūdaeā intulisset), permultōs Iūdaeōrum interfēcit.
+\s3 Quae causa fuerit ut Senachēribus in Ninivītās Iūdaeōs saevierit
+\p
+\v 13 Ego vērō, cum vēram inquīrerem causam cūr ea tribubus Isrāēlītārum eō tempore calamitās accidisset (nam certō sciēbam Iovam in eōs aequum, nōn inīquum esse Deum),
+\v 14 comperiēbam tribūs Isrāēlīticās nūllam habuisse excidiī cōnsanguineōrum suōrum ratiōnem, quō eōs Senachēribus, Assyriae rēx, eōrum mūnīmenta incendendō, iuvenēs ferrō trucīdandō, parvulōs illīdendō, gravidās dissecandō, ēvertisset.
+\v 15 Cum enim propter eam, quā in ipsōrum cōnsanguineōs saevītum fuerat, calamitātem lūgēre et sē Iovae summittere dēbērent, epulābantur, laetābantur, omne carminis genus citharīs et nablīs modulābantur.
+\v 16 Neque Iūdaeōrum clādem dolēbant, quae tum nostrā tum maiōrum nostrōrum culpā accidit, ut dē Iūdaeīs scrīptum est, quī vīnum phialīs bibēbant et unguentīs capita dēlibūtī Iōsēpheōrum clādem nōn dolēbant.
+\v 17 Eamque ob causam Iova poenās dē Iūdaeīs et Hierosolymītānīs sūmpsit, eō usque ut eōs immissō rēge Babylōniae ex suō cōnspectū abiēcerit et Iūdaeōs ex ipsōrum patriā trānstulerit.
+\p
+\v 18 Igitur quōs ex Isrāēlītīs occīsōs vidēbam extrā mūrum prōiectōs, eōrum saepe corpora surripiēbam et sepulcrō mandābam atque ita dīcēbam:
+\v 19 “Ō Iova Isrāēlītārum Deus, tū in omnibus quae nōbīs ēveniunt iūstus es aequumque facis, et nōs ēgimus impiē.”
+\p
+\v 20 Cum autem Senachēribus occīsōrum meōrum populārium corpora quaerēns nōn invenīret, aggressī eum Ninivītae indicāvērunt Tōbaeum eius servum, cui ipse sua omnia mandāvisset, missitāre suōs hominēs in omnēs Ninivae vīcōs, quī interfectōs suōs populārēs conquīrerent, quōs ipse, dēpositō rēgis metū, clam sepelīret.
+\v 21 Hāc audītā rē maiōrem in modum īrātus in mē Senachēribus iussit et mē et Annam uxōrem et Tōbiam fīlium comprehendī, mē in eō furōre perimere cupiēns.
+\v 22 Quā rē mihi nūntiātā, cum effūgissem, ille iussit omnia mea dīripī.
+\p
+\v 23 Eum autem latuī, dōnec viduīs et pūpillīs Isrāēlītīs super mē cum animī angōre, ieiūniō et plōrātū conquerentibus, illum, eius causā in caelum usque perlātā et in aethram ēvectā, dēdidit Isrāēlītārum Deus duōbus ipsīus fīliīs, ā quibus propter huiusmodī causam occīsus est.
+\s3 Cūr Senachēribum occīderint suī fīliī
+\p
+\v 24 Quaesīvit aliquandō ex suīs cōnsiliāriīs et senātōribus quamobrem Iova, sānctus ille ac laudābilis Deus, tam studiōsus esset Isrāēlītārum et Hierosolymītānōrum, ut eius angelus Pharaōnis exercitum omnēsque Aegyptī prīmōgenitōs et iuventūtem perdiderit, utque semper eīs victōriam daret in manum.
+\p
+\v 25 Cui eius sapientēs et cōnsiliāriī respondērunt Ābrahamum Isrāēlītārum auctōrem dūxisse fīlium suum ad immolandum, ut eō sibi Iovae Deī suī favōrem conciliāret.
+\v 26 “Hanc ob causam et illīus posterōrum cupidus est et tuōs ultus est.”
+\p
+\v 27 Tum rēx duōs sē fīliōs suōs Iovae causā immolātūrum esse dīxit, ut per eōs eius favōrem et auxilium cōnsequerētur.
+\v 28 Quae rēs ubi ad Adramelechum et Sarasarem, eius fīliōs, perlāta est, eum ex īnsidiīs interfēcērunt, cum sē ad Dagōnem suum deastrum precandum contulisset, ut habētur ubi ita dīcitur:
+\v 29 “Eumque Adramelechus et Sarasar ipsīus fīliī ferrō obtruncārunt atque in Armeniam ēvāsērunt.”
+\p
+\v 30 Mortuō Senachēribō Assyriae rēgī successit Esarhaddōn eius fīlius.
+\v 31 Is Esarhaddōn Aquicarem Hananeēlis meī frātris fīlium suīs omnibus et tōtīus Assyriae imperiō praefēcit.
+\v 32 Aquicar prō eā, quae mihi cum eō intercēdēbat, amīcitiā atque propinquitāte effēcit dē mē bene apud rēgem dīcendō ut Ninivēn revocārer
+\v 33 mihique Anna uxor et Tōbiās fīlius restituerentur, quōs Assyriae rēx, quā fuerat contrā mē īrā percitus, comprehendī iusserat.
+\c 2
+\cd Tōbaeī lūctus, pietās in dēfūnctum. Annae industria.
+\p
+\v 1 Eō annō Septimānālibus, cum prandium līberāliter apparāvissem et mēnsae meae capiendī cibī grātiā assidērem, negōtium dedī Tōbiae fīliō meō ut īret nōbīs arcessītum aliquōs nostrōrum cōnsanguineōrum pauperēs, religiōsōs, ad epulandum.
+\v 2 Dīxīque mē et omnēs convīvās ante eius reditum nōn esse cibum captūrōs.
+\v 3 At Tōbiās, profectus ad quaerendōs aliquōs pauperēs, revertitur trīstis et, “Mī pater,” inquit, “ūnus dē nostrīs cōnsanguineīs interfectus iacet in urbis vīcō.”
+\v 4 Hōc audītō turbātus ego, magnō cum angōre relictā mēnsā, eō, et illum ex vīcō sublātum penes mē pōnō usque ad sōlis occāsum, quō eum sepelīre possem.
+\s3 Tōbaeus occīsum sepelit
+\m
+\v 5 Deinde domum reversus cibum cum lacrimīs et lūctū capiō,
+\v 6 \x - \xo 2:6 \xt Amōs 8:10.|link-href="AMO 8:10"\xt*\x*illīus interim sententiae memor quae est ab Amōsō vāte contrā Bēthēl prōnūntiāta hīs verbīs: “Vestraque fēsta in lūctum convertam,” etc.
+\p
+\v 7 Postquam permultum flēvī, post sōlis occāsum īvī ad sepeliendum interfectum,
+\v 8 meīs interim propinquīs et gentīlibus mē dērīdentibus, quī nihil vītae meae timēns interfectōs sepelīrem.
+\v 9 Sed ego, Deum magis quam rēgem metuēns, occīsōrum corpora surripiēbam et domī occulta mediā nocte sepeliēbam.
+\p
+\v 10 Eā nocte, postquam mortuum sepelīvī, ūsus sum lavācrō; nec potuī mea membra pūrificāre in profānā terrā, ut pār esset in Isrāēlītārum terrā fierī, quemadmodum dē nōbīs Iēremīās vātēs hīs verbīs praedīxerat: “Aliquantō post nōn iam pūrificābere.”
+\v 11 Deinde ubi discessī cubitum apud parietem, aviculārum stercus calidum, quās mihi in pariete imminēre nesciēbam, mihi in oculōs (nam apertō vultū eram) dēcidit, ex quō innātā oculīs meīs argemā, medicōs māne medicīnae grātiā adīvī.\f + \fr 2:11 \fq Ubi discessī cubitum apud parietem. \ft In Hebraeō est ‘apud trabem’. Sed māluī Graecum et Latīnum sequī, quī nōn קור, sed קיר lēgērunt.\f*
+\v 12 Sed illī mē sānāre nequiērunt; mānsīque caecus annōs quattuor, omnibus meīs cognātīs et propinquīs oculōrum meōrum caecitātem dolentibus,
+\v 13 Aquicare autem propinquō meō pāscente mē.
+\p
+Haec autem adversa mihi ēvenīre ideō permīsit Dominus, ut mea patientia, sīcut sānctī illīus Iōbī, posterīs esset exemplō.
+\v 14 Nam cum ā puerīs Deum semper veritus essem eiusque praeceptīs pāruissem, nihil Deō succēnsuī, quod essem morbō caecitātis affectus, sed immōtus in religiōne permānsī, Deō per omnem vītam grātiās agēns.
+\v 15 Ut enim beātō Iōbō īnsultābant rēgēs, ita meam vītam meī affīnēs et cognātī dērīdēbant, ita dīcentēs:
+\v 16 “Ubi est spēs tua, quā frētus benignē faciēbās egentibus et mortuōs sepeliēbās?” Quōs increpāns ego dīcēbam:
+\v 17 “Nōlīte ita loquī, sānctōrum enim prōgeniēs sumus et vītam illam exspectāmus quam Deus iīs datūrus est quī datam eī fidem numquam frēgerint.”
+\p
+Et per id quidem tempus Anna uxor mea operam suam mulieribus locandō et aliīs tapētia texendō quaestum faciēbat.
+\v 18 Ac quōdam diē, cum haedus esset eī mercēdis nōmine datus, ego audītō haedī bālātū exclāmāvī: “Unde venit haedus iste? Cavē,” inquam, “sī tē amās, nē sit fūrtīvus.”
+\v 19 Et illa: “Nōn ita est,” inquit. “Est enim mihi prō mercēde datus.”
+\v 20 At ego eī nōn crēdēns: “Ī redditum eum suīs dominīs,” exclāmō, “nē nōbīs dētrīmentōsus sit haedus iste.”
+\v 21 Et Anna: “Ubi est tua,” inquit, “benignitās et beneficentia, quae tibi adeō nihil in tuīs temporibus adversīs prōdest, ut tua sit mortālibus nōta turpitūdō?”
+\v 22 Hīs illa atque aliīs huiuscemodī probrīs mē incessēbat.
+\c 3
+\cd Tōbaeī angor. Īdem ad Iovam. Sarae angustiae. Deī ergā Tōbaeum ac Saram clēmentia.
+\p
+\v 1 Hīc ego dolōre, angōre, aegritūdine ob calamitātem meam affectus Iovam huiusmodī verbīs ōrābam:
+\s3 Malīs pressus Tōbaeus aut misericordiam aut mortem ōrat
+\pm \v 2 “Iūstus es, Iova, rēctaeque sunt tuae ratiōnēs; nam tua omnia facta fortia sunt, omnēs tuae cōnsuētūdinēs clēmentēs et aequae sunt. Tū, moderātor orbis terrārum, iūstus es in omnibus meīs cāsibus, aequumque fēcistī, et ego improbē fēcī.
+\pm \v 3 “Enimvērō, pater misericors, Domine exōrābilis, mementō, quaesō, meī prō tuae misericordiae et clēmentiae ingeniō, et nōlī mihi digna rependere meīs meōrumque maiōrum peccātīs et vitiīs, quī tua praecepta nōn cōnservārunt
+\v 4 tuamque lēgem post tergum reiēcērunt, quae causa fuit ut tū nōs omnium nātiōnum probrīs, dictēriīs et fābulīs obiēcerīs et gentium, in quās dissipāstī nōs, imperiō subiēcerīs, ut ipsa rēs indicat.
+\v 5 Quod nisi armipotēns Iova nōnnūllōs ex nōbīs reliquōs fēcisset, idem nōbīs quod Sodomītānīs et Gomorrānīs accidisset.
+\pm \v 6 “Vērumtamen, Iova, cuius tot tamque vērae sunt ratiōnēs, nōlī mihi digna meīs meōrumque maiōrum vitiīs reddere, quī adversum tē peccāvimus neque tuīs viīs ingressī sumus; sed age mēcum ut tibi vīsum fuerit, et mihi hanc animam ēripe; nam mihi mors quam vīta potior est, nē meam amplius audiam turpitūdinem.”
+\s3 Sara Ragūēlis fīlia, cuius septem virī sunt ab Asmodaeō necātī
+\p
+\v 7 Eōdem diē accidit ut Saram Ragūēlis fīliam, quae Ecbatanīs in Mēdiae regiōne erat, vituperārent et dērīdērent ipsīus patris gentīlēs, dīcentēs nōn \f a \fr 3:7 \ft ‘Sara’, prīnceps; ‘Zara’, adversāria.\f*Saram, sed Zaram dēbēre vocārī, proptereā quod ex septem, quibus ēlocāta fuerat, virīs nūllus cum eā fuerat congressus, quod eōs daemonum rēx Asmodaeus interficiēbat, antequam cum eā mōre omnium gentium rem habērent.
+\v 8 Quīn ipsa eius ancilla eī sīc dīcēbat: “Cūr tuōs virōs interimis et nōs ob istud maleficium verberās? Praestāret tuīs parentibus tē prō illīs esse mortuam, quī nūllum umquam ex tē fīlium aut fīliam vīsūrī sint.”
+\s3 Sara aut mortem ōrat aut īnfāmiā līberārī
+\p
+\v 9 Hōc audītō probrō, perculsa Sara in patris suī cubiculum plōrāns ascendit, et, cum trīduō precibus vacāns ieiūnāsset, diē tertiō apud Iovam trīstī vōce conqueritur in haec verba:
+\pm \v 10 “Tū mē, Iova Deus, parentibus meīs iam senibus, iam nātū grandibus dedistī; īdem tū in virōs meōs, quī mē dūxerant, daemonum rēgem immīsistī.
+\v 11 Es enim omnium spīrituum omniumque Deus daemonum et tōtīus rērum nātūrae creātor, cuius in potestāte sunt quaecumque sunt in mundō genera furiārum.
+\v 12 Quamobrem, sī tibi placet ut cōnfectam maerōre cānitiem meōrum parentum dēmittam ad īnferōs et sī ita apud tē dēcrētum fīxumque contrā mē est, interfice mē, quaesō, nē deinceps haec mea tot mala tantumque probrum videam.
+\pm \v 13 “Scīs, Iova, esse mē ab omnī hominum foeditāte pūram neque meum parentumve meōrum nōmen in exsiliī meī terrā contāmināsse. Numquam mē cum lūdentibus commiscuī, neque levitātī dēditōrum commerciō ūsa sum.
+\v 14 Virō ut nūberem, religiōne, nōn libīdine ducta sum; et aut ego illīs aut illī fortasse mē indignī fuērunt, quod tū mē forsitan aliī virō reservēs; neque enim est hūmānī captūs cōnsilium tuum.
+\v 15 Hoc autem explōrātum habent omnēs tuī cultōrēs: vītam suam, sī probāta fuerit, corōnātum īrī sēque in rēbus adversīs līberātum īrī, et, sī dēprāvātī fuerint, sibi ad misericordiam tuam aditum patēre.
+\v 16 Nōn enim perniciē nostrā dēlectāris, sed post tempestātem tranquillum facis et post lacrimās et flētum laetitiam abundē affers.
+\pm \v 17 “Mē quidem sōlam habet meus uterque parēns; nec sōlum fīliō carent, quem hērēdem cōnstituant, sed neque propinquum habent, quī mē sibi vindicet, mortuīs propter mē septem virīs. Quōrsum iam in mundō sum superstes?
+\v 18 Quod sī tibi necanda nōn videor, respice, exaudī mē et miserēre meī, nē mihi meum sit audiendum amplius opprobrium.”
+\p
+\v 19 Eōdem tempore exaudītae sunt apud glōriōsam Deī sēdem et tribūnal precēs ambōrum, vidēlicet Tōbaeī ob caecitātem oculōrum et Sarae ob parentum suōrum miseriam ōrantis.
+\v 20 Mīsitque Iova medicīnae magistrum atque auctōrem angelum Raphaēlem, quī utrīque medērētur,
+\v 21 et Tōbaeum Tōbiae patrem ab oculōrum morbō sānāret
+\v 22 et Saram Ragūēlis fīliam Tōbiae Tōbaeī fīliō in mātrimōnium trāderet, ex eāque daemonum rēgem Asmodaeum expelleret.
+\c 4
+\cd Tōbaeus ad fīlium dē argentō dēpositō. Praecepta ad eundem sānctissima.
+\p
+\v 1 Igitur Tōbaeus, perāctā supplicātiōne suā, domī suae mānsit, et Sara Ragūēlis fīlia, posteāquam ōrāre Iovam dēsiit, dē suī patris cubiculō dēscendit.
+\p
+\v 2 Tum recordātus argentī Tōbaeus, quod apud Gabēlem in Ragēnsī Mēdiae prōvinciā dēposuerat, sīc sēcum ratiōcinārī coepit:
+\v 3 “Ēn ego vītae meae interitum cottīdiē expetō. Vocandus est mihi Tōbiās meus fīlius, et eī dē argentō indicandum, antequam morior.”
+\p
+\v 4 Deinde ēvocātum fīlium sīc alloquitur: “Audī, fīlī mī, verba ōris meī et penitus memoriae mandātō. Cum mortuus fuerō, sepelītō mē honōrificē.
+\s3 Tōbaeus Tōbiae fīliō praecepta dat
+\m
+\v 5 “Tum autem mātrem tuam ita honōrātō, ut eam numquam, dum vīvet, dēserās nēve eī nōn mōrigerandō acerbam vītam reddās.
+\v 6 Recordāre, fīlī, quot dolōrēs perpessa sit propter tē, cum essēs in eius uterō.
+\v 7 Cum igitur vītam fīnīverit, eam in eōdem mēcum sepulcrō honestē sepelītō.
+\p
+\v 8 “Ac per omnem vītam tuam tuī creātōris ita memor estō, nē in eum contrā eius praecepta faciendō peccēs; ac per omnem vītam tuam virtūtem colitō nēve iniūstitiae viīs gradere.
+\v 9 \x - \xo 4:9 \xt Luc. 14:12.|link-href="LUK 14:12"\xt*\x*\x - \xo 4:9 \xt Prover. 3:9.|link-href="PRO 3:9"\xt*\x*\x - \xo 4:9 \xt Eccl. 4:1|link-href="SIR 4:1"\xt* \xt et 14:11 et īnfrā.|link-href="SIR 14:11"\xt*\x*Sī enim quod aequum est fēceris, succēdent tibi rēs et omnibus virtūtem colentibus. Et quantumcumque tibi Iova largītus erit, dē eō nē parcitō līberālitātem exercēre; et ab hominum inhūmānōrum societāte tē continēns, nōlī ā respiciendīs egentibus Isrāēlītīs abhorrēre, nē Iova vicissim tuīs temporibus adversīs ā tē respiciendō abhorreat.
+\v 10 \x - \xo 4:10 \xt Eccles. 35:3.|link-href="SIR 35:3"\xt*\x*Quod sī tuae facultātēs nōn ferent ut id largē faciās, at prō eō, quantum id erit quod suppeditābit, nē parcitō in līberālitātem cōnferre, ut dīvitiās tibi et argentī aurīque thēsaurōs habeās in beneficentiā positōs.
+\v 11 Nihil enim male parta prōderunt, at beneficentia ā morte vindicat nec sinit immergī tenebrīs.
+\v 12 Nam bonī lībāminis vicem habet apud suprēmum Deum beneficentia omnibus eam exercentibus; ac quisquis beneficentiam exercet, Deī cōnspectum vidēbit, ut habet scrīptum illud: ‘Ego per beneficentiam cōnspectum tuum vidēbō.’ Quam quī exercent, caelestēs sunt.
+\p
+\v 13 \x - \xo 4:13 \xt 1 Thes. 4:3.|link-href="1TH 4:3"\xt*\x*“Tū ergō, nāte, corpus tuum ab omnī foeditāte et impudīcitiā tuēre nēve committitō ut omissā uxōre tuā flāgitium admittās; et uxōrem dūcitō dē cognātiōne tuā, nōn ūllīus generis quod ā maiōrum tuōrum stirpe sit aliēnum. Nōs enim dē vātum prōgeniē sumus.
+\v 14 Memoriā repete, fīlī, Ābrahamum, Isaacum et Iacōbum, quī uxōrēs dē suā sibi gente ascīvērunt, extrāneōrum affīnitāte repudiātā, eōque līberīs fortūnātī fuērunt; eōrumque posterī terram obtinuērunt.
+\v 15 Quamobrem, nāte, dīlige tuōs cōnsanguineōs, nēve eōs aut tuōrum populārium fīliōs aut fīliās ita animō fastīdīverīs, ut ex eīs uxōrem nōn dūcās.
+\v 16 Superbiam numquam in tuō animō aut verbīs dominārī sinitō; nam perniciōsissima est et turbulentissima superbia, et feritās dētrīmentōsa magnaeque egestātis auctor; est enim famis māter immānitās.
+\p
+\v 17 \x - \xo 4:17 \xt Matth. 7:12.|link-href="MAT 7:12"\xt* \xt Luc. 6:31.|link-href="LUK 6:31"\xt* \xt Levit. 19:13.|link-href="LEV 19:13"\xt* \xt Deut. 24:14.|link-href="DEU 24:14"\xt*\x*“Tū, nāte, animum intende ad ea quae agēs; et quod tibi nōlīs fierī, aliīs nē facitō. Operāriī mercēdem nē retinētō noctem ūnam, post eum diem quem ad diem cum eō pactus eris, ut Deus tuō tē praemiō remūnerētur.
+\v 18 Corpus tuum ab ēbrietāte abstinētō. In nūllā tē nēquitiā oblectāverīs.
+\v 19 \x - \xo 4:19 \xt Luc. 14:12.|link-href="LUK 14:12"\xt*\x*Dē tuō vīctū largīre famentibus, dē tuō vestītū indue nūdōs; et quod tibi superābit, id omne in līberālitātem cōnfertō, neque id gravātē, atque ita iūstōrum sepulcra pāne vīnōque tuō perfunditō; nēve improbīs datō.\f + \fr 4:19 \fl Līberālitās in mortuōs \fq Atque ita iūstōrum sepulcra pāne vīnōque tuō perfunditō. \ft Cum iam iusserit, quidquid supererit, id in beneficentiam cōnferre, quō pactō iubet deinde sepulcra perfundī? Nam beneficentia in vīvōs exercētur, nōn in mortuōs. Est igitur huiusmodī sententia: “Vēra sepulcrōrum perfūsiō est līberālitās in vīvōs, quae mortuīs grātior est quam sī ipsōrum sepulcra vīnō perfunderēs.” Hōc pactō loquitur Dāvīd \+xt Psalmō 51:19|link-href="PSA 51:19"\+xt*, cum dīcit vērum sacrificium esse animum afflīctum et sibi displicentem. Et Sibylla librō octāvō eadem cum Tōbiā docet hīs verbīs: “Effigiēs mea homō est, rēctae ratiōnis alumna; huic tū pōne volēns pūram sine sanguine mēnsam replētamque bonīs, pānem pōtumque famentī et sitientī dā, nūdum tege corpus amictū. Dē propriō castīs manibus largīre labōre, oppressum recreā, fessī sōlāre labōrēs. Haec ā tē dētur vīventī victima vīvēns; sparge piē sēmen, Dominus tibi dōnet ut ista.”\f*
+\v 20 Audī et auscultā cuilibet quī modo bonum tibi cōnsilium det. Ab Iovā omnī tempore postulā ut tuās ratiōnēs cōnsiliaque dīrigat.
+\v 21 Neque enim hominī in manū positum est cōnsilium, sed ūnī Iovae optimō maximō, quī quidquid vult efficit, aliōs dēprimēns, aliōs efferēns.
+\v 22 Haec mea dicta et praecepta omnia cōnservātō et numquam nōn ante oculōs habētō, fortemque tē et cōnstantem praestātō. Nam Iova tibi auxiliō praesidiōque erit, sī eī tōtā mente tōtōque animō studueris.
+\p
+\v 23 “Nunc, fīlī, illud tibi indicābō dē pecūniā quam habeō apud Gabēlem mihi cognātiōne propinquum, quam tē puerō dēposuī: ea est decem argentī talenta, in Ragēnsī prōvinciā, in Mēdiā.
+\s3 Tōbaeus Tōbiae iubet ut dēpositam pecūniam ex Mēdiā petītum eat
+\m
+\v 24 “Quaere quā ratiōne possīs ad eum pervenīre et ab eō argentum illud auferre, redditō chīrographō quod ego habeō; nam incertum est quandō sim moritūrus. Nēve hoc tē terreat, quod pauperēs sumus.
+\v 25 Tū, fīlī, sī Iovam metuēns ab omnī tē scelere cōnservāveris illīusque voluntātī obsecūtus fueris, magnās ab eō opēs cōnsequēris.”
+\c 5
+\cd Fīliī ad patrem respōnsum. Raphaēl angelus ad iter accīnctus. Huius et Tōbiae colloquium. Annae lūctus.
+\p
+\v 1 Ad haec Tōbiās patrī respondet in hunc modum: “Omnia ut mihi praecēpistī, pater, sīc faciam.
+\v 2 Sed velim, pater, mihi cōnsilium dēs quā ratiōne queam istam ā Gabēle pecūniam recuperāre; nam neque ille mē neque illum ego agnōscam, neque quō signō pecūniam ab eō repetam neque quibus viīs eātur in Mēdiam sciō.”
+\v 3 Et Tōbaeus: “Quod ad signum pertinet,” inquit, “hoc dīcēs: eum mihi marsūpium suum trādidisse et mē ita dīxisse: ‘Accipe dē manū meā,’ atque, ex quō eī argentum in manum trādiderim, annum hunc esse vīcēsimum.
+\v 4 Dē viā autem quaere tibi iam hominem aliquem fidēlem, quī tē comitētur, cui praemium dabimus; et proficīscere, fīlī, adhūc vīvente mē, argentumque pete.
+\v 5 Iova tē Deus Isrāēlītārum in omnī tuō cōnservet itinere, tibique et apud illum et apud omnēs quī tē vīderint, grātiam, clēmentiam, misericordiam conciliet, tēque salvum praeclārē et dēdūcat et ad nōs redūcat ante meum interitum.”
+\s3 Tōbiās Raphaēlem invenit
+\p
+\v 6 Tum Tōbiās ēgressus ad quaerendum hominem, quī sēcum in Mēdiam proficīscerētur, invenit contrā sē stantem iuvenem ēlegantem, accīnctum ad iter, Raphaēlem Iovae angelum, ignōrāns eum esse Iovae armipotentis angelum.
+\v 7 \f a \fr 5:7 \ft L. “Et unde nōbīs ades, bone iuvenis?” inquit. Cui ille: “Ex Isrāēlītīs.”\f*Et angelus: “Unde es,” inquit, “adulēscēns?” Cui Tōbiās: “Domine, possīsne mēcum in Mēdiam proficīscī aut loca illa tenēs?”
+\v 8 “Possum,” inquit angelus. “Equidem nōvī viās omnēs, sumque aliquandō ūsus hospitiō Gabēlis nostrī cōnsanguineī, habitantis Rage, quae regiō est Mēdiae, distāns ab Ecbatanīs itinere bīduī, estque montāna; Ecbatana autem in campestrī locō sita sunt.”
+\v 9 Et Tōbiās: “Praestōlāre paulisper prō tuā hūmānitāte, dum ego hanc rem patrī renūntiātum eō; nam comitem habēre tē magnopere optō, tibique itineris mercēdem solvam.”
+\v 10 Et ille: “Ī properē,” inquit. “Ego hīc manēbō dōnec tū redeās; nōlī diūtius morārī.”
+\p
+\v 11 Igitur Tōbiās rem patrī renūntiātum it in hunc modum: “Nactus sum virum bonum nostrae cōnsanguinitātis, quī mēcum proficīscātur.”
+\v 12 Cui Tōbaeus admīrātus: “Vocā eum ad mē,” inquit, “ut sciam cuiās sit et an fīdus sit tibi comes futūrus.”
+\p
+\v 13 Tum Tōbiās ēgressus illum arcessit, et angelus ad Tōbaeum ingressus, “Salvē, dīvīne vir,” inquit.
+\v 14 At Tōbaeus: “Sī salveō,” inquit, “cūr omnīnō haec ūsū veniunt mihi ut oculīs captus sedeam caecus in tenebrīs?”
+\v 15 Cui angelus: “Bonō animō es. Quī tibi oculōrum lūcem caecitāte adēmit, īdem tē, quia vir bonus es, sānābit.”
+\v 16 “Ita faxit Iova,” inquit Tōbaeus. “Sed age, frāter, Tōbiās fīlius meus cupit in Mēdiam ad Gabēlem proficīscī; possīsne cum eō īre? Et ego tibi, ubi redieris, mercēdem solvam.”
+\v 17 “Possim vērō,” inquit angelus. “Nam viās omnēs nōvī et omnēs illōs fīnēs peragrāvī montēsque teneō.”
+\p
+\v 18 Et Tōbaeus: “Cuiās es?” inquit. “Cuius generis et cīvitātis?” Cui angelus:
+\v 19 “Quid quaeris amplius, cum mercēnārium habeās, quī tuum fīlium tuō comitētur arbitrātū?”
+\v 20 Et Tōbaeus: “Frāter,” inquit, “aveō tuum scīre nōmen et cuius sīs nātiōnis.”
+\v 21 Cui angelus: “Nē tē sollicitum habeam, ego sum Azariās Hananeēlis fīlius, dē stirpe Solōmithī maiōris, tuus cōnsanguineus.”
+\p
+\v 22 Et Tōbaeus: “Quod salūtāre faustumque sit,” inquit. “Sed nōlī mihi succēnsēre, frāter, quod familiae stirpisque tuae voluerim ratiōnem cognōscere, postquam meus cōnsanguineus es, honestō et nōbilī locō nātus.
+\v 23 Nīmīrum nōstī Hananeēlem et Nathanem, duōs Solōmithī maiōris fīliōs, quī mēcum solēbant itāre Hierosolymam, cum Isrāēlītārum terram incolerēmus, mēcumque ibi adōrābant neque umquam ad deōs peregrīnōs illīus terrae dēscīvērunt, quemadmodum fēcēre nostrī cōnsanguineī.
+\v 24 Quamobrem vāde sānē, frāter, cum bonā pāce, cum fīliō meō, et redīte salvī, adiuvante Deō. Ego tibi in singulōs diēs drachmam ūnam solvam et vīctum ut fīliō.
+\v 25 Quod sī vōs Deus optimus maximus salvōs redūxerit, ego tibi ad istud praemium addam corōllārium.”
+\v 26 Et angelus: “Omitte timōrem,” inquit. “Nam ego ita fīlium tuum comitābor, ut incolumēs et eāmus et redeāmus.”
+\p
+\v 27 Tum Tōbaeus fīlium ēvocat et sīc alloquitur: “Praeparā tibi quae sunt ad profectiōnem necessāria et proficīscere cum istō frātre.
+\v 28 Deus omnipotēns vōs sospitēs et dūcat et redūcat, et vōbīs hoc iter ductū angelī suī prosperet.”
+\v 29 Hīc Tōbiās patrem mātremque ōsculātur. Et illī: “Ambulā prosperē,” inquiunt.
+\p
+\v 30 Illīs dīgressīs, comitante cane adulēscentis, coepit illīus plōrāre māter.
+\v 31 “Tūne puerum,” inquit, marītum alloquēns, “āmandāre ausus es, quī, nostrae senectae fīlius, nōbīs obversārētur, quasi vērō nōn nōs sine illō argentō alitūrus esset Deus noster?
+\v 32 Nam quantum nōbīs vītae ā Dominō concessum est, id nōbīs satis est, et fīliī nostrī aspectum in dīvitiīs dēputāssēmus.”
+\v 33 Cui Tōbaeus: “Pōne metum, soror; nam et salvus ībit et incolumem ad nōs reversum tū ipsa tuīs oculīs aspiciēs.
+\v 34 Iova Deus noster eī angelum suum attribuet, quī eī bene fortūnet iter, ita ut redeat incolumis.” At illa plōrābat amplius.
+\c 6
+\cd Profectiō Tōbiae cum angelō. Piscis, puerī pavor. Captus piscis, cor et fel in medicāmen.
+\p
+\v 1 Intereā iter ingressus puer, comite Raphaēle angelō, pervēnit ad flūmen Tigrim sub vesperum.
+\v 2 Ubi, cum pernoctātūrī essent et dēscendisset Tōbiās ad flūmen lavandōrum pedum grātiā, exiit repente piscis quīdam immānis dē flūmine ad puerum dēvorandum.
+\p
+\v 3 Tum perterritus puer exclāmāre vōce magnā: “Invādit mē, domine!”
+\s3 Tōbiās piscis cor et fel capit
+\m
+\v 4 Et angelus: “Cape,” inquit, “piscem branchiīs et ad tē extrahe et nōlī eum dīmittere.” Cumque ille cēpisset et in terram extrāxisset ante pedēs palpitantem,
+\v 5 “Dīvide medium,” dīxit eī angelus, “et cape cor et fel quae penes tē repōnās; habent enim ūsum in medicīnā.”
+\v 6 Id quod puer fēcit, coctumque piscem comēdit et reliquiās reservāvit. Cētera salīvērunt, quae eīs satis essent dōnec Ragem urbem in Mēdiam pervēnissent.
+\p
+\v 7 Posteāquam ad Mēdiam perventum est, Tōbiās angelum sīc interrogat: “Azariā frāter, quam medicīnam faciēs ex corde piscis et felle?”
+\v 8 Cui ille: “Cor valet,” inquit, “ad suffītum faciendum hominī in quō malus sit aut daemonicus spīritus, ita enim fugantur ex homine.
+\v 9 Fel autem prōdest, sī eō ungantur hominis oculī in quibus sit albūgō, eamque sānat.”
+\s3 Raphaēl Tōbiam monet ut Saram dūcat in mātrimōnium
+\p
+\v 10 Deinde, ubi Ecbatana ventum est, dīcit Tōbiae angelus: “Frāter, dīvertēmur ad Ragūēlem.
+\v 11 Is senex est, tuus cognātus, quī fīliam habet ūnicam fōrmā praestantem, nōmine Saram.
+\v 12 Ego cum eō agam ut eam tibi det in mātrimōnium; nam tibi dēbētur eius omnis hērēditās, quī sōlus sīs eius cōnsanguinitātis. Est bonae indolis et patrī dīlēctissima.
+\v 13 Quamobrem auscultā mihi et dē eā agitō; ubi ex Rage redierimus, agēmus nūptiās. Sciō illum nōn esse tuīs postulātīs contrādictūrum neque eam contrā lēgem Mōsis aliēnigenae trāditūrum, nisi velit capitāle crīmen committere. Nam hērēditās ad tē praeter omnēs spectat. Nōs eam dūcēmus ad patrem tuum.”
+\p
+\v 14 At Tōbiās: “Audiō, frāter,” inquit, “eam iam septem nūpsisse virīs, quī prius mortuī sint quam vēnerint in eius complexum, ab Asmodaeō, ut audiō, daemonum rēge interfectī, quī eam amāns nōn laedat nisi eōs quī cum eā congrediuntur.
+\v 15 Quāpropter nē mē Asmodaeus interficiat nōn mediocriter pertimēscō; quod sī fieret, parentēs meōs eōsque cānōs maerōre cōnfectōs in orcum dēdūcerem, quī alium nūllum neque fīlium habent neque fīliam, ā quō mortuī sepeliantur.”
+\p
+\v 16 Cui angelus: “Attende et ostendam tibi in quōs potestātem habeat daemōn. Quī in mātrimōnium ita conveniunt ut expertēs et immemorēs Deī, mōre equī aut mūlī brūtōrum animālium, vacent libīdinī, in hōs potestātem habet daemōn.
+\v 17 Verēre modo Iovam,” inquit, “eiusque memor estō, patrisque tuī praeceptum recordāre, ā quō iussus es uxōrem eiusdem tēcum paternae stirpis dūcere; tum mē auctōre nihil daemonem timuerīs.
+\v 18 Nam satis explōrātum habeō tē eam hāc nocte in mātrimōnium esse ductūrum.
+\p
+\v 19 “Igitur ubi in cubiculum cum eā introieris (per trēs diēs ab eā tē abstinēbis et nihil aliud quam precibus cum eā vacābis. Secundā nocte in sānctōrum patriarchārum cōnsortium admittēris.
+\v 20 Tertiā nocte eam cōnsequēre fēlīcitātem, ut ex vōbīs līberī prosperē gignantur), sūmitō cor piscis et inde suffītum sub eius vestēs facitō.
+\v 21 Eō nīdōre olfactō daemōn puellam fugiet nec eam umquam posteā repetet. Sed cum tibi cum eā congredī libēbit, surgitōte dē lectō Iovamque suppliciter ōrātōte ut suā in vōs clēmentiā et medicīnā ūtātur puellaeque medeātur.
+\v 22 Tum dēmum cum eā rem habēbis, līberōrum amōre magis quam libīdine ductus. Ex quā līberōs marēs prōcreābis. Sed metum abice; nam ea tibi dēstināta est ante orbem conditum, eamque tuā operā Iova ā daemone vindicābit.”
+\c 7
+\cd Ārdet Saram Tōbiās. Sara Tōbiae coniūnx.
+\s3 Tōbiās Ecbatana pervenit et Ragūēlem offendit
+\p
+\v 1 Hīs omnibus rēbus audītīs, Tōbiās est intimō Sarae amōre dēvīnctus.
+\p
+Ubi Ecbatana domum Ragūēlis pervēnērunt, offendunt eum ad forēs eius aedium.
+\v 2 Tum Ragūēl, ab eīs salvēre iussus, postquam eōs resalūtāvit, sīc Ednam uxōrem suam alloquitur: “Quam similis est hic iuvenis Tōbaeō frātrī meō!”
+\v 3 Et Edna: “Undenam estis, frātrēs?” inquit eōs interrogāns. Cui illī: “Ex captīvīs quī sunt Ninivae, ex tribū Nephthalēnsī.”
+\v 4 Et illa: “Nōstisne Tōbaeum frātrem nostrum?” “Nōvimus.” “Valetne?” “Valet,” inquiunt.
+\v 5 Et cum ille multa dē eō bona praedicāret, Tōbiās ita dīxit: “Is Tōbaeus, quem vōs frātrem vestrum dīcitis, pater meus est.”
+\v 6 Hīc Ragūēl in illīus complexum accurrit et eum flēns deōsculātus, “Iovam tibi precor secundum,” inquit, “fīlī;
+\v 7 nam ex virō bonō et probō nātus es.” Sed postquam audīvit Tōbaeum oculōs āmīsisse, flēvit prae dolōre.
+\v 8 Deinde, ubi diūtius apud eum flēvēre, Ragūēl et Edna eius uxor et Sara fīlia convīvium mactātō ariete parāvērunt.
+\s3 Tōbiae et Sarae cōnūbium
+\p
+\v 9 Ibi cum cibum essent sūmptūrī, Tōbiās angelum summonuit ut cum Ragūēle ageret dē Sarā fīliā sibi in coniugium trādendā.
+\v 10 Quā rē audītā Ragūēl (territus est, sciēns quid illīs septem virīs cum eā congressīs ēvēnisset et nē eī idem accideret metuēns.
+\p
+\v 11 Igitur, eō dubitante nec ūllum petentī respōnsum dante, “Nē dubitā,” inquit angelus, “eam huic trādere.
+\v 12 Nam eī, hominī religiōsō, fīlia tua dēbētur in mātrimōnium, ideōque eā potīrī nēmō alius potuit.”
+\v 13 Tum Ragūēl: “Nōn dubitō,” inquit, “quīn Deus precibus et lacrimīs meīs annuerit; crēdōque adeō eum hūc addūxisse vōs, ut haec cōnsanguineō suō ex Mōsaicā lēge coniungerētur.
+\v 14 Quārē nōlī dubitāre quīn eam sim tibi trāditūrus.”) “Sciō,” inquit Tōbiae, “satius esse eam tibi mē quam alterī dare.
+\v 15 Sed vērum tibi dīcam: eam iam septem virīs locāvī, ut tū sciās, quī omnēs ante eius congressum mortuī sunt. Quamobrem sūme cibum et istam rem omitte.”
+\p
+\v 16 At Tōbiās: “Cibum ego nōn capiam,” inquit, “quīn tū eam mihi in mātrimōnium concesserīs.”
+\v 17 Et Ragūēl: “Accipe eam, quandoquidem cōnsanguineī estis; ēn ego eam tibi in mātrimōnium trādō ex īnstitūtō Mōsaicō et Isrāēlīticō.
+\v 18 Iova Deus caelestis vōs hāc nocte tueātur incolumēs et suā ergā vōs lēnitāte ūtātur.”
+\v 19 Deinde prehendit Ragūēl Saram fīliam suam eamque Tōbiae in mātrimōnium dat; et eīs fausta precātus cōdicillōs ab Ednā uxōre suā poscit, ibique rem perscrībit et obsignat adhibitīs testibus. Tum cibum laetī capiunt.
+\p
+\v 20 Deinde Ragūēl Ednae uxōrī mandat ut alterum cubiculum paret, in quō illōs collocet.
+\v 21 Edna, Saram fīliam suam complexa, flēns cum eā ita loquitur: “Iova Deus Isrāēlītārum hāc nocte suā ergā tē, fīlia, benignitāte ūtātur, vestrīque misertus, tuī misericors, ratiōnem dūcat dē eō angōre quem adhūc pertulistī.”
+\c 8
+\cd Suffītus ex corde piscis ac felle. Precātiō coniugātōrum ad Iovam. Ragūēlis benignitās in generum.
+\p
+\v 1 Postquam praeparātō cubiculō et lectō Tōbiās et Sara illinc sē in cubiculum recēpērunt,
+\v 2 recordātus admonitiōnem Raphaēlis Tōbiās prōfert ē pērā cor piscis, eōque in tūribulum impositō suffītum sub Sarae vestēs facit.
+\v 3 Quō nīdōre olfactō Asmodaeus ad Aegyptī extrēmitātem fugit, ubi eum Raphaēl angelus colligāvit.
+\p
+\v 4 Eō cubiculum ēgressō, illī ōstiō sē ambōs conclūdunt, et Tōbiās dē lectō surgit Saramque suam coniugem sīc adhortātur: “Surge, soror, et Iovam, ut suā ergā nōs singulārī misericordiā et clēmentiā ūtātur, suppliciter ōrēmus (hodiē, crās et perendiē;
+\v 5 nam hīs tribus noctibus Deō coniungī dēbēmus; tertiā nocte fruēmur coniugiō.
+\v 6 Cum sīmus enim sānctōrum prōgeniēs, nefās est ita coniungī nōs, ut ignārae Deī gentēs solent.” Igitur ambō surrēxērunt et prō salūte suā precārī obnīxē coepērunt.)
+\pm \v 7 Atque ille Iovam interpellāns, “Iova Deus Isrāēlītārum,” inquit, “quī Iova sōlus es et in caelīs et in terrīs,
+\v 8 quī Adāmum creāstī eīque Ēvam uxōrem, quae adiūtrīx esset idōnea, attribuistī, ex quibus hominum genus ortum est; tū dīxistī: ‘Nōn convenit hominem esse sōlum; faciāmus eī adiūtōrem eī cōnsimilem.’
+\pm \v 9 “Nunc perspectum, Iova, cognitumque habēs mē nōn hanc uxōrem dūcere libīdinis grātiā, sed bonō animō ex Mōsaicō et Isrāēlīticō īnstitūtō.
+\v 10 Quamobrem, Iova, sine tē exōrārī, nostrīque misertus nōs salvōs cōpulātō, ut cōnsenēscāmus, et fīliīs fortūnātō quī tuae lēgī incumbant.”
+\m
+Et Sara respondit: “Āmēn.”
+\v 11 Atque ille cum eā congressus est eā nocte.
+\p
+At Ragūēl noctū surrēxit et famulīs mandāvit ut sepulcrum noctū effoderent.
+\v 12 Idque eō cōnsiliō faciēbat, ut, sī mortuus esset iuvenis, eum nocte sepelīrent īnsciīs omnibus, nē id eīs esset dēdecorī.
+\v 13 Deinde vocātā Ednā uxōre: “Mitte,” inquit, “ancillārum ūnam in cubiculum, quae videat an sit ille vīvus.
+\v 14 Quod sī nōn est, sepeliēmus eum priusquam dīlūcēscat, nē quis id rescīscat.”
+\v 15 Tum Edna ancillam mittit in cubiculum, quae cum īnspexisset et ambōs simul salvōs suāviter cubantēs offendisset, ēgressa rem illīs renūntiat et illum dīcit adhūc vīvere.
+\v 16 Tum illī Iovae Deō maximō grātiās ēgērunt.
+\s3 Ragūēl Deō grātiās agit quī Tōbiam et Saram ab Asmodaeō dēfenderit
+\pm \v 17 Et Ragūēl: “Grātiās,” inquit, “agimus tibi, Iova Deus maiōrum nostrōrum, quī hōc tantō nōs affēcerīs beneficiō. Celebrandus es, Deus, omnibus pūrīs sānctīsque laudibus; tē sānctī tuī et omnia ā tē creāta, tē omnēs angelī ēlēctīque tuī in omnem collaudent aeternitātem.
+\v 18 Tibi grātiās agō, quī mē exhilarāverīs nec id mihi accidere passus sīs quod verēbar, sed singulārī misericordiā ergā nōs ūsus sīs.
+\v 19 Tibi grātiās agō, quī duōs ūnigenitōs miserātus repulerīs ā nōbīs hostem, quī nōs īnsectābātur.
+\pm \v 20 “Ūtere, Iova, eā in eōs benignitāte, ut sānī vītam cum laetitiā misericordiāque trānsigant, ut tē plēnius celebrent et tibi ad laudem tuam salūtāre sibi sacrificium faciant, ut cognōscant ūniversae gentēs tē sōlum in tōtō orbe esse Deum.
+\v 21 Tū quidem is es, Iova, quī vulnerās et sānās, quī occīdis et vītam dās, quī circā duōs hōs tam mīrificē ēgerīs; tū vīvis et perstās in omnem omnium saeculōrum perennitātem.”
+\p
+\v 22 Haec locūtus Ragūēl famulīs suīs imperat ut sepulcrum obdūcant ante dīlūculum, nē quis id rescīscat.
+\p
+\v 23 Deinde lautum laetumque prandium parārī iubet, quod eōs Deus prō suā singulārī misericordiā et clēmentiā affēcisset laetitiā, et ā pecorum gregibus vitulōs et arietēs cursū petītum it eōsque mactandōs cūrat, Tōbiamque sīc alloquitur:
+\v 24 “Nōn exībis ex domō meā ante diēs quattuordecim, sed cum meā dēlicātā fīliolā voluptātem capiēs, sūmptāque omnium meārum facultātum parte dīmidiā ad tuum patrem laetus tē recipiēs; posteā, mē et uxōre meā mortuīs, omnia possidēbis.” Atque eius reī syngrapham fēcit.
+\c 9
+\cd Raphaēl ā Tōbiā missus Ragem. Sacrāmentum Tōbiae. Gabēlis grātulātiō dē nūptiīs ac fausta precātiō coniugātīs.
+\s3 Tōbiās Raphaēlem mittit Ragem
+\p
+\v 1 Tum Tōbiās Raphaēlem vocat et sīc cum eō agit:
+\v 2 “Azariā frāter, attende verbīs meīs: sī mē tibi in servitūtem darem, tamen prōvidentiae tuae paria nōn facerem.
+\v 3 Sed tamen, quaesō, assūme hinc quattuor tēcum famulōs et duōs camēlōs, et Ragem ad Gabēlem avunculum meum profectus trāditō eī ipsīus marsūpium, ut tibi argentum det, et eum invītātō ut ad meās nūptiās veniat.
+\v 4 Nam mihi quidem eō proficīscī nōn licet propter sacrāmentum quō mē Ragūēl obstrīnxit, nōn esse mē ex eius domō ēmigrātūrum ante diēs quattuordecim.
+\v 5 Iam vērō meus pater et māter numerant diēs; quod sī praeter dictum spatium trānsierit vel ūna diēs, sollicitūdinem meīs afferam parentibus.”
+\p
+\v 6 Igitur Raphaēl, adhibitīs duōbus camēlīs et quattuor famulīs, Ragem domum Gabēlis īre contendit eīque ipsīus marsūpium trādit,
+\v 7 et Tōbiam Tōbaeī fīlium dūxisse Saram Ragūēlis fīliam nūntiat eumque ad illīus nūptiās invītat.
+\p
+\v 8 Tum Gabēl, impositō camēlīs argentō, ad nūptiās venit, et Tōbiam nactus assidentem mēnsae amplectitur, et prae gaudiō lacrimāns eī grātulātur huiusmodī verbīs:
+\v 9 “Grātiās agō Iovae Isrāēlītārum Deō, quī tē cum hōc virō laetē coniūnxerit.
+\s3 Gabēl Tōbiae grātulātur
+\m
+\v 10 “Is tibi prō suā misericordiā det ex istā marēs līberōs, quī Iovae lēgī dent operam; nam virī optimī, iūstī, religiōsī et beneficī fīlius es.
+\v 11 Fēlīx dīcātur uxor tua parentēsque vestrī, ita ut nātōs vestrōs et nātōrum nātōs ad tertiam usque quārtamque stirpem videātis, sitque vestra prōgeniēs Isrāēlītārum Deō, quī rēgnat in sempiternum, cāra.”
+\v 12 Hīc, cum omnēs “Āmēn” succinuissent, iniērunt epulās et cum Dominī reverentiā nūptiārum convīvium celebrārunt, suaeque uxōrī fausta precātus est Tōbiās.
+\c 10
+\cd Tōbaeī et coniugis lacrimae prō fīliō Tōbiā. Puerī ad parentēs reditus. Socerī fausta precātiō ad coniugātōs.
+\s3 Tōbaeī lūctus
+\p
+\v 1 Cēterum Tōbaeus et eius uxor diēs noctēsque computābant, et illum ab sē dīmissum dolēbant, eiusque causā plōrābant et sē afflīctābant.
+\v 2 Et Tōbaeus, exāctā peregrīnātiōnis diē, cum illī nōn venīrent, Tōbiā moram nūptiārum causā faciente, sollicitus ita dīcēbat:
+\v 3 “Cūr tamdiū morātur fīlius meus, aut quid illīc eum dētinet? Numnam vī dētinētur, an mortuus est Gabēl nec quisquam eī reddit argentum?”
+\p
+\v 4 Cum ille in hunc modum dolēbat, tum uxor ita dīcēbat: “Periit puer noster, quī tamdiū morētur.”
+\v 5 Tum illum īnsōlābiliter lūgēns: “Hei mihi, nāte, quī tē oculōrum meōrum lūmen āmīserim, senectūtis nostrae baculum, vītae sōlācium, spem posteritātis! In quō ūnō cum nōbīs essent omnia sita, nōn dēbuimus āmandāre tē.”
+\v 6 Cumque Tōbaeus, Annam uxōrem suam cōnsōlāns, hortārētur ut silēret, illum enim salvum laetumque esse ventūrum, illa cōnsōlātiōnem respuēns in viās singulīs diēbus exībat, ut vidēret sī fīlius venīret.
+\v 7 Neque quidquam diēs noctēsque praeter lacrimās gustābat.
+\s3 Tōbiās ad patrem redīre contendit
+\p
+\v 8 Perāctīs quattuordecim nūptiārum diēbus, Tōbiās Ragūēlem monet ut sē dīmittat;
+\v 9 nam suum patrem et mātrem diēs numerāre, nōn putantēs eō locō rem esse.
+\v 10 Cui Ragūēl suādet ut amplius apud sē maneat; sēsē ad eius patrem missūrum esse, quī eī negōtium omne nūntiāret.
+\v 11 Vērum Tōbiās hortātur nē sē remorētur, sed ad suum patrem et mātrem īre permittat.
+\v 12 Ita inductus ā Tōbiā Ragūēl eī Saram fīliam suam trādit necnōn dīmidiam suārum dīvitiārum partem, servōs, ancillās, ovēs, caprās, bovēs, asinōs, camēlōs, byssina vestīmenta, purpuram, argentea aureaque vāsa, eōsque dīmittit cum huiusmodī faustō ōmine:
+\v 13 “Deus Iova, Deus maiōrum nostrōrum, vōs fēcundet mihique ex vōbīs līberōs marēs ostendat, quī Iovānae lēgī vacent.”
+\p
+\v 14 Tum, eōs ōsculandō complexus, Saram fīliam suam sīc monet:
+\v 15 “Tuum socerum et socrum, quī nunc tuī parentēs sunt, magnō in honōre habētō, marītum dīligitō, familiam regitō, domum gubernātō et tē ipsam inculpātam praestātō,
+\v 16 et cum bonā pāce profecta efficitō ut bonam dē tē fāmam vīventēs adhūc laetī hilarēsque accipiāmus.”
+\p
+\v 17 Ita eōs deōsculātus et complexus dīmīsit, Tōbiam sīc alloquēns:
+\v 18 “Iova tē Deus caelestis, fīlī, salvum perdūcat mihique ex tē et Sarā fīliā meā līberōs Iovae probātōs, antequam moriar, ostendat.
+\v 19 Ecce Saram fīliam meam in potestāte tuā; nōlī eam, dōnec vīvēs, male tractāre. Īte sānē incolumēs.”
+\c 11
+\cd Angelus prōcūrat Tōbaeī sānitātem. Parentum gaudium dē fīliī reditū. Senex iterum vidēns. Bene ōminātur socer nuruī et fīliō. Nūptiārum celebrātiō.
+\p
+\v 1 Tōbiās, laetō et hilarī animō discēdēns, Iovae grātiās ēgit, quī sē laetum reddidisset et tot beneficiīs tam mīrificē affēcisset.
+\p
+\v 2 Ubi ad Acrim urbem, quae secundum Ninivēn sita est, ūndecimō diē pervēnit, sīc eum monuit Raphaēl:
+\v 3 “Frāter, tū scīs quō statū patrem mātremque relīquerīs.
+\v 4 Quāpropter antecēdāmus ego et tū, uxōre tuā cum servīs et hominibus nostrīs subsequente.”
+\v 5 Cumque ambō subsequente cane īrent, monuit Raphaēl Tōbiam ut sēcum dē felle piscis sūmeret; id quod ille fēcit.
+\p
+\v 6 Ecce autem illīus māter, quae in viā manēbat, ut vidēret num fīlius venīret, eum cōnspicāta procul agnōvit.
+\v 7 Et, “Ecce fīlium meum Tōbiam,” inquit Tōbaeō virō suō, “advenientem ūnā cum eō quī cum ipsō profectus est.”
+\s3 Raphaēl Tōbiam docet quōmodo sānanda sit eius patris caecitās
+\p
+\v 8 Hīc angelus Tōbiam sīc alloquitur: “Videō tuum patrem esse caecum, sed istō felle apertīs eius oculīs sānābitur.
+\v 9 Quōcircā tū, cum prīmum domum ingressus eris, Dominum Deum tuum adōrātō eīque grātiās agitō.
+\v 10 Deinde ad patrem accēditō et eum deōsculātus felle istō eius oculōs illinitō.
+\v 11 Tum ille fellis mordācitātem sentiēns sibi oculōs fricābit, atque ita dēiectā albūgine et caelum et tē laetus vidēbit.”
+\p
+\v 12 Igitur Anna māter illīus eī currit obviam et in eius illāpsa collum ita loquitur:
+\v 13 “Iam licet moriar, postquam tuum vultum aspexī.”
+\v 14 Intereā, dum illa eius collum tenēns flet diūtius, praecucurrit canis, quī fuerat itineris comes, et quasi nūntius adveniēns caudā laetus blandiēbātur.
+\p
+\v 15 Deinde surgit Tōbaeus et, fīliō obviam pergēns, cum nōn vidēret, lābitur.
+\v 16 Hīc Tōbiās ad patrem accurrit (quem pater flēns, flentem prae gaudiō complexus et ōsculātus est.
+\v 17 Cumque Deum adōrāssent et eī grātiās ēgissent, cōnsēdērunt.
+\v 18 Et fīlius, felle oculōs patris illinēns, “Bonō es animō, pater,” inquit.
+\v 19 Deinde, exspectātā dīmidiā circiter hōrā, ille compūnctōs oculōs suōs fricuit, atque ita ex eōrum angulīs dēcidērunt quaedam squāmae membrānīs ovī similēs, quās Tōbiās prehēnsās revulsit.)
+\p
+\v 20 Et fel eius oculīs admovet, quō felle illūstrātīs illīus oculīs dēcidit ex eīs albūgō, sānātusque vīsō fīliō in eius collum īnsiliit
+\v 21 et, “Grātēs,” inquit, “agō Iovae Isrāēlītārum Deō, caecōrum collūstrātōrī, quī mihi patefēcerit oculōs.
+\v 22 Huic grātiae, huius nōminī grātiae agantur in omnem omnium saeculōrum perpetuitātem, quī hoc tantum in mē contulerit beneficium.
+\v 23 Is enim est quī vulnerat et sānat, quī interficit et in vītam revocat; huic, huic, inquam, grātēs agantur, quī tibi adeō prosperum iter dederit, ut tē nōbīs salvum laetumque redūxerit.”
+\p
+\v 24 Deinde Tōbaeus et eius uxor Anna, Sarae Ragūēlis fīliae nuruī suae obviam post septem diēs prōgressī, magnopere cum eā laetātī sunt.
+\v 25 Estque omnibus et vīsū et audītū permīra vīsa rēs, sānātī Tōbaeī oculī.
+\v 26 Est autem Tōbaeus Sarae nuruī suae bene ōminātus hīs verbīs: “Fortūnāta Iovae es, mea fīlia, et Iova laudandus, quī tē nōbīs laetam addūxerit.”
+\v 27 Ita magnopere laetātī sunt tum ipsī tum omnēs Iūdaeī Ninivītae dē tantō Iovae ergā Tōbaeum et eius fīlium beneficiō. Tum Achiōr et Nabathus, Tōbiae cōnsobrīnī, ad Tōbiam gaudentēs vēnērunt eīque dē tot Deī ergā ipsum beneficiīs grātulātī sunt.
+\v 28 Atque ita Tōbiae nūptiae septem diēbus iūcundē celebrātae sunt ab omnibus, suntque Tōbiae et multa et magnī pretiī dōnāta mūnera.
+\c 12
+\cd Tōbaeī grātitūdō in angelum. Puerī līberālitās in bene meritum comitem. Raphaēl sē dīcit angelum Deī. Eiusdem discessiō.
+\p
+\v 1 Deinde Tōbaeus fīlium sīc alloquitur: “Fīlī, solvāmus istī hominī, quī tē comitātus est, mercēdem, et eam cum corōllāriō.”
+\v 2 Cui Tōbiās: “Pater,” inquit, “dēmus eī dīmidium pecūniae quam illinc attulī.
+\v 3 Nam is mē sospitem dūxit et redūxit, is uxōrī meae remedium attulit eamque mihi conciliāvit, et mē ex piscis faucibus ēripuit.
+\v 4 Is ā Gabēle pecūniam abstulit, is tibi sānāvit oculōs. Prō quibus omnibus quaenam eī referrī pār grātia potest?”
+\v 5 Deinde ēvocātō Raphaēle: “Azariā frāter,” inquit, “accipe tuam mercēdem, vidēlicet dīmidiam pecūniae partem quam illinc attulistī, et valē.”
+\s3 Raphaēl sē angelum esse indicat
+\p
+\v 6 At Raphaēl, sēvocātīs illīs duōbus, Tōbaeum et eius fīlium Tōbiam sīc alloquitur: “Canite Iovae carmen novum, eīque grātiās agite et eius nōmen cantāte prō tantīs eius in vōs collātīs beneficiīs; crēbrīsque precibus, supplicātiōnibus et beneficentiā eum affectāte, quoad vīvētis.
+\v 7 (Rēgis arcāna cēlāre pulchrum est, sed Deī opera patefacere glōriōsum est. Rēctē facite, et vōbīs malum nōn accidet.
+\v 8 Bona rēs est precātiō quae cum ieiūniō, beneficentiā et iūstitiā coniūncta est. Melius est parum cum iūstitiā quam multum cum iniūstitiā.) Nam plūs apud Iovam valet assiduum beneficentiae officium quam aurī argentīque cōpiōsa congeriēs, cum ā morte vindicet beneficentia et omne peccātum expiet atque impetrātā veniā perdūcat ad vītam aeternam.
+\v 9 Quam beneficentiam quī līberāliter exercent, vītam plēnē cōnsequentur.
+\v 10 At improbī sunt suae ipsōrum vītae hostēs.
+\p
+\v 11 “Equidem nihil vōs dē reī vēritāte cēlābō. Dīxī autem arcāna rēgis cēlāre pulchrum esse, Deī autem opera patefacere glōriōsum.
+\v 12 Quō tempore tū tuaque nurus Sara sānctī opem nūminis (cui grātēs agantur) precibus suppliciter magnō cum animī angōre implōrābātis, vestrās ego precēs, ut vōs sciātis, ad Maiestātis solium subvehēbam.
+\v 13 Cumque tū mortuōs sepeliēbās, aderam tibi tuīsque difficillimīs rēbus; ā Iovā, quī tē oculōrum caecitāte temptāverat (solet enim perīculum facere iūstōrum), missus sum ad tē Saramque tuam nurum sānandōs.
+\v 14 Sum autem Raphaēl angelus, ūnus dē septem prīncipibus quī ad Maiestātis solium famulantur sānctōrumque precēs dēferunt.”
+\p
+\v 15 Hīs omnibus audītīs, illī magnō timōre permōtī in faciem prōcidērunt.
+\v 16 At Raphaēl: “Bene vōbīs sē rēs habet,” inquit. “Omittite timōrem; agite Iovae grātiās ob haec tanta tam mīrābilia quae fēcit ergā vōs.
+\v 17 Nōn enim meā causā vēnī, sed Deī vestrī voluntāte.
+\v 18 \x - \xo 12:18 \xt Genes. 18:8.|link-href="GEN 18:8"\xt*\x*\x - \xo 12:18 \xt Iud. 13:16.|link-href="JDG 13:16"\xt*\x*Nam quod mē, quamdiū vōbīscum versātus sum, edere et bibere vīdistis, speciēs illa fuit quae vestrīs oculīs obversābātur, cum neque comēssem neque biberem;
+\v 19 nam equidem cibō et pōtū ūtor inaspectābilī et sub hominis aspectum nōn cadente.
+\v 20 Quārē mandāte haec omnia litterīs, quae vōs vestrī ergā Deum officiī per omnem vītam admoneant atque hanc rem in omnem omnium aetātum aeternitātem significent et testentur.
+\v 21 Et Iovae grātiās agite eiusque sacram memoriam celebrāte, mēque absolvite ut ad Deum mē recipiam, ā quō sum missus ad vōs.”
+\p
+\v 22 Tum illī, eō dīmissō, Iovae grātiās prō hīs omnibus ēgērunt.
+\v 23 At Iovae angelus in caelum ascendit, neque posteā Tōbaeō aut Tōbiae eius fīliō appāruit. Tum illī per trēs hōrās humī iacentēs Deō grātiās ēgērunt.
+\v 24 Deinde surrēxērunt et tanta illa, tam mīrābilia Deī facta, utque eīs Dominī angelus appāruisset, praedicāvērunt.
+\c 13
+\cd Tōbiās facta mīra cōnscrībit. Pietās Tōbaeī in Iovam.
+\s3 Tōbaeus Iovae grātiās agit ob eius in suōs beneficia
+\p
+\v 1 Deinde Tōbiās hās rēs omnēs laetus perscrīpsit, et Tōbaeus ita dīxit:
+\q1 \v 2 “Agō Iovae Deō maximō grātiās,
+\q2 quī sua tam mīra mīrācula suō populō et cultōribus exhibet,
+\q1 quī vulnerat et sānat,
+\q2 interficit et vītam reddit,
+\q2 in orcum dēmittit et extrahit;
+\q2 cuius manum quī effugiat nēmō est.
+\q1 \v 3 Ā quō nōs inter gentēs dispersī
+\q2 dēbēmus haec tot mīrācula per populōs dēclārāre.
+\b
+\q1 \v 4 “Vōs igitur, ō Isrāēlītae,
+\q2 fortēs vōs et animīs firmōs et manibus impigrōs praebēte;
+\q1 nam vestrum opus manet mercēs,
+\q2 et Iova, dum vestrī miserētur, extollitur ut Deus aequitātis.
+\q2 Cui quīcumque cōnfīdunt, beātī sunt.
+\q1 \v 5 Et vōs, meī nātī,
+\q2 ūtiminī multā beneficentiā, precibus et supplicātiōnibus apud mundī Dominum;
+\q1 nam beneficentia et precēs calamitātem prōpulsant,
+\q2 ut est in illā sententiā: ‘Beneficentia ā morte vindicat.’
+\b
+\q1 \v 6 “Laudētur Iova,
+\q2 quī ergā mē, ergā patrem et maiōrēs meōs, dēnique ergā omnēs ipsō frētōs,
+\q2 tantīs, tam horrendīs portentīs et mīrāculīs ūsus est.
+\q1 Laudētur Iova in sempiternum.
+\q2 Āmēn, āmēn.\f + \fr 13:6 \ft Hāctenus ex Hebraeō. Quae sequuntur praetereā, habentur in Graecā linguā et partim in Latīnā.\f*
+\b
+\q1 \v 7 “Is nōs propter dēlicta nostra verberat;
+\q2 sed īdem rūrsus nostrī misertus
+\q2 vōs ex omnibus, per quās dissipātī estis, nātiōnibus colliget.
+\q1 \v 8 Sī ad eum tōtā mente tōtōque animō conversī,
+\q2 quod aequum apud eum est faciētis,
+\q1 tum ipse quoque conversus ad vōs
+\q2 suum vultum ā vōbīs nōn abdet.
+\b
+\q1 \v 9 “Quōcircā spectāte quae vōbīs faciet,
+\q2 eumque plēnō ōre celebrāte,
+\q1 iūstitiae Dominum collaudāte,
+\q2 mundī rēgem extollite,
+\q1 quem ego captīvus in hāc terrā celebrō
+\q2 eiusque vīrēs et magnitūdinem nocentum generī ostendō.
+\q1 \v 10 Resipīscite, sontēs, et cōram illō iūstitiam exercēte.
+\q2 \v 11 Quis scit an in vōs prōpēnsus vōbīs misericordiam tribuat?
+\q1 \v 12 Equidem Deum meum, rēgem caelestem,
+\q2 animō gestientī extollō,
+\q1 cuius magnitūdinem praedicent omnēs
+\q2 eiusque iūstitiam celebrent.
+\b
+\q1 \v 13 “Ō Hierosolyma, cīvitās sāncta,
+\q2 ille quidem dē tē propter nātōrum tuōrum facta supplicium sūmet,
+\q2 sed īdem rūrsus bonōrum generis miserēbitur.
+\q1 \v 14 Celebrā rīte Dominum
+\q2 et mundī rēgem collaudā,
+\q2 ut iterum eius tabernāculum istīc cum laetitiā aedificētur,
+\q1 et ipse illōs captīvōs istīc exhilaret
+\q2 et calamitōsōs istīc amet
+\q2 in omnēs saeculōrum aetātēs.
+\b
+\q1 \v 15 “Multae gentēs procul venient ad Dominī Deī nōmen,
+\q2 dōna sēcum ferentēs, dōna rēgī caelestī.
+\q1 \v 16 Omnis tē saeculōrum posteritās gestiēns laudābit.
+\q1 \v 17 Omnēs tuī et ōsōrēs dētestābilēs
+\q2 et amātōrēs beātī semper erunt.
+\b
+\q1 \v 18 “Gaudē et exsultā ob bonōrum genus,
+\q2 quī colligentur
+\q2 et bonōrum Dominō grātiās agent.
+\q1 \v 19 Ō beātōs amātōrēs tuōs!
+\q2 Nam pāce tuā laetābuntur.
+\q1 \v 20 Beātōs quī tuās tot rēs adversās doluērunt!
+\q2 Nam iī dē tē gaudēbunt, dum tuam vidēbunt tantam glōriam,
+\q2 et laetābuntur in perpetuum.
+\b
+\q1 \v 21 “Laudet anima mea Deum, rēgem illum maximum,
+\q2 quoniam exstruentur, ō Hierosolyma,
+\q1 sapphīrō, smaragdō et lapide pretiōsō, tua moenia
+\q2 et turrēs et prōpugnācula aurō pūrō.
+\q1 \v 22 Āreae autem Hierosolymītānae
+\q2 bēryllō et carbunculō et lapide sapphīriō pavientur;
+\q1 dīcentque omnēs eius vīcī: ‘Allēlūia!’
+\q2 \v 23 Et laudēs celebrābunt dīcentēs:
+\q1 ‘Laudandus Deus est,
+\q2 quī eam ēvēxit in omnia saecula.’”
+\c 14
+\cd Tōbaeī aetās, Tōbiae in Mēdiam dīmissiō. Ninivē subvertenda. Praecepta ad fīlium pia. Ninivae ā Nabūchodonosore ruīna.
+\s3 Tōbaeus fīliō iubet ut Ninivē (quae peritūra sit) ēmigret, et Hierosolymae fēlīcitātem praedīcit
+\p
+\v 1 Haec locūtus Tōbaeus Deum laudandī fīnem fēcit.
+\p
+\v 2 Erat autem annōs nātus octō et quīnquāgintā, cum vīsum āmīsit. Quō post octō annōs recuperātō, beneficentiam exercēbat Dominumque Deum magis reverēbātur et celebrābat.
+\p
+\v 3 Deinde, ubi ad multam senectūtem pervēnit, fīlium suum et sex ex eō nepōtēs vocat eumque sīc alloquitur:
+\v 4 “Nāte, assūmptīs fīliīs tuīs (ēn ego senex et exituī vītae sum proximus) in Mēdiam discēde, nāte.
+\v 5 Nam mihi persuāsī Ninivēn, quemadmodum Iōnās vātēs dē eā praedīxit, ēversum īrī.
+\v 6 In Mēdiā autem rēs erunt aliquamdiū pācātiōrēs.
+\v 7 Nostrī vērō cōnsanguineī ex illā fēlīce terrā per orbem dispergentur, eritque Hierosolyma vāsta, et quod in eā templum est cremābitur et aliquamdiū dēsertum erit.
+\p
+\v 8 “Sed rūrsum miserātus eōs Deus in patriam revocābit, templumque cōnstruent, nōn quāle prius, sed dūrātūrum quamdiū dūrābit mundus.
+\v 9 Ac deinde ab exsiliīs reversī Hierosolymam praeclārē īnstaurābunt, et in eā templum splendidā ad omnem saeculōrum perpetuitātem strūctūrā aedificābitur, ut dē eā praedīxēre vātēs.
+\v 10 Atque omnēs sē gentēs ad Dominum Deum vērē metuendum convertent.
+\v 11 Dēfossīsque simulācrīs suīs, Dominum laudābunt, Deumque celebrābunt suī, quōs suōs Dominus sīc extollet, ut omnēs Dominum Deum vērē et iūstē amantēs laetentur, misericordiam nostrīs cōnsanguineīs tribuentēs.
+\p
+\v 12 “Quamobrem, nāte, ēmigrā Ninivē; nam omnīnō ēvenient quae sunt ā Iōnā vāte praedicta.
+\v 13 Tū lēgem et praecepta cōnservātō et tē misericordem iūstumque praestātō, ut tibi bene sit, mēque et mātrem tuam apud mē sepelītō, et nōlīte amplius Ninivae commorārī.
+\s3 Amanis impietās pūnīta
+\m
+\v 14 “Vidē, nāte, quid fēcerit Aman Achiacharō nūtrīciō suō, ut eum ex lūce in tenebrās dētrūserit et quālem eī grātiam retulerit; et tamen ēvāsit Achiacharus, ille autem in tenebrās dēturbātus meritās dedit poenās.
+\v 15 Manassēs beneficentiā ūsus laqueum mortis ēvāsit, in quem indūtus fuerat.
+\v 16 At Aman in laqueum illāpsus periit. Quārē, fīlī, vidē quid efficiat līberālitās et quantum habeat beneficentia praesidiī.”
+\p
+\v 17 Haec locūtus ille animam ēgit in lectō, annō aetātis suae centēsimō quīnquāgēsimō octāvō. Sepultus est honōrificē.
+\v 18 Anna quoque, postquam interiit, sepulta est cum illīus patre.
+\v 19 Posteā Tōbiās cum uxōre et līberīs Ecbatana migrāvit ad Ragūēlem socerum suum, honestēque senuit et socerīs suīs splendidē parentāvit et eōrum Tōbaeīque patris suī hērēditātem tenuit.
+\v 20 Mortuus est annum centēsimum vīcēsimum septimum agēns, Ecbatanīs in Mēdiā, cum quidem ante suam mortem Ninivae excidium ā Nabūchodonosore et Assūērō captae audīvisset et eō dēlectātus esset.

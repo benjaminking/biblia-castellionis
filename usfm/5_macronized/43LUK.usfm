@@ -1,0 +1,1992 @@
+\id LUK Biblia sacra, Sebastiano Castellione interprete - 1697 edition, transcribed from page images, corrected, standardized and formatted
+\usfm 3.0
+\ide UTF-8
+\rem Source: Biblia sacra ex Sebastiani Castellionis interpretatione ... Frankfurt/Leipzig: Fritsch, 1697 (folio); MDZ bsb10212493, images 854, 855, 856, 857, 858, 859, 860, 861, 862, 863, 864, 865, 866, 867, 868, 869, 870, 871, 872, 873, 874, 875, 876, 877, 878, 879.
+\rem Standardized (stage 3) following docs/standardization-policy.md: modern spelling (Oxford Latin Dictionary families, Lewis & Short), i for j, u/v by sound, modern capitals, punctuation and quotation marks; no diacritics or ligatures.
+\h Ēvangelium auctōre Lūcā
+\toc1 Ēvangelium auctōre Lūcā
+\toc2 Ēvangelium auctōre Lūcā
+\toc3 Luc
+\mt1 Ēvangelium auctōre Lūcā
+\is Argūmentum in tōtum Lūcam Cosmae Indicopleustī
+\ip Hic tertius ēvangelista Lūcās, cum vīdisset multōs aggressōs esse cōnscrīptiōnem ēvangeliī et interim ex suō corde multa cōnfīnxisse, ipse quoque prōmptius ad suum beātum Theophilum cōnscrībit librum, certō cōnfirmāns sē eōrum figmenta secūtum nōn esse neque abductum ab illīs vērissimīs quae prius didicerat. “Ideō,” inquit, “ut cognōscās certō soliditātem eōrum dē quibus prius es īnstitūtus.” Nārrat igitur eī historiam, incipiendō ā nātīvitāte Iōhannis, docēns quod etiam praecursōris generātiō plānē admīrābilis fuerit; deinde expōnit nātīvitātem Dominī Iēsū Chrīstī secundum carnem, nārrāns et ipsam admīrābiliter plānē factam esse, ut et Matthaeus prius fēcerat. Deinde retrōgradē eius prōgenitōrēs recēnset usque ad Dāvīdem et Ābrahamum, et dēnique usque ad Adāmum et Deum ipsum, cum ulteriōrem nūllum reperīret, utpote ad creātōrem omnium, quī secundum sacrum doctōrem Mōsem omnia fēcit et prōtoplastum ipsum. Posteā similia aliīs nārrat dē baptismō aliīsque, ac dēnique dē morte ipsā ac resurrēctiōne. Postrēmō locō reditum Chrīstī in caelōs tum in Ēvangeliō, tum et in Āctīs annūntiat.
+\c 1
+\esb
+\p Ēvangelistae multī. Lūcae sectātor Theophilus. Zacharīās et coniūnx senēs, iūstī, sōlī. Gabriēl dē puerō cum gaudiō, grātiā, dignitāte, vīctū, spīritū Ēlīānō, frūctū. Senex diffīdēns fit mūtus. Anus gravida. Angelī ad Mariam aditiō. Inter hōs colloquium; illīus discessiō. Virgō ad cognātam. Fētūs in uterō exsultātiō. Elisabetae grātulātiō. Virginis hymnus, mora, reditiō. Puerī ortus, circumcīsiō, nōmen. Senī ēloquium restitūtum. Populārium pavor. Nātī favor. Patris hymnus. Puerī prōfectus et habitātiō.
+\esbe
+\s1 Praefātiō
+\p
+\v 1 Quandoquidem aggressī sunt multī nārrātiōnem contexere compertārum apud nōs rērum,
+\v 2 quemadmodum nōbīs trādidērunt quī ab initiō et spectātōrēs et administrātōrēs reī fuērunt,
+\v 3 vīsum est etiam mihi, quī omnia ā capite dīligenter \f a \fr 1:3 \ft didicerim, scīlicet ex aliōrum nārrātiōne.\f*cōnsectātus sim, tibi ōrdine scrībere, optime Theophile,
+\v 4 ut quās audītiōne accēpistī rēs, eās certō cognōscās.
+\s1 Caput prīmum
+\s3 Zacharīās
+\s3 Elisabeta
+\p
+\v 5 \x - \xo 1:5 \xt 1 Par. 24.|link-href="1CH 24"\xt*\x*Fuit temporibus Hērōdis Iūdaeae rēgis sacerdōs quīdam nōmine Zacharīās, Abiānae classis; cuius uxor erat Aharōne prōgnāta, nōmine Elisabeta.
+\v 6 Erant autem ambō apud Deum iūstī, sēsē in omnibus Dominī praeceptīs ac īnstitūtīs gerentēs inculpātōs.
+\v 7 Sed nōn erant eīs līberī, quandoquidem et Elisabeta sterilis erat et ambō aetāte prōvectā.
+\p
+\v 8 Accidit, dum is in suae classis ōrdine sacerdōtiō cōram Deō fungitur,
+\v 9 \x - \xo 1:9 \xt Exod. 30:7.|link-href="EXO 30:7"\xt*\x*ex mōre sacerdōtiī ut eī suffiendī sors obtingeret. Itaque in Dominī aedem ingressus est,
+\v 10 \x - \xo 1:10 \xt Levit. 16:17.|link-href="LEV 16:17"\xt*\x*omnī populī multitūdine forīs hōrā suffītiōnis ōrante.
+\p
+\v 11 Appāruit autem eī Dominī angelus ad ārae suffītōriae dexteram astāns.
+\v 12 Quō vīsō, turbātus Zacharīās et timōre perculsus est.
+\v 13 Sed eum sīc allocūtus est angelus: “Nē metue, Zacharīā, nam exaudītae sunt tuae precēs; et tua coniūnx Elisabeta tibi fīlium pariet, quem Iōhannem nōmine vocābis,
+\v 14 quī tibi gaudiō erit et laetitiae, multīque ex eius nātīvitāte gaudēbunt.
+\v 15 Erit enim in Dominī cōnspectū magnus; nec vīnum nec tēmētum bibet, ac sacrō Spīritū plēnus erit iam ab uterō mātris,\f + \fr 1:15 \fq Nec vīnum nec tēmētum bibet. \ft Sīcera est omne vīnum factīcium, quāle est quod fit ex frūmentīs, pirīs, mālīs pūnicīs, cornīs, mespilīs, sorbīs, mōrīs, nucleīs pīneīs, etc., itemque ex herbīs, asparagō, cunīlā, orīganō et multīs aliīs. Nōs proprium verbum nōn habentēs ‘tēmētum’ vertimus, ā quō ‘tēmulentī’ dīcuntur, sīcut ‘sīcera’ Hebraeīs ā verbō dēductum est quod ‘tēmulentum fierī’ significat. Quod sī ‘tēmētum’ idem significat quod ‘vīnum,’ etiam illa omnia Latīnīs ‘vīna’ dīcuntur; et ‘sīcera’ \+xt Psalm. 69|link-href="PSA 69"\+xt* prō vīnō quōvīs pōnitur, ut nihil ferē inter hanc vōcem et Hebraeam interesse videātur.\f*
+\v 16 et Isrāēlītārum multōs ad Dominum ipsōrum Deum convertet,\f + \fr 1:16 \fq Dominō ipsōrum Deō reconciliābit. \ft Dominum Iovam dīcit, hoc est Iēsum. (Dē cuius nōmine vidē in \+xt Matth. 1|link-href="MAT 1"\+xt*) Nam id dē eō dīcī appāret ex eō quod sequitur: “Eumque antecēdet.” Quem enim antecēdet Iōhannēs? Eum nīmīrum dē quō angelus ante locūtus est, vidēlicet Isrāēlītārum Deum, quī Chrīstus est; nec enim Patrem Deum antecessit.\f*
+\v 17 \x - \xo 1:17 \xt Malach. 4:5.|link-href="MAL 4:5"\xt* \xt Matth. 11:14.|link-href="MAT 11:14"\xt*\x*eumque antecēdet ipse, Ēlīānō spīritū potentiāque praeditus, ut patrum animōs ad nātōs convertat et contumācēs ad iūstōrum prūdentiam perdūcat, Dominōque compositum populum praeparet.”
+\p
+\v 18 At Zacharīās: “Unde istud cognōscam?” inquit angelō, “cum et ego sim senex et uxor mea iam grandis nātū?”
+\p
+\v 19 Cui angelus respondēns inquit: “Ego sum Gabriēl, quī Deō \f a \fr 1:19 \ft appāritor sum, et administer.\f*appāreō, et missus sum ut tē alloquerer tibique haec laeta nūntiārem.
+\v 20 Atque hoc sīc habētō: tē fore mūtum et loquendī impotem dōnec haec ēvēnerint, quoniam meīs dictīs nōn crēdidistī, quae suō tempore comprobābuntur.”
+\p
+\v 21 Exspectābat autem populus Zacharīam eumque tamdiū in aede morārī mīrābātur.
+\v 22 Is vērō ēgressus eōs alloquī nōn poterat; itaque intellēxērunt eum vīsum aliquod in aede vīdisse. Ipse vērō eīs innuēbat remānsitque mūtus.
+\p
+\v 23 Ac perāctō suī mūneris spatiō, domum petiit.
+\v 24 Post id tempus concēpit eius uxor Elisabeta et sē quīnque mēnsēs abdidit,
+\v 25 proptereā quod haec eī praestitisset Dominus, dum eius inter hominēs dēdecus abolēre cūrat.
+\s3 Gabriēl ad Mariam missus
+\p
+\v 26 Mēnse autem sextō missus est ā Deō angelus Gabriēl in oppidum Galilaeae nōmine Nāzaretham,
+\v 27 ad virginem dēspōnsam virō quī nōmen habēbat Iōsēphus, ex domō Dāvīdis. Virginis autem Maria nōmen erat.
+\v 28 Ad eam ingressus angelus dīxit: “\f b \fr 1:28 \ft ita Gedeōn fuit salūtātus, \+xt Iudic. 6|link-href="JDG 6"\+xt*.\f*Salvē, accepta, cui Dominus adest, quaeque es mulierum fortūnātissima.”\f + \fr 1:28 \fq Salvē, accepta. \ft scīlicet Deō; est enim idem quod paulō post dēclārātur, εὗρες χάριν παρὰ τῷ θεῷ, “Invēnistī grātiam apud Deum,” hoc est, accepta grātaque Deō es eumque habēs propitium, quī Hebraismus frequenter occurrit in veterī foedere.\f*
+\p
+\v 29 At illa, eō vīsō, eius sermōne turbāta, cōgitābat quālis esset ea salūtātiō.
+\v 30 \x - \xo 1:30 \xt Esa. 7:14.|link-href="ISA 7:14"\xt* \xt Mat. 1:21.|link-href="MAT 1:21"\xt*\x*Et angelus: “Nē metue, Maria, nam propitium habēs Deum.
+\v 31 Ac scītō tē uterō conceptūram paritūramque fīlium, quem Iēsum nōmine vocābis.
+\v 32 Is erit magnus et Suprēmī Fīlius vocābitur; eīque dabit Dominus Deus solium Dāvīdis, eius parentis.
+\v 33 \x - \xo 1:33 \xt Mich. 4:7.|link-href="MIC 4:7"\xt* \xt Dan. 7:14,|link-href="DAG 7:14"\xt*\xt 27.|link-href="DAG 7:27"\xt*\x*Isque in Iacōbeōrum domum rēgnābit in perpetuum, nec ūllus eius rēgnī fīnis erit.”
+\p
+\v 34 At Maria: “Quō pactō fīet istud?” inquit angelō, “cum ego virum nesciam?”
+\p
+\v 35 Et ille respondēns: “Tē Spīritus Sānctus,” inquit, “invādet et Suprēmī vīs inumbrābit; itaque sānctus iste partus dīcētur Deī Fīlius.
+\v 36 Et quidem Elisabeta, cognāta tua, concēpit et ipsa fīlium in senectūte suā; eīque iam sextus hic mēnsis agitur, quae tamen sterilis dīcēbātur.
+\v 37 Adeō nūlla rēs est quam Deus facere nōn possit.”
+\p
+\v 38 Tum Maria: “Ecce mē Dominī servam; ēveniat mihi ita ut tū dīxistī.” Ita angelus ab eā discessit.
+\s3 Maria vīsit Elisabetam
+\p
+\v 39 Per eōs diēs profecta est Maria festīnanter in montāna, in urbem Iūdaeae,
+\v 40 et ingressa domum Zacharīae salūtāvit Elisabetam.
+\v 41 Atque ubi audīvit Elisabeta Mariae salūtātiōnem, exsultāvit īnfāns in eius uterō, replētaque Sānctō Spīritū Elisabeta.
+\v 42 Exclāmāvit magnā vōce et inquit: “Tū es mulierum fēlīcissima; fēlīx et istīus ventris fētus!
+\v 43 Unde autem hoc mihi ut mē meī Dominī māter invīsat?
+\v 44 Nam simulac tuae salūtātiōnis vōx pervēnit ad meās aurēs, exsultāvit laetitiā īnfāns in ventre meō.
+\v 45 Beātam tē, quae crēdiderīs perfectum īrī quae tibi ā Dominō significāta sunt.”
+\s3 Mariae carmen
+\p
+\v 46 Tum Maria sīc fātur:
+\q1 “Magnificat animus meus Dominum,
+\q2 \v 47 exsultatque mea mēns dē Deō servātōre meō,
+\q1 \v 48 quī spectāverit humilitātem ancillae suae,
+\q2 unde mē in posterum beātam praedicātūra sunt omnia saecula.
+\q1 \v 49 Quoniam mihi magna fēcit Praepotēns ille,
+\q2 cuius et nōmen sānctum est,
+\q1 \v 50 et clēmentia perennis ergā reverentēs eum.
+\q1 \v 51 Quī fortia patrat suō bracchiō,
+\q2 prōflīgat eōs quī animī fastū īnsolēscunt.
+\q1 \v 52 Dēturbat potentēs dē soliīs,
+\q2 et humilēs extollit.
+\q1 \v 53 Ēsurientēs bonīs explet,
+\q2 et dīvitēs inānēs dīmittit.
+\q1 \v 54 Subvenit Isrāēlītīs suīs
+\q2 clēmentiae memor,
+\q1 \v 55 \x - \xo 1:55 \xt Gen. 17:19.|link-href="GEN 17:19"\xt* \xt Psal. 132:11.|link-href="PSA 132:11"\xt*\x*quemadmodum maiōribus prōmīserat nostrīs,
+\q2 Ābrahamō et eius futūrae posteritātī.”
+\p
+\v 56 Mānsit autem Maria cum eā circiter mēnsēs trēs; deinde domum revertit.
+\s3 Nāscitur Iōhannēs Baptista
+\p
+\v 57 Elisabeta autem, exāctō ad pariendum tempore, fīlium genuit.
+\v 58 Et eius vīcīnī atque cognātī, audientēs quantā Dominus ergā eam ūsus esset clēmentiā, congrātulābantur eī.
+\p
+\v 59 Octāvō autem diē puerum circumcīsum īvērunt, et eum patris eius nōmine Zacharīam appellābant.
+\v 60 Sed contrādīxit eius māter: “Nōn ita,” inquit, “sed vocābitur Iōhannēs.”
+\p
+\v 61 Cui illī: “Nūllus est,” inquiunt, “in cognātiōne tuā quī istō nōmine nuncupētur.”
+\p
+\v 62 Deinde innuunt eius patrī quid eum vellet appellārī.
+\v 63 Et ille, petītā tabellā, scrīpsit eius nōmen esse Iōhannem, id quod mīrātī sunt omnēs.
+\v 64 Atque ille, apertō prōtinus eius ōre solūtāque linguā, loquī coepit, Deō grātiās agēns.\f + \fr 1:64 \fq Apertō prōtinus eius ōre solūtāque linguā. \ft In Graecō nōn est ‘Solūtā,’ sed id facile intellegitur; nec enim aperītur lingua, et ad loquendum quod est ōrī aperīrī, id est linguae solvī. Quod sī quis neget vīnctam fuisse linguam, negābō et ego clausum fuisse ōs; aliōquin cibum capere nōn potuisset. Vērum ‘clausum’ dīcitur, quod nōn magis loquēbātur quam sī clausum fuisset; quod idem dē linguā dīcendum est.\f*
+\v 65 Metūque correptī sunt omnēs eōrum fīnitimī, ac per omnia Iūdaeae montāna dictitābantur haec omnia.
+\v 66 Quae quīcumque audierant, in animō repōnēbant, cōgitantēs quidnam futūrus esset ille puer. Atque eī Dominī manus aderat.
+\s3 Zacharīae carmen
+\p
+\v 67 Zacharīās autem pater eius, Sānctō Spīritū plēnus, vāticinātus est hīs verbīs:
+\q1 \v 68 “Grātēs Dominō Isrāēlītārum Deō,
+\q2 quī populī suī līberātiōnem prōcūret
+\q1 \v 69 \x - \xo 1:69 \xt Psal. 132:17.|link-href="PSA 132:17"\xt*\x*ērigatque nōbīs \f a \fr 1:69 \ft praesidium et rōbur.\f*cornū salūtis
+\q2 in domō suī Dāvīdis,
+\q1 \v 70 quemadmodum prōmīserat prīscōrum ōre sānctōrum suōrum vātum,
+\q1 \v 71 quō vindicēmur ab hostibus nostrīs
+\q2 et ex omnium manū quī nōs ōdēre,
+\q1 \v 72 ut ūtātur clēmentiā ergā maiōrēs nostrōs
+\q2 et suī sānctī foederis recordētur,
+\q2 \v 73 \x - \xo 1:73 \xt Gen. 22:16.|link-href="GEN 22:16"\xt*\x*quī iūreiūrandō prōmīserit Ābrahamō patrī nostrō
+\q1 \v 74 datūrum sē nōbīs ut intrepidē,
+\q2 ex hostium nostrōrum manū līberātī,
+\q2 \v 75 ipsum cōram piē iūstēque colāmus tōtō vītae nostrae tempore.\f + \fr 1:75 \fq Eum cōram piē iūstēque colāmus. \ft In Graecō est “Cum pietāte et iūstitiā,” mōre Hebraeōrum, quī huiusmodī adverbiīs carentēs ūtuntur nōminibus. Cēterum ὁσιότητα et ἁγιότητα, sīve ἁγιοσύνην, solent nostrī eōdem sānctitātis nōmine interpretārī, cum nōn sint eadem. \fl ὁσιότης \ft Nam ὁσιότης ea est quae Hebraicē dīcitur חסידה; quae sī hominī tribuitur, pietās est, sīn Deō, clēmentia, quamquam et in Deō Latīnē ‘pietās’ dīcī potest, ut apud Virgilium: “Dī, sī qua est caelō pietās, quae tālia cūret.” Ea aliō verbō ἔλεος et in Deō et in homine dīcī solet. Itaque nōs et hōc in locō et aliīs multīs, nōn tam Graecī \fl ἅγιον \ft verbī quam Hebraicī nātūram interpretantēs, ‘pietātem’ reddimus; ἅγιον vērō Hebraicē קדש est, quod verbum modo ‘sānctum,’ modo ‘sacrum’ significat.\f*
+\b
+\q1 \v 76 “Et tū, puer, Suprēmī vātēs vocābere;
+\q2 praeībis enim Dominō parātum viās eius,
+\q1 \v 77 \x - \xo 1:77 \xt Malac. 4:2.|link-href="MAL 4:2"\xt* \xt Zach. 3:9.|link-href="ZEC 3:9"\xt*\x*ad dandam salūtis cognitiōnem eius populō,
+\q2 quod eīs venia datur peccātōrum,
+\q1 \v 78 per intimam Deī nostrī misericordiam,
+\q2 quā nōs ex altō vīsit \f b \fr 1:78 \ft sōl et lūx oriēns, scīlicet Chrīstus.\f*ortus,
+\q1 \v 79 quī appāreat iīs quī in tenebrīs et ātrā nocte dēgunt,
+\q2 ad dīrigendōs pedēs nostrōs in viam pācis.”
+\p
+\v 80 Puer autem crēscēbat et spīritū cōnfirmābātur, ac in dēsertīs agēbat usque ad diem quā Isrāēlītīs ostenderētur.
+\c 2
+\esb
+\p Orbis cēnsus. Mariae partus in stabulō; ad pāstōrēs angelus dē Chrīstō; vōx caelestis; pāstōrēs ad īnfantem. Mariae cūra; in circumcīsiōne Iēsus; puer Deō sistitur; fertur ex lēge. Simeōnis canticum, ad Mariam vāticinium. Vātēs Anna. Iōsēphī reditus Nāzaretham. Puerī ingenium, virtūs. Eiusdem in fānō dissertātiō. Mariae nātīque dicta. Parentum ignōrātiō; puerī obsequium et prōfectus in hōrās.
+\esbe
+\p
+\v 1 Per id tempus dēcrētō prōmulgātum est ab Augustō Caesare ut cēnsērētur tōtus orbis.
+\v 2 Quī prīmus cēnsus habitus est Quirīnō praetōre Syriae.
+\p
+\v 3 Igitur cum omnēs ad profitendum in suam quisque cīvitātem proficīscerentur,
+\v 4 \x - \xo 2:4 \xt Iohan. 7:42.|link-href="JHN 7:42"\xt*\x*ascendit etiam Iōsēphus ex Galilaeā, ex oppidō Nāzarethā, in Iūdaeam, in Dāvīdis oppidum, quae Bethlehema vocātur, quod esset ipse Dāvīdicae domūs atque familiae,
+\v 5 ut profitērētur ūnā cum Mariā dēspōnsā sibi uxōre praegnante.
+\s3 Nāscitur Iēsus
+\m
+\v 6 Accidit autem ut, dum illīc sunt, illa, exāctō ad pariendum tempore,
+\v 7 fīlium suum pareret prīmōgenitum. Quem fasciīs involvit et in praesaepī reclīnāvit, quod eīs in dēversōriō locus nōn esset.
+\p
+\v 8 Erant pāstōrēs in eādem regiōne excubantēs et nocturnīs vigiliīs ovīle suum custōdientēs.
+\s3 Angelus pāstōribus appāret
+\m
+\v 9 Quibus ecce Dominī angelus astitit, eōsque Dominī splendor circumfulsit, et magnō timōre perterritōs
+\v 10 sīc est angelus allocūtus: “Nē timēte; ēn ego vōbīs enim ingentem nūntiō laetitiam, tōtī populō futūram:
+\v 11 vidēlicet vōbīs hodiē nātum esse servātōrem, quī est Chrīstus Dominus, in oppidō Dāvīdis.
+\v 12 Atque hoc vōbīs signum erit: inveniētis īnfantem fasciīs involūtum, iacentem in praesaepī.”
+\p
+\v 13 Et repente exstitit cum angelō caelestium cōpiārum multitūdō Deum laudantium et ita dīcentium:
+\q1 \v 14 “Glōria in suprēmīs Deō,
+\q2 et in terrā pāx,
+\q2 ergā hominēs benevolentia.”\f + \fr 2:14 \fq Et in terrā pāx, ergā hominēs benevolentia. \ft Pāx, ut alibī dēclārāvimus, omnēs fēlīcitātis numerōs complectitur. εὐδοκία autem (quam nōs ‘benevolentiam’ interpretāmur) ea est quae Hebraicē רצון appellātur, significatque ‘studium, favōrem, cupiditātem, benevolentiam,’ quae aliās χάρις appellārī solet; ā verbō εὐδοκεῖν, ‘bene velle,’ aut ‘acceptum grātumque habēre,’ et ‘alicuius cupidum ac studiōsum esse eīque favēre.’ Quod autem dīcit, ἐν ἀνθρώποις εὐδοκία, idem est quod εἰς ἀνθρώπους, ‘ergā hominēs.’ Nam ἐν prō εἰς saepe scrībunt auctōrēs sacrī; et εὐδοκεῖν utrōque modō pōnitur, nam et εἰς ὃν εὐδόκησεν ἡ ψυχή μου. et ἐν ᾧ εὐδόκησα: illud \+xt Matth. 12|link-href="MAT 12"\+xt*, hoc \+xt 3|link-href="LUK 3"\+xt*, et \+xt 17|link-href="MAT 17"\+xt*. Itaque tam potest dīcī εὐδοκία ἐν ἀνθρώποις, nōminī eadem tribuendō quae verbō, quam Latīnē ‘domum reditiō’ dīcitur, sīcut ‘domum redīre.’ Est igitur haec huius locī sententia: estō pāx in terrīs, quae pāx est Deī ergā hominēs amor, studium atque favor, hoc est, quae fēlīcitās est Deī mūneris ac līberālitātis. Lege dīligenter prīmum caput ad Ephesiōs, et inveniēs tōtam hanc sententiam cōpiōsissimē explicātam.\f*
+\p
+\v 15 Deinde, ubi ab eīs discessērunt in caelum angelī, pāstōrēs illī cohortātī sunt invicem ut Bethlehemam peterent et vīserent quid reī accidisset, quod Dominus sibi dēclārāsset.
+\p
+\v 16 Itaque celeriter profectī invēnērunt Mariam et Iōsēphum et iacentem in praesaepī īnfantem.
+\v 17 Quō vīsō, praedicārunt quid sibi dē puerō illō dictum fuisset.
+\v 18 Ac quotquot audiērunt, ea mīrātī sunt quae eīs ā pāstōribus dicta sunt;
+\v 19 Maria vērō eās rēs omnēs observābat, cum animō suō perpendēns.
+\v 20 Rediērunt autem pāstōrēs Deum celebrantēs atque collaudantēs propter ea omnia quae et audīverant et, quemadmodum eīs praedictum fuerat, vīderant.
+\p
+\v 21 \x - \xo 2:21 \xt Gen. 17:12.|link-href="GEN 17:12"\xt* \xt Levit. 12:3.|link-href="LEV 12:3"\xt* \xt Suprā 1:31.|link-href="LUK 1:31"\xt*\x*Postquam diēs octō ad circumcīdendum puerum complētī sunt, nuncupātum eius est nōmen \sc Iēsus\sc*, quod nuncupātum fuerat ab angelō, priusquam in uterō conciperētur.
+\p
+\v 22 Complētīs autem eōrum pūrificātiōnis diēbus, ex lēge Mōsis tulērunt eum Hierosolymam ut Dominō sisterent\f + \fr 2:22 \fq Tulērunt eum Hierosolymam. \ft ἀνήγαγον prō ἀνήνεγκαν positum est, sīcut contrā ἐνεγκεῖν sīve φέρειν prō ἄγειν saepe pōnitur in sacrīs litterīs. Itaque locum hunc bene vertit vetus interpres. Nam ‘addūcendī’ quidem verbum pōnimus in eō quī pedibus eat, id quod dē Chrīstō eā aetāte dīcī nōn potest.\f*
+\v 23 (\x - \xo 2:23 \xt Exod. 13:2.|link-href="EXO 13:2"\xt* \xt Num. 8:16.|link-href="NUM 8:16"\xt* \xt Levit. 12:6.|link-href="LEV 12:6"\xt*\x*quemadmodum in Dominī lēge scrīptum est, scīlicet omnem marem quī vulvam aperuisset Dominō sacrum esse dīcendum)
+\v 24 utque mūnus cōnferrent, quemadmodum in Dominī lēge dictum est, pār turturum aut duōs pīpiōnēs.
+\s3 Simeōn
+\p
+\v 25 Erat tum Hierosolymae homō nōmine Simeōn, quī homō iūstus erat et religiōsus, exspectāns Isrāēlītārum cōnsōlātiōnem et Sānctō Spīritū praeditus.\f + \fr 2:25 \fq Erat tum. \ft ἰδοὺ et ἴδε nōn semper ‘ēn’ aut ‘ecce’ significat, sed saepe temporis est, ut \+xt Marc. 4|link-href="MRK 4"\+xt* ἰδοὺ ἐξῆλθεν ὁ σπείρων, hoc est, “Aliquandō profectus est sator.” Nōnnumquam dēmōnstrantis est, ut sit idem quod ‘scītō’ aut ‘scītōte,’ ut \+xt Luc. 1|link-href="LUK 1"\+xt* καὶ ἰδοὺ ἔσῃ σιωπῶν, “Scītō tē fore mūtum.” Aliquandō idem est quod μέλλω, futūrum tempus significāns, ut \+xt Matth. 11|link-href="MAT 11"\+xt* ἰδοὺ ἐγὼ ἀποστέλλω τὸν ἄγγελόν μου, “Ego missūrus sum angelum meum.” Est et ‘cum,’ \+xt Luc. 15|link-href="LUK 15"\+xt* ἰδοὺ τοσαῦτα ἔτη δουλεύω σοι, etc., “Cum tot annōs tibi serviam.” Item ‘cum tamen,’ \+xt 2 Cor. 6|link-href="2CO 6"\+xt* ὡς ἀποθνήσκοντες, καὶ ἰδοὺ ζῶμεν, “Perinde ac morientēs, cum tamen vīvāmus.” Atque hae tot huius vōcis nōtiōnēs nōn sunt Graecae vōcis ἰδοὺ propriae, sed Hebraicae הן sīve הנה, quae, praeter ea quae dīximus, significat ‘estō sānē,’ aut ‘finge, pōne ita esse,’ \+xt Psal. 78|link-href="PSA 78"\+xt* et \+xt Exod. 3|link-href="EXO 3"\+xt*; ‘scīlicet,’ \+xt Esa. 58|link-href="ISA 58"\+xt*; ‘Intereā,’ \+xt Ezech. 9|link-href="EZK 9"\+xt*; ‘Sī,’ aut ‘quid sī?’ \+xt Ezech. 15|link-href="EZK 15"\+xt*; ‘Iam,’ \+xt Luc. 13|link-href="LUK 13"\+xt*.\f*
+\v 26 Huic fuerat Sānctī Spīritūs ōrāculō dictum nōn prius esse mortem sēnsūrum quam Dominī Chrīstum vīdisset.
+\v 27 Is īnstīnctū Spīritūs vēnit in fānum, atque ubi intulērunt parentēs puerum Iēsum, ut dē eō ex lēgis rītū facerent,
+\v 28 ipse eum suīs ulnīs excēpit Deōque grātiās ēgit hīs verbīs:
+\q1 \v 29 “Nunc dīmittis tuum mē, Domine,
+\q2 secundum prōmissiōnem tuam placidē,
+\q1 \v 30 \x - \xo 2:30 \xt Esa. 49:6.|link-href="ISA 49:6"\xt*\x*quandoquidem vīdī meīs oculīs salūtem \f a \fr 2:30 \ft cuius tū auctor es.\f*tuam,
+\q2 \v 31 quam omnibus expositam populīs parāstī,
+\q1 \v 32 lūmen gentibus patefaciendum
+\q2 et tuōrum Isrāēlītārum glōriam.”
+\p
+\v 33 Mīrābantur autem eius pater atque māter ea quae dē eō dīcēbantur.
+\v 34 Eīsque fausta precātus Simeōn eius mātrem Mariam sīc affātus est: “Scītō hunc multōrum \f b \fr 2:34 \ft ‘et’ est in Graecō, et ita pōnendum est.\f*vel cāsuī vel resurrēctiōnī in Isrāēlītīs dēstinātum esse et signum fore cui contrādīcātur.\f + \fr 2:34 \fq Scītō hunc multōrum vel cāsuī, etc. \ft Chrīstus improbīs perniciōsus est, eōrum culpā; probīs salūtāris. Est item quoddam quasi vēxillum populīs expositum, ad quod cōnfugiant, sī salvī esse velint. Sed id vēxillum oppugnābunt multī vērumque negābunt esse. Tū quoque, Maria, gravēs dolōrēs perferēs, dum hic in crucem agētur; quod dum fīet, appārēbit quālī quisque mente sit, nam secundīs rēbus multōs sectātōrēs habēbit, sed rēbus adversīs paucōs; ex quō appārēbit paucōrum sincēram esse mentem; amīcōs enim adversa dēclārant.\f*
+\v 35 \x - \xo 2:35 \xt Esa. 8:14.|link-href="ISA 8:14"\xt*\x*Quīn tuum quoque animum penetrābit gladius, ut patefīant multārum mentium cōgitātiōnēs.”
+\s3 Anna vātēs
+\p
+\v 36 Erat autem Anna vātēs, Phanūēlis fīlia, ex Asēriānā tribū, quae multum aetāte prōvecta vīxerat annōs cum virō septem ā virginitāte suā,
+\v 37 eratque eadem vidua annōrum circiter quattuor et octōgintā, quae ex fānō nōn discēdēbat, ieiūniīs precibusque noctēs et diēs Deum colēns.
+\v 38 Haec eādem hōrā supervēnit et Dominō grātiās agere dēque eō loquī coepit omnibus quī Hierosolymīs līberātiōnem exspectābant.
+\p
+\v 39 Et illī omnibus ex lēge Dominī perāctīs rediērunt in Galilaeam, in oppidum suum Nāzaretham.
+\v 40 Puer vērō crēscēbat et spīritū cōnfirmābātur sapientiāque replēbātur, eīque aderat Deī grātia.
+\p
+\v 41 Proficīscēbantur autem eius parentēs quotannīs Hierosolymam fēstīs Paschae.
+\v 42 Igitur, dum iam erat annōrum duodecim, cum illī Hierosolymam ex mōre fēstōrum ascendissent
+\v 43 diēsque perēgissent, eīs revertentibus remānsit puer Iēsus Hierosolymae.
+\v 44 Id quod ignōrantēs eius parentēs, eum in comitātū esse ratī, postquam iter ūnīus diēī fēcērunt, coepērunt eum inter cognātōs et familiārēs conquīrere.
+\v 45 Eōque nōn inventō, revertērunt Hierosolymam eum quaesītum.
+\s3 Iēsus cum magistrīs disputat
+\m
+\v 46 Accidit autem ut post trīduum eum in fānō invēnerint, inter magistrōs sedentem eōsque audientem ac interrogantem.
+\v 47 Stupēbant autem omnēs eum audientēs, eius acūmen ac respōnsiōnēs.
+\v 48 Atque eō vīsō attonitī sunt illī, eumque sīc est allocūta māter: “Nāte, cūr nōbīs ita fēcistī? Ēn pater tuus et ego tē dolentēs quaerēbāmus.”
+\p
+\v 49 At ille: \wj “Quōrsum mē quaerēbātis?”\wj* inquit eīs. \wj “An nesciēbātis mihi agenda esse meī Patris negōtia?”\wj*
+\v 50 At illī quid ille sibi dīxisset nōn intellēxērunt.
+\p
+\v 51 Et ille cum eīs dēscendit vēnitque Nāzaretham, et eīs erat mōrigerus. Eius autem māter eās rēs omnēs animō observābat.
+\v 52 Et Iēsus \f c \fr 2:52 \ft ut aetāte, sīc et sapientiā grātiāque prōficiēbat.\f*sapientiā et aetāte et grātiā tum apud Deum prōficiēbat, tum apud hominēs.
+\c 3
+\esb
+\p Iōhannis habitātiō, cōntiō, obiūrgātiō acerba, praecepta; huius et Chrīstī collātiō, item baptismatum. Chrīstī potestās. Hērōdis scelus. Baptistae carcer. Chrīstī baptismus. Vōx caelestis, cum Spīritū Sānctō imāgine columbae. Iēsū aetās, geneālogia adusque Adāmum et Deum.
+\esbe
+\s3 Iōhannēs Baptista docēre incipit
+\p
+\v 1 Annō autem imperiī Tiberiī Caesaris decimō quīntō, Pontiō Pīlātō Iūdaeae praetōre, Hērōde Galilaeae tetrarchā, Philippō eius frātre Itūraeae et Trachōnītidis regiōnis tetrarchā et Lysaniā Abylēnae tetrarchā,
+\v 2 pontificibus Annā et Caiaphā, habitus est ā Deō sermō ad Iōhannem Zacharīae fīlium in sōlitūdine.
+\v 3 \x - \xo 3:3 \xt Matth. 3:8.|link-href="MAT 3:8"\xt* \xt Iohan. 1:23.|link-href="JHN 1:23"\xt* \xt Esāiae 40:3.|link-href="ISA 40:3"\xt* \xt Marc. 1:3.|link-href="MRK 1:3"\xt*\x*Isque vēnit per omnem Iordānis ōram, ēmendātiōnis vītae baptisma pūblicātum ad peccātōrum veniam,
+\v 4 quemadmodum in vātis Esāiae effātōrum librō scrīptum est, dum dīcit:
+\q1 “Vōx clāmantis in sōlitūdine:
+\q1 ‘Praeparāte Dominī viam,
+\q2 rēctās facite sēmitās eius.
+\q1 \v 5 Omnis et vallis complēbitur,
+\q2 et mōns collīsque dēprimētur,
+\q1 et prāva in rēcta
+\q2 et asperae viae redigentur in plānās.
+\q1 \v 6 Aspicientque mortālēs omnēs dīvīnam salūtem.’”
+\p
+\v 7 \x - \xo 3:7 \xt Matth. 3:7.|link-href="MAT 3:7"\xt*\x*Dīcēbat igitur hominum vulgō, quī proficīscēbantur ut ab eō baptizārentur: “Vīperīna prōgeniēs, quis vōs summonuit futūram īram fugere?
+\v 8 Ēdite ergō dignōs corrēctā vītā frūctūs, neu velītis apud vōs sīc cōgitāre: ‘Patrem habēmus Ābrahamum.’ Dīcō enim vōbīs posse Deum ex hīs lapidibus Ābrahamō suscitāre nātōs.
+\v 9 Iam vērō secūris arborum rādīcī admōta est. Itaque omnis arbor bonum frūctum nōn ēdēns excīdenda et in ignem est conicienda.”
+\p
+\v 10 Et ā vulgō sīc interrogātus: “Quid ergō agēmus?”
+\v 11 \x - \xo 3:11 \xt Iacob. 2:15.|link-href="JAS 2:15"\xt* \xt 1 Ioh. 3:17.|link-href="1JN 3:17"\xt*\x*respondit eīs in hunc modum: “Quī duās habet tunicās, impertiat nōn habentī; et quī habet cibāria, itidem faciat.”
+\p
+\v 12 Vēnērunt item pūblicānī ut lavārentur, eīque dīxērunt: “Magister, quid agēmus?”
+\p
+\v 13 Quibus ille: “Nihil amplius,” inquit, “exigite quam quantum vōbīs praescrīptum est.”
+\p
+\v 14 Interrogārunt eum etiam mīlitēs hīs verbīs: “Et nōs quid agēmus?”
+\p
+Quibus ille: “Nēminem,” inquit, “concutite nēve calumniāminī, et vestrīs este stīpendiīs contentī.”
+\p
+\v 15 Dubitante autem populō omnibusque dē Iōhanne animō cōgitantibus num is esset Chrīstus,
+\v 16 \x - \xo 3:16 \xt Matth. 3:11.|link-href="MAT 3:11"\xt* \xt Marc. 1:8.|link-href="MRK 1:8"\xt* \xt Iohan. 1:26.|link-href="JHN 1:26"\xt* \xt Actor. 1:5|link-href="ACT 1:5"\xt* \xt et 11:16|link-href="ACT 11:16"\xt* \xt et 19:4.|link-href="ACT 19:4"\xt*\x*Iōhannēs sīc est omnēs allocūtus: “Ego quidem aquā vōs baptizō, sed adventat quīdam ita mē praestantior, ut ego dignus nōn sim quī eius calceōrum solvam corrigiam. Is vōs Sānctō Spīritū et igne baptizābit.
+\v 17 Habet autem in manū vannum suam, āreamque suam perpūrgābit, et frūmentum in horreum suum comportābit, paleam autem ignī cremābit inexstīnctō.”
+\v 18 Ita multa etiam alia monēns populum īnstituēbat.
+\p
+\v 19 \f a \fr 3:19 \ft Hoc factum est post Chrīstī baptisma, quod mox nārrātur.\f*At Hērōdēs tetrarcha, cum ab eō dē Hērōdiade, suī frātris uxōre, dēque tot quae committēbat sceleribus arguerētur,
+\v 20 \x - \xo 3:20 \xt Matth. 14:3.|link-href="MAT 14:3"\xt* \xt Marc. 6:17.|link-href="MRK 6:17"\xt*\x*hoc īnsuper ad omnia alia adiēcit, quod Iōhannem in carcerem conclūsit.
+\s3 Iēsus baptizātur
+\p
+\v 21 Accidit autem ut, baptizātō omnī populō necnōn Iēsū baptizātō ac ōrante, aperīrētur caelum
+\v 22 \x - \xo 3:22 \xt Marc. 1:9.|link-href="MRK 1:9"\xt* \xt Matth. 3:13.|link-href="MAT 3:13"\xt* \xt Iohan. 1:32.|link-href="JHN 1:32"\xt*\x*dēscenderetque Spīritus Sānctus corporeā speciē, quasi columba, in eum, et exsisteret dē caelō vōx dīcēns: “Tū es meus cārissimus Fīlius; tū mihi acceptus es.”
+\s3 Iēsū genus
+\p
+\v 23 Incipiēbat autem Iēsus annōrum esse ferē trīgintā, Iōsēphī (ut putābātur) fīlius,
+\b
+\li1 Ēlis fīliī,
+\li1 \v 24 Mathatī fīliī, Lēvis fīliī, Melchis fīliī, Iannae fīliī, Iōsēphī fīliī,
+\li1 \v 25 Mattathiae fīliī, Amōsī fīliī, Naūmī fīliī, Eslis fīliī, Naggae fīliī,
+\li1 \v 26 Maathī fīliī, Mathathiae fīliī, Semeis fīliī, Iōsēphī fīliī, Iūdae fīliī,
+\li1 \v 27 Iōhannae fīliī, Rēsiae fīliī, Zorobabelis fīliī, Salathiēlis fīliī, Niris fīliī,
+\li1 \v 28 Melchis fīliī, Addis fīliī, Cōsamī fīliī, Elmadamī fīliī, Hēris fīliī,
+\li1 \v 29 Hiēsonis fīliī, Eliezeris fīliī, Iōremī fīliī, Matthae fīliī, Lēvis fīliī,
+\li1 \v 30 Simeōnis fīliī, Iūdae fīliī, Iōsēphī fīliī, Iōnamī fīliī, Eliacimī fīliī,
+\li1 \v 31 Meleae fīliī, Menamī fīliī, Mathathamī fīliī, Nathamī fīliī, Dāvīdis fīliī,
+\li1 \v 32 Isaeī fīliī, Ōbēdis fīliī, Boozī fīliī, Salmōnis fīliī, Nahasōnis fīliī,
+\li1 \v 33 Amminadabī fīliī, Aramī fīliī, Hesrōnis fīliī, Pharis fīliī, Iūdae fīliī,
+\li1 \v 34 Iacōbī fīliī, Isaacī fīliī, Ābrahamī fīliī, Tharae fīliī, Nachōris fīliī,
+\li1 \v 35 Sarūgī fīliī, Ragavī fīliī, Phalegī fīliī, Hebris fīliī, Salae fīliī,
+\li1 \v 36 Cainanis fīliī, Arphaxadī fīliī, Sēmī fīliī, Nōae fīliī, Lamechī fīliī,
+\li1 \v 37 Mathūsalae fīliī, Henōchī fīliī, Iaredī fīliī, Mahalaleēlis fīliī, Cenanis fīliī,
+\li1 \v 38 Enōssī fīliī, Sēthī fīliī, Adāmī fīliī, Deī fīliī.
+\c 4
+\esb
+\p In sōlitūdine Chrīstus: temptātus, ieiūnus, ēsuriēns, contrā diabolum. Chrīstī in Galilaeā doctrīna. Nāzarethae lēctiō, dē Iēsū vāticinium. Cōntiō, respōnsum Iēsū dē vāte in patriā, dē Ēlīā et Syrō. Iēsū ā suīs ēvāsiō. Capharnaī cōntiō. Daemoniacus. Simōnis socrus. Daemonēs dē Iēsū, obiūrgātī.
+\esbe
+\s3 Iēsus ā diabolō temptātur
+\p
+\v 1 \x - \xo 4:1 \xt Matth. 4:1.|link-href="MAT 4:1"\xt* \xt Marc. 1:12.|link-href="MRK 1:12"\xt*\x*Iēsus vērō, Sānctō Spīritū plēnus, reversus est ā Iordāne et Spīritūs īnstīnctū āctus in sōlitūdinem,
+\v 2 ac quadrāgintā diēs temptātus est ā diabolō, per quōs diēs cum nihil comēdisset et eīs fīnītīs tandem ēsurīret,
+\v 3 dīxit eī diabolus: “Sī Deī Fīlius es, iubē huic lapidī ut fīat pānis.”
+\p
+\v 4 \x - \xo 4:4 \xt Deut. 8:3.|link-href="DEU 8:3"\xt* \xt Matth. 4:4.|link-href="MAT 4:4"\xt*\x*Cui Iēsus respondēns: \wj “Scrīptum est,”\wj* inquit, \wj “nōn sōlō pāne vīvere hominem, sed etiam eō omnī quod ex ōre Deī proficīscitur.”\wj*
+\p
+\v 5 Tum diabolus eum in excelsum montem subdūxit et eī omnia mundī rēgna mōmentō temporis ostendit.
+\v 6 Eumque sīc allocūtus est diabolus: “Hanc ego omnem potestātem eōrumque glōriam omnem tibi dabō. Nam ea mihi trādita est, ita ut cuicumque velim eam dōnem.
+\v 7 Quod sī tū mē cōram adōrāveris, erunt omnia tua.”
+\p
+\v 8 \x - \xo 4:8 \xt Deut. 6:13.|link-href="DEU 6:13"\xt*\x*At Iēsus eī respondēns: \wj “Abī ex cōnspectū meō, Satanā,”\wj* inquit. \wj “Scrīptum est enim: ‘Dominum Deum tuum adōrātō eumque sōlum colitō.’”\wj*
+\p
+\v 9 Dūxit item eum Hierosolymam et in templī pinnīs collocāvit, atque ita allocūtus est: “Sī Deī Fīlius es, iace tē ipsum hinc deorsum,
+\v 10 \x - \xo 4:10 \xt Psal. 91:11.|link-href="PSA 91:11"\xt*\x*nam ita scrīptum est:
+\q1 “‘Angelīs suīs dē tē mandābit
+\q2 ut tē custōdiant
+\q1 \v 11 manibusque sustineant,
+\q2 nē pedibus in lapidēs impingās.’”
+\p
+\v 12 \x - \xo 4:12 \xt Deut. 6:16.|link-href="DEU 6:16"\xt*\x*At Iēsus sīc eī respondit: \wj “Dictum est: ‘Dominum Deum tuum nē temptātō.’”\wj*
+\p
+\v 13 Et diabolus, perāctā omnī temptātiōne, ab eō discessit ad tempus.
+\p
+\v 14 Iēsus vērō vī Spīritūs rediit in Galilaeam, dīmānāvitque eius fāma per tōtam regiōnem fīnitimam.
+\v 15 Et ipse docēbat in eōrum collēgiīs ab omnibusque celebrābātur.
+\s3 Iēsus in collēgiō legit
+\p
+\v 16 \x - \xo 4:16 \xt Matt. 4:13.|link-href="MAT 4:13"\xt* \xt Marc. 1:14.|link-href="MRK 1:14"\xt*\x*Vēnit autem Nāzaretham, ubi fuerat ēducātus, et ingressus (ut erat eī mōs) diē sabbatī in collēgium surrēxit ad legendum.
+\v 17 Trāditus est autem eī vātis Esāiae liber; quō librō explicātō, reperit locum ubi sīc scrīptum erat:
+\q1 \v 18 \x - \xo 4:18 \xt Esāiā 61:1.|link-href="ISA 61:1"\xt*\x*\wj “Spīritū Dominī praeditus sum,\wj*
+\q2 \wj quandoquidem mē ūnxit,\wj*
+\q2 \wj mē ad laeta pauperibus nūntianda mīsit,\wj*
+\q1 \wj ad medicandum mente frāctīs,\wj*
+\q2 \v 19 \wj ad ēdīcendam captīvīs lībertātem et caecīs vīsum,\wj*
+\q1 \wj ad calamitōsōs in lībertātem ēmittendōs,\wj*
+\q2 \wj ad ēdīcendum favōrābilem Dominī annum.”\wj*
+\p
+\v 20 Deinde, plicātō librō et ministrō trāditō, resēdit; et, omnium in collēgiō oculīs in eum intentīs,
+\v 21 coepit eīs dīcere id scrīptum hodiē esse audientibus eīs comprobātum.
+\p
+\v 22 \x - \xo 4:22 \xt Matt. 13:54.|link-href="MAT 13:54"\xt* \xt Marc. 6:2.|link-href="MRK 6:2"\xt*\x*Atque omnēs dē eō testābantur et ōrātiōnis grātiam mīrābantur, quae ex eius ōre mānābat, ac ita dīcēbant: “Nōnne hic est Iōsēphī fīlius?”
+\s3 “Medice, cūrā tē ipsum”
+\p
+\v 23 Et ille: \wj “Omnīnō,”\wj* inquit eīs, \wj “mihi dīcētis hoc prōverbium: ‘Medice, cūrā tē ipsum. Quae Capharnaī facta audīvimus, fac etiam hīc in tuā patriā.’”\wj*
+\p
+\v 24 \x - \xo 4:24 \xt Ioh. 4:44.|link-href="JHN 4:44"\xt*\x*\wj “Hoc vōbīs cōnfirmō,”\wj* inquit, \wj “nūllum vātem acceptum esse in suā patriā.\wj*
+\v 25 \x - \xo 4:25 \xt 3 Reg. 17:10.|link-href="1KI 17:10"\xt*\x*\wj Atque hoc ā mē certō sīc habētōte: multae viduae erant Ēlīae temporibus apud Isrāēlītās, cum, caelō per trēs annōs et sex mēnsēs clausō, exstitit gravis famēs per tōtam terram;\wj*
+\v 26 \wj et tamen ad eārum nūllam missus est Ēlīās, sed tantum ad Sarephtam Sīdōnium oppidum, ad mulierem viduam.\wj*
+\v 27 \x - \xo 4:27 \xt 4 Reg. 5:10.|link-href="2KI 5:10"\xt*\x*\wj Et multī erant sub Elisaeō vāte leprōsī apud Isrāēlītās, et tamen nūllus eōrum pūrgātus est, sed tantum Naaman Syrus.”\wj*
+\p
+\v 28 Haec audientēs omnēs in collēgiō, īrā plēnī surrēxērunt.
+\v 29 Eumque ex oppidō ēiēcērunt et usque ad montis cacūmen (in quō cōnstrūctum erat eōrum oppidum) dūxērunt, ut eum praecipitārent.
+\p
+\v 30 At ille per mediōs dīgressus abiit,
+\v 31 et Capharnaūm, Galilaeae oppidum, dēgressus docēbat eōs sabbatīs.
+\v 32 Atque illī eius doctrīnam stupēbant, quippe cuius in ōrātiōne inesset auctōritās.
+\s3 Iēsus daemonium ēicit
+\p
+\v 33 Erat autem in collēgiō homō habēns impūrī daemoniī spīritum, quī magnā vōce sīc exclāmāvit:
+\v 34 “Heu, quid tibi nōbīscum reī est, Iēsū Nāzarēne? Vēnistī perditum nōs? Nōvī tē quis sīs, Sānctus Deī!”
+\p
+\v 35 At Iēsus eum obiūrgāvit: \wj “Obmūtēsce,”\wj* inquit, \wj “et ex istō exī.”\wj* Tum daemonium, illō in medium prōstrātō, exīvit ex eō nihilque laesit eum.
+\p
+\v 36 Quā rē attonitī omnēs inter sēsē hunc in modum colloquī: “Quae est haec ōrātiō, quod cum auctōritāte potentiāque spīritibus immundīs ita imperat ut exeant?”
+\v 37 Atque eius fāma in omnia fīnitimae regiōnis loca dīmānābat.
+\s3 Iēsus Simōnis socrum sānat
+\p
+\v 38 \x - \xo 4:38 \xt Matt. 8:14.|link-href="MAT 8:14"\xt* \xt Marc. 1:29.|link-href="MRK 1:29"\xt*\x*Dīgressus autem ex collēgiō intrāvit in Simōnis domum. Labōrābat autem Simōnis socrus gravī febre. Itaque illī eum prō eā rogārunt.
+\v 39 Et ille suprā eam astāns febrem obiūrgāvit, et febris eam relīquit; atque illa continuō surrēxit eīsque ministrāre coepit.
+\p
+\v 40 Occidente autem sōle, omnēs quīcumque variīs morbīs aegrōtōs habēbant, eōs ad eum addūcēbant; et eōs ille, impositīs ūnīcuique manibus, sānāvit.
+\s3 Daemonia Chrīstō testimōnium dant
+\m
+\v 41 Exībant etiam ex multīs daemonia ita clāmantia: “Tū es Chrīstus Deī Fīlius.” Sed obiūrgāns ille nōn sinēbat ea dīcere sē scīre eum esse Chrīstum.
+\p
+\v 42 Deinde, ortā diē, dīgressus concessit in dēsertum locum; eumque vulgō quaerentēs hominēs ad eum vēnērunt eumque nē ab ipsīs discēderet retinēbant.
+\v 43 At ille eīs dīxit oportēre sē aliīs quoque cīvitātibus nūntiāre Deī rēgnum; ad id enim sē esse missum.
+\v 44 Ita per Galilaeae collēgia praedicābat.
+\c 5
+\esb
+\p Chrīstus ē nāvī docēns. Piscium praeda. Piscātōrēs Iēsū sectātōrēs. Leprōsus ad fānum. Iēsus ōrāns. Per tēgulās paralyticus. Iēsus in noxās et morbum. Lēvi vocātiō. Prāvī Iēsū convīvae. Pharisaeī cōnfūtātī. Chrīstī mūnus. Collātiōnēs aegrōrum, nūptiārum, vestis, vīnī.
+\esbe
+\p
+\v 1 \x - \xo 5:1 \xt Matth. 4:18.|link-href="MAT 4:18"\xt* \xt Marc. 1:16.|link-href="MRK 1:16"\xt*\x*Cum autem hominum turba dīvīnī sermōnis audiendī grātiā eī incumberet, ad Genēsarethicum lacum astantī,
+\v 2 cōnspicātus duo nāvigia ad lacum stantia (dē quibus dēgressī piscātōrēs rētia lavābant) cōnscendit nāvigiōrum alterum, quod Simōnis erat.
+\v 3 Eumque monuit ut paulum ā terrā summovēret, resēditque et hominum turbam ex nāvigiō docēre coepit.
+\p
+\v 4 Deinde, factō loquendī fīne, Simōnī iussit ut in altum subdūceret utque sua rētia laxārent ad praedam.
+\p
+\v 5 Cui Simōn respondit: “Praeceptor, tametsī tōtam noctem labōrantēs nihil cēpimus, tamen ad tuum dictum laxābō rēte.”
+\s3 Iubente Iēsū fēlīx est piscātiō
+\p
+\v 6 Atque eō factō tantam piscium multitūdinem conclūsērunt, ut dīrumperētur eōrum rēte.
+\v 7 Itaque sociīs innuērunt, quī in alterō erant nāvigiō, ut sē adiūtum venīrent. Quī ubi vēnērunt, utramque nāvem adeō replēvērunt, ut eae summergerentur.
+\p
+\v 8 Eō vīsō, Simōn Petrus ad eius genua sē abiēcit et “Discēde ā mē,” inquit, “nam ego nocēns homō sum, Domine.”
+\v 9 Erat enim stupōre correptus tum ipse tum omnēs eius comitēs ob piscium quam cēperant praedam. Similiter et Iacōbus ac Iōhannēs Zebedaeī fīliī, quī erant Simōnī sociī.
+\p
+\v 10 At Iēsus Simōnī dīxit: \wj “Nē metue; deinceps hominēs capiēs.”\wj*
+\v 11 Deinde illī, dēductīs ad terram nāvibus, eum relictīs omnibus secūtī sunt.
+\p
+\v 12 \x - \xo 5:12 \xt Matth. 8:2.|link-href="MAT 8:2"\xt* \xt Marc. 1:40.|link-href="MRK 1:40"\xt*\x*Cum esset autem in quōdam oppidō, ecce vir quīdam leprā scatēns, quī vīsō Iēsū prōnus accidit eumque sīc ōrāvit: “Domine, sī vīs, potes mē pūrgāre.”
+\s3 Leprōsus sānātur
+\p
+\v 13 Et ille porrēctā manū eum tetigit et \wj “Volō,”\wj* inquit, \wj “pūrgātor.”\wj* Et prōtinus ab eō lepra discessit.
+\p
+\v 14 \x - \xo 5:14 \xt Levit. 14:3.|link-href="LEV 14:3"\xt*\x*Ille autem eī praecēpit nē cui dīceret: \wj “Sed ī ostēnsum tē sacerdōtī et ob tuī pūrgātiōnem lībātō quod praecēpit Mōsēs, ut sit eīs testimōniō.”\wj*
+\p
+\v 15 Incrēbrēscente autem sermōne dē eō, ingēns ad eum conveniēbat hominum multitūdō, ut audīrent et ab eō ā suīs morbīs sānārentur.
+\v 16 Ipse vērō in dēserta loca sēcēdēbat ac supplicābat.
+\s3 Sīderātus per tēctum dēmissus ad Iēsum
+\p
+\v 17 Quōdam autem diē cum docēret, assidentibus Pharisaeīs ac lēgisperītīs, quī passim ex Galilaeae et Iūdaeae vīcīs et ā Hierosolymā convēnerant, cumque Dominī vīs in illīs sānandīs adesset,
+\v 18 \x - \xo 5:18 \xt Matth. 9:2.|link-href="MAT 9:2"\xt* \xt Marc. 2:3.|link-href="MRK 2:3"\xt*\x*virī quīdam ferēbant in lectō hominem quī erat sīderātus, eumque cōnābantur intrōferre et eī prōpōnere.
+\v 19 Cumque nōn invenīrent quā eum intrōferrent propter turbam, cōnscēnsō tēctō, per tēgulās eum ūnā cum lectulō in medium dēmīsērunt ante Iēsum.
+\p
+\v 20 Et ille vidēns eōrum fīdūciam dīxit eī: \wj “Homō, ignōscuntur tibi tua peccāta.”\wj*
+\p
+\v 21 At scrībae et Pharisaeī coepērunt hunc in modum cōgitāre: “Quis est hic quī tam impia loquātur? Quis ignōscere peccāta potest nisi sōlus Deus?”
+\p
+\v 22 Et Iēsus, cognitīs eōrum cōgitātiōnibus, sīc eōs affātus est: \wj “Quid cōgitātis cum vestrīs animīs?\wj*
+\v 23 \wj Utrum facilius est dīcere: ‘Ignōscuntur tibi peccāta tua,’ an dīcere: ‘Surge et ambulā’?\wj*
+\v 24 \wj Atquī ut intellegātis potestātem habēre Fīlium hominis in terrā ignōscendī peccāta: tibi dīcō,”\wj* inquit sīderātō, \wj “surge et sublātō lectulō tuō ī domum tuam.”\wj*
+\v 25 Atque ille continuō in eōrum cōnspectū surrēxit, et eō in quō iacēbat lectulō sublātō abiit domum suam, Deum laudāns.
+\v 26 Eā rē attonitī omnēs Deum collaudāre metūque replērī, dīcentēs sēsē hodiē incrēdibilia vīdisse.
+\p
+\v 27 \x - \xo 5:27 \xt Matth. 9:9.|link-href="MAT 9:9"\xt* \xt Marc. 2:14.|link-href="MRK 2:14"\xt*\x*Posteā ēgressus et pūblicānum Lēvim nōmine cōnspicātus ad pūblicānōrum mēnsam sedentem, dīxit eī: \wj “Sequere mē.”\wj*
+\v 28 Et ille, relictīs omnibus, surrēxit eumque secūtus est.
+\s3 Iēsus cum pūblicānīs epulātur
+\p
+\v 29 Fēcit autem eī celebre convīvium Lēvis domī suae, ubi, cum ingēns pūblicānōrum aliōrumque cum eīs epulantium turba foret,
+\v 30 fremēbant scrībae et Pharisaeī contrā eius discipulōs huiusmodī verbīs: “Cūr cum pūblicānīs et improbīs cibum et pōtiōnem sūmitis?”
+\p
+\v 31 Quibus respondit Iēsus in hunc modum: \wj “Nōn egent valentēs medicō, sed quibus male est.\wj*
+\v 32 \wj Nōn vēnī vocātum īnsontēs, sed sontēs ad frūgem.”\wj*
+\p
+\v 33 \x - \xo 5:33 \xt Matth. 9:15.|link-href="MAT 9:15"\xt* \xt Marc. 2:18.|link-href="MRK 2:18"\xt*\x*Illī vērō sīc eī dīxērunt: “Quī fit ut Iōhannis discipulī crēbrō ieiūnent ac precibus ūtantur, itidem et Pharisaeōrum, tuī vērō epulentur atque pōtent?”
+\p
+\v 34 Quibus ille: \wj “Potestisne efficere,”\wj* inquit, \wj “ut quī nūptiās celebrant, dōnec eīs spōnsus adest, ieiūnent?\wj*
+\v 35 \wj Sed veniet tempus cum spōnsō prīvābuntur, atque eō quidem tempore ieiūnābunt.”\wj*
+\p
+\v 36 Dīcēbat item eīs hanc collātiōnem: \wj “Nēmō novae vestis pittacium adhibet veterī vestī, aliōquin et novam scinderet, nec veterī quadrāret ex novā pittacium.\wj*
+\v 37 \wj Neque quisquam condit vīnum novum in utrēs veterēs; aliōquin rumperet vīnum novum utrēs, et ipsum efflueret, et utrēs perīrent.\wj*
+\v 38 \wj Sed vīnum novum in novōs utrēs condendum est; ita fit ut ambō cōnserventur.\wj*
+\v 39 \wj Neque vērō quisquam, pōtātō vetere, prōtinus vult novum; dīcit enim vetus esse melius.”\wj*
+\c 6
+\esb
+\p Dē spīcīs refūtātī Pharisaeī. Tābida manus. In Chrīstum īnsidiae, is pernox ōrāns; xii. apostolī. Beātī quī. Quī miserī. Amandus hostis, plāgae, vīs, fūrta, lēx nātūrae, mūtuum, clēmentia. Temerārium iūdicium; largitās. Caecī cadentēs, festūca, trabs. Arbōs varia. Varius aedificātor.
+\esbe
+\s3 Discipulī spīcās sabbatō vellunt
+\p
+\v 1 \x - \xo 6:1 \xt Matth. 12:1.|link-href="MAT 12:1"\xt* \xt Marc. 2:23.|link-href="MRK 2:23"\xt*\x*Accidit autem ut, cum sabbatō secundō prīmō iter per sata faceret, vellerent eius discipulī spīcās manibusque cōnfricātās comederent.
+\v 2 Quibus Pharisaeōrum quīdam sīc dīxērunt: “Cūr facitis quod sabbatīs facere nōn licet?”
+\p
+\v 3 \x - \xo 6:3 \xt 1 Reg. 21:5.|link-href="1SA 21:5"\xt*\x*At Iēsus eīs respondēns: \wj “Illudne nōn lēgistis,”\wj* inquit, \wj “quod fēcerit Dāvīd, cum ēsurīret ipse et eius comitēs,\wj*
+\v 4 \wj ut in Deī aedem ingressus appositītiōs pānēs sūmpserit comēderitque et suīs dederit comitibus, quibus tamen vēscī nōn licet nisi sōlīs sacerdōtibus?”\wj*
+\v 5 \wj “Dominus est Fīlius hominis,”\wj* inquit eīs, \wj “etiam sabbatī.”\wj*
+\s3 Tābida manus sānātur
+\p
+\v 6 Accidit autem etiam aliō sabbatō ut in collēgium ingressus docēret; ubi cum homō esset dexterā manū tābidā,
+\v 7 observābant eum scrībae et Pharisaeī an in sabbatō cūrāret, ut crīmen adversus eum invenīrent.
+\v 8 At ille eōrum cōgitātiōnēs intellegēns dīxit hominī siccam habentī manum: \wj “Surge et stā in mediō.”\wj*
+\p
+Cumque ille surrēxisset et stāret,
+\v 9 dīxit Iēsus illīs: \wj “Interrogābō vōs utrum sabbatīs bene facere liceat an malefacere, vītam servāre an perdere.”\wj*
+\p
+\v 10 Deinde omnēs illōs circum intuitus dīxit hominī: \wj “Porrige manum tuam.”\wj* Quod postquam ille fēcit, reddita est eius manus tam sāna quam erat altera.
+\v 11 At illī furōris plēnī colloquī inter sēsē quid Iēsū facerent.
+\v 12 \x - \xo 6:12 \xt Matth. 10:1.|link-href="MAT 10:1"\xt* \xt Marc. 3:13.|link-href="MRK 3:13"\xt*\x*Per eōs autem diēs profectus est in montem ad ōrandum et pernox ōrāvit.
+\s3 Apostolī
+\m
+\v 13 Deinde ortō diē discipulōs suōs convocāvit, ex eīsque duodecim ēlēgit, quōs etiam apostolōs nōmināvit:
+\v 14 Simōnem, quem etiam Petrum nōmināvit, et Andream eius frātrem; Iacōbum et Iōhannem; Philippum et Bartholomaeum;
+\v 15 Matthaeum et Thōmam; Iacōbum Alphaeī fīlium et Simōnem nōmine Zēlōtam;
+\v 16 Iūdam Iacōbī frātrem et Iūdam Iscariōtam, eum quī fuit prōditor.
+\p
+\v 17 Cum hīs dēgressus stetit in campestrī locō, necnōn eius discipulōrum grex et ingēns hominum multitūdō ex omnī Iūdaeā et Hierosolymā et Tyriā Sīdōniāque ōrā, quī vēnerant ut eum audīrent et ā suīs morbīs cūrārentur,
+\v 18 item quī ab impūrīs spīritibus vexābantur. Atque illī sānābantur.
+\v 19 Eumque vulgus omne tangere cōnābātur, sīquidem vīs ab eō proficīscēbātur, quae sānābat omnēs.
+\s3 Quī sint beātī, et contrā
+\p
+\v 20 Atque ille, coniectīs in discipulōs suōs oculīs, sīc dīcere:
+\q1 \wj “Beātī pauperēs,\wj*
+\q2 \wj nam vestrum est Deī rēgnum.\wj*
+\q1 \v 21 \x - \xo 6:21 \xt Matth. 5:2.|link-href="MAT 5:2"\xt* \xt Esa. 65:13|link-href="ISA 65:13"\xt* \xt et 61:3.|link-href="ISA 61:3"\xt*\x*\wj Beātī quī nunc ēsurītis,\wj*
+\q2 \wj nam saturābiminī.\wj*
+\q1 \wj Beātī quī nunc plōrātis,\wj*
+\q2 \wj nam rīdēbitis.\wj*
+\p
+\v 22 \wj “Beātī eritis, cum vōs ōderint hominēs et\wj* \f a \fr 6:22 \ft ex suō cōnsortiō tamquam abōminandōs ēicient.\f*\wj sēparābunt et convīciābuntur vestrumque nōmen tamquam malum propter Fīlium hominis abicient.\wj*
+\v 23 \wj Gaudēte tum et exsultāte; scītōte enim grandem vōbīs esse mercēdem in caelīs. Eōdem enim modō faciēbant vātibus maiōrēs eōrum.\wj*
+\q1 \v 24 \x - \xo 6:24 \xt Amōs 6:1.|link-href="AMO 6:1"\xt*\x*\wj “Vērum vae vōbīs dīvitibus,\wj*
+\q2 \wj sīquidem iam habētis vestrum sōlācium!\wj*
+\q1 \v 25 \wj Vae vōbīs quī plēnī estis,\wj*
+\q2 \wj nam ēsuriētis!\wj*
+\q1 \wj Vae vōbīs quī nunc rīdētis,\wj*
+\q2 \wj nam lūgēbitis atque plōrābitis!\wj*
+\p
+\v 26 \wj “Vae vōbīs, cum vōbīs bene dīcunt omnēs hominēs! Idem enim faciēbant falsīs vātibus maiōrēs eōrum.\wj*
+\p
+\v 27 \wj “Sed vōbīs hoc dīcō, audītōrēs: amāte inimīcōs vestrōs, bene facite eīs quī vōs ōdēre,\wj*
+\v 28 \wj bene precāminī iīs quī vōbīs imprecantur, et prō eīs ōrāte quī vōs afficiunt iniūriā.\wj*
+\v 29 \wj Ferientī tibi mālam praebē etiam alteram; et auferentem tuum pallium nē ā tunicā quidem prohibē.\wj*
+\v 30 \wj Quīn omnibus ā tē petentibus datō, et ab auferente tua nē repete.\wj*
+\v 31 \x - \xo 6:31 \xt Matth. 7:12.|link-href="MAT 7:12"\xt* \xt Tob. 4:16.|link-href="TOB 4:16"\xt*\x*\wj Ac quemadmodum vultis ut vōbīs aliī faciant, ita et vōs eīs facitōte.\wj*
+\p
+\v 32 \x - \xo 6:32 \xt Matt. 5:46.|link-href="MAT 5:46"\xt*\x*\wj “Quod sī vestrōs amātōrēs amātis, quae vōbīs dēbētur grātia, cum etiam improbī suōs amātōrēs ament?\wj*
+\v 33 \wj Item, sī iīs bene facitis quī vōbīs bene faciunt, quae vōbīs grātia dēbētur, cum vel improbī idem faciant?\wj*
+\v 34 \wj Et sī iīs commodātis ā quibus vōs mūtuum beneficium spērātis, quae vōbīs dēbētur grātia, cum etiam improbī commodent improbīs, ut paria recipiant?\wj*
+\v 35 \wj Enimvērō amāte vestrōs inimīcōs et bene facite et commodāte, nihil inde spērantēs; et vōbīs mercēs erit grandis, eritisque Suprēmī fīliī, quī sit ergā ingrātōs ac malōs benignus.\wj*
+\v 36 \wj Este igitur misericordēs, ut vester etiam Pater est misericors.\wj*
+\p
+\v 37 \wj “Nē iūdicāte, et nōn iūdicābiminī; nē damnāte, et nōn damnābiminī. Remittite, et vōbīs remittētur.\wj*
+\v 38 \x - \xo 6:38 \xt Marc. 4:24.|link-href="MRK 4:24"\xt*\x*\wj Dōnāte, et vōbīs dōnābitur: vōbīs mēnsūra bona, cōnferta, concussa ac superfluēns in sinum dōnābitur; eādem enim mēnsūrā quā mētiēminī remētiētur vōbīs.”\wj*
+\p
+\v 39 \x - \xo 6:39 \xt Matt. 15:14.|link-href="MAT 15:14"\xt*\x*Dīcēbat autem eīs similitūdinem: \wj “Potestne caecus caecum dūcere? Nōnne ambō in foveam cadent?\wj*
+\v 40 \x - \xo 6:40 \xt Ioh. 13:16.|link-href="JHN 13:16"\xt*\x*\wj Nōn est discipulus suprā magistrum suum; quīn praeclārē cum quōque agitur, sī eādem condiciōne est quā eius magister.\wj*\f + \fr 6:40 \fl κατηρτισμένος \fq Praeclārē cum quōque agitur. \ft κατηρτισμένος ‘conditum et bene compositum’ significat, ita ut nihil eī dēsit. Hōc locō idem significat quod in eādem sententiā \+xt Matth. 10|link-href="MAT 10"\+xt* dictum est, ἀρκετὸν τῷ μαθητῇ, “Satis est discipulō”: bonī cōnsulere dēbet et nihil amplius postulāre, sed bene sēcum agī putāre. Est autem in Graecō curta sententia, quae plēna foret, sī εἰ ἔσται interpōnerētur, hōc pactō: κατηρτισμένος δὲ πᾶς ἔσται, εἰ ἔσται ὡς, etc. Atque ita lēgisse vidētur vetus interpres, quī vertit: “Perfectus omnis erit, sī sit sīcut magister eius.” Nec fuit difficile alterum ἔσται excidere. Sed ut ita nōn lēgerit, sīc quoque manet eadem sententia.\f*
+\p
+\v 41 \x - \xo 6:41 \xt Matth. 7:3.|link-href="MAT 7:3"\xt*\x*\wj “Quid autem cernis festūcam in tuī frātris oculō, et trabem in tuō ipsīus oculō nōn animadvertis?\wj*
+\v 42 \wj Aut quī potes dīcere frātrī tuō: ‘Frāter, sine ut extraham festūcam quae est in oculō tuō,’ ipse trabem quae in oculō tuō est nōn cernēns? Histriō, extrahe prius trabem ex oculō tuō; tum dēmum cernēs ut festūcam extrahās quae est in tuī frātris oculō.\wj*
+\p
+\v 43 \x - \xo 6:43 \xt Matth. 7:16|link-href="MAT 7:16"\xt* \xt et 12:33.|link-href="MAT 12:33"\xt*\x*\wj “Nūlla enim nec bona arbor est quae taetrum ferat frūctum, nec arbor mala quae bonum ferat frūctum.\wj*
+\v 44 \wj Nam ex suō quaeque frūctū arbor cognōscitur. Nōn enim ex spīnīs colliguntur fīcūs, nec ex rubō vīndēmiātur ūva.\wj*
+\v 45 \wj Vir bonus ex bonā suī cordis cellā bonum prōfert; itemque vir malus ex malā suī cordis cellā malum prōfert, utpote cum ex eius cordis redundantiā loquātur eius ōs.\wj*
+\p
+\v 46 \x - \xo 6:46 \xt Matth. 7:21.|link-href="MAT 7:21"\xt* \xt Iacob. 1:21.|link-href="JAS 1:21"\xt*\x*\wj “Quid vērō mē vocātis ‘Domine, Domine,’ cum quae ego dīcō nōn faciātis?\wj*
+\v 47 \wj Quisquis ad mē venit meaque dicta et audit et exsequitur, dēmōnstrābō vōbīs cui sit similis.\wj*
+\v 48 \wj Est similis hominī domum cōnstruentī, quī altē fodit et fundāmentum in petrā iacit. Deinde, sī accidit inundātiō, quamvīs torrēns in domum illam impingat, eam tamen convellere nequit, quippe in petrā fundātam.\wj*
+\v 49 \wj Quī vērō audit nec exsequitur, similis est hominī quī domum in terrā sine fundāmentō cōnstrūxit, in quam domum sī torrēns irruit, ea prōtinus corruit et ingentem trahit ruīnam.”\wj*
+\c 7
+\esb
+\p Centuriōnis modestia, fidēs, laus. Servī sānitās. Fīlius viduae redivīvus. Lēgātīs ā Iōhanne respōnsum; huius laudēs. Iūdaeī puerōrum similēs. Mulieris unguentum ad mēnsam Pharisaeī; huius cōnfūtātiō. Crēditōrēs duo. Collātiō Simōnis ac fēminae; istīus fidēs.
+\esbe
+\p
+\v 1 \x - \xo 7:1 \xt Matth. 8:5.|link-href="MAT 8:5"\xt* \xt Ioh. 4:47.|link-href="JHN 4:47"\xt*\x*Postquam omnem ōrātiōnem suam audiente populō absolvit, ingressus est Capharnaūm.
+\s3 Centuriō Iēsum ōrat prō servō suō sānandō
+\m
+\v 2 Cuiusdam autem centuriōnis servus adeō graviter labōrābat, ut iamiam obitūrus esset, quem servum ille in pretiō habēbat.
+\v 3 Itaque audiēns dē Iēsū mīsit ad eum Iūdaeōrum senātōrēs ōrātum ut suum servum sānātum venīret.
+\v 4 Et illī Iēsum aggressī sēdulō rogant, ita dīcentēs: “Dignus est cui tū id praestēs,
+\v 5 amat enim gentem nostram, īdemque nōbīs collēgium cōnstrūxit.”
+\v 6 Iēsus vērō cum eīs profectus est.
+\p
+Cumque iam domō nōn procul abesset, centuriō, missīs ad eum amīcīs, sīc monuit: “Domine, nē labōrā; nōn enim sum dignus cuius tū tēctum subeās,
+\v 7 ideōque mihi ipsī ad tē veniendum nōn putāvī. Sed iubē verbō, et sānābitur puer meus.
+\v 8 Nam ego quoque, quī homō sum alterīus potestātī subiectus et mīlitibus praesum, sī cui dīcō, ‘Vāde,’ vādit; sī aliī, ‘Venī,’ venit; sī servō meō, ‘Fac hoc,’ facit.”
+\p
+\v 9 Hīs audītīs Iēsus mīrātus est eum, et conversus sequentī hominum multitūdinī dīxit: \wj “Scītōte mē nē in Isrāēlītīs quidem tantam invēnisse fidem.”\wj*
+\v 10 Igitur domum reversī quī fuerant missī, aegrōtum servum invēnēre sānum.
+\s3 Iēsus mortuum ad Naim oppidum in vītam revocat
+\p
+\v 11 Accidit postrīdiē ut proficīscerētur in oppidum nōmine Naim, comitantibus eum frequentibus eius discipulīs et ingentī hominum turbā.\f + \fr 7:11 \fq Accidit postrīdiē. \ft ἐν τῇ ἑξῆς vērius legī putō quam ἐν τῷ ἑξῆς, ut est in quibusdam exemplāribus. Nam \+xt cap. 9|link-href="LUK 9"\+xt* illud plēnē habētur, ἐν τῇ ἑξῆς ἡμέρᾳ.\f*
+\v 12 Atque ut oppidī portae appropinquāvit, ecce efferēbātur mortuus, ūnicus mātrī fīlius, eīque viduae, comitante eam frequente oppidānōrum turbā.
+\v 13 Eā vīsā, miserātus eam Dominus dīxit eī: \wj “Nē plōrā.”\wj*
+\p
+\v 14 Deinde ad feretrum accessit et id tetigit, cumque restitissent quī portābant, dīxit: \wj “Adulēscēns, inquam tibi, surge.”\wj*
+\v 15 Tum mortuus sēdit loquīque coepit, atque ille eum mātrī suae trādidit.
+\p
+\v 16 Inde omnēs metū correptī Deum collaudāre, dīcentēs magnum apud ipsōs ortum esse vātem Deumque suōrum cūram habēre.
+\v 17 Atque is sermō dē eō tōtam Iūdaeam fīnitimamque regiōnem pervāsit.
+\p
+\v 18 Haec omnia Iōhannī suī discipulī nūntiārunt.
+\s3 “Tūne is es quī ventūrus est?”
+\m
+\v 19 \x - \xo 7:19 \xt Matth. 11:2.|link-href="MAT 11:2"\xt*\x*Et Iōhannēs advocātōs duōs quōsdam suōrum discipulōrum mīsit ad Iēsum, quī ita dīcerent: “Tūne is es quī ventūrus est, an alium exspectēmus?”
+\p
+\v 20 Igitur hominēs Iēsum aggressī dīxērunt: “Iōhannēs Baptista nōs ad tē mīsit, ut ita dīcerēmus: ‘Tūne is es quī ventūrus est, an alium exspectēmus?’”
+\p
+\v 21 At Iēsus eādem hōrā multōs ā morbīs miseriīsque et malīs spīritibus cūrāvit, multōsque caecōs vīsū dōnāvit.
+\v 22 Deinde illīs in haec verba respondit: \wj “Īte renūntiātum Iōhannī quae vīderītis ac audīverītis: caecī cernunt, claudī gradiuntur, leprōsī pūrgantur, surdī audiunt, mortuī resurgunt, pauperēs ēvangelium docentur.\wj*
+\v 23 \wj Et beātus est quī in mē nōn offenderit.”\wj*
+\s3 Iēsū testimōnium dē Iōhanne
+\p
+\v 24 Deinde dīgressīs Iōhannis nūntiīs coepit ad vulgus hominum ita dīcere dē Iōhanne: \wj “Ad quid spectandum profectī estis in sōlitūdinem? Harundinem ventō agitātam?\wj*
+\v 25 \wj Sed quid spectātum profectī estis? Hominem mollibus indūtum vestibus? At quī splendidō vestītū et dēliciīs ūtuntur, dēgunt in rēgiīs.\wj*
+\v 26 \wj Sed ad quid videndum profectī estis? Vātem? Immō vērō, inquam vōbīs, etiam plūs quam vātem.\wj*
+\v 27 \x - \xo 7:27 \xt Malach. 3:1.|link-href="MAL 3:1"\xt*\x*\wj Is est dē quō scrīptum est:\wj*
+\q1 \wj “‘Ego tibi meum praemissūrus sum nūntium,\wj*
+\q2 \wj quī tibi viam praeparet.’\wj*
+\m
+\v 28 \wj Hoc enim vōbīs dīcō: maior in mulierum prōgeniē vātēs Iōhanne Baptistā nūllus est; et tamen quī in Deī rēgnō minimus est, maior est eō.”\wj*
+\p
+\v 29 Hōc audītō, populus omnis et pūblicānī Deum collaudārunt, Iōhannis baptismate baptizātī.
+\v 30 At Pharisaeī et lēgisperītī Deī cōnsilium (quantum in sē fuit) rescidērunt, ab illō nōn baptizātī.
+\p
+\v 31 \x - \xo 7:31 \xt Matt. 11:16.|link-href="MAT 11:16"\xt*\x*Et Dominus: \wj “Cui igitur reī,”\wj* inquit, \wj “huius nātiōnis hominēs comparābō, et cui sunt similēs?\wj*
+\v 32 \wj Similēs sunt, ut cum puerī in forō manentēs aliī ad aliōs clāmant in hunc modum:\wj*
+\q1 \wj “‘Nōs vōbīs fistulā cecinimus,\wj*
+\q2 \wj et nōn saltāstis;\wj*
+\q1 \wj vōbīs lūximus,\wj*
+\q2 \wj et nōn plōrāstis.’\wj*
+\m
+\v 33 \wj Vēnit enim Iōhannēs Baptista, quī nec pānem comedit nec vīnum bibit, et dīcitis eum habēre daemonium.\wj*
+\v 34 \wj Vēnit Fīlius hominis, quī et comedit et bibit, et dīcitis hominem esse edācem vīnōsumque et pūblicānōrum ac improbōrum amīcum.\wj*
+\v 35 \wj Ita suīs omnibus aliēna est sapientia.”\wj*
+\p
+\v 36 Rogāvit autem eum Pharisaeōrum quīdam ut sēcum epulārētur; itaque ille in Pharisaeī domum ingressus accubuit.
+\s3 Mulier Iēsū pedēs lacrimīs rigat
+\m
+\v 37 Tum mulier quaedam in urbe, eaque impudīca, quod eum in Pharisaeī aedibus epulārī intellēxerat, unguentī alabastrum ferēns,
+\v 38 eī ā tergō flēns astitit ad pedēs, coepitque eius pedēs lacrimīs rigāre et capitis suī capillīs abstergēre ac deōsculārī et unguentō ungere.
+\p
+\v 39 Quō vīsō, Pharisaeus, quī eum invītāverat, sīc apud sēsē cōgitāvit: “Hic sī vātēs esset, cognōsceret quae quālisque fēmina sit quae eum attrectat; est enim impudīca.”
+\p
+\v 40 At Iēsus sīc eum contrā allocūtus est: \wj “Simōn, habeō quod tibi dīcam.”\wj*
+\p
+Cui ille: “Dīc, magister,” inquit.
+\p
+\v 41 \wj “Duo dēbitōrēs erant cuidam crēditōrī, quōrum alter quīngentōs dēbēbat dēnāriōs, alter quīnquāgintā.\wj*
+\v 42 \wj Iī quoniam solvendō nōn erant, ille utrīque condōnāvit. Dīc igitur: uter eōrum plūs eum amābit?”\wj*
+\p
+\v 43 Cui Simōn respondēns: “Is, opīnor,” inquit, “cui plūs condōnāvit.”
+\p
+Et ille: \wj “Rēctē iūdicās.”\wj*
+\p
+\v 44 Deinde ad fēminam conversus: \wj “Vidēs hanc fēminam?”\wj* inquit Simōnī. \wj “Tū mihi domum tuam ingressō, nē aquam quidem ad lavandōs pedēs meōs dedistī; at ea pedēs meōs et lacrimīs rigāvit et suī capitis capillīs extersit.\wj*
+\v 45 \wj Tū mihi ōsculum nōn dedistī; ea vērō, ex quō sum ingressus, mihi pedēs deōsculārī nōn dēstitit.\wj*
+\v 46 \wj Tū nec oleō mihi caput ūnxistī; at ea unguentō mihi pedēs etiam ūnxit.\wj*
+\v 47 \wj Quamobrem sīc habētō: eī eius peccāta, quae multa sunt, ignōscī, quoniam multum amāvit. Cui vērō paulum ignōscitur, paulum amat.”\wj*
+\p
+\v 48 \wj “Ignōscuntur tibi peccāta,”\wj* inquit eī.
+\p
+\v 49 At convīvae apud sēsē cōgitāre coepērunt quisnam is esset quī etiam peccāta ignōsceret.
+\p
+\v 50 Et ille ad mulierem: \wj “Tua tē fidēs servāvit,”\wj* inquit. \wj “Abī salva.”\wj*
+\c 8
+\cd Sēminis varia sors, explicātiō. Candēla in domō. Chrīstī proximī. Procella. Chrīstī quiēs. Pavor suōrum. Tranquillitās. Legiō in porcōs. Gadarēnī contrā Iēsum. Prōfluvium diūturnum. Iairī fīlia redivīva.
+\p
+\v 1 Deinceps vādēbat oppidātim et pāgātim praedicāns Deīque rēgnum nūntiāns, comitantibus eum duodecim
+\v 2 \x - \xo 8:2 \xt Marc. 16:9.|link-href="MRK 16:9"\xt*\x*et quibusdam fēminīs, quae fuerant ā malīs spīritibus morbīsque cūrātae, Mariā nōmine Magdalēnā, ex quā septem exierant daemonia,
+\v 3 et Iōhannā Chūzae uxōre, prōcūrātōris Hērōdis, et Sūsannā aliīsque multīs, quae eī dē suīs facultātibus ministrābant.
+\p
+\v 4 Cōnfluente autem ingentī multitūdine et hominibus passim ex oppidīs eum adeuntibus, sīc per similitūdinem locūtus est:
+\s3 Sator
+\m
+\v 5 \x - \xo 8:5 \xt Matth. 13:3.|link-href="MAT 13:3"\xt* \xt Marc. 4:4.|link-href="MRK 4:4"\xt*\x*\wj “Īvit sator quīdam satum suum sēmen; quō serente, aliud cecidit apud viam, idque conculcātum est et ab āeris volucribus comēsum.\wj*
+\v 6 \wj Aliud in petram cecidit, idque exortum āruit, quod ūmōrem nōn habēret.\wj*
+\v 7 \wj Item aliud cecidit inter spīnās, idque ēnātae simul spīnae suffōcārunt.\wj*
+\v 8 \wj Aliud cecidit in bonam terram, et ēnātum ēdidit frūctum cum centēsimō.”\wj*
+\p
+Haec dīcēns clāmābat: \wj “Quī aurēs habet quibus audīre possit, audiat.”\wj*
+\p
+\v 9 Interrogārunt autem eum suī discipulī quaenam esset ea similitūdō.
+\v 10 \x - \xo 8:10 \xt Esāiā 6:9.|link-href="ISA 6:9"\xt* \xt Matth. 13:14.|link-href="MAT 13:14"\xt* \xt Marc. 4:12.|link-href="MRK 4:12"\xt* \xt Ioh. 12:40.|link-href="JHN 12:40"\xt* \xt Act. 28:26.|link-href="ACT 28:26"\xt*\x*Quibus ille: \wj “Vōbīs datum est,”\wj* inquit, \wj “dīvīnī rēgnī arcāna cognōscere; cum cēterīs vērō per similitūdinēs agitur, ut videntēs nōn videant et audientēs nōn intellegant.\wj*
+\p
+\v 11 \wj “Est autem haec similitūdō: sēmen est dīvīnus sermō.\wj*
+\v 12 \wj Quī apud viam, iī sunt quī audiunt; deinde venit diabolus, quī sermōnem ex eōrum animīs aufert, nē crēdant atque ita salvī fīant.\wj*
+\v 13 \wj Quī vērō in petrā, iī sunt quī, dum audiunt, cum laetitiā accipiunt illī quidem sermōnem, sed rādīcem nōn habent; itaque crēdunt ad tempus et perīculōrum tempore dēscīscunt.\wj*
+\v 14 \wj Quod vērō in spīnās cecidit, iī sunt quī, ubi audīvērunt, eō veniunt ut cūrīs et dīvitiīs vītaeque voluptātibus suffōcentur neque frūctum perferant.\wj*
+\v 15 \wj Quod vērō in bonā terrā, iī sunt quī probō et bonō animō audītum verbum retinent et frūctum cum patientiā ferunt.\wj*
+\p
+\v 16 \x - \xo 8:16 \xt Matth. 5:15.|link-href="MAT 5:15"\xt* \xt Marc. 4:21.|link-href="MRK 4:21"\xt*\x*\wj “Nēmō vērō accēnsam ā sē candēlam operit aliquō vāse sub lectōve pōnit, sed candēlābrō impōnit, ut ingredientēs lūmen aspiciant.\wj*
+\v 17 \wj Nihil enim tam tēctum est quod nōn sit perspicuum futūrum, neque tam occultum quod nōn sit cognōscendum et in apertum ventūrum.\wj*
+\v 18 \wj Vidēte igitur\wj* \f a \fr 8:18 \ft Ut hīs quae dīcō vōbīs ad ūtilitātem vestram ūtāminī.\f*\wj quōmodo audiātis; nam quī habet, eī dabitur; quī vērō nōn habet, eī id etiam quod vidētur habēre ēripiētur.”\wj*
+\s3 Iēsū frātrēs
+\p
+\v 19 \x - \xo 8:19 \xt Matth. 13:12|link-href="MAT 13:12"\xt* \xt et 25:29.|link-href="MAT 25:29"\xt* \xt Marc. 4:25.|link-href="MRK 4:25"\xt*\x*Vēnerant autem ad eum eius māter et frātrēs, quī cum prae turbā cum eō congredī nōn possent
+\v 20 et eī ā quibusdam nūntiātum esset eius mātrem et frātrēs forīs adesse, eum vidēre volentēs,
+\v 21 ille sīc eīs respondit: \wj “Mea māter meīque frātrēs iī sunt quī Deī sermōnem audiunt et obeunt.”\wj*
+\p
+\v 22 Quōdam autem diē cōnscendit ipse cum suīs discipulīs nāvem, eīsque iussit ut lacum trāicerent.
+\v 23 Postquam autem solvērunt, nāvigantibus eīs ipse obdormīvit; et tanta ventī procella in lacum dēlāpsa est, ut \f b \fr 8:23 \ft complērētur eōrum nāvis.\f*illī complērentur ac perīclitārentur.
+\s3 Iēsus tempestātem pācat
+\p
+\v 24 Itaque eum adortī excitārunt, dīcentēs: “Praeceptor, praeceptor, perīmus!”
+\p
+At ille surrēxit ventumque et aquae flūctūs obiūrgāvit; atque illa pācāta sunt, et facta tranquillitās.
+\v 25 Deinde eōs sīc alloquitur: \wj “Ubi est vestra fīdūcia?”\wj*
+\p
+At illī territī mīrātī sunt, sīc inter sēsē dīcentēs: “Quisnam hic est quī et ventīs et aquae sīc imperet, ut eī oboediant?”
+\p
+\v 26 Nāvigārunt autem in agrum Gadarēnōrum, quī contrā Galilaeam est.
+\s3 Furiōsus quī in monumentīs dēgēbat
+\m
+\v 27 \x - \xo 8:27 \xt Matth. 8:28.|link-href="MAT 8:28"\xt* \xt Marc. 5:4.|link-href="MRK 5:4"\xt*\x*Atque eī in terram ēgressō occurrit vir quīdam ex urbe, quī daemonia longō iam tempore habēbat, nec vestem induēbat nec domī manēbat, sed in monumentīs.
+\v 28 Is vīsō Iēsū exclāmāvit eumque accidit et magnā vōce dīxit: “Quid tibi mēcum est, Iēsū, suprēmī Deī Fīlī? Ōrō tē nē mē torqueās!”
+\v 29 Iusserat enim impūrō spīrituī ut ex homine exīret. Nam longō tempore eum ita correptum habēbat, ut, licet catēnīs compedibusque vīnctus custōdīrētur, ruptīs vinculīs agerētur ā daemone in dēserta.
+\p
+\v 30 Interrogāvit autem eum Iēsus quodnam eī nōmen esset.
+\p
+Cui ille respondit: “Legiō,” sīquidem multa daemonia in eum intrāverant.
+\v 31 Eaque illum rogābant nē sibi imperāret ut in tartara abīrent.
+\p
+\v 32 Erat illīc numerōsus porcōrum grex in monte pāscentium; itaque daemonia eum ōrābant ut sibi in illōs intrāre permitteret.
+\v 33 Ac illō permittente, ēgressa ex homine daemonia ingressa sunt in porcōs, atque grex per praeceps dēlātus in lacum suffōcātus est.
+\p
+\v 34 Hāc rē vīsā, subulcī fūgērunt idque in oppidō et per rūra nūntiārunt,
+\v 35 et hominēs videndae reī causā ēgressī vēnērunt ad Iēsum, et sedentem ad Iēsū pedēs hominem ex quō exierant daemonia, vestītum et sānae mentis nactī, timuērunt.
+\v 36 Cumque eīs exposuissent quī vīderant quō pactō sānātus fuisset furiōsus,
+\v 37 rogāvit eum omnis fīnitimae Gadarēnōrum regiōnis multitūdō ut ab ipsīs discēderet, quoniam magnō metū tenēbantur. Itaque ille, cōnscēnsā nāvī, reversus est.
+\p
+\v 38 Et eum quidem ōrābat ille vir ex quō exierant daemonia ut esset cum eō; sed dīmīsit eum Iēsus, ita dīcēns:
+\v 39 \wj “Revertere domum tuam et quae tibi fēcerit Deus nārrātō.”\wj* Itaque ille discessit et tōtō oppidō quid sibi Iēsus fēcisset dīvulgāvit.
+\p
+\v 40 Iēsum autem reversum vulgō hominēs excēpērunt; nam eum omnēs exspectābant.
+\s3 Iairus
+\m
+\v 41 \x - \xo 8:41 \xt Matth. 9:18.|link-href="MAT 9:18"\xt* \xt Marc. 5:22.|link-href="MRK 5:22"\xt*\x*Intereā vēnit vir quīdam nōmine Iairus, quī collēgiī magister erat. Is Iēsū ad pedēs accidit eumque rogāvit ut domum suam ingrederētur.
+\v 42 Erat enim eī ūnica fīlia, annōrum circiter duodecim, quae moriēbātur.
+\s3 Mulier sanguinis prōfluviō vexāta
+\p
+\v 43 Ac Iēsū vādente et turbā eum suffōcante, mulier quaedam sanguinis prōfluviō iam ā duodecim annīs labōrāns (quae quidem, cōnsūmptīs in medicōs suīs omnibus facultātibus, ā nūllō cūrārī potuerat)
+\v 44 accessit ā tergō eiusque togae limbum tetigit, et statim cohibitum est eius sanguinis prōfluvium.
+\p
+\v 45 Tum Iēsus: \wj “Quis mē tetigit?”\wj* inquit.
+\p
+Cum omnēs negārent, dīxit Petrus et quī cum eō erant: “Praeceptor, tē turba angit atque premit, et quaeris quis tē tetigerit?”
+\p
+\v 46 At Iēsus: \wj “Tetigit aliquis mē,”\wj* inquit, \wj “sēnsī enim exīre ex mē vim.”\wj*
+\p
+\v 47 Tum mulier, sēsē nōn latuisse vidēns, tremebunda vēnit eumque accidit, et quam ob causam eum tetigisset eī in tōtīus populī praesentiā exposuit utque cōnfestim fuisset sānāta.
+\v 48 Et ille sīc eī dīxit: \wj “Bonō es animō, fīlia; tua tē fīdūcia servāvit. Abī salva.”\wj*
+\p
+\v 49 Adhūc eō loquente, vēnit ā collēgiī magistrō quīdam, quī eī fīliam mortuam esse dīxit nec esse quod magistrō negōtium facesseret.
+\p
+\v 50 Quō audītō, Iēsus sīc eum allocūtus est: \wj “Nē metue; tantum crēde, et sānābitur.”\wj*
+\p
+\v 51 Deinde ubi domum vēnit, nōn sīvit quemquam ingredī nisi Petrum et Iacōbum et Iōhannem et puellae patrem atque mātrem.
+\v 52 Cumque omnēs eam plangentēs dēplōrārent, ille eōs plōrāre vetuit: nōn enim mortuam esse, sed dormīre.
+\p
+\v 53 At illī eum dērīdēbant, scientēs esse mortuam.
+\v 54 Ipse vērō, ēiectīs forās omnibus eiusque prehēnsā manū, sīc clāmāvit: \wj “Puella, surge.”\wj*
+\v 55 Atque illa, reversō eius spīritū, prōtinus surrēxit, et ille eī cibum darī iussit.
+\v 56 Attonitī sunt autem eius parentēs, et ille eīs nē cui rem dīcerent praecēpit.
+\c 9
+\esb
+\p Apostolōrum potestās, egestās, īnstitūtiō, facta. Hērōdis trepidī dē Iēsū cupīdō. Quīnque pānēs, piscēs duo, canistra xii. Rūmor dē Iēsū, suōrum sententia. Praedictum supplicium et resurrēctiō. Crux piōrum et lucrum. Aliquī superstitēs. Iēsū trānsfōrmātiō cum Ēlīā et Mōse. Discipulōrum sopor, imprūdentia. Vōx ē nūbe. Daemōn per discipulōs nōn pulsus. Quī maximus piōrum. Quī ā Iēsū sint discipulī. In Samarītānōs dīritās. Chrīstī inopia. Mortuōs quī cūret. Quī ad caelum ineptus.
+\esbe
+\s3 Iēsus duodecim apostolōs mittit
+\p
+\v 1 \x - \xo 9:1 \xt Matth. 10:1.|link-href="MAT 10:1"\xt* \xt Marc. 3:13.|link-href="MRK 3:13"\xt*\x*Convocātīs autem duodecim, dedit eīs vim atque potestātem in omnia daemonia sānandīque morbōs.
+\v 2 Eōsque ad Deī rēgnum pūblicandum et aegrōtōs sānandōs dīmīsit.
+\v 3 Eīsque dīxit: \wj “Nihil in viam tollite, neque baculum neque pēram neque pānem neque argentum, neque bīnās tunicās habētōte.\wj*
+\v 4 \wj Ac in quamcumque domum intrāveritis, ibi manētōte et\wj* \f a \fr 9:4 \ft Ūnō hospitiō ūtiminī.\f*\wj indidem exītōte.\wj*
+\v 5 \x - \xo 9:5 \xt Actor. 13:51.|link-href="ACT 13:51"\xt*\x*\wj Quod sī quī vōs nōn admīserint, exīte ex illā urbe et pulverem etiam ex vestrīs pedibus excutite, quod sit adversus eōs testimōniō.”\wj*
+\v 6 Igitur illī dīgressī vīcōs obībant, ubīque ēvangelium docentēs et morbōs cūrantēs.
+\s3 Hērōdēs Iēsū fāmam audit
+\p
+\v 7 Cum audīvisset autem Hērōdēs tetrarcha quam multa ab eō fierent, dubitābat, quod dīcēbātur ā quibusdam Iōhannem ex mortuīs surrēxisse,
+\v 8 \x - \xo 9:8 \xt Matt. 14:1.|link-href="MAT 14:1"\xt* \xt Marc. 6:16.|link-href="MRK 6:16"\xt*\x*ā nōnnūllīs item Ēlīam exstitisse, ab aliīs autem aliquem veterum vātum revīxisse.
+\v 9 Dīcēbat autem Hērōdēs: “Iōhannī ego caput praecīdī; sed quis est hic dē quō ego tālia audiō?” Eumque vidēre cupiēbat.
+\p
+\v 10 Reversī autem apostolī nārrārunt eī quae fēcerant. Et ille, assūmptīs eīs, sēcessit seorsum in dēsertum locum urbis vocātae Bēthsaida.
+\v 11 Quō cognitō, vulgus hominum eum secūtum est; quōs ille excēpit eīsque dē Deī rēgnō loquēbātur et cūrātiōnis egentēs sānābat.
+\p
+\v 12 \x - \xo 9:12 \xt Iohan. 6:5.|link-href="JHN 6:5"\xt*\x*Ut autem inclīnāre diēs coepit, duodecim eum huiusmodī verbīs aggressī sunt: “Dīmitte hanc hominum multitūdinem, ut in fīnitimōs vīcōs et rūra profectī dēversentur et cibāria inveniant; nam hīc in dēsertō locō sumus.”
+\p
+\v 13 At ille: \wj “Praebēte vōs eīs cibum,”\wj* inquit illīs.
+\p
+Cui illī: “Nōn sunt nōbīs,” inquiunt, “plūrēs quam quīnque pānēs et duo piscēs, nisi forte eāmus ēmptum ad omnem hunc populum cibāria.”
+\v 14 Erant enim virī circiter quīnquiēs mīlle.
+\p
+Tum ille suīs discipulīs iussit ut cūrārent ut illī per quīnquāgēnāriōs ōrdinēs discumberent.
+\v 15 Quod postquam illī fēcērunt et ut omnēs discumberent cūrārunt,
+\s3 Pānēs et piscēs multiplicātī
+\m
+\v 16 ille, sūmptīs quīnque pānibus et duōbus piscibus, in caelum intuitus eōs (super eīs faustā precātiōne ūsus) frēgit et discipulīs multitūdinī appōnendōs dedit.
+\v 17 Comēdēruntque omnēs ad satietātem, et sublātum est quod eīs fragmentōrum superfuit, canistra duodecim.
+\p
+\v 18 Cum autem seorsum ōrandī grātiā esset et ūnā cum eō adessent discipulī, interrogāvit eōs hīs verbīs: \wj “Quem mē vulgō esse dīcunt?”\wj*
+\s3 Quem mē vulgō esse dīcunt?
+\p
+\v 19 Cui illī respondent: “Iōhannem Baptistam, aliī Ēlīam, aliī vātem aliquem veterum revīxisse.”
+\p
+\v 20 Et ille: \wj “Vōs vērō,”\wj* inquit eīs, \wj “quem mē esse dīcitis?”\wj*
+\p
+Et Petrus sīc eī respondit: “Chrīstum Deī.”
+\p
+\v 21 Ille vērō eīs interminātus est praecēpitque nē cui id dīcerent,
+\v 22 dīxitque oportēre Fīlium hominis multa patī et ā senātōribus pontificibusque et scrībīs improbārī ac interficī et tertiā diē resurgere.
+\p
+\v 23 \x - \xo 9:23 \xt Mat. 16:24.|link-href="MAT 16:24"\xt* \xt Marc. 8:34.|link-href="MRK 8:34"\xt*\x*Dīcēbat autem ad omnēs: \wj “Sī quis post mē venīre vult, abneget ipse sē tollatque suam crucem cottīdiē et mē sequātur.\wj*
+\v 24 \x - \xo 9:24 \xt Mat. 10:39|link-href="MAT 10:39"\xt* \xt et 16:25.|link-href="MAT 16:25"\xt* \xt Marc. 8:36.|link-href="MRK 8:36"\xt*\x*\wj Nam quī volet animam suam servāre, perdet eam; quī vērō animam suam meā causā perdet, is eam servābit.\wj*
+\s3 Chrīstiānōrum officium
+\m
+\v 25 \wj “Quid enim prōdest hominī vel tōtum lucrārī mundum, sī sē ipsum perdat aut suī iactūram faciat?\wj*
+\v 26 \x - \xo 9:26 \xt 2 Tim. 2:12.|link-href="2TI 2:12"\xt*\x*\wj Quem enim meī meōrumque dictōrum puduerit, huius pudēbit Fīlium hominis, cum in suā et Patris sānctōrumque angelōrum glōriā vēnerit.\wj*
+\p
+\v 27 \wj “Hoc autem vōbīs certō dīcō: esse quōsdam eōrum quī hīc adsunt, quī nōn ante sentient mortem quam Deī rēgnum videant.”\wj*
+\p
+\v 28 Deinde octō ferē diēbus post haec dicta, assūmptō Petrō et Iōhanne et Iacōbō, montem cōnscendit precandī grātiā.
+\s3 Iēsus trānsfigūrātur
+\m
+\v 29 Atque eō precante, facta est eius vultūs speciēs alia, eiusque vestītus candōre fulgurāns.
+\v 30 \x - \xo 9:30 \xt Matt. 17:2.|link-href="MAT 17:2"\xt* \xt Marc. 9:2.|link-href="MRK 9:2"\xt*\x*Et ecce virī duo cum eō colloquēbantur, quī quidem erant Mōsēs et Ēlīās,
+\v 31 quī cum splendōre cōnspectī dīcēbant eius \f b \fr 9:31 \ft mortem.\f*exitum, quō perfūnctūrus erat Hierosolymae.
+\v 32 Petrus vērō et eius comitēs somnō gravātī, postquam experrēctī sunt, vīdērunt eius splendōrem duōsque quī apud eum aderant virōs.
+\v 33 Atque illīs ab eō dīgredientibus, dīxit Petrus Iēsū: “Praeceptor, bonum est hīc esse nōs; faciāmus tria tabernācula: tibi ūnum, Mōsī ūnum et Ēlīae ūnum.”
+\p
+\v 34 Haec eō loquente et quid dīceret nesciente, exstitit nūbēs quae illōs \f c \fr 9:34 \ft Mōsem et Ēlīam.\f*obumbrāvit. Quibus in nūbem ingressīs, cum hī territī essent,
+\v 35 exstitit ex nūbe vōx dīcēns: “Hic est Fīlius meus cārissimus; hunc audīte.”
+\v 36 Intereā dum exstitit vōx, repertus est Iēsus sōlus. Atque illī tacuērunt neque cuiquam per eōs diēs quidquam eōrum quae vīderant indicārunt.
+\s3 Daemonium ēicere discipulī nōn possunt
+\p
+\v 37 Postrīdiē eīs dē monte dīgressīs, occurrit eī ingēns hominum multitūdō,
+\v 38 \x - \xo 9:38 \xt Matt. 17:14.|link-href="MAT 17:14"\xt* \xt Matt. 9:17.|link-href="MAT 9:17"\xt*\x*et ecce vir quīdam ex turbā sīc exclāmāvit: “Magister, quaesō tē, respice meum fīlium, quī mihi ūnicus est,
+\v 39 quem simulac corripuit spīritus, clāmat, eumque ille spūmās agentem lacerat et vix ab eō discēdit, eum dīlaniāns.
+\v 40 Discipulōs quidem tuōs ōrāvī ut eum ēicerent, sed nōn potuērunt.”
+\p
+\v 41 At Iēsus respondēns: \wj “Ō diffīdēns,”\wj* inquit, \wj “perversaque nātiō! Quamdiū apud vōs erō vōsque feram? Addūc tuum hūc fīlium.”\wj*
+\p
+\v 42 Iam illō accēdente, convulsit et lacerāvit eum daemonium. Sed Iēsus impūrum spīritum obiūrgāvit puerumque sānāvit et eius patrī reddidit, omnibus tantā Deī maiestāte attonitīs.
+\p
+\v 43 Cūnctīs autem tam multa quae fēcerat mīrantibus, sīc est discipulōs suōs allocūtus:
+\v 44 \wj “Conicite vōs in aurēs vestrās haec verba: trādendus est Fīlius hominis in hominum manūs.”\wj*
+\v 45 At illī dictum illud ignōrābant idque eīs ita tēctum erat, ut id nōn sentīrent; sed eum dē eō dictō interrogāre formīdābant.
+\p
+\v 46 \x - \xo 9:46 \xt Matt. 18:1.|link-href="MAT 18:1"\xt* \xt Marc. 9:33.|link-href="MRK 9:33"\xt*\x*Vēnērunt autem in cōgitātiōnem quis esset eōrum maximus.
+\s3 Quis sit maximus
+\m
+\v 47 Et Iēsus, intellegēns eōrum animī cōgitātiōnem, prehēnsō puerō et apud sē statūtō, sīc ad eōs verba fēcit:
+\v 48 \wj “Quī puerum hunc meō nōmine accipit, mē accipit; et quī mē accipit, eum accipit quī mē mīsit. Nam vestrum minimus quisque maximus erit.”\wj*
+\p
+\v 49 Tum Iōhannēs sīc eum allocūtus est: “Praeceptor, vīdimus quendam nōmine tuō ēicientem daemonia, et eum prohibuimus, quoniam nōn comitātur nōs.”
+\p
+\v 50 Cui Iēsus: \wj “Nē prohibēte,”\wj* inquit, \wj “quī enim contrā nōs nōn est, ā nōbīs est.”\wj*
+\p
+\v 51 Cum autem complērētur eius assūmptiōnis diēs, ipse ita compositō vultū, ut Hierosolymam īre vidērētur,\f + \fr 9:51 \fl Diēs \fq Eius assūmptiōnis diēs. \ft ‘Diēs,’ cum temporis spatium significat, Latīnē singulārī numerō dīcitur, Hebraicē plūrālī. Hāc dē causā, quod hīc plūrālī numerō dīxit Lūcās τὰς ἡμέρας, ego per singulārem reddidī, quod et alibī fēcī.\f*
+\v 52 praemīsit ante sē nūntiōs, quī profectī intrārunt in Samarītānōrum vīcum, ut eī dēversōrium parārent.
+\v 53 Sed illī eum nōn admīsērunt, \f d \fr 9:53 \ft Ōderant Samarītānī eōs quī Hierosolymam ībant ad adōrandum.\f*quoniam īre sē Hierosolymam prae sē ferēbat.
+\v 54 \x - \xo 9:54 \xt 4 Reg. 1:10,|link-href="2KI 1:10"\xt*\xt 12.|link-href="2KI 1:12"\xt*\x*Quō vīsō, eius discipulī Iacōbus et Iōhannēs dīxērunt: “Domine, vīs iubeāmus ignem dē caelō dēscendere quī eōs cōnficiat, ut et fēcit Ēlīās?”
+\p
+\v 55 At Iēsus conversus eōs obiūrgāvit: \wj “Nescītis,”\wj* inquit, \wj “cuiusmodī spīritūs fīliī sītis vōs.\wj*
+\v 56 \wj Nam Fīlius hominis hominum vītās nōn perditum vēnit, sed servātum.”\wj* Ita in alium vīcum profectī sunt.
+\p
+\v 57 Vādentibus autem eīs in viā, dīxit eī quīdam: “Sequar tē quōcumque īveris, Domine.”
+\s3 Chrīstus pauperrimus
+\p
+\v 58 \x - \xo 9:58 \xt Matth. 8:20.|link-href="MAT 8:20"\xt*\x*Cui Iēsus: \wj “Vulpēs habent antra,”\wj* inquit, \wj “et āeriae volucrēs nīdōs, at Fīlius hominis nōn habet ubi caput reclīnet.”\wj*
+\p
+\v 59 Item alterī dīxit: \wj “Sequere mē.”\wj*
+\p
+Et ille: “Domine,” inquit, “permitte mihi ut eam prius sepultum meum patrem.”
+\p
+\v 60 At Iēsus: \wj “Sine,”\wj* inquit eī, \wj “mortuōs sepelīre mortuōs suōs; tū vērō ī annūntiātum Deī rēgnum.”\wj*
+\p
+\v 61 Item cum alius dīxisset: “Sequar tē, Domine, sed prius permitte mihi valē dīcere meīs domesticīs,”
+\v 62 dīxit eī Iēsus: \wj “Nēmō quī arātrō admōtā manū respicit in tergum, aptus est ad Deī rēgnum.”\wj*
+\c 10
+\esb
+\p Discipulī septuāgintā duo bīnī missī. Multa messis. Apostolōrum calamitās, inopia. Edūliōrum potestās. Minae in Chorazin et Bēthsaidam et Capharnaūm. Reversī discipulī. Daemōn ut fulgur. Piōrum gaudia vēra. Respōnsa ad iūrisperītum. Historia dē vulnerātō ā latrōnibus, quī proximus. Martha et Maria ad pedēs Iēsū.
+\esbe
+\s3 Iēsus septuāgintā duōs mittit
+\p
+\v 1 Posteā cōnstituit Dominus etiam aliōs septuāgintā duōs, eōsque bīnōs ante sē praemīsit in omnēs urbēs et loca quō ipse ventūrus erat.
+\v 2 \x - \xo 10:2 \xt Matt. 9:38.|link-href="MAT 9:38"\xt*\x*Atque eōs sīc affātus est: \wj “Messis quidem multa est, sed operāriī paucī; quōcircā rogāte messis Dominum ut operāriōs ēmittat in messem suam.\wj*
+\v 3 \x - \xo 10:3 \xt Matt. 10:16.|link-href="MAT 10:16"\xt* \xt Marc. 6:9.|link-href="MRK 6:9"\xt* \xt 4 Reg. 4:29.|link-href="2KI 4:29"\xt*\x*\wj Vādite, ēn ego mittō vōs tamquam agnōs inter lupōs.\wj*
+\v 4 \wj Nē ferte crumēnam, nē pēram, neque calceōs, nēve quemquam in viā salūtāverītis.\wj*
+\p
+\v 5 \wj “In quamcumque autem domum intrābitis, prīmum dīcite: ‘Salveat haec domus.’\wj*
+\v 6 \wj Et sī quidem erit ibi aliquis salūte dignus, requiēscet in eō vestra salūs; sīn minus, ad vōs revertētur.\wj*
+\v 7 \x - \xo 10:7 \xt Matt. 10:12.|link-href="MAT 10:12"\xt* \xt Deut. 24:14.|link-href="DEU 24:14"\xt* \xt 1 Tim. 5:18.|link-href="1TI 5:18"\xt*\x*\wj Atque in eādem domō manētōte, comedentēs et bibentēs quae eīs suppetent; nam dignus est operārius mercēde suā. Nē migrātōte ex domō in domum.\wj*
+\p
+\v 8 \wj “Et in quamcumque urbem intrāveritis admissīque fueritis, vēsciminī iīs quae vōbīs appōnentur;\wj*
+\v 9 \wj et quī erunt in eā aegrōtī, eōs cūrātōte eīsque ad eōs Deī rēgnum vēnisse dīcitōte.\wj*\f + \fr 10:9 \fq Ad eōs dīvīnum rēgnum vēnisse. \ft ἐγγίζειν in praeteritō significat aliquandō ‘vēnisse,’ ut \+xt Lament. 4|link-href="LAM 4"\+xt*. Itaque ἐγγίζειν, quod est hīc ἤγγικε, idem est \+xt cap. 11|link-href="LUK 11"\+xt* ἔφθασε, hōc modō: ἔφθασεν ἐφ' ὑμᾶς ἡ βασιλεία τοῦ θεοῦ; et \+xt cap. 12|link-href="LUK 12"\+xt* ἐγγίζειν ‘accēdere’ est.\f*
+\v 10 \wj In quam vērō urbem ingressī nec admissī fueritis, exītōte in eius fora et ita dīcitōte:\wj*
+\v 11 \x - \xo 10:11 \xt Actor. 13:51.|link-href="ACT 13:51"\xt*\x*\wj ‘Etiam pulverem, quī nōbīs ex urbe vestrā adhaesit, vōbīs abstergimus. Cēterum scītōte ad vōs dīvīnum vēnisse rēgnum.’\wj*
+\v 12 \wj Sīc habētōte: cum Sodomīs in illā diē lēnius āctum īrī quam cum illā urbe.\wj*
+\p
+\v 13 \x - \xo 10:13 \xt Matt. 11:20.|link-href="MAT 11:20"\xt*\x*\wj “Hei tibi, Chorazin! Hei tibi, Bēthsaida! Nam sī Tyrī et Sīdōne facta forent mīrācula quae facta sunt in vōbīs, iamprīdem in centōne et pulvere dēgentēs rediissent ad frūgem.\wj*
+\v 14 \wj Itaque cum Tyrō et Sīdōne mītius agētur in iūdiciō quam vōbīscum.\wj*
+\v 15 \wj Et tū, Capharnaūm, quae ad caelum usque ēvecta es, ad īnferōs usque dēprimēris.\wj*
+\p
+\v 16 \x - \xo 10:16 \xt Matt. 10:40.|link-href="MAT 10:40"\xt* \xt Ioh. 13:20.|link-href="JHN 13:20"\xt*\x*\wj “Quī vōs audit, mē audit; et quī vōs repudiat, mē repudiat; quī vērō mē repudiat, eum repudiat quī mē mīsit.”\wj*
+\p
+\v 17 Reversī autem septuāgintā duo cum laetitiā dīxērunt: “Domine, etiam daemonia nōbīs per tuum nōmen subiciuntur.”
+\p
+\v 18 Quibus ille: \wj “Spectābam,”\wj* inquit, \wj “Satanam fulguris rītū lāpsum dē caelō.\wj*
+\v 19 \x - \xo 10:19 \xt Marc. 16:18.|link-href="MRK 16:18"\xt*\x*\wj Equidem vōbīs potestātem dō serpentēs scorpiōsque calcandī et contrā omnēs hostis vīrēs, ita ut nihil vōs laesūrum sit.\wj*
+\v 20 \wj Vērum eō nē gaudēte, quod vōbīs subiciuntur spīritūs, sed eō potius gaudēte, quod nōmina vestra scrīpta sunt in caelīs.”\wj*
+\s3 Dīvīna nōrunt parvulī
+\p
+\v 21 \x - \xo 10:21 \xt Matt. 11:25.|link-href="MAT 11:25"\xt*\x*Eā ipsā hōrā exsultāvit spīritū Iēsus dīxitque: \wj “Agō tibi grātiās, Pater, caelī terraeque Domine, quod haec sapientēs prūdentēsque cēlāverīs et īnfantibus patefēcerīs; idque, ō Pater, quoniam sīc tibi placitum est.\wj*
+\p
+\v 22 \wj “Omnia mihi trādita sunt ā Patre meō; neque quisquam nōvit quis sit Fīlius nisi Pater, aut quis sit Pater nisi Fīlius et cui voluerit Fīlius patefacere.”\wj*
+\p
+\v 23 \x - \xo 10:23 \xt Matt. 13:16.|link-href="MAT 13:16"\xt*\x*Tum seorsum ad discipulōs conversus: \wj “Fēlīcēs,”\wj* inquit, \wj “oculī quī aspiciunt quae vōs aspicitis.\wj*
+\v 24 \wj Scītōte enim multōs vātēs atque rēgēs voluisse vidēre quae vōs aspicitis neque vīdisse, et audīre quae audītis nec audīvisse.”\wj*
+\s3 Vītae via
+\p
+\v 25 \x - \xo 10:25 \xt Matt. 22:35.|link-href="MAT 22:35"\xt* \xt Marc. 12:28.|link-href="MRK 12:28"\xt*\x*Hīc surrēxit quīdam lēgisperītus, quī eum huiusmodī verbīs temptāvit: “Magister, quid faciendō sempiternam vītam cōnsequar?”
+\p
+\v 26 Cui ille: \wj “In lēge quid scrīptum est?”\wj* inquit. \wj “Quōmodo legis?”\wj*
+\p
+\v 27 \x - \xo 10:27 \xt Deuter. 6:4.|link-href="DEU 6:4"\xt* \xt Levit. 19:18.|link-href="LEV 19:18"\xt*\x*Et ille respondēns: “Dominum Deum tuum,” inquit, “tōtō corde, tōtō animō, tōtīs vīribus tōtāque mente amātō, itemque proximum tuum perinde ac tē ipsum.”
+\p
+\v 28 \wj “Rēctē respondistī,”\wj* inquit eī. \wj “Id facitō, et vīvēs.”\wj*
+\p
+\v 29 At ille sē ipsum commendāre volēns dīxit Iēsū: “Ecquis est meus proximus?”
+\s3 Quis sit cuiusque proximus
+\p
+\v 30 Tum Iēsus ita subiēcit: \wj “Homō quīdam Hierosolymā ad Hierichūntem dēscendēns in latrōnēs incidit, quī eum dēspoliārunt īnflīctīsque vulneribus discessērunt, eō sēminece relictō.\wj*
+\v 31 \wj Forte fortūnā sacerdōs quīdam, quī dēscendēbat per eam viam, illum ut vīdit, praeteriit.\wj*
+\v 32 \wj Similiter et Lēvīta ad eum locum dēlātus, ubi vēnit vīditque, praeteriit.\wj*
+\v 33 \wj Samarītānus vērō quīdam iter faciēns vēnit ad eum, eōque vīsō misertus accessit,\wj*
+\v 34 \wj et eius vulnera oleō vīnōque perfūsa obligāvit, et eum iūmentō suō impositum dūxit in dēversōrium eiusque cūram ēgit,\wj*
+\v 35 \wj et postrīdiē dīgressūrus dēprōmpsit duōs dēnāriōs et caupōnī dedit, eīque mandāvit ut eius cūram habēret: sēsē, quidquid ille īnsuper īnsūmpsisset, eī in suō reditū esse solūtūrum.\wj*
+\p
+\v 36 \wj “Quis igitur hōrum trium tibi vidētur proximus illīus fuisse quī in latrōnēs inciderat?”\wj*
+\p
+\v 37 Et ille: “Quī eī misericordiam tribuit,” inquit.
+\p
+Tum Iēsus: \wj “Ī,”\wj* inquit, \wj “et tū facitō similiter.”\wj*
+\p
+\v 38 Accidit autem ut eīs iter facientibus ingrederētur in quendam vīcum; et mulier quaedam nōmine Martha eum domī suae accēpit.
+\v 39 Huic soror erat nōmine Maria, quae ad Iēsū pedēs assidēns audiēbat eius ōrātiōnem.
+\v 40 Martha vērō, quae tantō ministeriō distraherētur, sīc dīcere īnstitit: “Domine, hoccine nōn cūrās, quod mea soror sōlam mē ministrāre sinit? Dīc igitur eī ut mē adiuvet.”
+\s3 Martha
+\p
+\v 41 Cui Iēsus respondēns: \wj “Martha, Martha,”\wj* inquit, \wj “tū dē multīs sollicita turbāris, et ūnō est opus.\wj*
+\v 42 \wj Maria bonam condiciōnem ēlēgit, quae quidem ab eā nōn auferētur.”\wj*
+\c 11
+\cd Ōrātiō Chrīstī. Petendum, quaerendum. Collātiōnēs dē amīcō, dē patre. Calumniae repulsae in Iēsum, dē Beelzebubō. \x - \xo 11:0 \xt Matth. 6:9.|link-href="MAT 6:9"\xt*\x*Spīritus impūrus, vagus. Quī vērē beātī. Lucerna. Manūs illōtae. Hypocritārum ingenia.
+\s3 Dē ōrandō
+\p
+\v 1 Cum autem quōdam in locō ōrāret, postquam dēsiit, dīxit eī quīdam eius discipulōrum: “Domine, docē nōs ōrāre, ut et Iōhannēs docuit suōs discipulōs.”
+\p
+\v 2 Et ille: \wj “Cum ōrābitis,”\wj* inquit eīs, \wj “dīcitōte:\wj*
+\q1 \wj “‘Pater noster, quī es in caelīs,\wj*
+\q1 \wj sānctē colātur nōmen tuum.\wj*
+\q1 \wj Veniat rēgnum tuum.\wj*
+\q1 \wj Fīat voluntās tua,\wj*
+\q2 \wj ut in caelō, sīc et in terrā.\wj*
+\q1 \v 3 \wj Vīctum nostrum alimentārium dā nōbīs cottīdiē,\wj*
+\q1 \v 4 \wj et remitte nōbīs peccāta nostra,\wj*
+\q2 \wj quandoquidem ipsī remittimus omnibus quī nōbīs dēbent;\wj*
+\q1 \wj nēve nōs in temptātiōnem addūcitō,\wj*
+\q2 \wj sed ā Malō tuēre.’”\wj*
+\p
+\v 5 Tum illud eīs dīxit: \wj “Sī quis vestrum habeat amīcum quem mediā nocte adeat eīque dīcat: ‘Amīce, dā mihi mūtuō trēs pānēs,\wj*
+\v 6 \wj etenim vēnit ad mē amīcus meus ex viā, cui quid appōnam nōn habeō,’\wj*
+\v 7 \wj atque ille intus ita respondeat: ‘Nōlī mihi molestiam exhibēre; iam clausa iānua est, et puerī meī mēcum in lectō sunt; nōn possum surgere et tibi dare.’ Sī ille pulsāre persevērāverit,\wj*
+\v 8 \x - \xo 11:8 \xt Ioh. 16:24.|link-href="JHN 16:24"\xt* \xt Matth. 7:7.|link-href="MAT 7:7"\xt* \xt Marc. 11:24.|link-href="MRK 11:24"\xt* \xt Ioh. 14:13.|link-href="JHN 14:13"\xt* \xt Iacob. 1:6.|link-href="JAS 1:6"\xt*\x*\wj mihi crēdite, etsī nōn surget ad eī dandum, quia sit eius amīcus, at certē propter eius importūnitātem surget eīque tot dabit quot ille egēbit.\wj*
+\p
+\v 9 \wj “Ego quoque vōbīs dīcō: petite, et dabitur vōbīs; quaerite, et inveniētis; pulsāte, et vōbīs aperiētur.\wj*
+\v 10 \wj Quisquis enim petit, adipīscitur; et quī quaerit, invenit; et pulsantī aperītur.\wj*
+\p
+\v 11 \wj “Quis autem vestrum est quī pater poscentī fīliō pānem det lapidem, aut poscentī piscem det prō pisce anguem,\wj*
+\v 12 \wj aut sī ōvum petat, det eī scorpium?\wj*
+\v 13 \wj Quod sī vōs, quī malī estis, scītis bona dōna dare vestrīs līberīs, quantō magis Pater caelestis dabit Sānctum Spīritum petentibus ā sē?”\wj*
+\p
+\v 14 Ēiciēbat autem aliquandō daemonium, quod erat mūtum; quō daemoniō ēgressō, locūtus est mūtus, id quod vulgō mīrātī sunt.
+\v 15 \x - \xo 11:15 \xt Matt. 9:34.|link-href="MAT 9:34"\xt*\x*At eōrum quīdam dīcēbant eum per Beelzebubum, daemoniōrum prīncipem, ēicere daemonia.
+\v 16 Aliī temptandī grātiā signum ab eō petēbant dē caelō.
+\s3 Discordia mala
+\p
+\v 17 Quōrum ipse cōgitātiōnēs intellegēns dīxit eīs: \wj “Omne rēgnum ā sē ipsō dissidēns vāstātur, et domus super domum cadit.\wj*
+\v 18 \wj Quod sī Satanās ā sē ipsō dissidēret, quō pactō stāret eius rēgnum, ut vōs mē dīcātis per Beelzebubum ēicere daemonia?\wj*
+\v 19 \wj Quod sī ego per Beelzebubum ēiciō daemonia, vestrī generis hominēs per quem ēiciunt? Itaque erunt ipsī vestrī iūdicēs.\wj*
+\v 20 \wj Sīn ego dīvīnō digitō ēiciō daemonia, ergō vēnit ad vōs dīvīnum rēgnum.\wj*
+\p
+\v 21 \wj “Cum quis fortis armātus suum ātrium custōdit, salvae sunt eius facultātēs.\wj*
+\v 22 \wj Sed sī quis eō fortior eum adortus vīcerit, eius et arma quibus cōnfīdēbat aufert et spolia distribuit.\wj*
+\p
+\v 23 \wj “Quī mēcum nōn est, contrā mē est; et quī mēcum nōn congerit, dissipat.\wj*
+\p
+\v 24 \wj “Dum impūrus spīritus exiit ex aliquō homine, sitīculōsa loca peragrat, requiētem quaerēns. Eam postquam nōn invēnit, statuit domum suam redīre, unde exierat.\wj*
+\v 25 \wj Deinde ubi vēnit et eam versam ōrnātamque offendit,\wj*
+\v 26 \wj arcessit septem aliōs spīritūs dēteriōrēs sē, quī illūc ingressī ibi manent; atque ita fit hominis illīus condiciō posterior priōre dēterior.”\wj*
+\p
+\v 27 Eō haec dīcente, mulier quaedam ex turbā sublātā vōce dīxit eī: “Beātus venter quī tē portāvit, et ūbera quae sūxistī!”
+\s3 Beātus quis
+\p
+\v 28 \x - \xo 11:28 \xt Matt. 12:39.|link-href="MAT 12:39"\xt*\x*At ille: \wj “Immō,”\wj* inquit, \wj “beātī quī dīvīnum sermōnem et audiunt et cōnservant.”\wj*
+\p
+\v 29 \x - \xo 11:29 \xt Iōnae 2:1.|link-href="JON 2:1"\xt*\x*Vulgō autem coeunte, sīc īnfit: \wj “Haec nātiō mala est; signum quaerit, et nūllum eī signum dabitur nisi signum Iōnae vātis.\wj*
+\s3 Iōnae signum
+\m
+\v 30 \wj “Ut enim fuit Iōnās signum Ninivītīs, sīc erit etiam Fīlius hominis huic nātiōnī.\wj*
+\s3 Austrī rēgīna
+\m
+\v 31 \x - \xo 11:31 \xt 3 Reg. 10:1.|link-href="1KI 10:1"\xt* \xt 2 Par. 9:1.|link-href="2CH 9:1"\xt*\x*\wj “Austrī rēgīna surget in iūdiciō cum huius nātiōnis hominibus eōsque damnābit, quod ex ultimīs terrīs vēnerit audītum Solomōnis sapientiam, cum hic sit Solomōne praestantior.\wj*
+\s3 Ninivītae
+\m
+\v 32 \x - \xo 11:32 \xt Iōnae 3:5.|link-href="JON 3:5"\xt*\x*\x - \xo 11:32 \xt Matth. 5:15.|link-href="MAT 5:15"\xt* \xt Marc. 4:21.|link-href="MRK 4:21"\xt* \xt Suprā 8:16.|link-href="LUK 8:16"\xt*\x*\wj “Hominēs Ninivītae surgent in iūdiciō cum hāc nātiōne eamque damnābunt, quod ad Iōnae praecōnium mōrēs suōs corrēxerint, cum hic sit Iōnā praestantior.\wj*
+\p
+\v 33 \x - \xo 11:33 \xt Matth. 6:22.|link-href="MAT 6:22"\xt*\x*\wj “Nēmō accēnsam lucernam in occultō pōnit aut sub modiō, sed in candēlābrō, ut intrantēs lūmen aspiciant.\wj*
+\v 34 \wj Lucerna corporis est oculus. Quod sī tuus oculus sincērus est, etiam tōtum corpus tuum lūcidum est; sīn improbus est, tuum quoque corpus tenebricōsum est.\wj*
+\v 35 \wj Vidē ergō nē quod in tē lūmen est, tenebrae sint.\wj*
+\v 36 \wj Quod sī tuum corpus tōtum erit lūcidum, et ita lūcidum, ut nūllam tenebricōsī partem habeat, perinde erit ac sī tē fulgōre lucerna collūstret.”\wj*
+\p
+\v 37 Haec locūtum rogāvit Pharisaeus quīdam ut apud sē prandēret. Et ille ingressus accubuit.
+\v 38 Et Pharisaeus mīrātus est, vidēns eum nōn prius ante prandium lāvisse.
+\p
+\v 39 \x - \xo 11:39 \xt Matt. 23:25.|link-href="MAT 23:25"\xt*\x*Et Dominus dīxit eī: \wj “Nunc vōs, Pharisaeī, exteriōrem pōculī catīnīque partem pūrgātis, cum interiōra vestra rapīnae sint et malitiae plēna.\wj*
+\v 40 \wj Dēmentēs, quasi vērō nōn īdem quī exteriōra fēcit, etiam interiōra fēcerit.\wj*
+\v 41 \wj Facite modo benignē ex iīs quae suppetunt; ita fīet ut vōbīs omnia munda sint.\wj*
+\s3 Vae Pharisaeīs
+\p
+\v 42 \wj “Sed vae vōbīs Pharisaeīs, quī mentam, rūtam, dēnique omne olus decimātis, et aequitātem Deīque amōrem praetermittitis! Dēbēbant et haec fierī et illa nōn omittī.\wj*
+\p
+\v 43 \x - \xo 11:43 \xt Matth. 23:6.|link-href="MAT 23:6"\xt* \xt Marc. 12:38.|link-href="MRK 12:38"\xt* \xt Īnfrā 20:46.|link-href="LUK 20:46"\xt*\x*\wj “Vae vōbīs Pharisaeīs, quī prīmum sedendī locum in collēgiīs et salūtātiōnēs in forīs amātis!\wj*
+\p
+\v 44 \wj “Vae vōbīs, scrībae et Pharisaeī persōnātī, quī perinde estis atque abdita sepulcra, super quae īnscientēs gradiuntur hominēs!”\wj*
+\p
+\v 45 Tum sīc eum allocūtus est quīdam lēgisperītus: “Magister, ista dīcēns nōbīs quoque facis iniūriam.”
+\p
+\v 46 At ille: \wj “Et vōbīs lēgisperītīs,”\wj* inquit, \wj “vae, quī aliōs gravissimīs onerātis oneribus, quae onera vōs nē ūnō quidem digitō attingitis!\wj*
+\p
+\v 47 \wj “Vae vōbīs, quod vātum monumenta exstruitis, cum vestrī maiōrēs eōs interfēcerint!\wj*
+\v 48 \wj Ergō vōbīs maiōrum vestrōrum facta placēre testāminī, dum, quōs illī perēmērunt, eōrum vōs monumenta exstruitis.\wj*
+\v 49 \wj Itaque dīvīna Sapientia sīc fāta est: ‘Mittam ad eōs vātēs et lēgātōs, quōs partim interficient, partim persequentur,\wj*
+\v 50 \wj ut dē hāc nātiōne supplicium sūmātur sanguinis omnium vātum, ab orbe conditō effūsī,\wj*
+\v 51 \x - \xo 11:51 \xt Genes. 4:11.|link-href="GEN 4:11"\xt*\x*\x - \xo 11:51 \xt 2 Par. 24:22.|link-href="2CH 24:22"\xt*\x*\wj ab Abēlis sanguine usque ad Zacharīae sanguinem, quī\wj* \f a \fr 11:51 \ft Āra erat ante aedem.\f*\wj inter āram et aedem perēmptus est.’ Ita est, inquam vōbīs, sūmentur dē hāc nātiōne poenae.\wj*
+\p
+\v 52 \wj “Vae vōbīs lēgisperītīs, quī scientiae clāvem abstulistis, nec ipsī intrāstis, et intrantēs impedīvistis!”\wj*
+\p
+\v 53 Haec eō ad illōs dīcente, coepērunt lēgisperītī et Pharisaeī ācriter īnstāre et eius ōrātiōnem multīs ratiōnibus īnsidiōsē captāre,
+\v 54 cōnantēs aliquid ex eius ōre aucupārī, quō eum crīminārentur.
+\c 12
+\esb
+\p Pharisaeōrum fermentum. Quis nōbīs timendus. Deī dē suīs cūra. Quōs Iēsus tandem agnōscet. Cui nōn ignōscētur umquam. Doctor Spīritus Sānctus. Avārī cōnsilium vānum. Deī dē nōbīs prōvidentia. Thēsaurus ubi statuendus. Servus malus percussor. Sciēns, imprūdēns. Ignis ā Chrīstō. Orbis dissidia.
+\esbe
+\p
+\v 1 Intereā cum tot vulgī mīlia convēnissent, ut inter sē opprimerent, coepit ille sīc ad suōs discipulōs verba facere: \wj “Imprīmīs cavēte vōbīs ā Pharisaeōrum fermentō, hoc est simulātiōne.\wj*
+\s3 Omnia patefīent
+\m
+\v 2 \x - \xo 12:2 \xt Matt. 16:5.|link-href="MAT 16:5"\xt* \xt Marc. 8:14.|link-href="MRK 8:14"\xt*\x*\wj “Nihil enim tam tēctum est quod nōn sit dētegendum, neque tam occultum quod nōn sit cognōscendum.\wj*
+\v 3 \x - \xo 12:3 \xt Matt. 10:28.|link-href="MAT 10:28"\xt* \xt Marc. 4:22.|link-href="MRK 4:22"\xt*\x*\wj Itaque quidquid in tenebrīs dīxeritis, id in lūce audiētur; et quod in aurem in penetrālibus locūtī fueritis, id in tēctīs praedicābitur.\wj*\f + \fr 12:3 \fl Indicātīvus prō coniūnctīvō \fq Quidquid in tenebrīs dīxeritis. \ft εἴπατε praeteritum indicātīvī, prō futūrō coniūnctīvī, mōre Hebraeōrum, quī coniūnctīvō carent et prō eō ūtuntur indicātīvō, ut in \+xt Genes. 4|link-href="GEN 4"\+xt* indicāvimus.\f*
+\s3 Quis sit timendus
+\p
+\v 4 \wj “Hoc autem vōbīs amīcīs meīs dīcō: nē eōs timēte quī corpus quidem interficiunt, sed deinde quid amplius faciant nōn habent.\wj*
+\v 5 \wj Sed vōbīs dēmōnstrābō quem timeātis. Timēte eum quī, postquam interfēcit, potestātem habet in gehennam coniciendī; hunc, inquam, timēte.\wj*
+\s3 Abicienda sollicitūdō
+\m
+\v 6 \wj “Cum vēneant quīnque passerculī duōbus assāriīs, tamen eōrum nūllus in oblīviōne est apud Deum.\wj*
+\v 7 \wj At vestrum etiam capitis capillī sunt omnēs numerātī. Quārē nē timēte; longē passerēs antecellitis.\wj*
+\p
+\v 8 \wj “Illud quidem sīc habētōte: quisquis mē apud hominēs agnōverit, hunc vicissim agnōscet Fīlius hominis apud dīvīnōs angelōs.\wj*
+\v 9 \x - \xo 12:9 \xt Matt. 10:32.|link-href="MAT 10:32"\xt* \xt Marc. 8:38.|link-href="MRK 8:38"\xt*\x*\wj Quī vērō mē apud hominēs abnegāverit, abnegābitur apud dīvīnōs angelōs.\wj*
+\v 10 \wj Et quisquis aliquid adversus Fīlium hominis dīxerit, ignōscētur eī; sed eī quī Sānctō Spīrituī maledīxerit, nōn ignōscētur.\wj*
+\p
+\v 11 \x - \xo 12:11 \xt Matt. 10:19.|link-href="MAT 10:19"\xt* \xt Marc. 12:12.|link-href="MRK 12:12"\xt*\x*\wj “Cum autem in collēgia et ad magistrātūs potestātēsque sistēminī, nē sollicitī estōte quōmodo aut quid respondeātis aut dīcātis.\wj*
+\v 12 \wj Sānctus enim Spīritus docēbit vōs eādem hōrā quae dīcenda sint.”\wj*
+\p
+\v 13 Dīxit autem eī quīdam ex turbā: “Magister, iubē meō frātrī ut mēcum hērēditātem partiātur.”
+\p
+\v 14 Cui ille: \wj “Homō,”\wj* inquit, \wj “quis mē vōbīs iūdicem aut dīvīsōrem cōnstituit?”\wj*
+\s3 In avārōs
+\m
+\v 15 Deinde illōs alloquēns: \wj “Vidēte ut avāritiam caveātis. Nōn enim in eō cuiusque vīta sita est, sī facultātibus abundet.”\wj*
+\p
+\v 16 Tum eīs huiusmodī similitūdinem dīxit: \wj “Quīdam dīves homō, cum eius fundus abundē extulisset,\wj*
+\v 17 \wj sīc sēcum ipse cōgitābat: ‘Quid agam, cum nōn habeam quō meās frūgēs congeram?’\wj*
+\p
+\v 18 \wj “‘Hoc agam,’ inquit, ‘horrea mea dīruam et maiōra cōnstruam, eōque omnēs meōs prōventūs et bona congeram,\wj*
+\v 19 \x - \xo 12:19 \xt Eccles. 11.|link-href="SIR 11"\xt*\x*\wj atque ita animae meae dīcam: “Anima, habēs multa bona in multōs annōs condita; requiēsce, comede, bibe, indulgē voluptātī.”’\wj*
+\p
+\v 20 \wj “At Deus sīc eum interpellāvit: ‘Ō dēmēns! Hāc nocte reposcētur ā tē anima tua; quae vērō parāstī, cuius erunt?’\wj*\f + \fr 12:20 \fq Quae vērō parāstī, cuius erunt? \ft τίνι ἔσται, Hebraismus est, prō τίνος ἔσται, למי יהיו. Nam apud Hebraeōs littera \fl Datīvus prō genetīvō \ft ל nōn sōlum datīvī, sed etiam genetīvī articulus est.\f*
+\p
+\v 21 \wj “Sīc accidit eī quī sibi ipsī congerit\wj* \f b \fr 12:21 \ft Nōn habet in suīs dīvitiīs Deī ratiōnem.\f*\wj neque Deō dīves est.”\wj*
+\p
+\v 22 \x - \xo 12:22 \xt Matth. 6:25.|link-href="MAT 6:25"\xt* \xt 1 Petr. 5:7.|link-href="1PE 5:7"\xt* \xt Psal. 55:22.|link-href="PSA 55:22"\xt*\x*\wj “Hanc ob rem vōbīs ita dīcō,”\wj* inquit suīs discipulīs, \wj “nē sollicitī este dē vītā vestrā quid comēsūrī, neque dē corpore quid indūtūrī sītis.\wj*
+\v 23 \wj Vīta plūs est quam alimentum, et corpus quam indūmentum.\wj*
+\v 24 \wj Contemplāminī corvōs, quī neque serunt neque metunt neque cellam aut horreum habent, tamen eōs nūtrit Deus. Quantō vōs volucribus praestātis!\wj*
+\v 25 \wj Quis autem vestrum suā cūrā possit suam statūram augēre ūnō cubitō?\wj*
+\v 26 \wj Quod sī nē minima quidem potestis, quid dē cēterīs sollicitāminī?\wj*
+\p
+\v 27 \wj “Contemplāminī līlia ut crēscant, cum neque labōrent neque neant. Atquī scītōte nē Solomōnem quidem in suō tantō splendōre vestīrī solitum ut eōrum quodlibet.\wj*
+\v 28 \wj Quod sī herbam, quae hodiē est in agrō et crās in clībanum conicitur, tamen Deus ita vestit, quantō magis vōs, ō parum fīdentēs?\wj*
+\v 29 \wj Vōs igitur nē requīrite quid ēsūrī bibitūrīve sītis, nēve pendēte.\wj*\f + \fr 12:29 \fq Nēve pendēte. \ft μετεωρίζεσθαι est ‘sublīmem esse,’ ut sunt nūbēs et volantēs avēs. Iam quae sunt in sublīmī, ea \fl μετεωρίζεσθαι \ft nūllō firmō solō et fundāmentō nīxa nūtant et agitantur; hinc fit ut id verbum ‘dubitāre’ et ‘incertum atque ānxium esse’ significet, quō sēnsū Latīnī ‘pendēre’ propriē dīcunt. In eādem nōtiōne dīxit Dēmosthenēs ἄνω καθῆσθαι, in ōrātiōne Dē corōnā.\f*
+\v 30 \wj Haec enim omnia mundī gentēs requīrunt, quae vōbīs opus esse scit Pater vester.\wj*
+\v 31 \wj Sed quaerite Deī rēgnum, et haec omnia vōbīs addentur.\wj*
+\p
+\v 32 \wj “Nē formīdāte, ō parvum ovīle, nam vīsum est Patrī vestrō vōbīs dare rēgnum.\wj*
+\v 33 \x - \xo 12:33 \xt Matth. 6:20.|link-href="MAT 6:20"\xt*\x*\wj Vēndite facultātēs vestrās et egentibus largīminī. Facite vōbīs crumēnās quae nōn veterāscant, thēsaurum inexhaustum in caelīs, quō neque fūr accēdit neque tinea corrumpit.\wj*
+\v 34 \wj Nam ubi est thēsaurus vester, ibi etiam erit vester animus.\wj*
+\p
+\v 35 \wj “Sint vōbīs latera succīncta et ārdentēs lucernae.\wj*
+\s3 Vigilandum
+\m
+\v 36 \wj “Similēsque hominibus este dominum suum exspectantibus quandō discēdet ā nūptiīs, ut, simulac vēnerit ac pulsāverit, eī aperiant.\wj*
+\v 37 \wj Fēlīcēs illī servī quōs, cum vēnerit dominus, invēnerit vigilantēs. Mihi crēdite, accinget sē eōsque accumbere iubēbit et eīs ministrātum veniet.\wj*
+\v 38 \wj Quod sī, seu secundā seu tertiā vēnerit vigiliā, idem invēnerit, fēlīcēs sunt illī servī.\wj*
+\v 39 \x - \xo 12:39 \xt Mat. 24:43.|link-href="MAT 24:43"\xt* \xt Marc. 13:42.|link-href="MRK 13:35"\xt*\x*\wj Illud autem scītōte: sī scīret paterfamiliās quā hōrā fūr ventūrus esset, vigilātūrum esse neque domum suam perfodī passūrum.\wj*
+\v 40 \wj Vōs igitur este parātī, nam quā hōrā nōn putātis, Fīlius hominis ventūrus est.”\wj*
+\p
+\v 41 Tum Petrus: “Domine,” inquit eī, “ad nōsne similitūdinem istam dīcis, an etiam ad omnēs?”
+\s3 Bonus dispēnsātor
+\p
+\v 42 Et Dominus: \wj “Sī quis est fidēlis dispēnsātor et prūdēns,”\wj* inquit, \wj “quem praefēcerit erus suae familiae, ut eī suō tempore dēmēnsum praebeat,\wj*
+\v 43 \wj beātus est ille servus quem, cum vēnerit eius erus, invēnerit officium suum facientem.\wj*
+\v 44 \wj Mihi certō crēdite, eum suīs omnibus facultātibus praeficiet.\wj*
+\s3 Servus nēquam
+\m
+\v 45 \wj “Sīn cōgitāverit servus ille cum animō suō erum suum diū nōn venīre, coeperitque famulōs et famulās pulsāre epulārīque et pōtāre et inēbriārī,\wj*
+\v 46 \wj veniet erus illīus servī inexspectātō eī diē ignōtāque hōrā, eumque dissecābit et in īnfidēlium numerō habēbit.\wj*
+\p
+\v 47 \wj “Is vērō servus quī, cum erī suī voluntātem scīret, nōn mandāta fēcerit nec eius voluntātī pāruerit, gravius vāpulābit.\wj*
+\v 48 \wj Quī vērō nescīverit et plāgīs digna fēcerit, levius vāpulābit. Ac cuicumque multum trāditum fuerit, ab eō multum exigētur; et quantō cuique plūs commissum fuerit, tantō plūs ab eō reposcētur.\wj*
+\p
+\v 49 \wj “Ignem vēnī iniectum in terram, quī sī iam incēnsus est,\wj* \f b \fr 12:49 \ft Nihil tam cupiō quam ut ārdeat.\f*\wj quid volō?\wj*
+\v 50 \wj Baptismate baptizandus sum, quod dum absolvātur, vehementer angor.\wj*\f + \fr 12:50 \fl πῶς \fq Vehementer angor. \ft πῶς ā מה nōn semper interrogantis est (ut etiam alibī dē מי et הלא docuimus), sed etiam sine interrogātiōne augentis, ut Latīnē ‘quam,’ ut \+xt Proverb. 16|link-href="PRO 16"\+xt* מה טוב, ‘multō melius,’ et alibī saepe. Atque eōdem modō ūtuntur πῶς etiam auctōrēs profānī.\f*
+\v 51 \x - \xo 12:51 \xt Matt. 10:34.|link-href="MAT 10:34"\xt*\x*\wj An mē ad pācem in terrīs conciliandam vēnisse arbitrāminī? Nēquāquam, inquam vōbīs, sed potius discordiam.\wj*
+\v 52 \wj Erunt enim deinceps quīnque in ūnā domō dissidentēs, trēs ā duōbus et duo ā tribus.\wj*
+\v 53 \wj Dissidēbit pater ā fīliō et ā patre fīlius, māter ā fīliā et ā mātre fīlia, socrus ā nurū suā et ā socrū nurus.”\wj*
+\s3 Ex praesentibus praesāgienda sunt futūra
+\p
+\v 54 Deinde ad vulgus: \wj “Dum vidētis,”\wj* inquit, \wj “exorientem ab occāsū nūbem, continuō dīcitis adventāre pluviam, atque ita fit;\wj*
+\v 55 \x - \xo 12:55 \xt Matt. 16:2.|link-href="MAT 16:2"\xt*\x*\wj et dum spīrantem Austrum, dīcitis aestum futūrum, id quod fit.\wj*
+\v 56 \wj Fictī hominēs, terrae caelīque faciem discernere scītis; tempus hoc quī fit ut nōn discernātis?\wj*
+\p
+\v 57 \wj “Aut cūr ex vōbīs ipsīs nōn iūdicātis ex aequō?\wj*\f + \fr 12:57 \fq Cūr ex vōbīs ipsīs nōn iūdicātis ex aequō? \ft Cūr nōn vōs ipsōs imitāminī, et quam in hūmānīs lītibus adhibētis prūdentiam, eādem in dīvīnīs ūtiminī? Solētis cum adversāriō potius compōnere quam ad iūdicem venīre, quī sevērius sit iūdicātūrus. Cum igitur vidēre possītis ex hīs quae fīunt, īnstāre Deī iūdicium, cūr nōn redītis ad frūgem, dum licet? Nam ad iūdicem cum ventum erit, sēra erit paenitentia. Quod autem dīcit, “Dā operam,” nōn praecipit quōmodo sit in lītibus agendum; nam eā in rē satis sapiunt hominēs. Sīcut cum \+xt Matth. 23|link-href="MAT 23"\+xt* dīcit: “Pharisaee caece, pūrgā prius interiōra pōculī et scutellae, ut eōrum exteriōra quoque pūra sint,” nōn docet quōmodo lavanda sint pōcula, nam id satis sciēbant illī; sed perinde est ac sī dīcat: “Ut quī calicem exterius, nōn interius pūrgat, ineptē facit, ita vōs praeposterē facitis, quī in parvīs religiōsī, in magnīs estis dissolūtī.” Sīc hōc locō Chrīstus docet quod fit in lītibus, id faciendum esse in rēgnī caelestis negōtiō; sed id per imperātīvum brevius docet.\f*
+\v 58 \x - \xo 12:58 \xt Matt. 5:25.|link-href="MAT 5:25"\xt*\x*\wj Cum enim ūnā cum adversāriō tuō magistrātum adīs, dā operam in viā ut ab eō līberēris, nē tē et ille ad iūdicem pertrahat et iūdex līctōrī trādat et līctor det in custōdiam.\wj*
+\v 59 \wj Mihi crēde, nōn exībis inde quīn ultimum etiam terūncium solverīs.”\wj*
+\c 13
+\esb
+\p Galilaeī per Pīlātum caesī, dēfēnsī ā Chrīstō. Exemplum fīcūs in vīneā, abscindendae. Cūrāta mulier. Persōnātī dē sabbatō reiectī. Rēgnum Deī quibus simile sit rēbus, nempe sināpī, fermentō, angustia salūtis, aliēnī servandī. Vulpēs Hērōdēs. Minae in Hierosolymam.
+\esbe
+\s3 Sontēs perībunt
+\p
+\v 1 Adfuērunt autem quīdam eōdem tempore, quī eī dē Galilaeīs nūntiārunt, quōrum sanguinem Pīlātus cum eōrum sacrificiīs miscuerat.
+\v 2 Quibus Iēsus in haec verba respondit: \wj “An putātis Galilaeōs illōs omnium fuisse Galilaeōrum improbissimōs, quod tālia passī sint?\wj*
+\v 3 \wj Nēquāquam, inquam vōbīs. Sed vōs, nisi ad frūgem redieritis, omnēs similiter perībitis.\wj*
+\v 4 \wj Item illōs duodēvīgintī, quōs dēlāpsa turris in Silōā interfēcit, an fuisse putātis omnium Hierosolymītānōrum nocentissimōs?\wj*
+\v 5 \wj Nēquāquam, inquam vōbīs. Sed vōs, nisi ad frūgem redieritis, omnēs similiter perībitis.”\wj*
+\s3 Īnfrūctuōsa arbor excīdenda
+\p
+\v 6 Dīxit item hoc exemplum: \wj “Fīcum habēbat quīdam in vīneā suā satam, ex quā fīcū frūctum petītum vēnit nec invēnit.\wj*
+\v 7 \wj Itaque dīxit vīnitōrī: ‘Ego iam per trēs annōs frūctum ex hāc fīcū petītum veniō, nec tamen inveniō. Abscinde eam. Quōrsum terram inūtiliter occupat?’\wj*
+\p
+\v 8 \wj “Cui ille: ‘Domine,’ inquit respondēns, ‘sine eam etiam hunc annum, dum ego eam ablaqueem atque stercorem,\wj*
+\v 9 \wj sī forte frūctum ēdat. Sīn minus, tū eam posteā abscindēs.’”\wj*\f + \fr 13:9 \fq Sī forte frūctum ēdat. Sīn minus. \ft Graecē est ad verbum: “Et sī quidem frūctum ēdiderit, sīn minus”; eadem prōrsus, sed curta sententia, sīc tamen ut in eā facile aliquid tacitum intellegās, ‘Rēctē est’ aut (ut Catō loquitur) ‘optimē est’. Tālis est apud Platōnem librō Dē lēgibus nōnō: καὶ ἐὰν μέν σοι δρῶντι ταῦτα λωφᾷ τι τὸ νόσημα. εἰ δὲ μὴ, καλλίω θάνατον σκεψάμενος, ἀπαλλάττου τοῦ βίου. “Et sī quidem tibi haec facientī nōnnihil mītigābitur morbus; sīn minus, ēlige meliōrem mortem et ex vītā discēde.” Sed dē hōc loquendī modō plūra scrīpsit Budaeus in Pandect.\f*
+\s3 Mulier dēbilis sānātur
+\p
+\v 10 Docēbat autem aliquandō in quōdam collēgiō sabbatīs,
+\v 11 et aderat quaedam mulier spīritum habēns dēbilitātis iam annōs duodēvīgintī, eaque sīc incurva, ut sē ērigere prōrsus nōn posset.
+\v 12 Eam vīsam vocāvit Iēsus eīque dīxit: \wj “Mulier, solūta es ab īnfirmitāte tuā.”\wj*
+\v 13 Eīque manūs imposuit, atque illa prōtinus corrēcta Deō grātiās agēbat.
+\p
+\v 14 Hīc collēgiī magister, Iēsum sabbatō cūrāsse indignāns, hīs verbīs plēbem alloquitur: “Sex diēs sunt in quibus agī dēbet; in iīs igitur venīte, ut cūrēminī, nōn diē sabbatī.”
+\p
+\v 15 At Dominus sīc ad eum contrā locūtus est: \wj “Ō persōnāte, nōnne vestrum quisque sabbatō bovem asinumve suum solvit ā praesaepī et pōtum dūcit?\wj*
+\v 16 \wj Hanc vērō, quae sit Ābrahamō prōgnāta, quam vīnctam habuit Satanās annōs iam duodēvīgintī, nōn oportēbat ab hōc vinculō solvī diē sabbatī?”\wj*
+\p
+\v 17 Haec eō dīcente, pudēbat omnēs eius adversāriōs; at vulgus omne tot praeclārīs, quae ab eō fīēbant, rēbus laetābātur.
+\p
+\v 18 Dīcēbat item: \wj “Cui simile est dīvīnum rēgnum? Aut cui id assimilem?\wj*
+\s3 Grānum sināpis
+\m
+\v 19 \x - \xo 13:19 \xt Matt. 13:31.|link-href="MAT 13:31"\xt* \xt Marc. 4:31.|link-href="MRK 4:31"\xt*\x*\wj “Simile est grānō sināpis, quod sūmit homō et in hortum suum iacit, idque sīc crēscit, ut fīat arbor tanta, ut āeriae volucrēs in eius rāmīs nīdificent.”\wj*
+\s3 Fermentum
+\p
+\v 20 Itemque dīxit: \wj “Cui dīvīnum rēgnum assimilem?\wj*
+\v 21 \x - \xo 13:21 \xt Matt. 13:33.|link-href="MAT 13:33"\xt*\x*\wj Simile est fermentō, quod mulier sūmit et in farīnae sata tria recondit, dum tōta fermentētur.”\wj*
+\p
+\v 22 Igitur cum oppidātim vīcātimque vādēns docēret et ad Hierosolymam iter faceret,
+\v 23 quīdam sīc ex eō quaesīvit: “Domine, an paucī servandī sunt?”
+\s3 Paucī beātī
+\p
+\v 24 \x - \xo 13:24 \xt Matth. 7:13.|link-href="MAT 7:13"\xt*\x*Et ille: \wj “Contendite,”\wj* inquit eīs, \wj “intrāre per angustam portam. Nam multī (ut hoc sciātis) quī intrāre cōnābuntur nōn poterunt.\wj*
+\v 25 \x - \xo 13:25 \xt Matt. 26:2.|link-href="MAT 26:2"\xt*\x*\wj Postquam intrāverit paterfamiliās ōstiumque clauserit, et vōs forīs stāre et ōstium pulsāre coeperitis, dīcentēs: ‘Domine, Domine, aperī nōbīs,’ ille vōbīs ita respondēbit: ‘Nesciō vōs unde sītis.’\wj*\f + \fr 13:25 \fq Postquam intrāverit paterfamiliās. \ft In Graecō est ἐγερθῇ, ‘surrēxit’, sed parum quadrat; nōn enim dē iacente aut dormiente patrefamiliās loquitur, sed dē eō quī forīs intrat. Deinde quī surrēxit nōn claudit forēs, sed potius aperit, cum eae ante cubātum claudī soleant. Hīs dē causīs veterem secūtus sum interpretem, quī vertit ‘intrāverit’, unde lēgisse vidētur εἰσέλθῃ.\f*
+\p
+\v 26 \wj “Tum vōs ita dīcere īnsistētis: ‘Epulātī sumus cōram tē et bibimus, et tū in nostrīs platēīs docuistī.’\wj*
+\p
+\v 27 \wj “At ille: ‘Profectō nesciō vōs,’ inquiet, ‘unde sītis. Facessite ā mē, omnēs maleficī.’\wj*
+\p
+\v 28 \x - \xo 13:28 \xt Psal. 6:8.|link-href="PSA 6:8"\xt*\x*\x - \xo 13:28 \xt Matt. 7:23.|link-href="MAT 7:23"\xt* \xt 25:41.|link-href="MAT 25:41"\xt*\x*\wj “Illīc erit plōrātus strīdorque dentium, dum Ābrahamum, Isaacum et Iacōbum omnēsque vātēs in Deī rēgnō cōnspiciētis, vōs vērō forās ēicī.\wj*
+\v 29 \wj Venientque ab oriente et occidente et boreā et austrō, quī in dīvīnō rēgnō accumbant.\wj*
+\v 30 \x - \xo 13:30 \xt Matt. 19:30.|link-href="MAT 19:30"\xt* \xt 20:16.|link-href="MAT 20:16"\xt*\x*\wj Et quidem ultimī sunt quī prīmī erunt, et prīmī sunt quī erunt ultimī.”\wj*
+\s3 Hērōdēs vulpēs
+\p
+\v 31 \x - \xo 13:31 \xt Marc. 10:31.|link-href="MRK 10:31"\xt*\x*Eōdem diē Pharisaeī quīdam eum hīs verbīs convēnērunt: “Abī et hinc discēde, nam Hērōdēs vult interficere tē.”
+\p
+\v 32 Quibus ille: \wj “Īte,”\wj* inquit, \wj “dīcite istī vulpī mē daemonia ēiectūrum sānātiōnēsque perāctūrum esse hodiē et crās, tertiō autem diē perfectum īrī.\wj*
+\v 33 \wj Vērumtamen mihi hodiē et crās et tertiō diē ambulandum esse, quoniam nōn licet ūllum vātem extrā Hierosolymam perīre.\wj*
+\s3 Hierosolymae excidium praedīcitur
+\p
+\v 34 \wj “Hierosolyma, Hierosolyma, quae vātēs interficis et ad tē missōs lapidās, quotiēs voluī tuōs nātōs congregāre, quōmodo gallīna suum\wj* \f a \fr 13:34 \ft pullōs.\f*\wj nīdum sub ālās, neque voluistis!\wj*
+\v 35 \wj Scītōte futūrum esse ut vōbīs vestra domus dēserta relinquātur. Atque illud sīc habētōte: vōs nōn prius esse vīsūrōs mē quam tempus veniat quō dīcētis: ‘Bene sit venientī in nōmine Dominī.’”\wj*
+\c 14
+\cd Iēsus Pharisaeī convīva. Dē sabbatō disceptātiō. Modestia piōrum. Quī vocandī ad epulās. Ad convīvium vocātī miseriōrēs. Quis Chrīstī discipulus. Sāl īnfatuātum.
+\s3 Hydrōpicus sabbatō cūrātur
+\p
+\v 1 Cum autem in domum vēnisset cuiusdam Pharisaeōrum prīmāriī sabbatō ad cibum capiendum,
+\v 2 et illī eum observārent, adessetque tum homō quīdam hydrōpicus ante eum,
+\v 3 Iēsus lēgisperītōs et Pharisaeōs alloquēns quaesīvit an sabbatō cūrāre fās esset.
+\v 4 Atque illīs tacentibus, Iēsus illum prehendit sānāvitque et dīmīsit.
+\p
+\v 5 Illōsque sīc affātus est: \wj “Quis vestrum est quī, sī eius asinus aut bōs in puteum cadat, nōn eum prōtinus extrahat diē sabbatī?”\wj*
+\v 6 Ad haec illī eī contrā respondēre nōn potuērunt.
+\p
+\v 7 Dīxit item invītātīs exemplum (animadvertēns ut prīma accubandī loca dēligerent) eōs sīc alloquēns:
+\s3 Nōn appetendus honōs
+\m
+\v 8 \wj “Sī fueris ab aliquō vocātus ad nūptiās, nōlī accubāre prīmō locō, nē, sī quis honōrātior tē sit ab eō invītātus,\wj*
+\v 9 \wj veniat is quī et tē et illum vocāvit, tibique ut illī locum dēs iubeat, atque ita sit tibi ultimus locus cum pudōre occupandus.\wj*
+\v 10 \x - \xo 14:10 \xt Prov. 25:7.|link-href="PRO 25:7"\xt*\x*\wj Sed cum fueris invītātus, ī accubitum ultimō locō, ut, cum vēnerit quī tē invītāverit, dīcat tibi: ‘Amīce, ascende superius,’ id quod tibi erit apud eōs quī tēcum accumbent, glōriōsum.\wj*
+\v 11 \wj Nam quisquis sē ipsum ēvēxerit, dēprimētur, et quī sē dēpresserit, ēvehētur.”\wj*
+\p
+\v 12 \x - \xo 14:12 \xt Matt. 23:12.|link-href="MAT 23:12"\xt* \xt Infr. 18:14.|link-href="LUK 18:14"\xt* \xt Tob. 4:7.|link-href="TOB 4:9"\xt*\x*Dīxit item eī quī sē invītāverat: \wj “Cum prandium cēnamve facis, nē vocātō tuōs amīcōs nec frātrēs nec cognātōs nec vīcīnōs nec dīvitēs, nē illī tē vicissim invītent tibique referātur grātia.\wj*
+\s3 Quīnam ad convīvia invītandī
+\m
+\v 13 \wj “Sed cum convīvium celebrās, vocā pauperēs, mutilōs, claudōs, caecōs,\wj*
+\v 14 \wj et fēlīx eris, quoniam tē remūnerārī nequeunt. Reddētur enim tibi in resurrēctiōne iūstōrum.”\wj*\f + \fr 14:14 \fq Reddētur enim tibi in resurrēctiōne iūstōrum. \ft Ut ‘ambulātiō’, ‘cēnātiō’, ‘gestātiō’ nōn āctiōnem semper significant, sed locum ubi ambulētur, cēnētur etc., sīc hōc locō (ut et alibī) ‘resurrēctiō’ nōn resurgendī āctiōnem dēclārat, sed eum vītae statum quī futūrus est, cum resurrēxerint bonī.\f*
+\p
+\v 15 Hīs audītīs, quīdam convīvārum dīxit eī: “Fēlīx quī cibum capit in dīvīnō rēgnō.”
+\p
+\v 16 \x - \xo 14:16 \xt Matt. 22:2.|link-href="MAT 22:2"\xt* \xt Apoc. 19:9.|link-href="REV 19:9"\xt*\x*Et ille: \wj “Homō quīdam,”\wj* inquit eī, \wj “fēcit magnam cēnam multōsque invītāvit.\wj*
+\s3 Homō quīdam fēcit magnam cēnam
+\m
+\v 17 \wj “Et hōrā cēnae servum suum mīsit, quī invītātōs venīre iubēret; iam enim parāta esse omnia.\wj*
+\p
+\v 18 \wj “At illī omnēs ad ūnum sē excūsāre. Prīmus sīc eī dīxit: ‘Fundum ēmī et eum vīsere necesse habeō; rogō tē, habē mē excūsātum.’\wj*
+\p
+\v 19 \wj “Alter item dīxit: ‘Iuga boum ēmī quīnque et ea expertum eō; rogō tē, habē mē excūsātum.’\wj*
+\p
+\v 20 \wj “Item alius: ‘Uxōrem dūxī,’ inquit, ‘ideōque īre nōn possum.’\wj*
+\p
+\v 21 \wj “Haec servus dominō suō renūntiātum īvit. Tum īrātus paterfamiliās dīxit servō suō: ‘Ēgredere ē vestīgiō in urbis āreās atque vīcōs, et pauperēs mutilōsque et claudōs et caecōs hūc intrōdūcitō.’\wj*
+\p
+\v 22 \wj “Deinde servus: ‘Domine,’ inquit, ‘factum est ut imperāstī, sed superest locus.’\wj*
+\p
+\v 23 \wj “Tum dominus: ‘Proficīscere in\wj* \f a \fr 14:23 \ft trivia et pāgōs atque vīllās.\f*\wj viās,’ inquit, ‘et in saepta, et intrāre cōge, ut domus mea compleātur.\wj*
+\v 24 \wj Nam illud scītōte: nēminem hominum illōrum invītātōrum esse meam cēnam gustātūrum.’”\wj*
+\p
+\v 25 Cum autem eum ingēns hominum turba comitārētur, conversus dīxit eīs:
+\v 26 \x - \xo 14:26 \xt Matt. 10:37|link-href="MAT 10:37"\xt* \xt et 16:24.|link-href="MAT 16:24"\xt*\x*\wj “Sī quis ad mē venit nec suum patrem et mātrem et uxōrem et līberōs et frātrēs et sorōrēs, atque adeō\wj* \f b \fr 14:26 \ft sēmet ipsum.\f*\wj suam ipsīus animam ōdit, nōn potest meus esse discipulus.\wj*
+\v 27 \wj Quī nōn portat suam crucem et mē sequitur, nōn potest meus esse discipulus.\wj*
+\p
+\v 28 \f c \fr 14:28 \ft Omnia impendenda eī sunt, quī velit Chrīstī esse.\f*\wj “Quis enim vestrum, volēns turrim cōnstruere, nōn prius sedēns sūmptum computat an habeat quae ad perfectiōnem requīrantur,\wj*
+\v 29 \wj nē, sī iactīs fundāmentīs absolvere nōn valeat, omnēs quī id spectābunt, eum illūdere incipiant,\wj*
+\v 30 \wj dīcentēs eum hominem quae aedificāre coeperit exaedificāre nequīvisse?\wj*
+\p
+\v 31 \wj “Aut quis rēx, ad proelium cum aliō rēge committendum profectūrus, nōn ante sedēns dēlīberat an possit cum decem mīlibus obviam īre illī quī sē cum vīgintī mīlibus adoriātur?\wj*
+\v 32 \wj Aliōquin, adhūc illō procul absente, lēgātōs dē pāce mittit.\wj*
+\v 33 \wj Sīc igitur quīcumque vestrum nōn suīs omnibus valē dīcit, nōn potest meus esse discipulus.\wj*
+\p
+\v 34 \x - \xo 14:34 \xt Matth. 5:13.|link-href="MAT 5:13"\xt* \xt Marc. 9:50.|link-href="MRK 9:49"\xt*\x*\wj “Bonum est sāl. Vērum sī sāl īnfatuātum fuerit, quō condiētur?\wj*
+\v 35 \wj Nec terrae est nec stercorī accommodātum; forās prōicitur.\wj*
+\p
+\wj “Quī aurēs habet ad audiendum, audiat.”\wj*
+\c 15
+\cd Malōs cūr Iēsus nōn abigat. Ovis perdita, drachma reperta, fīlius dissolūtus, ad frūgem rediēns. Frāter invidus.
+\s3 Gaudent caelitēs, sī redit quis ad frūgem
+\p
+\v 1 Frequentābant autem eum omnēs pūblicānī et improbī, eius audiendī grātiā,
+\v 2 et fremēbant Pharisaeī atque scrībae, dīcentēs eum improbōs admittere cumque eīs cibum capere.
+\p
+\v 3 \x - \xo 15:3 \xt Matt. 18:12.|link-href="MAT 18:12"\xt*\x*Atque ille eīs huiusmodī similitūdinem in haec verba dīxit:
+\v 4 \wj “Quis homō vestrum est quī, sī centum habeat ovēs et eārum ūnam perdiderit, nōn relinquat in saltū nōnāgintā novem et ad perditam vādat, dōnec eam inveniat?\wj*
+\v 5 \wj Quam inventam suīs impōnit umerīs, gaudēns.\wj*
+\v 6 \wj Domumque profectus convocātōs suōs amīcōs et vīcīnōs admonet ut sibi congrātulentur, quī suam ovem perditam invēnerit.\wj*
+\v 7 \wj Scītōte eōdem modō maiōrem fore in caelō laetitiam ob ūnum sontem quī redeat ad frūgem, quam ob nōnāgintā novem īnsontēs quī vītae corrēctiōne nōn egeant.\wj*
+\p
+\v 8 \wj “Aut quae mulier est quae, sī drachmās habeat decem et ūnam drachmam āmittat, nōn lucernam accendat domumque verrat et dīligenter conquīrat, dōnec inveniat?\wj*
+\v 9 \wj Ac eā inventā, convocat amīcās et vīcīnās eāsque ut sibi congrātulentur monet; sēsē enim quam perdiderat invēnisse drachmam.\wj*
+\v 10 \wj Eōdem modō scītōte apud dīvīnōs angelōs laetitiam fierī ob ūnum sontem quī ad frūgem redeat.”\wj*
+\p
+\v 11 Item illud dīxit: \wj “Habēbat homō quīdam fīliōs duōs.\wj*
+\s3 Dē fīliō prōdigō
+\m
+\v 12 \wj “Quōrum iūnior patrī dīxit: ‘Pater, dā mihi competentem bonōrum partem.’ Itaque ille dīvīsit eī facultātēs.\wj*
+\p
+\v 13 \wj “Ac nōn multīs post diēbus iūnior fīlius, congestīs omnibus, in longinquam regiōnem peregrē profectus est atque illīc facultātēs suās luxuriōsē vīvendō prōdēgit.\wj*
+\v 14 \wj Postquam omnia absūmpsit, ortā in illā regiōne gravī famē, coepit indigēre.\wj*
+\v 15 \wj Itaque adiit eius regiōnis cīvium quendam et apud eum haesit, atque ille eum in praedium suum mīsit ad pāscendōs porcōs.\wj*
+\v 16 \wj Isque eō dēvēnit, ut cuperet ventrem suum replēre siliquīs quās porcī comedēbant, nec eī quisquam dabat.\wj*
+\p
+\v 17 \wj “Igitur ad sēsē reversus ita cōgitāre: ‘Quam multī meī patris mercēnāriī pānibus circumfluunt, et ego famē pereō!\wj*
+\v 18 \wj Recipiam mē ad meum patrem eīque dīcam: “Pater, et in caelum et adversum tē peccāvī,\wj*
+\v 19 \wj ita ut iam nōn sim dignus quī dīcar tuus fīlius. Ūtere mē perinde ac ūnō tuōrum mercēnāriōrum.”’\wj*
+\v 20 \wj Ita profectus vēnit ad patrem suum.\wj*
+\p
+\wj “Quem adhūc procul absentem cōnspicātus pater, misertus accurrit eīque in collum īnsiliit et eum deōsculātus est.\wj*
+\p
+\v 21 \wj “Et fīlius sīc illum allocūtus est: ‘Pater, et in caelum et adversum tē peccāvī, ita ut iam nōn sim dignus quī dīcar tuus fīlius.’\wj*
+\p
+\v 22 \wj “At pater: ‘Prōferte,’ inquit suīs servīs, ‘priōrem stolam eumque induite, et eius manuī ānulum adhibēte et calceōs pedibus,\wj*\f + \fr 15:22 \fq Prōferte priōrem stolam. \ft τὴν στολὴν τὴν πρώτην. Articulus ostendit eum nōn dē quāvīs stolā loquī, sed dē certā, ut paulō post, τὸν μόσχον τὸν σιτευτὸν, dē certō vitulō loquitur. Sed articulī vīs illa Latīnē exprimī nōn potest, et tamen intellegitur, ut, cum dīcimus ‘Ait poēta’, φησὶν ὁ ποιητής, nōn dē quōvīs loquimur, sed dē certō et celeberrimō, scīlicet Marōne; et tamen nōn necesse est dīcere ‘Ait ille poēta’, nam id minus esset et dē aliō posset intellegī. Itidem, cum dīcēbant ‘Urbem’ antīquī, Rōmam dīcēbant (τὴν πόλιν), nec tamen addēbant ‘Illam’, nam id quiddam aliud esset. Sed quae linguae articulōs habent, hoc melius exprimunt.\f*
+\v 23 \wj ēductumque vitulum altilem mactāte, laetīque epulēmur.\wj*
+\v 24 \wj Nam hic fīlius meus, quī mortuus erat, revīxit, et quī perditus erat, inventus est.’ Itaque laetārī coepērunt.\wj*
+\p
+\v 25 \wj “Erat autem eius fīlius nātū grandior rūrī. Is, cum veniēns domuī propinquāsset, audītō concentū atque chorīs,\wj*
+\v 26 \wj vocātō ūnō famulōrum suōrum, scīscitātus ex eō est quid ea sibi vellent.\wj*
+\v 27 \wj Cui ille: ‘Vēnit tuus frāter,’ inquit, ‘itaque mactāvit tuus pater altilem vitulum, quod eum recēperit incolumem.’\wj*
+\p
+\v 28 \wj “Ille vērō īrātus nōluit ingredī. Cumque pater eius ēgressus eum hortārētur, ille patrī respondit in hunc modum:\wj*
+\v 29 \wj ‘Ego tot annōs tibi serviō nec umquam contrā tuum praeceptum fēcī, et tū mihi numquam vel haedum dedistī, ut cum meīs amīcīs laetārer.\wj*
+\v 30 \wj At iste tuus fīlius, quī facultātēs tuās cum scortīs abligurriit, ubi vēnit, tū eī altilem vitulum mactāstī.’\wj*
+\p
+\v 31 \wj “At ille: ‘Nāte,’ inquit eī, ‘tū mēcum semper es, et omnia mea tua sunt.\wj*
+\v 32 \wj Enimvērō dē tuō hōc frātre laetārī et gaudēre oportuit, quod, cum mortuus esset, revīxit; cum perditus esset, inventus est.’”\wj*
+\c 16
+\cd Callidus dispēnsātor. Opum ūtilitās. Dominium repugnāns. Pietās vim passa. Repudium. Lazarus fēlīx. Dīvitis miseria.
+\s3 Dē prūdente dispēnsātōre
+\p
+\v 1 Dīxit item suīs discipulīs: \wj “Homō quīdam dīves dispēnsātōrem habēbat, quī apud eum, tamquam quī eius bona dīlapidāret, dēlātus est.\wj*
+\v 2 \wj Et ille vocātum eum sīc allocūtus est: ‘Quid est quod audiō dē tē? Redde tuae dispēnsātiōnis ratiōnem; nec enim tibi licēbit amplius dispēnsātōrem esse.’\wj*
+\p
+\v 3 \wj “Tum dispēnsātor sīc sēcum cōgitāre: ‘Quid agam, cum meus erus ā mē dispēnsātiōnem auferat? Fodere nōn valeō, mendīcāre ērubēscō.\wj*
+\v 4 \wj Sciō quid agam, ut, cum abdicātus dispēnsātiōne fuerō, sint quī mē in suās domōs accipiant.’\wj*
+\p
+\v 5 \wj “Igitur advocātīs singulīs erī suī dēbitōribus, dīxit prīmō: ‘Quantum dēbēs erō meō?’\wj*
+\p
+\v 6 \wj “‘Centum batōs oleī,’ inquit.\wj*
+\p
+\wj “Et ille: ‘Accipe tuum\wj* \f a \fr 16:6 \ft Syngrapham, quam ego hīc habeō.\f*\wj scrīptum,’ inquit eī, ‘et sedē continuō ac scrībe quīnquāgintā.’\wj*
+\p
+\v 7 \wj “Deinde alterī dīxit: ‘Tū vērō quantum dēbēs?’\wj*
+\p
+\wj “‘Centum frūmentī corōs.’\wj*
+\p
+\wj “‘Accipe tuum scrīptum,’ inquit, ‘et scrībe octōgintā.’\wj*
+\p
+\v 8 \wj “Itaque laudāvit erus dispēnsātōrem inīquum, quod prūdenter fēcisset. Nam huius saeculī hominēs sunt in suō genere prūdentiōrēs quam hominēs lūcis.\wj*\f + \fr 16:8 \fl Hominēs lūcis \fq Hominēs lūcis. \ft Dūrum fortasse vidēbitur, quālia sunt et illa ‘spīritus dēbilitātis’, ‘spīritus cōnsōlātiōnis’; sed et Latīnī sīc loquuntur, ut cum Amōrem vocant ‘deum pācis’, item cum dīcunt ‘hominem trium litterārum’ et ‘hominem paucōrum’. υἱοὺς autem prō hominibus dīcī alibī docuimus.\f*
+\v 9 \wj Et ego hoc vōbīs dīcō: facite vōbīs amīcōs ex falsīs opibus, ut, cum dēfūnctī fuerītis, admittant vōs in aeterna domicilia.\wj*
+\p
+\v 10 \wj “Quī in minimā rē fīdus est, īdem in magnā fīdus est; et quī est in rē minimā iniūstus, īdem in magnā iniūstus est.\wj*
+\v 11 \x - \xo 16:11 \xt Matt. 6:24.|link-href="MAT 6:24"\xt*\x*\wj Quod sī in falsīs opibus fīdī nōn fuerītis, vērās quis vōbīs crēdat?\wj*
+\v 12 \wj Et sī in\wj* \f b \fr 16:12 \ft Huius vītae facultātibus quae vōbīs ad tempus dantur.\f*\wj aliēnō fīdī nōn fuerītis,\wj* \f c \fr 16:12 \ft Caelestēs opēs, quae vōbīs semper mānsūrae sint.\f*\wj vestrum quis vōbīs committat?\wj*
+\p
+\v 13 \wj “Nūllus famulus potest servīre duōbus dominīs; aut enim alterum ōderit, alterum amābit, aut alterum tuēbitur, alterum contemnet. Nōn potestis et Deō servīre et opibus.”\wj*
+\p
+\v 14 Audiēbant autem haec omnia etiam Pharisaeī, quī erant avārī, eumque dērīdēbant.
+\v 15 Itaque ille sīc eīs dīxit: \wj “Vōs iī estis quī vōs hominibus probētis, sed Deus vestrōs animōs nōvit. Nam quod est apud hominēs sublīme, id apud Deum est abōminandum.\wj*
+\p
+\v 16 \x - \xo 16:16 \xt Matt. 11:12.|link-href="MAT 11:12"\xt*\x*\wj “Lēx et vātēs usque ad Iōhannem; posteā dīvīnum rēgnum nūntiātur, atque in id omnēs irrumpunt.\wj*
+\v 17 \x - \xo 16:17 \xt Matth. 5:18.|link-href="MAT 5:18"\xt*\x*\wj Est autem facilius caelum terramque interīre\wj* \f d \fr 16:17 \ft Quam nōn omnia fierī, quae praedicta sunt in dīvīnā disciplīnā.\f*\wj quam lēgis vel ūnum apicem intercidere.\wj*
+\p
+\v 18 \wj “Quisquis uxōrem suam dīmittit et aliam dūcit, adulterat; et quisquis ā virō dīmissam dūcit, adulterat.\wj*
+\p
+\v 19 \wj “Erat autem homō quīdam dīves, quī purpurā et byssō vestiēbātur, cottīdiē lautē voluptātibus indulgēns.\wj*
+\v 20 \wj Erat et quīdam pauper nōmine Lazarus, quī ad eius vestibulum iacēbat ulcerōsus,\wj*
+\s3 Dīves immisericors
+\m
+\v 21 \wj cupiēnsque saturārī mīcīs quae dē dīvitis mēnsā dēcidēbant. Quīn et canēs veniēbant et eius ulcera lingēbant.\wj*
+\p
+\v 22 \wj “Accidit autem ut morerētur pauper et ab angelīs in Ābrahamī gremium auferrētur. Mortuus est et dīves, et sepultus.\wj*
+\v 23 \wj Atque is in orcō, sublātīs oculīs, cum esset in cruciātibus, aspicit Ābrahamum procul et in eius gremiō Lazarum,\wj*
+\v 24 \wj et ‘Pater Ābrahame,’ inquit clāmāns, ‘miserēre meī et mitte Lazarum, quī, summō digitō suō in aquā intīnctō, mihi linguam refrīgeret; crucior enim in hāc flammā.’\wj*
+\p
+\v 25 \wj “At Ābrahamus: ‘Nāte,’ inquit, ‘meminerīs et tē tuīs bonīs in vītā tuā et Lazarum malīs esse dēfūnctum. Nunc et hic in sōlāciō et tū in dolōre es.\wj*
+\v 26 \wj Praetereā cōnstat omnīnō inter nōs et vōs vāsta vorāgō, ut quī velint hinc ad vōs trānsīre nōn possint, neque quī istīc sunt ad nōs trāiciant.’\wj*
+\p
+\v 27 \wj “Tum ille: ‘Rogō igitur tē, pater, ut eum in meī patris domum mittās,\wj*
+\v 28 \wj ut meōs frātrēs (habeō enim quīnque) commonefaciat, nē ipsī quoque in hunc cruciātūs locum veniant.’\wj*
+\p
+\v 29 \wj “At Ābrahamus: ‘Habent Mōsem et vātēs,’ inquit eī. ‘Eōs audiant.’\wj*
+\p
+\v 30 \wj “Et ille: ‘At vērō, pater Ābrahame, sī quis ā mortuīs ad eōs fuerit profectus, corrigent sē.’\wj*
+\p
+\v 31 \wj “‘Sī Mōsem,’ inquit ille, ‘et vātēs nōn audiunt, nē sī quidem quispiam ex mortuīs resurgat, obtemperābunt.’”\wj*
+\c 17
+\cd Offēnsiōnum necessitās. Offendentis miseria. Benignitās in hostēs. Leprōsī x. grātus ūnus. Chrīstī reditus. Iūdicium repentīnum.
+\s3 Cavendae offēnsiōnēs
+\p
+\v 1 \x - \xo 17:1 \xt Matth. 18:7.|link-href="MAT 18:7"\xt* \xt Marc. 9:42.|link-href="MRK 9:42"\xt*\x*Dīxit autem discipulīs: \wj “Nōn possunt nōn ēvenīre offēnsiōnēs, sed vae eī per quem ēveniunt!\wj*
+\v 2 \wj Satius esset eī, circumiectā eius collō asināriā molā, in mare dēicī quam vel minimum hōrum offendere.\wj*
+\v 3 \wj Cavēte vōbīs.\wj*
+\s3 Danda venia peccantī
+\p
+\wj “Quod sī in tē peccāverit tuus frāter, reprehende eum; et sī eum paeniteat, ignōsce eī.\wj*
+\v 4 \wj Quod sī vel septiēs ūnō diē in tē peccāverit et septiēs eōdem diē ad tē redierit et sē paenitēre dīxerit, ignōsce eī.”\wj*
+\s3 Fideī vīs
+\p
+\v 5 Dīxērunt autem apostolī Dominō: “Adaugē nōbīs fidem.”
+\p
+\v 6 \x - \xo 17:6 \xt Matt. 17:20.|link-href="MAT 17:20"\xt*\x*Et Dominus: \wj “Sī tantum fideī habērētis,”\wj* inquit, \wj “quantum est grānum sināpis, et huic caprifīcō iubērētis ut exstirpārētur et in marī plantārētur, oboedīret vōbīs.\wj*
+\p
+\v 7 \wj “Quis autem vestrum est quī, sī arantem aut pāscentem servum habeat, eum rūre reversum prōtinus accubitum īre iubeat?\wj*
+\v 8 \wj Ac nōn potius sīc eī dīcat: ‘Parā quod ego cēnem, accīnctusque mihi ministrā, dōnec comēderō ac biberō; posteā comedēs ac bibēs tū’?\wj*
+\v 9 \wj Num grātiam habet eī servō, quod sibi mandāta fēcerit? Nōn putō.\wj*
+\v 10 \wj Sīc et vōs, cum omnia vōbīs mandāta fēceritis, dīcite vōs inūtilēs esse servōs, quī quod dēbuerītis facere fēcerītis.”\wj*
+\s3 Decem leprōsī sānātī
+\p
+\v 11 Cum autem Hierosolymam contenderet et per Samarīam Galilaeamque vāderet,
+\v 12 eī in quendam vīcum ingredientī occurrērunt decem hominēs leprōsī, quī procul stetērunt
+\v 13 et sublātā vōce dīxērunt: “Iēsū praeceptor, miserēre nostrī!”
+\p
+\v 14 \x - \xo 17:14 \xt Levit. 14:2.|link-href="LEV 14:2"\xt*\x*Quibus ille vīsīs: \wj “Īte,”\wj* inquit, \wj “ostēnsum vōs sacerdōtibus.”\wj* Atque illī inter abeundum pūrgātī sunt.
+\p
+\v 15 Ūnus autem eōrum, sē sānātum esse vidēns, rediit, Deum magnā vōce collaudāns,
+\v 16 et ad illīus pedēs prōnus accidit, eī grātiās agēns. Erat autem is Samarītānus.
+\p
+\v 17 At Iēsus sīc locūtus est: \wj “Nōnne decem pūrgātī sunt? Ubi vērō sunt novem?\wj*
+\v 18 \wj Nūllumne repertum esse quī sit ad glōriam Deō tribuendam reversus, nisi hunc aliēnigenam?”\wj*
+\v 19 \wj “Surge,”\wj* inquit, \wj “abī. Tua tē fidēs servāvit.”\wj*
+\s3 Dē adventū dīvīnī rēgnī
+\p
+\v 20 \x - \xo 17:20 \xt Matt. 24:23.|link-href="MAT 24:23"\xt* \xt Marc. 13:21.|link-href="MRK 13:21"\xt*\x*Interrogātus autem ā Pharisaeīs quandō ventūrum esset dīvīnum rēgnum, sīc eīs respondit: \wj “Nōn ita ventūrum est dīvīnum rēgnum, ut observētur\wj*
+\v 21 \wj aut hīc illīcve esse dēmōnstrētur. Scītōte enim dīvīnum rēgnum intrā vōs esse.”\wj*
+\p
+\v 22 Tum discipulōs alloquēns: \wj “Veniet tempus,”\wj* inquit, \wj “cum vel ūnum Fīliī hominis diērum cernere cupiētis nec vidēbitis.\wj*
+\v 23 \wj Vōbīsque hīc aut illīc adesse dīcētur; nōlīte adīre nec īnsequī.\wj*
+\v 24 \wj Ut enim fulgur ab alterō caelī extrēmō ad alterum extrēmum refulgēns lūcet, sīc erit etiam Fīlius hominis in suā diē,\wj*
+\v 25 \wj sed prius oportet eum multa patī et improbārī ab hāc nātiōne.\wj*
+\p
+\v 26 \wj “Ac quemadmodum Nōae temporibus accidit, sīc accidet temporibus Fīliī hominis.\wj*
+\v 27 \x - \xo 17:27 \xt Genes. 7:11.|link-href="GEN 7:11"\xt*\x*\wj Comedēbant, bibēbant, dūcēbant uxōrēs, nūbēbant, usque ad diem quō, ingressō in arcam Nōā, vēnit dīluvium, quod omnēs perdidit.\wj*
+\p
+\v 28 \wj “Similiter, ut et Lōtī temporibus accidit: comedēbant, bibēbant, emēbant, vēndēbant, plantābant, aedificābant;\wj*
+\v 29 \wj quō vērō diē exiit Sodomīs Lōtus, pluit ignis et sulfur dē caelō, quod omnēs perdidit.\wj*
+\p
+\v 30 \x - \xo 17:30 \xt Mat. 24:37.|link-href="MAT 24:37"\xt*\x*\wj “Itidem accidet quā diē Fīlius hominis patefīet.\wj*
+\v 31 \x - \xo 17:31 \xt Gen. 19:24.|link-href="GEN 19:24"\xt*\x*\wj In illā diē, quī in tēctō erit, sī erit eius supellex domī, nē dēscendat ad eam auferendam. Itidem quī rūrī, nē retrō revertātur.\wj*
+\v 32 \wj Meminerītis autem uxōris Lōtī.\wj*
+\v 33 \wj Quī animam suam servāre cōnābitur, eam perdet; et quī eam perdiderit, cōnservābit.\wj*
+\v 34 \x - \xo 17:34 \xt Supr. 9:24.|link-href="LUK 9:24"\xt* \xt Ioh. 12:25.|link-href="JHN 12:25"\xt* \xt Mat. 10:39.|link-href="MAT 10:39"\xt*\x*\wj Hoc vōbīs dīcō: in eā nocte erunt in ūnō cubīlī duo, quōrum alter assūmētur, alter relinquētur.\wj*
+\v 35 \wj Duārum quae simul molent, altera assūmētur, altera relinquētur.\wj*
+\v 36 \wj Duōrum quī rūrī erunt, alter assūmētur, alter relinquētur.”\wj*
+\p
+\v 37 \x - \xo 17:37 \xt Marc. 8:35.|link-href="MRK 8:35"\xt*\x*Et illī eum alloquentēs: “Ubi, Domine?” inquiunt.
+\p
+Quibus ille: \wj “Ubi corpus,”\wj* inquit, \wj “erit, eō etiam aquilae coībunt.”\wj*
+\c 18
+\cd Vidua iūdicem obtundēns. Pūblicānus Pharisaeō melior. Quis bonus. Sēmet in lēge laudāns. Opulentiae damna. Praedicta mors ac resurrēctiō. Discipulōrum ineptia. Caecus vidēns fidē.
+\p
+\v 1 \x - \xo 18:1 \xt Eccl. 18:22.|link-href="SIR 18:22"\xt* \xt Rom. 12:12.|link-href="ROM 12:12"\xt* \xt 1 Thes. 5:17.|link-href="1TH 5:17"\xt*\x*Dīxit etiam eīs exemplum, quō semper ōrandum esse nec dēfatīgārī oportēre ostenderet.
+\s3 Semper ōrandum
+\m
+\v 2 \wj “Iūdex erat quīdam in quādam urbe,”\wj* inquit, \wj “quī nec Deum metuēbat nec hominēs reverēbātur.\wj*
+\v 3 \wj Erat in eādem urbe vidua quaedam, quae ad eum itābat et ut sē dē adversāriō suō vindicāret petēbat.\wj*
+\p
+\v 4 \wj “Ille vērō aliquamdiū nōluit. Sed posteā sīc sēcum dīxit: ‘Etsī nec Deum metuō nec hominēs revereor,\wj*
+\v 5 \wj tamen, quia mihi negōtium facessit haec vidua, eam vindicābō, nē mē assiduē ventitāns obtundat.’”\wj*\f + \fr 18:5 \fl ὑπωπιάζειν \fq Nē mē assiduē ventitāns obtundat. \ft εἰς τέλος est לנצח. ὑπωπιάζειν est ‘suggillāre’, sed nōn ad fāmam et ignōminiam refertur (cum ille hominēs nōn reverērētur ideōque nūllam fāmae ratiōnem habēret, id quod verbō ἐντρέπεσθαι significātur), sed ad illud: nē mihi negōtium facessat, nē assiduitāte et improbitāte suā mē quasi feriēns obtundat.\f*
+\p
+\v 6 \wj “Audīte,”\wj* inquit Dominus, \wj “quid iūdex iniūstus dīcat.\wj*
+\v 7 \wj Ergō Deus ēlēctōs suōs, ad sē diēs noctēsque quirītantēs, nōn ulcīscētur? Et tam erit in eōs difficilis?\wj*\f + \fr 18:7 \fq Et tam erit in eōs difficilis. \ft μακροθυμῶν legitur; μακροθυμεῖ lēgit Chrȳsostomus; μακροθυμήσει lēgisse vidētur interpres vetus, quī vertit ‘patientiam habēbit’. Atque haec lēctiō magis convenit verbō ποιήσει, ut coniūnctiō καὶ futūrum verbum cum futūrō coniungat. Quamquam utrum legās, manet eadem sententia. Est autem μακροθυμεῖν ‘patientem et tolerantem esse’, ut sit haec sententia: eritne tam patiēns Deus, tam dūrus et inexōrābilis, ut sē potius suōrum precibus obtundī patiātur quam eōs cito ulcīscātur?\f*
+\v 8 \wj Scītōte eum cito ultūrum esse eōs. Cēterum Fīlius hominis, cum veniet, scīlicet fidem in terrīs inveniet?”\wj*
+\p
+\v 9 Dīxit item ad quōsdam (quī sibi sē iūstōs esse persuāserant aliōsque contemnēbant) hoc exemplum:
+\v 10 \wj “Hominēs duo in templum ascendērunt ōrandī grātiā, alter Pharisaeus, alter pūblicānus.\wj*
+\s3 Pharisaeī precēs
+\m
+\v 11 \wj “Ibi Pharisaeus haec apud sē precābātur: ‘Deus, agō tibi grātiās, quod nōn sum quālēs reliquī hominum, rapācēs, iniūstī, adulterī, aut etiam quālis hic pūblicānus.\wj*
+\v 12 \wj Ieiūnō bis intrā singula sabbata; decumās dō omnium quae possideō.’\wj*
+\s3 Pūblicānī precēs
+\p
+\v 13 \wj “At pūblicānus procul absistēns nē oculōs quidem in caelum attollere audēbat, sed sibi pectus tundēbat dīcēns: ‘Deus, propitius estō mihi sontī.’\wj*
+\p
+\v 14 \x - \xo 18:14 \xt Luc. 14:11.|link-href="LUK 14:11"\xt* \xt Matt. 19:13.|link-href="MAT 19:13"\xt* \xt Marc. 10:13.|link-href="MRK 10:13"\xt*\x*\wj “Scītōte hunc approbātum dēscendisse domum suam, illum nōn item. Nam quisquis sē ipsum extulerit, dēprimētur; et quī sē dēpresserit, extollētur.”\wj*
+\p
+\v 15 Afferēbant autem eī etiam parvulōs, ut eōs tangeret. Quō vīsō, discipulī illōs obiūrgābant.
+\s3 Parvulī ad Iēsum afferuntur
+\m
+\v 16 At Iēsus arcessītīs parvulīs: \wj “Sinite,”\wj* inquit, \wj “puerōs ad mē venīre et eōs nē prohibēte; tālium enim est dīvīnum rēgnum.\wj*
+\v 17 \wj Hoc vōbīs cōnfirmō: quī dīvīnum rēgnum nōn accēperit ut puer, is in id nōn intrābit.”\wj*
+\p
+\v 18 Item interrogāvit eum quīdam quī magistrātum gerēbat, hīs verbīs: “Magister bone, quid faciendō vītam cōnsequar aeternam?”
+\s3 Sōlus Deus bonus
+\p
+\v 19 Cui Iēsus: \wj “Quid mē dīcis bonum?”\wj* inquit. \wj “Nūllus est bonus nisi ūnus Deus.\wj*
+\v 20 \x - \xo 18:20 \xt Exod. 20:13.|link-href="EXO 20:13"\xt*\x*\wj Praecepta nōstī: ‘Nē adulterātō, nē occīditō, nē fūrātor, nē falsum testimōnium dīcitō, tuum patrem et mātrem honōrātō.’”\wj*
+\p
+\v 21 Et ille: “Haec omnia,” inquit, “exsecūtus sum ab ineunte aetāte.”
+\p
+\v 22 Hīs audītīs, Iēsus inquit eī: \wj “Adhūc ūnum tibi dēest: quidquid habēs vēnde et dispertīre pauperibus, habitūrus in caelō thēsaurum; deinde ades et mē sequere.”\wj*
+\p
+\v 23 At ille, hīs audītīs, trīstis est factus, quippe quī praedīves esset.
+\s3 Dīvitēs difficulter servantur
+\m
+\v 24 Eum trīstem factum vidēns Iēsus dīxit: \wj “Ō quam difficulter quī pecūniās habent in dīvīnum rēgnum intrābunt!\wj*
+\v 25 \wj Facilius est enim rudentem per acūs forāmen trāicī quam dīvitem in dīvīnum intrāre rēgnum.”\wj*
+\p
+\v 26 Tum audītōrēs: “Quis igitur servārī possit?” inquiunt.
+\p
+\v 27 Et ille: \wj “Quae ab hominibus fierī nequeunt, ea ā Deō fierī possunt.”\wj*
+\p
+\v 28 Tum Petrus: “Nōs quidem,” inquit, “omnibus relictīs tē secūtī sumus.”
+\p
+\v 29 Et ille: \wj “Hoc certō scītōte,”\wj* inquit eīs, \wj “nēminem esse quī domum, quī parentēs, quī frātrēs, quī uxōrem, quī līberōs dīvīnī rēgnī causā relīquerit,\wj*
+\v 30 \wj quīn sit et in hōc tempore saepe conduplicāta et in futūrō saeculō vītam aeternam cōnsecūtūrus.”\wj*\f + \fr 18:30 \fl πολλαπλασίονα \fq Saepe conduplicāta. \ft πολλαπλασίονα, ‘multecupla’, ut ita dīcam. Itaque sī interpretēre ‘Multō plūra’, nōn satis verbī vim exprimēs. Quī enim prō centum cōnsequitur centum septuāgintā, is multō plūra cōnsequitur, nec tamen πολλαπλασίονα. Itaque dīxit Matthaeus ἑκατονταπλασίονα.\f*
+\p
+\v 31 \x - \xo 18:31 \xt Matt. 20:17.|link-href="MAT 20:17"\xt* \xt Marc. 10:32.|link-href="MRK 10:32"\xt*\x*Assūmptīs autem duodecim, dīxit eīs: \wj “Ēn ascendimus Hierosolyma, et Fīliō hominis accident plānē omnia quae sunt ā vātibus scrīpta.\wj*
+\v 32 \wj Trādētur enim extrāneīs et illūdētur et contumēliīs afficiētur et cōnspuētur\wj*
+\v 33 \wj et verberātus interficiētur, et tertiō diē resurget.”\wj*
+\p
+\v 34 At illī nihil hōrum intellēxērunt, adeōque tēcta eīs erat ea ōrātiō, ut quae dīcerentur ignōrārent.
+\p
+\v 35 Eō autem Hierichūntī propinquante, sedēbat apud viam quīdam caecus mendīcāns.
+\v 36 Is, praetereuntem hominum turbam audiēns, scīscitātus est quid illud esset.
+\p
+\v 37 Cumque eī indicātum esset Iēsum Nāzarēnum praeterīre,
+\v 38 clāmāvit hīs verbīs: “Iēsū Dāvīdidē, miserēre meī!”
+\s3 Caecus mendīcus sānātur
+\p
+\v 39 Et quamvīs praecēdentēs increpārent eum ut tacēret, ille multō magis clāmābat: “Dāvīdidē, miserēre meī!”
+\p
+\v 40 Tum Iēsus restitit et eum ad sē dūcī imperāvit, ac ubi ille accessit, sīc eum interrogāvit:
+\v 41 \wj “Quid tibi vīs faciam?”\wj*
+\p
+Et ille: “Domine,” inquit, “ut videam.”
+\p
+\v 42 Et Iēsus: \wj “Cerne,”\wj* inquit eī. \wj “Tua tē fidēs servāvit.”\wj*
+\v 43 Atque ille continuō vīdit eumque secūtus est, Deum collaudāns. Quō vīsō, populus omnis Deō tribuit laudem.
+\c 19
+\cd Chrīstī Zachaeus hospes. Variī minārum negōtiātōrēs. Ultimus vēcors. Iēsus asellō vectus. Urbis ruīna īnstāns. Vēndentēs pulsī fānō.
+\p
+\v 1 Eō autem ingressō et per Hierichūntem eunte,
+\s3 Zachaeus
+\m
+\v 2 erat quīdam vir, quī nōmine Zachaeus vocābātur, pūblicānōrum magister, isque dīves.\f + \fr 19:2 \fl An Zachaeus fuerit Isrāēlīta \fq Quīdam vir, quī nōmine Zachaeus vocābātur. \ft Quod dictūrus sum, id nōtius putāssem quam ut memorandum esset, nisi vīdissem in eō quōsdam lābī, quī putent Zachaeum nōn fuisse Isrāēlītam; opīnor, quoniam pūblicānus erat, quasi vērō nōn et Matthaeus pūblicānus esset. Certē Iūdaeum fuisse Zachaeum, multa sunt quae fatērī cōgant: prīmum, quod eius nōmen Hebraeum est. Deinde, quod contrā Iēsum nōn eō fremunt Iūdaeī, quod ad Rōmānum aut barbarum, sed quod ad fāmōsum dīvertisset, nōn praetermissūrī profectō, sī Zachaeus nōn Iūdaeus fuisset. Tertiō, quod sē dīcit Zachaeus reddere quadruplum, id quod ex Mōse didicerat, tametsī et Rōmānus idem in Iūdaeā discere potuisset; sed illud vērō propius est. Quārtō, quod eum dīcit Iēsus Ābrahamidem, sīve Ābrahamō prōgnātum esse. Id enim significat υἱὸς ἀβραὰμ, id quod dē Zachaeō, nōn dē domō dīcitur. Nam hoc dūrum et contrā loquendī cōnsuētūdinem esset. Nec obest quod persōnae fit mūtātiō; est enim ōrātiō oblīquē reddenda, id quod indicat vōx ὅτι. Quae etiamsī abesset, tamen nōn esset absurdum persōnam mūtārī, cum Chrīstus nōn sōlum Zachaeum alloquātur, sed etiam aliōs quī aderant, id quod appāret ex eō quod sequitur: “Illīs autem haec audientibus.” Et solet aliōquin saepe persōnae fierī mūtātiō. Nec placet quod Ābrahamidem ideō vocārī putant, quod Chrīstō fidem habēret; nam id esset īnsolentius obscūriusque dictum quam ut eō tempore ab illō posset intellegī. Sed Ābrahamidem vocat hominem Iūdaeum, cui ideō salūs allāta sit, quod esset Ābrahamō (cui salūs prōmissa fuerat) prōgnātus. Quemadmodum \+xt Lūcae 13|link-href="LUK 13"\+xt* dīcit Chrīstus sānandam fuisse illam fēminam incurvam, quae Ābrahamō prōgnāta foret. Itaque bene hunc locum vetus reddiderat interpres.\f*
+\v 3 Is, cum cōnārētur Iēsum vidēre quis esset neque prae hominum turbā posset, utpote quī esset statūrā parvus,
+\v 4 praecurrit et in caprifīcum ascendit, ut eum vidēret; nam illāc trānsitūrus erat.
+\p
+\v 5 Ad eum locum ubi vēnit Iēsus, suspexit et eō vīsō sīc eī dīxit: \wj “Zachaee, dēscende properē; hodiē enim mihi domī tuae manendum est.”\wj*
+\v 6 Atque ille celeriter dēscendit eumque laetus accēpit.
+\p
+\v 7 Quō vīsō, fremēbant omnēs, quod ad hominem improbum dēversātum īvisset.
+\p
+\v 8 Zachaeus vērō Dominum sīc alloquī īnstitit: “Scītō mē, Domine, dīmidium facultātum meārum largīrī pauperibus; quod sī quem ūllā rē fraudāvī, reddō quadruplum.”
+\v 9 Tum Iēsus eī dīcit salūtem eō diē partam esse eī domuī, quātenus ipse quoque Ābrahamidēs esset.
+\s3 Dē adventū rēgnī Deī exemplum
+\m
+\v 10 \x - \xo 19:10 \xt Matt. 25:14.|link-href="MAT 25:14"\xt*\x*Vēnisse enim Fīlium hominis ad perdita quaerenda atque servanda.
+\p
+\v 11 Illīs autem haec audientibus, subiēcit exemplum, quod ipse prope Hierosolymam esset, et illī adfutūrum mox dīvīnum rēgnum arbitrārentur.
+\v 12 Ait ergō: \wj “Homō quīdam nōbilis profectūrus in longinquam regiōnem, ut in rēgnī possessiōnem invāderet, deinde reditūrus,\wj*
+\v 13 \wj vocātīs suīs decem servīs, dedit decem minās eīsque mandāvit ut negōtiārentur, dōnec ipse revenīret.\wj*
+\p
+\v 14 \wj “Eius autem cīvēs eum ōderant; itaque missīs post eum lēgātīs, negārunt sē velle ut is in sē rēgnāret.\wj*
+\p
+\v 15 \wj “Postquam ille rēgnum adeptus rediit, iussit ad sē servōs illōs arcessī quibus argentum dederat, ut scīret quid quisque negōtiandō lucrātus esset.\wj*
+\p
+\v 16 \wj “Ergō prīmus advēnit et ‘Domine,’ inquit, ‘tua mina decem minās peperit.’\wj*
+\p
+\v 17 \wj “Cui ille: ‘Rēctē, bone serve. Quoniam in tantillā rē fidēlis fuistī, habētō in decem oppida potestātem.’\wj*
+\p
+\v 18 \wj “Deinde vēnit alter: ‘Domine,’ inquit, ‘tua mina quīnque minās cōnfēcit.’\wj*
+\p
+\v 19 \wj “Et ille: ‘Tū quoque,’ inquit etiam huic, ‘praeestō quīnque oppidīs.’\wj*
+\p
+\v 20 \wj “Item vēnit alius: ‘Domine,’ inquit, ‘ecce mina tua, quam ego in linteō compositam habuī.\wj*
+\v 21 \wj Metuēbam enim tē, utpote hominem sevērum, quī et quod nōn dēposuistī tollās et quod nōn sēmināstī metās.’\wj*
+\p
+\v 22 \wj “At ille: ‘Ex tuō ipsīus ōre tē damnābō,’ inquit eī, ‘serve nēquam. Sciēbās mē hominem sevērum esse, quī et quod nōn dēposuī tollam et quod nōn sēmināvī metam.\wj*
+\v 23 \wj Cūr ergō nōn dedistī meum argentum ad\wj* \f a \fr 19:23 \ft ūsūram.\f*\wj mēnsam, et ego reversus id cum faenore recēpissem?\wj*
+\p
+\v 24 \wj “‘Auferte eī minam,’ inquit eīs quī aderant, ‘et eī date quī decem minās habet.’\wj*
+\p
+\v 25 \wj “At illī: ‘Domine, habet decem minās.’\wj*
+\p
+\v 26 \x - \xo 19:26 \xt Matt. 13:12.|link-href="MAT 13:12"\xt*\x*\x - \xo 19:26 \xt Marc. 4:25.|link-href="MRK 4:25"\xt*\x*\x - \xo 19:26 \xt Sup. 8:18.|link-href="LUK 8:18"\xt*\x*\wj “‘Ergō scītōte omnī habentī dandum esse,’ inquit, ‘nōn habentī autem, etiam quod habet, auferendum.\wj*
+\v 27 \wj Cēterum inimīcōs illōs meōs, quī mē in sē rēgnāre nōluērunt, addūcite hūc et cōram mē iugulāte.’”\wj*
+\p
+\v 28 Haec fātus prōgredī perrēxit, Hierosolymam ascendēns.
+\v 29 \x - \xo 19:29 \xt Matth. 21:1.|link-href="MAT 21:1"\xt* \xt Marc. 11:1.|link-href="MRK 11:1"\xt*\x*Ut autem prope Bēthphagē et Bēthaniam vēnit ad montem quī vocātur Olīvārum, mīsit discipulōrum suōrum duōs cum hīs mandātīs:
+\v 30 \wj “Īte in vīcum quī est ē regiōne, in quem ingredientēs inveniētis asellum vīnctum, quem nēmō umquam hominum īnsēdit; eum solvitōte et addūcitōte.\wj*
+\v 31 \wj Quod sī quis vōs cūr solvātis interroget, sīc eī dīcētis: Dominō eum opus esse.”\wj*
+\p
+\v 32 Igitur profectī quī erant missī, invēnērunt quod eīs ille dīxerat.
+\v 33 Cumque ex eīs asellum solventibus quaesīvissent eius dominī cūr asellum solverent,
+\v 34 dīxērunt eum Dominō opus esse.
+\p
+\v 35 \x - \xo 19:35 \xt Ioh. 12:14.|link-href="JHN 12:14"\xt*\x*Eumque ad Iēsum addūxērunt, et iniectīs in asellum suīs vestīmentīs, eō Iēsum imposuērunt.
+\v 36 Atque eō vādente, īnsternēbant suīs vestīmentīs viam.
+\p
+\v 37 Ac ubi iam prope montis Olīvārum dēscēnsum vēnit, coepit ūniversa discipulōrum multitūdō Deum laeta laudāre magnā vōce dē tot quae vīderant mīrāculīs, hīs verbīs:
+\q1 \v 38 “Bene sit venientī rēgī in nōmine Dominī!
+\q1 Pāx in caelō et glōria in suprēmīs!”
+\p
+\v 39 At quīdam Pharisaeōrum ex turbā dīxērunt eī: “Magister, obiūrgā tuōs discipulōs.”
+\p
+\v 40 Quibus ille respondēns: \wj “Scītōte,”\wj* inquit, \wj “sī taceant hī, clāmātūrōs esse lapidēs.”\wj*
+\p
+\v 41 Deinde, ut propius accessit, vīsā urbe dēplōrāvit eam dīcēns:
+\v 42 \wj “Ō\wj* \f b \fr 19:42 \ft Ō tē fēlīcem, sī mē nunc, quī tibi salūtem afferō, agnōscerēs.\f*\wj sī scīrēs tū, et quidem hāc ipsā tuā diē, quae tibi salūtī forent! Sed nunc tuōs latent oculōs.\wj*
+\v 43 \x - \xo 19:43 \xt Matt. 24:2.|link-href="MAT 24:2"\xt* \xt Marc. 13:2.|link-href="MRK 13:2"\xt* \xt Luc. 21:6.|link-href="LUK 21:6"\xt*\x*\wj Venient enim tibi diēs, cum tē tuī hostēs vallō circumdabunt et circumsedēbunt et prement undique,\wj*
+\v 44 \wj tēque et tuōs in tē nātōs complānābunt, nec in tē lapidem lapidī impositum relinquent, quoniam tempus\wj* \f c \fr 19:44 \ft quō ego tuā causā vēnerim.\f*\wj quō tuī habita cūra fuerit nōn nōverīs.”\wj*
+\p
+\v 45 Deinde in fānum ingressus coepit vēndentēs in eō et ementēs ēicere, dīcēns eīs:
+\v 46 \x - \xo 19:46 \xt Esa. 56:7.|link-href="ISA 56:7"\xt* \xt Matt. 21:13.|link-href="MAT 21:13"\xt*\x*\wj “Scrīptum est: ‘Mea domus supplicātiōnis domus est.’ At vōs ex eā latrōnum spēluncam fēcistis.”\wj*
+\p
+\v 47 Docēbat autem cottīdiē in fānō. Pharisaeī vērō et scrībae eum perimere cōnābantur, necnōn populī prīmāriī.
+\v 48 Sed quid agerent nōn inveniēbant, quod cūnctus populus ab eius ōre pendēbat.
+\c 20
+\cd Vīneae cultōrēs perdendī. Lapis offēnsiōnis. Officium in Deum, in prīncipem. Saddūcaeī reiectī dē resurrēctiōne ac viduā 7 coniugiī. Dāvīdis Dominus geminus. Pharisaeōrum cum fastus tum avāritia.
+\s3 Quā potestāte ista facis?
+\p
+\v 1 \x - \xo 20:1 \xt Matt. 21:23.|link-href="MAT 21:23"\xt* \xt Marc. 11:27.|link-href="MRK 11:27"\xt*\x*Quōdam autem illōrum diērum, eō populum in fānō docente ac īnstituente, adfuērunt pontificēs et scrībae cum senātōribus eumque sīc allocūtī sunt:
+\v 2 “Dīc nōbīs quā potestāte ista faciās aut quis tibi potestātem istam dederit.”
+\p
+\v 3 Quibus ille respondēns: \wj “Interrogābō vōs ego vicissim quiddam,”\wj* inquit, \wj “quod mihi dīcite:\wj*
+\v 4 \wj Iōhannis baptisma ā caelōne erat an ab hominibus?”\wj*
+\p
+\v 5 Illī vērō sīc apud sē ratiōcinārī: “Sī dīxerimus ‘Ā caelō,’ dīcet: ‘Cūr ergō eī nōn crēdidistis?’
+\v 6 Sīn ‘ab hominibus’ dīxerimus, ūniversus populus nōs lapidābit; persuāsum est enim eī Iōhannem esse vātem.”
+\v 7 Itaque respondērunt sē nescīre unde.
+\p
+\v 8 Et Iēsus: \wj “Nec ego vōbīs dīcō,”\wj* inquit eīs, \wj “quā potestāte haec faciam.”\wj*
+\s3 Exemplum eius quī vīneam ēlocāvit
+\p
+\v 9 Coepit autem ad populum hoc exemplum dīcere: \wj “Homō quīdam vīneam cōnsēvit et, eā colōnīs ēlocātā, domō āfuit satis diū.\wj*
+\v 10 \x - \xo 20:10 \xt Matt. 21:33.|link-href="MAT 21:33"\xt* \xt Marc. 12:1.|link-href="MRK 12:1"\xt* \xt Esa. 5:2.|link-href="ISA 5:2"\xt* \xt Ierem. 2:21.|link-href="JER 2:21"\xt*\x*\wj Deinde suō tempore mīsit ad colōnōs servum, ut illī eī dē vīneae frūctū darent. At colōnī eum verberātum dīmīsērunt inānem.\wj*
+\v 11 \wj Ille alterum item servum mīsit, et illī eum quoque verberātum et contumēliā affectum dīmīsērunt inānem.\wj*
+\v 12 \wj Cumque tertium item mīsisset, illī eum etiam vulnerātum expulērunt.\wj*
+\p
+\v 13 \wj “Tum vīneae dominus: ‘Quid agam?’ inquit. ‘Mittam fīlium meum cārissimum; fortassis hunc vīsum reverēbuntur.’\wj*
+\p
+\v 14 \wj “At colōnī, eō vīsō, sīc inter sēsē dīcere: ‘Hic est hērēs; agite, perimāmus eum, ut nostra fīat hērēditās.’\wj*
+\v 15 \wj Itaque ēiectum ex vīneā occīdērunt.\wj*
+\p
+\wj “Quid ergō faciet eīs vīneae dominus?\wj*
+\v 16 \wj Veniet et colōnōs illōs perdet aliīsque vīneam ēlocābit.”\wj*
+\p
+Hoc audītō, illī dīxērunt: “\f a \fr 20:16 \ft Istud facinus est inaudītum.\f*Absit!”
+\p
+\v 17 \x - \xo 20:17 \xt Psal. 118:22.|link-href="PSA 118:22"\xt*\x*\x - \xo 20:17 \xt Esa. 28:16.|link-href="ISA 28:14"\xt*\x*Et ille eōs intuitus: \wj “Quid ergō est scrīptum illud?\wj*
+\q1 \wj “‘Quem lapidem improbāverant aedificātōrēs,\wj*
+\q2 \wj is adhibitus est ad caput angulī.’\wj*
+\m
+\v 18 \wj In eum lapidem quisquis inciderit, collīdētur, et in quem inciderit ipse, eum comminuet.”\wj*
+\p
+\v 19 Igitur pontificēs et scrībae eī manūs inicere eādem hōrā cōnātī sunt. Intellēxērunt enim eum adversum sē illud exemplum dīxisse, sed populum timuērunt.
+\p
+\v 20 Itaque illud observārunt, ut mitterent ēmissāriōs quī sē virōs bonōs simulārent, ut eum verbīs caperent atque ita magistrātuī et praetōris potestātī trāderent.
+\v 21 Atque hī sīc eum interrogārunt: “Magister, scīmus tē rēctē dīcere ac docēre neque persōnae ratiōnem habēre, sed vērē dīvīnam vītae viam docēre.
+\s3 Licetne Caesarī tribūtum pendere?
+\m
+\v 22 “Licetne nōbīs Caesarī tribūtum pendere annōn?”
+\p
+\v 23 At ille eōrum versūtiam intellegēns: \wj “Quid mē temptātis?”\wj* inquit.
+\v 24 \wj “Ostendite mihi dēnārium. Cuius habet imāginem et titulum?”\wj*
+\p
+“Caesaris,” inquiunt illī respondentēs.
+\p
+\v 25 \x - \xo 20:25 \xt Matt. 22:21.|link-href="MAT 22:21"\xt* \xt Marc. 12:17.|link-href="MRK 12:17"\xt* \xt Rom. 13:7.|link-href="ROM 13:7"\xt*\x*Et ille: \wj “Solvite igitur,”\wj* inquit eīs, \wj “Caesariāna Caesarī et dīvīna Deō.”\wj*
+\p
+\v 26 Ita illī, cum nūllum eius verbum apud populum carpere potuissent, eius respōnsiōnem admīrātī tacuērunt.
+\s3 Quaestiō super septem frātribus quī eandem uxōrem habuērunt
+\p
+\v 27 Tum eum aggressī Saddūcaeōrum quīdam, quī resurrēctiōnem esse negant, sīc interrogārunt:
+\v 28 \x - \xo 20:28 \xt Matt. 22:23.|link-href="MAT 22:23"\xt* \xt Marc. 12:18.|link-href="MRK 12:18"\xt* \xt Deut. 25:5.|link-href="DEU 25:5"\xt*\x*“Magister, scrīpsit nōbīs Mōsēs, sī cuius frāter mortuus fuerit uxōrem habēns isque sine līberīs mortuus fuerit, ut dūcat eius frāter uxōrem frātrīque suō prōlem suscitet.
+\v 29 Iam vērō septem fuēre frātrēs, quōrum prīmus uxōre ductā mortuus est sine līberīs.
+\v 30 Dūxitque secundus uxōrem, et is item sine līberīs mortuus est.
+\v 31 Atque illam dūxit tertius, itidemque \f b \fr 20:31 \ft Reliquī ex septem.\f*septem; neque līberōs relīquērunt.
+\v 32 Atque illīs mortuīs, postrēma omnium mortua est etiam fēmina.
+\v 33 Igitur in resurrēctiōne cuius eōrum futūra est uxor, cum septem eam in mātrimōniō habuerint?”
+\p
+\v 34 Et Iēsus eīs ita respondit: \wj “Huius vītae hominēs et dūcunt uxōrēs et\wj* \f c \fr 20:34 \ft scīlicet fēminae.\f*\wj nūbunt.\wj*
+\v 35 \wj At quibus vītam illam assequī et ex mortuīs surrēxisse contigit, iī nec dūcunt uxōrēs nec nūbunt,\wj*
+\v 36 \wj quippe cum iam morī nequeant. Sunt enim angelōrum similēs, et Deī fīliī sunt, quī sint resurrēctiōnis fīliī.\wj*
+\s3 Mortuōs resurgere
+\m
+\v 37 \x - \xo 20:37 \xt Exod. 3:6.|link-href="EXO 3:6"\xt*\x*\wj “Mortuōs autem resurgere, etiam Mōsēs indicāvit in rubō, ubi Dominum dīcit Ābrahamī Deum et Isaacī Deum et Iacōbī Deum.\wj*
+\v 38 \wj Deus quidem nōn mortuōrum est, sed vīventium, utpote cum eī vīvant omnēs.”\wj*
+\p
+\v 39 Tum quīdam scrībārum sīc eum alloquuntur: “Magister, probē dīxistī.”
+\v 40 Neque deinceps audēbant eum quidquam interrogāre.
+\p
+\v 41 Et ille: \wj “Quī fit ut dīcant Chrīstum Dāvīde prōgnātum fore,\wj*
+\s3 “Ait Dominus Dominō meō”
+\m
+\v 42 \wj cum ipse Dāvīd dīcat in Psalmōrum librō:\wj*
+\q1 \wj “‘Ait Dominus Dominō meō:\wj*
+\q2 \wj “Sedē ad meam dexteram,\wj*
+\q1 \v 43 \x - \xo 20:43 \xt Matt. 22:41.|link-href="MAT 22:41"\xt* \xt Marc. 12:36.|link-href="MRK 12:36"\xt* \xt Psal. 110:1.|link-href="PSA 110:1"\xt*\x*\wj dōnec efficiam ex tuīs hostibus\wj*
+\q2 \wj tuōrum pedum subsellium”’?\wj*
+\m
+\v 44 \wj Quod sī eum Dāvīd Dominum vocat, quī fit ut sit eō prōgnātus?”\wj*
+\p
+\v 45 Tum audiente cūnctō populō, dīxit suīs discipulīs:
+\v 46 \x - \xo 20:46 \xt Matt. 23:6.|link-href="MAT 23:6"\xt* \xt Marc. 12:38.|link-href="MRK 12:38"\xt* \xt Luc. 11:43.|link-href="LUK 11:43"\xt*\x*\wj “Cavēte scrībās, quī stolātī libenter ambulant et in forīs salūtātiōnēs et in collēgiīs prīmās sessiōnēs et prīmās in cēnīs accubātiōnēs amant,\wj*
+\v 47 \wj quī viduārum domōs\wj* \f d \fr 20:47 \ft Dum prōlixē precantēs efficiunt ut imperītīs religiōsī esse videantur, atque ita ēliciunt dōna.\f*\wj per speciem prōlixārum precum dēvorant; eōque graviōrēs poenās luent.”\wj*
+\c 21
+\cd Viduae terūnciī in fiscum. Fānī ruīna impendēns. Orbis calamitātēs. Piōrum plāgae. Urbis excidium.
+\s3 Vidua pauper plūrimum contulit in fiscum Deī
+\p
+\v 1 \x - \xo 21:1 \xt Marc. 12:41.|link-href="MRK 12:41"\xt*\x*Cum autem aspiciēns vīdisset cōnferentēs sua mūnera in fiscum dīvitēs,
+\v 2 cumque vīdisset etiam quandam pauperculam viduam eō duōs cōnferentem terūnciōs, dīxit:
+\v 3 \wj “Hoc certō vōbīs dīcō: hanc viduam plūrimum omnium contulisse.\wj*
+\v 4 \wj Nam omnēs hī ex eō quod sibi supererat contulērunt in dīvīna dōnāria, at haec ex inopiā suā, quidquid facultātum habēbat, contulit.”\wj*
+\p
+\v 5 Item quibusdam dē fānō dīcentibus pulchrīs esse lapidibus et dōnāriīs ōrnātum, dīxit:
+\v 6 \x - \xo 21:6 \xt Matt. 24:2.|link-href="MAT 24:2"\xt* \xt Marc. 13:2.|link-href="MRK 13:2"\xt* \xt Luc. 19:44.|link-href="LUK 19:44"\xt*\x*\wj “Vidētis haec? Veniet diēs, cum nūllus lapidī lapis impositus relinquētur, quī nōn dissolvātur.”\wj*
+\p
+\v 7 Et illī eum interrogantēs: “Magister,” inquiunt, “quandō igitur ista fīent? Et quō signō ista futūra significābuntur?”
+\s3 Iēsus urbis excidium et mundī extrēmum diem praedīcit
+\p
+\v 8 Et ille: \wj “Vidēte,”\wj* inquit, \wj “nē dēcipiāminī. Multī enim venient meō nōmine, quī sē eum esse dīcant: ‘Et quidem tempus īnstat.’ Nōlīte igitur eōs assectārī.\wj*
+\v 9 \wj Cum vērō bella et sēditiōnēs audiētis, nōlīte expavēscere; oportet enim haec omnia prius fierī, sed nōn continuō fīnis erit.”\wj*
+\p
+\v 10 \wj “Cōnsurget et gēns in gentem,”\wj* inquiēbat tum eīs, \wj “et rēgnum in rēgnum,\wj*
+\v 11 \wj magnīque terrae mōtūs nōnnūllīs in locīs et famēs et pestēs erunt, terriculaque et signa dē caelō magna.\wj*
+\p
+\v 12 \wj “Sed ante haec omnia inicientur vōbīs manūs, et vexābiminī, inque collēgia et custōdiās trādēminī, atque ad rēgēs et praetōrēs meī nōminis causā perdūcēminī,\wj*
+\v 13 \wj id quod vōbīs erit testimōniō.\wj*
+\v 14 \wj Igitur animum indūcite causae dictiōnem nōn praemeditārī.\wj*
+\v 15 \wj Ego enim vōbīs eiusmodī ōs et sapientiam dabō, ut eī contrādīcere aut resistere nequeant omnēs adversāriī vestrī.\wj*
+\v 16 \wj Prōdēminī autem etiam ā parentibus et frātribus et cognātīs et amīcīs, quī vestrum nōnnūllōs necābunt.\wj*
+\v 17 \wj Eritisque cūnctīs invīsī propter nōmen meum.\wj*
+\v 18 \wj Vērum nē pilus quidem vestrī capitis perībit.\wj*
+\v 19 \f a \fr 21:19 \ft Persevērāte ad extrēmum, et salvī eritis.\f*\wj Vestrā patientiā vestrae salūtī cōnsulite.\wj*
+\p
+\v 20 \wj “Cum autem circumdatam exercitibus Hierosolymam vidēbitis, tum scītōte eius īnstāre vāstitātem.\wj*
+\v 21 \wj Tum quī erunt in Iūdaeā, fugiant in montēs; et quī erunt in eius mediō, discēdant; et quī in agrīs erunt, nē intrent in eam.\wj*
+\v 22 \wj Nam suppliciī tempora erunt illa, ut ēveniant omnia quae scrīpta sunt.\wj*
+\v 23 \wj Hei uterum ferentibus et lactantibus per ea tempora! Nam haec regiō graviter premētur, et in hunc populum atrōciter saeviētur,\wj*
+\v 24 \wj ut gladiōrum aciē cadant et per omnēs gentēs exsulent, calcēturque ā gentibus Hierosolyma, dōnec\wj* \f b \fr 21:24 \ft Exterae gentēs ad salūtem vocentur.\f*\wj exterārum gentium tempora compleantur.\wj*
+\p
+\v 25 \x - \xo 21:25 \xt Mat. 24:29.|link-href="MAT 24:29"\xt* \xt Mar. 13:24.|link-href="MRK 13:24"\xt* \xt Esa. 13:11.|link-href="ISA 13:11"\xt* \xt Ezech. 32:7.|link-href="EZK 32:7"\xt* \xt Iōēl 2.|link-href="JOL 2"\xt*\x*\wj “Et erunt signa in sōle et lūnā et sīderibus, et in terrīs tantus gentium angor trepidantium, marī undīsque resonantibus,\wj*
+\v 26 \wj ut hominēs, eōrum metū et exspectātiōne quae orbī immineant, exanimentur; nam caelestēs potestātēs concutientur.\wj*
+\v 27 \wj Ac tum aspiciētur Fīlius hominis veniēns in nūbe cum ingentī potestāte atque glōriā.\wj*
+\v 28 \wj Hīs autem fierī incipientibus, suspicitōte et capita attollitōte, quoniam vestra īnstābit līberātiō.”\wj*
+\p
+\v 29 \x - \xo 21:29 \xt Rom. 8:23.|link-href="ROM 8:23"\xt*\x*Tum eīs similitūdinem dīxit: \wj “Cernite fīcum et omnēs arborēs.\wj*
+\v 30 \wj Cum iam frondēscunt, id vōs per vōs ipsōs cernentēs cognōscitis iam prope esse aestātem.\wj*
+\v 31 \wj Similiter et vōs, cum haec fierī vidēbitis, scītōte prope esse dīvīnum rēgnum.\wj*
+\p
+\v 32 \wj “Hoc vōbīs cōnfirmō: nōn prius esse praeteritūram aetātem hanc quam fīant omnia.\wj*
+\v 33 \wj Etiamsī caelum et terra pereant, mea dicta nōn perībunt.\wj*
+\p
+\v 34 \x - \xo 21:34 \xt Rom. 13:13.|link-href="ROM 13:13"\xt*\x*\wj “Vērum cavēte nē forte obruantur animī vestrī crāpulā et ēbrietāte et huius vītae cūrīs, atque ita vōs nec opīnantēs illa diēs opprimat.\wj*
+\v 35 \wj Adveniet enim tamquam dēcipula omnibus in tōtīus terrae solō dēgentibus.\wj*
+\v 36 \wj Vigilāte igitur, omnī tempore ōrantēs ut vōbīs haec omnia ēventūra effugere liceat et cōram Fīliō hominis cōnsistere.”\wj*
+\p
+\v 37 Ita interdiū docēbat in fānō; in noctēs autem exībat et in monte quī vocātur Olīvārum versābātur.
+\v 38 Atque omnis populus ad eum māne ventitābat in templum, eius audiendī grātiā.
+\c 22
+\cd Ad antistitēs prōditor. Cēna. Quī piōrum prīnceps. Precēs prō Petrō, huius temeritās. In olīvētō Iēsū precēs. Angelus ad eum. Captus Iēsus. Pugnāns Petrus, ter mox mendāx. Iēsū calamitātēs.
+\p
+\v 1 \x - \xo 22:1 \xt Matth. 26:1.|link-href="MAT 26:1"\xt* \xt Marc. 14:1.|link-href="MRK 14:1"\xt* \xt Ioh. 13:1.|link-href="JHN 13:1"\xt*\x*Īnstābat autem azȳmōrum fēstum, quod Pascha dīcitur,
+\v 2 et quaerēbant pontificēs et scrībae eius interficiendī modum; timēbant enim plēbem.
+\v 3 Intrāvit autem Satanās in Iūdam cognōmine Iscariōtam, quī erat ex duodecim numerō.
+\v 4 Itaque is pontificēs et antistitēs aggressus, verba cum eīs fēcit quō pactō eum trāderet eīs.
+\v 5 Quō laetātī illī pactī sunt eī sē datūrōs argentum.
+\v 6 Itaque pollicitus quaerēbat opportūnitātem eum illīs sine turbā trādendī.
+\s3 Mittit Iēsus quī Pascha praeparent
+\p
+\v 7 \x - \xo 22:7 \xt Exod. 12.|link-href="EXO 12"\xt*\x*Postquam autem vēnit azȳmōrum diēs, in quō immolandum erat Pascha,
+\v 8 mīsit Iēsus Petrum et Iōhannem: \wj “Īte,”\wj* inquit, \wj “parātum nōbīs Pascha, ut pollūceāmus.”\wj*
+\p
+\v 9 Et illī: “Ubi vīs parēmus?” inquiunt eī.
+\p
+\v 10 Quibus ille: \wj “Simulac in urbem intrāveritis,”\wj* inquit, \wj “incidētis in hominem aquae fictile ferentem; eum sequiminī in domum quō ingrediētur,\wj*
+\v 11 \wj et sīc eius domūs patrīfamiliās dīcitōte: ‘Quaerit ex tē magister ubinam sit mānsiō ubi Pascha cum suīs discipulīs pollūceat.’\wj*
+\v 12 \wj Atque ille vōbīs cēnāculum ingēns īnstrātum ostendet; illīc parātōte.”\wj*
+\p
+\v 13 Igitur dīgressī et quae ille eīs praedīxerat nactī parārunt Pascha.
+\p
+\v 14 Ac postquam vēnit hōra, accubuit, et duodecim apostolī cum eō.
+\v 15 Eōsque sīc allocūtus est: \wj “Huius vōbīscum pollūcendī Paschae cupiditāte ductus sum, antequam suppliciō afficiar.\wj*
+\v 16 \wj Hoc enim sīc habētōte: mē eō nōn pollūctūrum esse, dōnec in Deī rēgnō compleātur.”\wj*
+\p
+\v 17 Tum, sūmptō pōculō āctīsque grātiīs, dīxit: \wj “Accipite hoc et inter vōs dīvidite.\wj*
+\v 18 \wj Scītōte enim nōn ante mē bibitūrum esse dē frūctū vītis quam Deī rēgnum veniat.”\wj*
+\p
+\v 19 \x - \xo 22:19 \xt “Hoc est corpus meum.” 1 Cor. 11:24.|link-href="1CO 11:24"\xt*\x*Item sūmptum pānem āctīs grātiīs frēgit eīsque dedit dīcēns: \wj “Hoc est corpus meum, prō vōbīs dandum; hoc facite in meī recordātiōnem.”\wj*
+\p
+\v 20 Similiter et pōculum, postquam cēnātum est, dīcēns: \wj “Hoc pōculum est novum foedus, quod fit per meum sanguinem, quī est prō vōbīs effundendus.\wj*
+\v 21 \wj Cēterum scītōte meī prōditōris manum esse mēcum in mēnsā.\wj*
+\v 22 \wj Et Fīlius hominis quidem abit, ut est dēfīnītum; vērum vae hominī illī per quem prōdendus est!”\wj*
+\v 23 Illī vērō coepērunt inter sēsē quaerere quisnam eōrum foret quī id factūrus esset.
+\p
+\v 24 Exstitit etiam inter eōs contentiō quis eōrum maximus esse vidērētur.
+\v 25 At ille: \wj “Gentium rēgēs,”\wj* inquit eīs, \wj “in eās dominantur; quīque eīs imperant, gubernātōrēs appellantur.\wj*\f + \fr 22:25 \fq Quīque eīs imperant, gubernātōrēs appellantur. \ft נדיבים, quī in sacrīs litterīs εὐεργέται dīcī solent, sunt ducēs, gubernātōrēs, prīncipēs. \fl εὐεργέτης \ft Itaque idem est, οἱ ἐξουσιάζοντες αὐτῶν εὐεργέται καλοῦνται, ac sī iīsdem priōris membrī verbīs ūsus esset hōc pactō: οἱ κυριεύοντες τῶν ἐθνῶν βασιλεῖς καλοῦνται. Est autem haec sententia: inter gentēs ut quisque plūrimum opibus valet, ita maximē rēx est, et potentissimus quisque facillimē prīncipis nōmen obtinet.\f*
+\v 26 \x - \xo 22:26 \xt Matt. 20:25.|link-href="MAT 20:25"\xt* \xt Mar. 10:42.|link-href="MRK 10:42"\xt*\x*\wj At vōs nōn ita; quīn vestrum maximus perinde sit ac minimus, et quī praeest perinde ac quī ministrat.\wj*\f + \fr 22:26 \fl νιῷ \fq Perinde sit ac minimus. \ft νεώτερον oppōnit μείζονι, ā צעיר, quod nōn aetātis, sed reī est; et tamen ideō aetātis esse potest, quod aetās magnitūdinem addit.\f*
+\v 27 \wj Uter enim maior est, quī accumbit an quī ministrat? Nōnne quī accumbit? Atquī ego sum inter vōs perinde ac quī ministret.\wj*
+\v 28 \wj Vōs vērō iī estis quī mēcum permānserītis in meīs adversīs,\wj*
+\v 29 \wj et ego rēgnum, quemadmodum mihi Pater meus lēgāvit, sīc vōbīs lēgō,\wj*
+\v 30 \x - \xo 22:30 \xt Matt. 19:28.|link-href="MAT 19:28"\xt*\x*\wj ut comedātis et bibātis in meā mēnsā in rēgnō meō et in tribūnālibus sedeātis, iūs dīcentēs duodecim tribubus Isrāēlītārum.”\wj*
+\p
+\v 31 Dīxit item Dominus: \wj “Simōn, Simōn, cōnātus est quidem Satanās crībrāre vōs ut frūmentum.\wj*
+\v 32 \wj Vērum ego prō tē ōrāvī, nē tē fidēs dēficeret. Tū vicissim aliquandō recreātus cōnfirmātō frātrēs tuōs.”\wj*
+\p
+\v 33 At ille: “Domine,” inquit eī, “tēcum parātus sum et carcerem et mortem adīre.”
+\p
+\v 34 Et ille: \wj “Sīc habētō, Petre,”\wj* inquit, \wj “nōn prius gallum hodiē cantātūrum quam tū mē tibi nōtum esse ter negāverīs.”\wj*
+\p
+\v 35 \x - \xo 22:35 \xt Matt. 26:34.|link-href="MAT 26:34"\xt* \xt Marc. 14:30.|link-href="MRK 14:30"\xt*\x*\x - \xo 22:35 \xt Matt. 10:9.|link-href="MAT 10:9"\xt* \xt Marc. 6.|link-href="MRK 6"\xt* \xt Luc. 9.|link-href="LUK 9"\xt*\x*\wj “Cēterum dum vōs sine crumēnā,”\wj* inquit eīs, \wj “et pērā et calceīs dīmīsī, num quā rē caruistis?”\wj*
+\p
+“Nūllā,” inquiunt.
+\p
+\v 36 \wj “At nunc,”\wj* inquit eīs, \wj “et crumēnam quī habet ferat, itidemque pēram; et quī gladium nōn habet, vēndat suum pallium et emat.\wj*\f + \fr 22:36 \fq At nunc quī crumēnam habet, adhibeat. \ft Hīs verbīs īnstāre adversa et perīcula ostendit, ad quae solent crumēnae et gladiī adhibērī. Hōc pactō loquitur \+xt Iēremīās cap. 9|link-href="JER 9"\+xt*: “Vidēte ut ēvocandās praeficās sapientēsque arcessendās cūrētis, quae nēniam dē nōbīs ēditum properē veniant.” Nōn enim iubet vātēs praeficās arcessī, sed lūctum īnstāre docet, ad quem solent adhibērī praeficae. Quod autem dīcit Chrīstus duōs gladiōs esse satis, sīc loquitur ut sī quis pater dīcat emendam esse domum, et fīlius ignārus ad eam rem dīcat habēre sē duōs terūnciōs, tum pater respondeat: “Satis est,” hoc est, scīlicet duōbus terūnciīs potest emī domus. Nec est quod quisquam hanc interpretātiōnem reiciat, quasi aliēna sit ā Chrīstō īrōnīa; nam et alibī eādem figūrā ūtitur, ut \+xt Matth. 26|link-href="MAT 26"\+xt* et \+xt Marc. 14|link-href="MRK 14"\+xt*: “Dormīte iam et requiēscite,” et \+xt Mārcī 7|link-href="MRK 7"\+xt*: “Probē Deī praeceptum antīquātis.”\f*
+\v 37 \x - \xo 22:37 \xt Esa. 53:12.|link-href="ISA 53:12"\xt*\x*\wj Scītōte enim in mē comprobandum adhūc esse scrīptum illud: ‘Et inter nefāriōs habitus est.’ Habent enim meae rēs fīnem.”\wj*
+\p
+\v 38 Et illī: “Domine, ecce hīc duo gladiī.”
+\p
+\wj “Satis est,”\wj* inquit eīs.
+\p
+\v 39 Tum ēgressus contendit dē mōre in Olīvārum montem, eumque secūtī sunt discipulī.
+\v 40 Atque ubi ad locum vēnit, dīxit eīs: \wj “Ōrāte nē in temptātiōnem veniātis.”\wj*
+\v 41 \x - \xo 22:41 \xt Matt. 26:36.|link-href="MAT 26:36"\xt* \xt Marc. 14:32.|link-href="MRK 14:32"\xt* \xt Ioh. 18:1.|link-href="JHN 18:1"\xt*\x*Tum ab eīs fermē ad lapidis iactum dīgressus, positīs genibus precātus est huiusmodī verbīs:
+\v 42 \wj “Pater, āverte, sī vīs, hoc ā mē pōculum. Quamquam nōn mea, sed tua voluntās fīat.”\wj*
+\v 43 Appāruit autem eī angelus dē caelō, quī eum cōnfirmāret.
+\v 44 Atque ille, cum esset in aestū, contentius ōrābat et sūdōre mānābat similī sanguineīs guttīs ad terram dēlābentibus.
+\p
+\v 45 Deinde precātus surrēxit et ad suōs discipulōs vēnit, quōs prae aegritūdine dormientēs nactus, dīxit eīs:
+\v 46 \wj “Quid dormītis? Surgite, ōrāte nē in temptātiōnem veniātis.”\wj*
+\p
+\v 47 \x - \xo 22:47 \xt Mat. 26:47.|link-href="MAT 26:47"\xt* \xt Mar. 14:43.|link-href="MRK 14:43"\xt* \xt Ioh. 18:3.|link-href="JHN 18:3"\xt*\x*Atque adhūc eō loquente, supervēnit hominum turba, quibus is quī Iūdās dīcēbātur, ūnus ex duodecim, praeībat. Is ad Iēsum ōsculandum accessit.
+\v 48 Et Iēsus sīc eum allocūtus est: \wj “Iūda, tūne ōsculō Fīlium hominis prōdis?”\wj*
+\p
+\v 49 Videntēs autem suī quid futūrum esset, dīxērunt eī: “Domine, feriēmusne gladiō?”
+\v 50 Percussitque quīdam eōrum pontificis servum eīque dexteram abscidit auriculam.
+\p
+\v 51 Et Iēsus respondēns: \wj “Sinite hāctenus,”\wj* inquit, et tāctā illīus auriculā eum sānāvit.
+\p
+\v 52 Dīxit autem Iēsus eīs quī sē invāserant, pontificibus et fānī antistitibus ac senātōribus: \wj “Tamquam ad latrōnem exiistis cum gladiīs et fūstibus.\wj*
+\v 53 \wj Cum cottīdiē essem apud vōs in fānō, nōn iniēcistis mihi manūs, sed haec vestra est hōra et tenebrārum potestās.”\wj*
+\p
+\v 54 \x - \xo 22:54 \xt Matt. 26:57.|link-href="MAT 26:57"\xt* \xt Marc. 14:53.|link-href="MRK 14:53"\xt* \xt Ioh. 18:24.|link-href="JHN 18:24"\xt*\x*At illī eum comprehēnsum dūxērunt et in pontificis domum intrōdūxērunt. Petrus autem procul sequēbātur.
+\v 55 Cumque illī ignem in mediō ātriō incendissent et cōnsēdissent, sedēbat etiam Petrus inter eōs.
+\v 56 Eum sedentem ad ignem cōnspicāta et intuita quaedam ancilla dīxit: “Hic quoque cum eō erat.”
+\s3 Petrus Chrīstum negat
+\p
+\v 57 At ille eum negāvit dīcēns: “Mulier, nōn nōvī eum.”
+\p
+\v 58 \x - \xo 22:58 \xt Matt. 26:69.|link-href="MAT 26:69"\xt* \xt Mar. 14:66.|link-href="MRK 14:66"\xt*\x*Item paulō post alius eō vīsō dīxit: “Et tū ex eīs es.”
+\p
+At Petrus: “Homō,” inquit, “nōn sum.”
+\p
+\v 59 Deinde, interpositā ūnā ferē hōrā, alius quīdam sīc affirmābat: “Profectō hic quoque cum eō erat, etenim Galilaeus est.”
+\p
+\v 60 At Petrus: “Homō,” inquit, “nesciō quid dīcās.” Tum statim, eō adhūc loquente, cecinit gallus.
+\v 61 Et conversus Dominus Petrum aspexit, et Petrus, Dominī dictum recordātus, quī eī fore dīxerat ut, priusquam gallus caneret, eum ter negāret,
+\v 62 forās ēgressus acerbē flēvit.
+\s3 Chrīstus illūditur
+\p
+\v 63 Iēsum autem quī tenēbant hominēs illūdēbant, verberantēs.
+\v 64 Eōque vēlātō tundēbant eī faciem et ita interrogābant: “Dīvīnā quis sit quī tē percussit.”
+\v 65 Atque alia multa contumēliōsē dīcēbant in eum.
+\p
+\v 66 Deinde, ortō diē, coīvit populī senātus, pontificēs et scrībae, et eī in suum cōnsessum adductō sīc dīxērunt:
+\v 67 “Dīc nōbīs an tū Chrīstus sīs.”
+\p
+Quibus ille: \wj “Sī vōbīs dīxerō, nōn crēdētis;\wj*
+\v 68 \wj quod sī vōs etiam interrogāverō, nōn mihi respondēbitis aut mē absolvētis.\wj*
+\v 69 \wj Futūrum est ut sedeat Fīlius hominis ad dexteram potentis Deī.”\wj*
+\p
+\v 70 “Tū igitur Deī Fīlius es?” inquiunt omnēs.
+\p
+Et ille: \wj “Sum quem vōs esse mē dīcitis,”\wj* inquit eīs.
+\p
+\v 71 Tum illī: “Quid iam nōbīs testimōniō opus est,” inquiunt, “cum ipsī ex eius ōre audīverīmus?”
+\c 23
+\esb
+\p Ad Pīlātum Iēsus. Falsa crīmina. Ad Hērōdem Iēsus tacitus. Reditus in grātiam rēgis ac praetōris. Prō Chrīstō praetor. Populī furor. Cȳrēnaeus. Duo latrōnēs. Prō carnificibus Iēsus. Illūsiōnēs, dictēria, titulus. Fēlīx latrō, mundī tenebrae. Vēlī scissiō. Chrīstī mors. Vērus centuriō. Iōsēphī pietās. Monumentum novum.
+\esbe
+\s3 Iēsus ad Pīlātum addūcitur
+\p
+\v 1 \x - \xo 23:1 \xt Matt. 27:21.|link-href="MAT 27:21"\xt*\x*Igitur surrēxit omnis eōrum multitūdō et eum dūxit ad Pīlātum.
+\v 2 Eumque accūsāre īnstitērunt, dīcentēs sē ab eō gentem ēvertī dēprehendisse et eum Caesarī tribūta solvī vetāre, dīcentem sē Chrīstum esse rēgem.
+\p
+\v 3 Et Pīlātus eum interrogāvit: “Tūne Iūdaeōrum rēx es?”
+\p
+Cui ille respondēns: \wj “Ut tū dīcis,”\wj* inquit.
+\p
+\v 4 Pīlātus vērō pontificibus et hominum multitūdinī negāvit ūllum sē in eō homine crīmen dēprehendere.
+\p
+\v 5 At illī urgēre: “Excitat populum,” inquiunt, “docēns per tōtam Iūdaeam, exōrsus ā Galilaeā hūcusque.”
+\p
+\v 6 Hīc Pīlātus, audītā Galilaeā, quaesīvit an homō Galilaeus esset.
+\v 7 Ac postquam eum diciōnis Hērōdis esse cognōvit, mīsit eum ad Hērōdem, quī et ipse Hierosolymīs per eōs diēs erat.
+\s3 Iēsus ad Hērōdem mittitur
+\p
+\v 8 Hērōdēs, vīsō Iēsū, magnopere laetātus est, quippe quī eum iam diū vidēre cuperet (quod multa dē eō audiēbat) et sē aliquid ab eō prōdigiōsē fierī vīsūrum spērāret.
+\v 9 Vērum licet eum multīs dē rēbus interrogāverit, ille nihil eī respondit,
+\v 10 quamvīs etiam pontificēs et scrībae quī aderant eum ācriter accūsārent.
+\v 11 Itaque dēspicātus eum Hērōdēs cum suīs mīlitibus ac lūdificātus, indūtum veste splendidā Pīlātō remīsit.
+\v 12 Factīque sunt inter sēsē amīcī Pīlātus et Hērōdēs eō ipsō diē; nam anteā inter eōs intercēdēbat simultās.
+\p
+\v 13 \x - \xo 23:13 \xt Matt. 27:23.|link-href="MAT 27:23"\xt* \xt Marc. 15:14.|link-href="MRK 15:14"\xt* \xt Ioh. 18:38|link-href="JHN 18:38"\xt* \xt et 19:4.|link-href="JHN 19:4"\xt*\x*Pīlātus autem convocātōs pontificēs et magistrātūs ac populum sīc allocūtus est:
+\v 14 “Addūxistis hunc hominem mihi, tamquam quī populum āvertat; atquī ego, in vestrā praesentiā exāmināns, nūllum eōrum crīmen in hōc homine dēprehendī, quibus vōs eum accūsātis.
+\v 15 Sed nec Hērōdēs, ad eum enim mīsī vōs, et vidētis nihil morte dignum ab hōc factum esse.
+\v 16 Itaque eum castīgābō ac relaxābō.”
+\v 17 Habēbat autem necesse eīs ūnum relaxāre per fēstum.
+\p
+\v 18 Igitur illī ūniversā multitūdine exclāmārunt ut eum tolleret sibique Barrabam remitteret,
+\v 19 quī fuerat propter sēditiōnem quandam in urbe factam et caedem coniectus in carcerem.
+\p
+\v 20 Cumque rūrsum Pīlātus, Iēsum absolvere volēns, clāmāsset,
+\v 21 illī sīc reclāmāre: “Crucifīge, crucifīge eum!”
+\p
+\v 22 “Quid enim is malī fēcit?” inquit, eōs tertium alloquēns. “Nūllum in eō capitāle crīmen dēprehendī. Itaque eum castīgābō et absolvam.”
+\p
+\v 23 At illī magnīs clāmōribus īnstāre, flāgitantēs ut is crucifīgerētur, glīscentibus eōrum pontificumque vōcibus.
+\v 24 Itaque Pīlātus eōrum postulāta facere dēcrēvit.
+\v 25 Eīsque eum quī propter sēditiōnem et caedem fuerat in custōdiam datus et quem flāgitābant absolvit. Iēsum autem eōrum arbitriō trādidit.
+\s3 Iēsus in crucem agitur
+\p
+\v 26 Hōc illī abductō, Simōnem quendam Cȳrēnaeum, rūre venientem, comprehendērunt eīque crucem post Iēsū tergum ferendam imposuērunt.
+\v 27 Sequēbātur autem eum ingēns hominum multitūdō et mulierum, quae plangēbant eumque lāmentābantur.
+\v 28 Ad quās Iēsus conversus dīxit: \wj “Hierosolymītānae fēminae, nē mē dēplōrāte, sed vōs vestrōsque nātōs dēplōrāte.\wj*
+\v 29 \x - \xo 23:29 \xt Esa. 2:19.|link-href="ISA 2:19"\xt*\x*\wj Nam scītōte fore tempus quō beātae dīcentur sterilēs et uterī quī nōn genuerint et ūbera quae nōn lactāverint,\wj*
+\v 30 \x - \xo 23:30 \xt Ose. 10:8.|link-href="HOS 10:8"\xt* \xt Apoc. 6:16.|link-href="REV 6:16"\xt*\x*\wj cum quidem eō veniētur, ut dīcant hominēs montibus: ‘Corruite in nōs,’ et collibus: ‘Obruite nōs.’\wj*
+\v 31 \wj Nam\wj* \f a \fr 23:31 \ft Sī ego iūstus poenās dō, quid sontēs? Vidē \+xt Ezech. 21|link-href="EZK 21"\+xt*.\f*\wj sī viridī arborī fīunt haec, āridae quid fīet?”\wj*
+\p
+\v 32 Dūcēbantur autem etiam aliī duo facinorōsī cum eō interficiendī.
+\v 33 Atque ubi ad locum ventum est quī Calvāria vocātur, illī eum ibi et facinorōsōs, alterum ad dexteram, alterum ad sinistram, crucifīxērunt.
+\v 34 Et Iēsus: \wj “Pater,”\wj* inquit, \wj “ignōsce eīs; nesciunt enim quid faciant.”\wj* Illī vērō eius vestīmenta sorte iactā partītī sunt.
+\p
+\v 35 Astābatque spectāns populus, et magistrātūs quoque eum cum eīs dērīdēbant. “Aliōs servāvit,” inquiēbant. “Servet sē ipsum, sī is Chrīstus est Deī ēlēctus.”
+\p
+\v 36 Accēdēbant etiam mīlitēs, quī eī illūderent, et acētum eī offerēbant,
+\v 37 et “Sī tū Iūdaeōrum rēx es,” inquiēbant, “servā tē ipsum.”
+\p
+\v 38 \x - \xo 23:38 \xt Matt. 27:37.|link-href="MAT 27:37"\xt* \xt Ioh. 19:19.|link-href="JHN 19:19"\xt*\x*Erat et titulus suprā eum, Graecīs, Rōmānīs et Hebraicīs litterīs scrīptus: “\sc Hic est Iūdaeōrum rēx\sc*.”
+\s3 Latrō Iēsū maledīcit
+\p
+\v 39 Atque ūnus pendentium facinorōsōrum eī maledīcēbat, ita dīcēns: “Sī tū Chrīstus es, servā et tē ipsum et nōs.”
+\p
+\v 40 At alter contrā sīc eum obiūrgāre: “An tū Deum nōn metuis, quī sīs in eōdem suppliciō?
+\v 41 Et nōs quidem meritō, nam nostrīs digna factīs accipimus; at hic nūllum facinus commīsit.”
+\p
+\v 42 Tum ad Iēsum: “Mementō meī, Domine,” inquit, “cum vēneris in rēgnum tuum.”
+\p
+\v 43 Cui Iēsus: \wj “Hoc tibi cōnfirmō,”\wj* inquit, \wj “tē hodiē fore mēcum in Paradīsō.”\wj*
+\p
+\v 44 Erat autem hōra ferē sexta, et tenebrae per tōtam terram exstitērunt usque ad hōram nōnam,
+\v 45 et sōl īnfuscātus est, et templī vēlum medium scissum est.
+\s3 Iēsus exspīrat
+\m
+\v 46 \x - \xo 23:46 \xt Psal. 31:6.|link-href="PSA 31:6"\xt*\x*Et Iēsus clāmāns ingentī vōce dīxit: \wj “Pater, tibi in manūs commendō spīritum meum!”\wj* Atque haec locūtus exspīrāvit.
+\p
+\v 47 Eā rē vīsā, centuriō Deō glōriam tribuit dīcēns: “Profectō hic homō iūstus erat.”
+\v 48 Et omnis hominum multitūdō, quī ad hoc spectāculum vēnerant, videntēs quae facta forent, tundentēs sua pectora reversī sunt.
+\v 49 Astābant autem omnēs eius nōtī procul, necnōn fēminae quae eum fuerant ā Galilaeā secūtae, ea aspicientēs.
+\s3 Iōsēphus ab Arimathaeā
+\p
+\v 50 Tum vir quīdam nōmine Iōsēphus, senātor, isque vir bonus et iūstus,
+\v 51 \x - \xo 23:51 \xt Matt. 27:57.|link-href="MAT 27:57"\xt* \xt Marc. 15:43.|link-href="MRK 15:43"\xt* \xt Ioh. 19:38.|link-href="JHN 19:38"\xt*\x*quī illōrum cōnsiliō et factō nōn assēnsus erat, ab Arimathaeā Iūdaeōrum oppidō, quī et ipse Deī rēgnum exspectābat,
+\v 52 is, inquam, Pīlātum aggressus Iēsū corpus postulāvit.
+\v 53 Idque dētractum linteō involvit et in excīsō monumentō posuit, ubi nēmō adhūc situs fuerat.
+\v 54 Erat autem ea diēs praeparātiō, quā sabbatum illūcēscēbat.\f + \fr 23:54 \fq Erat autem ea diēs praeparātiō, quā sabbatum illūcēscēbat. \ft Quid sit ‘illūcēscere sabbatum’, itemque alia multa super hōc et sequentī capite, vidē Osiandrum.\f*
+\p
+\v 55 Et mulierēs subsecūtae, quae ex Galilaeā cum eō vēnerant, monumentum aspexērunt et ut eius corpus positum sit.
+\v 56 Reversaeque praeparārunt arōmata et unguenta, et sabbatō quidem ex praeceptō quiēvērunt.
+\c 24
+\cd Ad monumentum arōmata. Iēsus nōn inventus. Angelī duo. Mulierēs ad apostolōs. Ad sepulcrum Petrus. Chrīstus cum duōbus in itinere. Plāgae Chrīstī attrectātae. In Bēthaniā Iēsus in caelum. Discipulōrum cāritās.
+\s3 Dē resurrēctiōne Iēsū
+\p
+\v 1 \x - \xo 24:1 \xt Matt. 28:1.|link-href="MAT 28:1"\xt* \xt Marc. 16:1.|link-href="MRK 16:1"\xt* \xt Ioh. 20:1.|link-href="JHN 20:1"\xt*\x*Prīmō autem post sabbatum diē, summō māne, vēnērunt ad monumentum, ferentēs quae parāverant arōmata, quibusdam eās comitantibus.
+\v 2 Saxumque invēnērunt ā monumentō āvolūtum,
+\v 3 et ingressae Dominī Iēsū corpus nōn invēnērunt.
+\v 4 Atque hīc, cum eā dē rē cōnsternātae essent, ecce duo virī eīs in vestibus astitēre coruscantibus.
+\v 5 Quī perterritās et vultum ad terram inclīnantēs sīc allocūtī sunt: “Quid quaeritis? Vīventem inter mortuōs?
+\v 6 Nōn est hīc, sed surrēxit. Mementōte ut vōbīs locūtus sit, cum esset adhūc in Galilaeā,
+\v 7 dīcēns oportēre Fīlium hominis in hominum improbōrum manūs trādī et crucifīgī et tertiō diē resurgere.”
+\p
+\v 8 Tum illae eius verbōrum recordātae sunt
+\v 9 et ā monumentō reversae haec omnia ūndecim omnibusque cēterīs renūntiārunt.
+\v 10 Erat autem Magdalēna Maria et Iōhanna et Maria Iacōbī māter et reliquae ūnā cum eīs, quae haec apostolīs dīxērunt.
+\v 11 Sed illīs eārum verba prō nūgīs habita sunt, nec eīs crēdidērunt.
+\v 12 Petrus autem surgit et ad monumentum currit, et intrōspiciēns aspicit lintea sōla posita et abiit, sēcum ipse eam rem admīrāns.
+\s3 Iēsus appāret euntibus Emaūntem
+\p
+\v 13 Proficīscēbantur autem eōrum duo eō ipsō diē in vīcum distantem ā Hierosolymā stadia sexāgintā, cuius nōmen erat Emaūs,
+\v 14 et inter sēsē dē omnibus iīs rēbus quae acciderant colloquēbantur.
+\v 15 Atque eīs colloquentibus ac disputantibus, ipse Iēsus accēdit et cum eīs iter facit.
+\v 16 Ita autem tenēbantur eōrum oculī, ut eum nōn agnōscerent.
+\p
+\v 17 Atque ille: \wj “Quī sunt istī sermōnēs,”\wj* inquit eīs, \wj “quōs inter vōs cōnfertis ambulantēs, idque trīstēs?”\wj*
+\p
+\v 18 Cui ūnus, nōmine Cleophās, ita respondit: “Tūne sōlus adeō \f a \fr 24:18 \ft Hierosolymītānārum rērum ignārus.\f*Hierosolymae hospes es, ut ea nesciās quae in eā per hōsce diēs accidērunt?”
+\p
+\v 19 \wj “Quaenam?”\wj* inquit eīs.
+\p
+“Dē Iēsū Nāzarēnō,” inquiunt, “quī vir vātēs fuit, rē verbīsque potēns et in Deī et in tōtīus populī cōnspectū,
+\v 20 utque eum trādiderint pontificēs magistrātūsque nostrī ad capitāle iūdicium et in crucem sustulerint.
+\v 21 Et tamen nōs eum esse spērābāmus quī Isrāēlītās līberātūrus esset. Accēdit ad haec omnia quod tertius hic diēs agitur ex quō haec facta sunt.
+\v 22 Quamquam mulierēs quaedam ex nostrīs stupefēcērunt nōs, quae māne ad monumentum profectae
+\v 23 neque corpus nactae rediērunt et sē angelōrum vīsum vīdisse dīxērunt, quī eum vīvere dīcerent.
+\v 24 Et sociōrum nostrōrum quīdam ad monumentum profectī sīc esse comperērunt quemadmodum dīxerant fēminae; ipsum quidem nōn vīdērunt.”
+\p
+\v 25 Et ille: \wj “Ō socordēs,”\wj* inquit eīs, \wj “et animō tardī ad crēdenda quae tam multa dīxēre vātēs!\wj*
+\v 26 \wj Quasi vērō nōn ea patī Chrīstum et ita suam inīre glōriam oportuerit.”\wj*
+\v 27 Tum exōrsus ā Mōse, omnēs obiēns vātēs, eīs per omnia scrīpta, quae dē sē ipsō dicta forent, interpretābātur.
+\p
+\v 28 Deinde ubi prope vīcum quō proficīscēbantur ventum est, ipse sē longius īre simulābat.
+\v 29 Sed illī eum coēgērunt, dīcentēs: “Manē nōbīscum; appetit enim vespera, et diēs inclīnāvit.” Itaque ingressus est ad manendum cum eīs.
+\p
+\v 30 Atque inter accumbendum cum eīs pānem sūmpsit eumque, faustā super eō precātiōne ūsus, frēgit et eīs praebuit.
+\v 31 Et illī, apertīs eōrum oculīs, eum agnōvērunt; atque ille ex eōrum cōnspectū ēvānuit.
+\v 32 Tum illī inter sēsē sīc dīcere: “\f b \fr 24:32 \ft Quoniam Chrīstus erat, ideō tantopere afficiēbat nōs eius ōrātiō.\f*Nīmīrum nōbīs ārdēbat animus, cum nōs in viā alloquerētur cumque nōbīs scrīpta aperīret.”
+\p
+\v 33 Ergō eā ipsā hōrā surgunt et Hierosolymam redeunt et congregātōs inveniunt ūndecim eōrumque sociōs.
+\v 34 Quī dīcēbant rē ipsā surrēxisse Dominum sēque Simōnī ostendisse.
+\v 35 Atque ipsī quae in viā contigissent nārrāre coepērunt, utque eīs frangendō pāne cognitus fuisset.
+\s3 Iēsus discipulīs appāret
+\p
+\v 36 Haec eīs loquentibus, ipse Iēsus in eōrum mediō stetit et \wj “Salvēte,”\wj* inquit.
+\p
+\v 37 Cumque pavefactī ac perterritī sē spīritum cernere putārent, dīxit eīs:
+\v 38 \x - \xo 24:38 \xt Marc. 16:14.|link-href="MRK 16:14"\xt* \xt Ioh. 20:19.|link-href="JHN 20:19"\xt*\x*\wj “Quid turbātī estis? Aut cūr istae subeunt animōs vestrōs cōgitātiōnēs?\wj*
+\v 39 \wj Aspicite meās manūs atque pedēs, quod ipse ego sum. Attrectāte mē et aspicite; nam spīritus quidem carnem et ossa nōn habet, ut habēre mē vidētis.”\wj*
+\p
+\v 40 Haec locūtus ostendit eīs manūs atque pedēs.
+\v 41 \x - \xo 24:41 \xt Ioh. 21:5.|link-href="JHN 21:5"\xt*\x*Cumque adhūc prae gaudiō diffīderent ac mīrārentur, dīxit eīs: \wj “Habētis hīc aliquid edūliī?”\wj*
+\v 42 Tum illī tostī piscis partem et favī mellis praebuērunt,
+\v 43 et ille cōram eīs sūmpsit ac comēdit,
+\v 44 et ad eōs sīc verba fēcit: \wj “Haec sunt quae vōbīs, dum adhūc vōbīscum eram, dīxī, scīlicet oportēre omnia in Mōsis lēge vātibusque et Psalmīs dē mē scrīpta perficī.”\wj*
+\p
+\v 45 Tum eīs mentem ad intellegenda scrīpta aperuit,
+\v 46 et ita dīxit: \wj “Sīc scrīptum fuit, et sīc Chrīstum suppliciō afficī oportuit et tertiā diē ex mortuīs resurgere,\wj*
+\v 47 \wj eiusque nōmine vītae corrēctiōnem et peccātōrum veniam per omnēs gentēs, factō ā Hierosolymīs initiō, praedicārī.\wj*
+\v 48 \x - \xo 24:48 \xt Actor. 1:4.|link-href="ACT 1:4"\xt* \xt Ioh. 15:26.|link-href="JHN 15:26"\xt*\x*\wj Atque hōrum vōs testēs estis, et ego sum vōbīs Patris meī prōmissum missūrus.\wj*
+\v 49 \wj Vōs vērō manēte in urbe Hierosolymā, dōnec potestātem dēsuper induātis.”\wj*
+\p
+\v 50 Ēdūxit autem eōs forās Bēthaniam usque, sublātīsque manibus eīs bene ōminātus est,
+\v 51 \x - \xo 24:51 \xt Actor. 1:9.|link-href="ACT 1:9"\xt* \xt Marc. 16:19.|link-href="MRK 16:19"\xt*\x*et inter ōminandum eīs discessit ab eīs et in caelum sublātus est.
+\v 52 Atque illī eum venerātī Hierosolymam cum ingentī laetitiā rediērunt,
+\v 53 et erant continenter in templō, Deum collaudantēs eīque grātiās agentēs. Āmēn.
