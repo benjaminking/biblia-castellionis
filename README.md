@@ -20,6 +20,7 @@ The text is given in stages, each a folder of USFM files with the same names:
 | [usfm/2_corrected/](usfm/2_corrected/) | The same text with its errors corrected to what the author meant. |
 | [usfm/3_standardized/](usfm/3_standardized/) | The corrected text in modern Latin spelling, capitals, punctuation and quotation marks. All 83 files. The folder is also a Paratext project (see [Paratext](#paratext)). |
 | [usfm/4_formatted/](usfm/4_formatted/) | The standardized text laid out as a modern Bible: shorter paragraphs, poetry set as verse, letters and lists set off, the words of Jesus marked. Also a Paratext project. |
+| [usfm/5_macronized/](usfm/5_macronized/) | The formatted text with a macron on every long vowel, as Ørberg's *Lingua Latina* marks them. Also a Paratext project. |
 
 **2_corrected** corrects:
 - misprints and punctuation slips in the 1697;
@@ -61,13 +62,49 @@ Apocrypha), applied to the Latin rather than copied:
 - the words of Jesus marked (`\wj`);
 - in the Josephus texts and the *Defensio*, paragraphs only. The indexes are as in 3_standardized.
 
+**5_macronized** adds macrons to 4_formatted and changes nothing else: with the macrons taken out, every file is
+4_formatted letter for letter. Every vowel long by nature is marked, following the practice of Hans Ørberg's *Lingua
+Latina per se illustrata*:
+- the quantities of the Oxford Latin Dictionary, checked against Gaffiot; Lewis & Short for later and Christian Latin
+  (*ēvangelium*, *ecclēsia*);
+- hidden quantities too: *dīxit*, *scrīptum*, *īnsula*, *rēx*; a vowel before *ns* or *nf* is long (*cōnsul*,
+  *īnfāns*);
+- no mark on diphthongs, on a vowel before consonantal *i* (*eius*, *maior*) or on *-que*, *-ne* and *-ve*; the small
+  words as Ørberg writes them (*ego*, *mihi*, *ubi*, *modo* bare; *homō*, *nōn*, *sī*, *quandō* marked);
+- where the length depends on the sense, the form the passage needs: *venit* or *vēnit*, *terra* or *terrā*, *hic* or
+  *hīc*;
+- proper names as Lewis & Short gives them, and otherwise from their Greek form in the Septuagint or the New Testament
+  (*Dāvīd*, *Iōannēs*, *Iacōbus*). A name with no Latin or Greek evidence for its vowels is left bare (*Iova*), and
+  each name is spelled the same everywhere;
+- everything in Latin: the text, headings, summaries, notes, margin notes, front matter, Josephus, the *Defensio*, the
+  indexes and the running heads. Greek and Hebrew, words in other languages, abbreviations and Roman numerals are left
+  as they are.
+
+The macrons are precomposed characters (ā ē ī ō ū ȳ, Unicode NFC). There are no breves or accents.
+
 The files carry no list of corrections. To see them, compare the two folders:
 
 ```bash
 git diff --no-index --word-diff usfm/1_transcribed/46ROM.usfm usfm/2_corrected/46ROM.usfm
 ```
 
-The `\id` line of each file shows which stage the file belongs to. In 2_corrected it ends "transcribed from page images and corrected"; in 4_formatted, "corrected, standardized and formatted".
+The `\id` line of each file shows which stage the file belongs to. In 2_corrected it ends "transcribed from page images and corrected"; in 4_formatted, "corrected, standardized and formatted". 5_macronized keeps 4_formatted's `\id` and `\rem`
+lines unchanged.
+
+## PDFs
+
+[pdf/4_formatted/](pdf/4_formatted/) holds 4_formatted typeset for reading on screen (A4, LuaLaTeX): one PDF for each
+USFM file, with the same name (`01GEN.pdf`), and three that join them in the order of the volume:
+- `Bible.pdf`, the whole volume, with the *Ordo librorum* as its table of contents: each entry is a link to its book,
+  and the page numbers are this PDF's pages;
+- `OldTestament.pdf` and `NewTestament.pdf`, each with its half of the *Ordo librorum*.
+
+Scripture is set in two columns, with the margin's cross-references and topic notes beside them. Castellio's notes
+are footnotes, and a long one runs on to the next page. The three notes too long for any page's foot (Romans 9:12,
+Deuteronomy 33:2, Psalm 68:2) are set at the end of their books, marked with a dagger (†) that links to them.
+`A0FRT.pdf` leaves out the *Ordo librorum*, which is in `Bible.pdf`. The indexes (`B0TDX.pdf`) are set as an index, as
+the 1697 sets them: in columns, each entry's turned lines indented, a capital over each letter, and the first and last
+headwords on the page in the running head.
 
 ## Files
 
@@ -239,7 +276,8 @@ To open it, copy the folder into your Paratext projects folder and name the copy
 up verse by verse with Bibles that use other numberings.
 
 [usfm/4_formatted/](usfm/4_formatted/) is a second project, CAST1697F, with the same three files and the same
-versification. Name its copy `CAST1697F`.
+versification. Name its copy `CAST1697F`. [usfm/5_macronized/](usfm/5_macronized/) is a third, CAST1697M; name its
+copy `CAST1697M`.
 
 ## USFM
 
@@ -281,5 +319,5 @@ printed title), `\toc2` and `\toc3` (Castellio's own abbreviation, *Gen*, *Matth
 ## Copyright
 
 Castellio's translation and the 1697 edition are in the public domain. The transcription,
-corrections, standardization and formatting in this repository are dedicated to the public domain too, under
+corrections, standardization, formatting and macrons in this repository are dedicated to the public domain too, under
 [CC0 1.0 Universal](LICENSE): anyone may copy, change and use them, for any purpose, without asking.

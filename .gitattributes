@@ -1,0 +1,2 @@
+# PDFs are binary: no line-ending conversion or text diffs (git took Bible.pdf and OldTestament.pdf for text)
+*.pdf binary

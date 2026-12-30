@@ -1,8 +1,10 @@
-# Only the USFM text, the README and the LICENSE are committed: usfm/<stage>/*.usfm, README.md, LICENSE,
-# and the Paratext project files of usfm/3_standardized and usfm/4_formatted (Settings.xml, custom.vrs, BookNames.xml).
+# Only the USFM text, the PDFs made from it, the README and the LICENSE are committed (with .gitignore and
+# .gitattributes, which marks the PDFs binary): usfm/<stage>/*.usfm,
+# pdf/<stage>/*.pdf, README.md, LICENSE, and the Paratext project files of usfm/3_standardized, usfm/4_formatted and usfm/5_macronized (Settings.xml, custom.vrs, BookNames.xml).
 # Everything else stays local: work/ (pipeline, page images, transcripts, notes) and .claude/.
 /*
 !/.gitignore
+!/.gitattributes
 !/README.md
 !/LICENSE
 !/usfm/
@@ -15,3 +17,10 @@
 !/usfm/4_formatted/Settings.xml
 !/usfm/4_formatted/custom.vrs
 !/usfm/4_formatted/BookNames.xml
+!/usfm/5_macronized/Settings.xml
+!/usfm/5_macronized/custom.vrs
+!/usfm/5_macronized/BookNames.xml
+!/pdf/
+/pdf/**
+!/pdf/**/
+!/pdf/**/*.pdf

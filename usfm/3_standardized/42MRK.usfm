@@ -15,7 +15,7 @@
 \p De Iohanne vaticinium. Eiusdem locus, actio, contio, vestis, cibus. Christi baptismus et Iohannis. Baptizatus Iesus. Vox cum columba. Christi temptatio; ad hunc angeli. Eius doctrina. Simonis, Andreae, Iacobi, Iohannis vocatio. Spiritus impurus. Petri socrus. Ad sacerdotem leprosus.
 \esbe
 \p
-\v 1 \x - \xo 1:1 \xt Malach. 3:2.|link-href="MAL 3:2"\xt* \xt Lucae 7.|link-href="LUK 7"\xt*\x*Initium evangelii Iesu Christi, Dei Filii,
+\v 1 \x - \xo 1:1 \xt Malach. 3:1.|link-href="MAL 3:1"\xt* \xt Lucae 7.|link-href="LUK 7"\xt*\x*Initium evangelii Iesu Christi, Dei Filii,
 \v 2 ut scriptum est in vatibus: “Ego tibi meum praemittam nuntium, qui tibi viam praeparet.
 \v 3 \x - \xo 1:3 \xt Esa. 40:3.|link-href="ISA 40:3"\xt*\x*Vox clamantis in solitudine: ‘Parate viam Domini, dirigite semitas eius.’”
 \s3 Iohannes Baptista
@@ -354,7 +354,7 @@ Obibat autem vicos undique finitimos docens.
 \v 10 \x - \xo 7:10 \xt Exod. 20:12.|link-href="EXO 20:12"\xt* \xt Deut. 5:16.|link-href="DEU 5:16"\xt* \xt Levit. 20:9.|link-href="LEV 20:9"\xt* \xt Ephes. 6:2.|link-href="EPH 6:2"\xt*\x*Moses enim dixit: ‘Honora tuum patrem atque matrem,’ et ‘Qui patri matrive maledixerit, morte plectatur.’
 \v 11 At vos dicitis: ‘Si quis patri matrive dixerit: “\f c \fr 7:11 \ft Curta sententia, quippe in re illis nota, ut cum Latine dicimus ‘et cetera’.\f*Corban, hoc est donarium, quod a me proficiscetur, id tibi proderit.”’
 \v 12 Ita non sinitis eum iam quidquam suo patri matrive praestare,
-\v 13 \x - \xo 7:13 \xt Matth. 12:15.|link-href="MAT 12:15"\xt*\x*Dei dictum ista, quam tradidistis, institutione rescindentes. Atque huiuscemodi multa facitis.”
+\v 13 \x - \xo 7:13 \xt Matth. 15:12.|link-href="MAT 15:12"\xt*\x*Dei dictum ista, quam tradidistis, institutione rescindentes. Atque huiuscemodi multa facitis.”
 \v 14 Tum advocata omni multitudine dixit eis: “Audite me omnes et intellegite.
 \v 15 Nihil est extra hominem, quod in eum intret, quod eum possit inquinare; sed quae ex eo prodeunt, ea sunt quae hominem polluunt.
 \v 16 Si quis aures habet ad audiendum, audiat.”
@@ -378,7 +378,7 @@ Obibat autem vicos undique finitimos docens.
 \v 32 Eique adductus est surdus tardiloquus, cui ut manum imponeret rogatus est.
 \s3 Surdus tardiloquus
 \m
-\v 33 \x - \xo 7:33 \xt Matth. 9:2.|link-href="MAT 9:2"\xt*\x*Atque ille, eo seorsum extra turbam seducto, immisit suos digitos in eius aures spuitque et eius linguam tetigit,
+\v 33 \x - \xo 7:33 \xt Matth. 9:32.|link-href="MAT 9:32"\xt*\x*Atque ille, eo seorsum extra turbam seducto, immisit suos digitos in eius aures spuitque et eius linguam tetigit,
 \v 34 et in caelum intuens ingemuit eique dixit: “\sc Ephata\sc*,” hoc est “Aperitor.”
 \v 35 Ac protinus illius et aures apertae et solutum est linguae vinculum, ita ut recte loqueretur.
 \v 36 Praecepit autem eis ut id nemini dicerent. Sed quo magis eis praecipiebat, eo magis praedicabant,
@@ -740,7 +740,7 @@ Convenerunt autem eum Iacobus et Iohannes,
 \v 24 Atque ille eis dixit: “Hic est sanguis meus novi foederis, pro multis effundendus.
 \v 25 Hoc vobis certo dico: non me amplius bibiturum ex fetu viteo usque ad illam diem cum eum bibam novum in regno Dei.”
 \v 26 Deinde laudibus dictis, profecti sunt in montem Olivarum.
-\v 27 \x - \xo 14:27 \xt Zach. 13:9.|link-href="ZEC 13:9"\xt*\x*Eisque sic dicit Iesus: “Vos me omnes hac nocte deseretis, siquidem scriptum est: ‘Percutiam pastorem et dispergentur oves.’
+\v 27 \x - \xo 14:27 \xt Zach. 13:7.|link-href="ZEC 13:9"\xt*\x*Eisque sic dicit Iesus: “Vos me omnes hac nocte deseretis, siquidem scriptum est: ‘Percutiam pastorem et dispergentur oves.’
 \v 28 \x - \xo 14:28 \xt Infr. 16:7.|link-href="MRK 16:7"\xt*\x*Sed postquam resurrexero, praecedam vos in Galilaeam.”
 \v 29 At Petrus dixit ei: “Etiamsi omnes deserant, at ego non item.”
 \v 30 Cui Iesus: “Hoc tibi confirmo,” inquit, “fore ut hodie in hac nocte, priusquam bis gallus cantet, tu me ter abneges.”
@@ -794,12 +794,11 @@ Convenerunt autem eum Iacobus et Iohannes,
 \v 72 \x - \xo 14:72 \xt Matth. 26:75.|link-href="MAT 26:75"\xt*\x*Et iterum gallus cecinit. Tum Petrus recordatus eius quod ei dixerat Iesus, fore ut, priusquam bis caneret gallus, ter eum negaret, coepit flere.
 \c 15
 \cd Christus ad Pilatum. Iudaeorum rex. Barrabas absolutus. Iesu supplicium, titulus, dicteria, tenebrae. Christi gemitus, potatio, mors. Veli scissura, militum professio. Christi monumentum.
+\s3 Iesus Pilato traditur
 \p
 \v 1 \x - \xo 15:1 \xt Matth. 27:1.|link-href="MAT 27:1"\xt* \xt Luc. 23:2.|link-href="LUK 23:2"\xt* \xt Ioh. 18:28.|link-href="JHN 18:28"\xt*\x*Mane protinus inito consilio, pontifices una cum senatoribus et scribis totusque consessus Iesum colligant abductumque Pilato tradunt.
 \v 2 Eum Pilatus interrogavit essetne Iudaeorum rex. Cui ille respondens: “Ut tu dicis,” inquit.
 \v 3 Cumque eum vehementer accusarent pontifices,
-\s3 Iesus Pilato traditur
-\m
 \v 4 Pilatus eum rursus his verbis interrogavit: “Nihilne respondes? Vide quanta contra te testificentur.”
 \v 5 At Iesus nihil amplius respondit, adeo ut miraretur Pilatus.
 \v 6 Solebat autem in illis festis eis laxare unum vinctum, quemcumque postulassent.

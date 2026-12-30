@@ -1,0 +1,592 @@
+\id AMO Biblia sacra, Sebastiano Castellione interprete - 1697 edition, transcribed from page images, corrected, standardized and formatted
+\usfm 3.0
+\ide UTF-8
+\rem Source: Biblia sacra ex Sebastiani Castellionis interpretatione ... Frankfurt/Leipzig: Fritsch, 1697 (folio); MDZ bsb10212493, images 633, 634, 635, 636, 637.
+\rem Standardized (stage 3) following docs/standardization-policy.md: modern spelling (Oxford Latin Dictionary families, Lewis & Short), i for j, u/v by sound, modern capitals, punctuation and quotation marks; no diacritics or ligatures.
+\h Amōsus
+\toc1 Amōsus
+\toc2 Amōsus
+\toc3 Am
+\mt1 Amōsus
+\is In tōtum Amōsum argūmentum
+\ip Amōsus pecuārius. Damascēnōrum peccāta, Gāzaeōrum, Tyriōrum, Idūmaeōrum, Ammōnītārum. Incendendī Rabbae mūrī. In Iūdaeōs. In Isrāēlītās. Basanicae būculae in Samarīae monte. Impiōrum pertinācia. Quaerendus Iova. Plangor et eiulātus ubīque. Lōcustae ā Iovā fictae. Ad Amōsum Iova cum rēgulā. Aestīva corbis. In Iacōbeōs Iova. Dīvīna omnipotentia.
+\c 1
+\cd Amōsī pāstōris effāta. Iova ex Sīōne rugiēns. Damascēnōrum peccāta, aerumnae, Syrus relēgandus. Gāzaeōrum scelera, calamitātēs Gāzae, in Azōtum, in Palaestīnōs. In Tyriōs, Idūmaeōs, Ammōnītās.
+\p
+\v 1 Effāta Amōsī, quī ex Thecūānīs pāstōribus fuit, quae dē Isrāēlītīs temporibus Oziae Iūdaeae rēgis et Ieroboamī Iōae fīliī, Isrāēlītārum rēgis, bienniō ante terrae mōtum hīs verbīs ēdidit.
+\b
+\q1 \v 2 \x - \xo 1:2 \xt Zach. 14:5.|link-href="ZEC 14:5"\xt* \xt Ierem. 25:30.|link-href="JER 25:30"\xt* \xt Iōēl 3:16.|link-href="JOL 3:16"\xt*\x*Rugiente ex Sīōne Iovā
+\q2 et sonitum ā Hierosolymīs dante,
+\q1 lūgēbunt pāstōrum nātiōnēs,
+\q2 ārēscetque Carmēlī caput.
+\s3 In Damascum
+\p
+\v 3 Sīc dīcit Iova:
+\q1 “Ob tria Damascēnōrum
+\q2 quattuorque peccāta nōn retraham eōs
+\q1 quī Galaadītās ferreīs trībulīs trīverint.
+\q1 \v 4 Itaque immittam in Hazaēlis domum ignem,
+\q2 quī Benadadī cōnsūmat arcēs.
+\q1 \v 5 Effringamque claustra Damascī
+\q2 et excīdam habitātōrēs ex Bacathavene
+\q1 et scēptriferum ex Bethedene;
+\q2 relēgābiturque Syrus populus Cȳrēnēn,”
+\q4 inquit Iova.
+\s3 In Gāzaeōs
+\p
+\v 6 Sīc dīcit Iova:
+\q1 “Ob tria Gāzaeōrum
+\q2 quattuorque peccāta nōn retraham eōs
+\q1 quī plēnō exsiliō \f a \fr 1:6 \ft scīlicet Isrāēlītās.\f*relēgāverint,
+\q2 addīcendō Idūmaeīs.
+\q1 \v 7 Itaque ignem immittam in Gāzae mūrōs,
+\q2 quī eius cōnsūmat arcēs.
+\q1 \v 8 Excīdamque et Azōtī habitātōrēs
+\q2 et Ascalōnis scēptriferum,
+\q1 et manum in Accarōnem convertam,
+\q2 efficiamque ut pereant Palaestīnōrum reliquiae,”
+\q4 inquit Dominus Iova.
+\s3 In Tyriōs
+\p
+\v 9 Sīc dīcit Iova:
+\q1 “Ob tria Tyriōrum
+\q2 quattuorque peccāta nōn retraham eōs
+\q1 quī prōrsus exsulēs addīxerint Idūmaeīs,
+\q2 frāternī foederis immemorēs.
+\q1 \v 10 Itaque immittam in Tyrī mūrōs ignem,
+\q2 quī eius cōnsūmat arcēs.”
+\s3 In Idūmaeōs
+\p
+\v 11 Sīc dīcit Iova:
+\q1 “Ob tria Idūmaeōrum
+\q2 quattuorque peccāta nōn retraham eōs
+\q1 quī gladiīs frātrēs suōs persecūtī sint
+\q2 et abolitā hūmānitāte
+\q1 per īram rapuerint
+\q2 atrōcitātemque suam retinuerint perpetuō.
+\q1 \v 12 Itaque ignem immittam in Themanem,
+\q2 quī Bosrānās cōnsūmat arcēs.”
+\s3 In Ammōnītās
+\p
+\v 13 Sīc dīcit Iova:
+\q1 “Ob tria Ammōnītārum
+\q2 quattuorque peccāta nōn retraham eōs
+\q1 quī Galaadīticās dissecuerint gravidās,
+\q2 ut fīnēs suōs amplificārent.
+\q1 \v 14 Itaque incendam Rabbae mūrōs igne,
+\q2 quī eius cōnsūmat arcēs,
+\q1 cum clāmōre in diē proeliī
+\q2 cumque tempestāte diē procellōsō.
+\q1 \v 15 Ībitque eōrum rēx in exsilium
+\q2 ūnā cum suīs proceribus,”
+\q4 inquit Iova.
+\c 2
+\cd Contrā Mōabītās vāticinium. Cariōthēnsēs arcēs cremandae. Iūdaeōrum noxa. Hierosolyma incendenda. Isrāēlītārum flāgitia. In eōs Iovāna beneficia. Isrāēlītārum prāvitās.
+\s3 In Mōabītās
+\p
+\v 1 Sīc dīcit Iova:
+\q1 “Ob tria Mōabītārum
+\q2 quattuorque peccāta nōn retraham eōs
+\q1 quī Idūmaeae rēgis ossa combusserint in favillam.
+\q1 \v 2 Itaque immittam in Mōabītās ignem,
+\q2 quī Cariōthēnsēs cōnsūmat arcēs;
+\q1 efficiamque ut moriantur tumultuōsē Mōabītae
+\q2 cum clāmōre et tubae sonitū.
+\q1 \v 3 Excīdamque eum quī in \f a \fr 2:3 \ft Mōabītide.\f*eā est gubernātōrem,
+\q2 et omnēs regiōnis prīncipēs ūnā cum ipsō perimam,”
+\q4 inquit Iova.
+\s3 In Iūdaeōs
+\p
+\v 4 Sīc dīcit Iova:
+\q1 “Ob tria Iūdaeōrum
+\q2 quattuorque peccāta nōn retraham eōs
+\q1 quī Iovae lēgem repudiāverint
+\q2 nec eius īnstitūta cōnservāverint,
+\q1 suā dēceptī perfidiā,
+\q2 quam secūtī erant eōrum patrēs.
+\q1 \v 5 Itaque immittam in Iūdaeam ignem,
+\q2 quī Hierosolymītānās cōnsūmat arcēs.”
+\s3 In Isrāēlītās
+\p
+\v 6 Sīc dīcit Iova:
+\q1 “Ob tria Isrāēlītārum
+\q2 quattuorque peccāta nōn retraham eōs
+\q1 quī īnsontēs argentō
+\q2 et pauperēs calceōrum causā vēndant,
+\q1 \v 7 quī humī in pulvere tenuium capita pessundent
+\q2 \f b \fr 2:7 \ft inopum vītae officiant. Nam ‘via’ est vītae cursus.\f*inopumque viam flectant,
+\q1 et eandem puellam comprimant fīlius et pater,
+\q2 quō profānētur sacrum meum nōmen;
+\q1 \v 8 inque vestibus pignerātīciīs
+\q2 passim apud ārās dēcumbant
+\q1 et multātīcium vīnum
+\q2 in aede suī Deī pōtent.
+\b
+\q1 \v 9 \x - \xo 2:9 \xt Num. 21:25.|link-href="NUM 21:25"\xt* \xt Deut. 2:31.|link-href="DEU 2:31"\xt* \xt Exod. 14:11.|link-href="EXO 14:11"\xt*\x*“Atquī ego eōrum causā Amorraeōs dēlēvī,
+\q2 quī et prōcēritāte cedrōs
+\q2 et rōbore aequābant rōbora;
+\q1 eōrumque et frūctum super
+\q2 et rādīcēs subter perdidī.
+\q1 \v 10 Ego īdem vōs ex Aegyptiā terrā ēdūxī
+\q2 et per dēserta annīs quadrāgintā dūxī
+\q2 ad occupandam terram Amorraeam,
+\q1 \v 11 et ex vestrīs fīliīs vātēs
+\q2 et ex adulēscentibus Nāzaraeōs cōnstituī.
+\q1 Annōn hoc ita est, ō Isrāēlītae?”
+\q4 inquit Iova.
+\b
+\q1 \v 12 “At vōs et Nāzaraeīs vīnum datis bibere
+\q2 et vātēs vāticinārī vetātis.
+\b
+\q1 \v 13 “Ēn ego \f c \fr 2:13 \ft gravātis mē, taedet mē vestrī.\f*sub vōbīs strīdeō,
+\q2 quemadmodum strīdet plaustrum quod est manipulīs refertum.
+\q1 \v 14 Itaque et fugam āmittet vēlōx,
+\q2 neque validus suīs vīribus valēbit,
+\q2 neque mīles suam vītam tuēbitur,
+\q1 \v 15 nec sagittārius cōnsistet,
+\q2 neque celer pedibus suīs ēvādet,
+\q2 nec eques suam vītam servābit,
+\q1 \v 16 et mīlitum animōsissimus
+\q2 nūdus fugiet illā diē,”
+\q4 inquit Iova.
+\c 3
+\cd Ad Isrāēlītās Iovae dicta per Amōsum. Isrāēlīta sōlus Iovae cognitus, plectendus. Samarīa scelerum officīna, Isrāēlīta et Bēthēlēnsēs ūnā frangendī.
+\p
+\v 1 Audīte dictum hoc, quod vōbīs prōnūntiat Iova, Isrāēlītae, ad tōtam nātiōnem quam ex Aegyptiā terrā ēdūxī:
+\q1 \v 2 “Vōs ego dumtaxat,” inquit, “nōvī
+\q2 ex omnibus terrae nātiōnibus;
+\q1 itaque in vōs
+\q2 omnia vestra crīmina animadvertam.”
+\b
+\q1 \v 3 \f a \fr 3:3 \ft ut haec vēra sunt, sīc vērum est cīvium calamitātis auctōrem esse Iovam.\f*Num faciunt duo simul iter,
+\q2 quīn sint coniūnctī?
+\q1 \v 4 Num rugit in silvā leō,
+\q2 quīn praedam habeat?
+\q1 Num vōcem ēmittit in lustrō suō iuvenis leō,
+\q2 quīn cēperit?
+\q1 \v 5 Num cadit avis in laqueum humī,
+\q2 quīn sit eī tendicula?
+\q1 Num tollitur ā terrā laqueus,
+\q2 quīn cēperit?
+\q1 \v 6 Num clangitur in urbe tubā,
+\q2 quīn populus expavēscat?
+\q1 Aut est in urbe malum
+\q2 quod Iova nōn fēcerit?
+\b
+\q1 \v 7 Nōn facit enim Dominus Iova quidquam,
+\q2 quīn arcānum suum
+\q2 servīs suīs vātibus patefaciat.
+\b
+\q1 \v 8 Leōne rugiente
+\q2 quis nōn metuat?
+\q1 Dominō Iovā loquente
+\q2 quis nōn vāticinētur?
+\b
+\q1 \v 9 “Nūntiāte per arcēs Azōtiās
+\q2 perque arcēs Aegyptiae terrae
+\q1 et dīcite: ‘Convenīte ad Samarīae montēs
+\q2 et vidēte quot in eā turbae,
+\q2 quot iniūriā oppressī sint,
+\q1 \v 10 utque nihil sānum sciant facere,’” inquit Iova,
+\q2 “‘quī iniūstitiam perniciemque congerunt in suīs arcibus.’”
+\p
+\v 11 Itaque sīc dīcit Dominus Iova:
+\q1 “Premētur obsessa terra,
+\q2 dēque tuā dēturbābere potentiā,
+\q2 et tuae dīripientur arcēs.”
+\p
+\v 12 Sīc dīcit Iova:
+\q1 “Ut ēripit pāstor ex leōnis ōre
+\q2 duo crūra aut auriculam,
+\q1 sīc \f b \fr 3:12 \ft rapientur ēvādentque paucī.\f*ēripientur Isrāēlītae
+\q2 quī Samarīae \f c \fr 3:12 \ft molliter et dēlicātē vīvunt, ut dēclārātur \+xt capite 6|link-href="AMO 6"\+xt*.\f*in cubīlium spondīs et lectīs Damascēnīs habitant.
+\b
+\q1 \v 13 “Audīte et Iacōbeōrum domum commonēte,”
+\q2 inquit Dominus Iova Deus armipotēns.
+\q1 \v 14 “Nam quā diē Isrāēlītārum peccāta in ipsōs animadvertam,
+\q2 animadvertam et in Bēthēlēnsēs ārās,
+\q1 truncātaque ārae cornua
+\q2 dēcutiam ad terram.
+\q1 \v 15 Hībernāsque pariter et aestīvās domōs ita subigam,
+\q2 ut eburneae domūs lūgeant,
+\q2 aboleanturque multae domūs,”
+\q4 inquit Iova.
+\c 4
+\cd Samarītānī montis būcula iniūriōsa miserīs. Iovānum iūsiūrandum in improbōs. Vāna prāvōrum sacrificia. Iovae dignitās, potentia, maiestās.
+\q1 \v 1 Audīte dictum hoc, ō Basanicae būculae, quae estis in monte Samarīae,
+\q2 quae tenuibus facitis iniūriam, quae pauperēs quassātis,
+\q2 quae dominīs vestrīs dīcitis: “Afferte quod pōtēmus.”
+\q1 \v 2 Iūrat Dominus Iova per sānctitātem suam
+\q2 futūrum esse ut vōs scūtīs
+\q2 vestramque posteritātem \f a \fr 4:2 \ft hoc est per aquam.\f*lēnunculīs auferat
+\q1 \v 3 ēgressaeque sparsim dīversae
+\q2 prōiciāminī in Armonam, inquit Iova.
+\q1 \v 4 “Īte Bēthēl et peccāte,
+\q2 Galgalīs multum peccāte,
+\q1 et afferte māne vestra sacrificia,
+\q2 tribus diēbus vestrās decumās,
+\q1 \v 5 et adolēte ex fermentō grātiārum āctiōnum
+\q2 ac voluntāria sacra prōclāmantēs nūntiāte,
+\q2 quandoquidem ista facere amātis, Isrāēlītae,”
+\q4 inquit Dominus Iova.
+\b
+\q1 \v 6 “Et quamvīs ego vōbīs \f b \fr 4:6 \ft famem.\f*dentium immūnitātem
+\q2 cibīque egestātem per omnia oppida locaque vestra dederim,
+\q2 nōn rediistis ad mē,”
+\q4 inquit Iova.
+\b
+\q1 \v 7 “Quamvīs pluviam ā vōbīs āverterim,
+\q2 cum ad messem superessent adhūc trēs mēnsēs,
+\q1 et in hanc urbem pluēns,
+\q2 in illam nōn pluerem,
+\q1 aliusque fundus compluerētur,
+\q2 alius nōn complūtus ārēret,
+\q1 \v 8 ita ut duo triave oppida ad ūnum oppidum aquandī grātiā cōnfluerent
+\q2 neque satiārentur,
+\q2 nōn tamen ad mē rediistis,”
+\q4 inquit Iova.
+\b
+\q1 \v 9 “Affēcī vōs ūrēdine ac rōbīgine;
+\q2 quantum vōbīs erat hortōrum, vīneārum, fīcētōrum ac olīvētōrum,
+\q1 cōnsūmpsit ērūca;
+\q2 nec tamen rediistis ad mē,”
+\q4 inquit Iova.
+\b
+\q1 \v 10 “Immīsī pestem vōbīs
+\q2 \f c \fr 4:10 \ft ut in Aegyptiōs, cum illīc essētis.\f*Aegyptiō mōre;
+\q1 perēmī ferrō iuvenēs vestrōs
+\q2 cum equōrum vestrōrum abāctū,
+\q1 ita ut \f d \fr 4:10 \ft vestrī mīlitēs interficerentur ac sub dīō īnsepultī iacērent.\f*agmina vestra fētōrem etiam in nārēs vestrās exhālārent;
+\q2 neque tamen rediistis ad mē,”
+\q4 inquit Iova.
+\b
+\q1 \v 11 \x - \xo 4:11 \xt Gen. 19:24.|link-href="GEN 19:24"\xt*\x*“Ēvertī vōs
+\q2 quōmodo dīvīnitus ēversa est Sodoma et Gomorra,
+\q1 ita ut similēs sītis torris ex incendiō ēreptī;
+\q2 nec tamen rediistis ad mē,”
+\q4 inquit Iova.
+\b
+\q1 \v 12 “Quamobrem sīc tēcum agam, Isrāēlīta;
+\q2 et quoniam sīc tēcum agam,
+\q2 compōne tē in occursum Deī tuī, Isrāēlīta.”\f + \fr 4:12 \fq Compōne tē in occursum Deī tuī. \ft Postquam poenīs nōn fīs melior, vidēris cum Deō certāre velle. Vidē igitur ut tē ad congrediendum parēs cum eō quī est, etc.\f*
+\b
+\q1 \v 13 Est autem montium conditor
+\q2 ventīque creātor,
+\q2 quīque hominī quae sint eius cōgitāta indicat,
+\q1 aurōrae facit obscūritātem
+\q2 et terrae fastīgia supergreditur;
+\q2 is est nōmine Iova Deus armipotēns.
+\c 5
+\cd Ad Isrāēlītās vātēs. Virgō Isrāēlīta nōn surrēctūra. Quaerenda ā Deō vīta. Dīvīna omnipotentia. Contrā iūdicēs avārōs, inīquōs. In Iovae clēmentiā, spēs fēlīcitātis.
+\p
+\v 1 Audīte dictum hoc, quō ego ūtor in vōs lāmentābilī, domus Isrāēlis.
+\q1 \v 2 \f a \fr 5:2 \ft Praeteritō prō futūrō ūtitur ad rem magis exprimendam.\f*Cecidit nōn amplius surrēctūra virgō Isrāēl,
+\q1 humī dērelicta,
+\q2 allevante nūllō.
+\b
+\q1 \v 3 Sīc enim dīcit Dominus Iova:
+\q1 “\f b \fr 5:3 \ft in quā erant mīlle virī.\f*Quae Isrāēlīticae domūs urbs mīlle ēmittēbat,
+\q2 retinēbit centum;
+\q1 et quae centum ēmittēbat,
+\q2 retinēbit decem.”
+\b
+\q1 \v 4 Sīc enim dīcit Iova Isrāēlis domuī:
+\q1 “Quaerite mē et vīvētis;
+\q2 \v 5 nēve quaerite Bēthēl,
+\q1 nēve Galgala īte,
+\q2 nēve Bērsabam concēdite;
+\q1 nam et Galgal relēgābitur
+\q2 et Bēthēl fīet \f c \fr 5:5 \ft ut nefārium pūniētur. Vidē \+xt Iōēl 10|link-href="HOS 10"\+xt*.\f*nefās.”
+\b
+\q1 \v 6 Quaerite Iovam et vīvētis,
+\q2 nē ipse invādat ut ignis domum Iōsēphī,
+\q1 quī ita Bēthēl cōnsūmat,
+\q2 ut nōn sit quī exstinguat,
+\q1 \v 7 quī iūs in \f d \fr 5:7 \ft acerbissimam iniūriam.\f*absinthium vertitis
+\q2 et aequitātem humī dēseritis.
+\b
+\q1 \v 8 \x - \xo 5:8 \xt Īnfrā 9:6.|link-href="AMO 9:6"\xt*\x*Quī Arctūrum Ōrīōnemque fēcit,
+\q2 \f e \fr 5:8 \ft noctem.\f*quī fērālēs tenebrās convertit in mātūtīnum
+\q2 et nocte diem obscūrat,
+\q1 quī maris aquās ēvocat
+\q2 et in terrae superficiem refundit,
+\q2 Iova nōminātur,
+\q1 \v 9 quī validā perniciē fortēs petit
+\q2 facitque ut invādat mūnītiōnēs perniciēs.
+\b
+\q1 \v 10 Ōdērunt in cūriā reprehēnsiōnem
+\q2 et sincērē loquentem abōminantur.
+\b
+\q1 \v 11 Itaque quoniam tenuēs praedāminī
+\q2 et ab eīs \f f \fr 5:11 \ft vōs prīmāriī accipitis mūnera, vetante lēge.\f*farris accipitis onus,
+\q1 quās quadrātō lapide domōs aedificāstis,
+\q2 in eīs nōn dēgētis;
+\q1 et quās ēlegantēs pānxistis vīneās,
+\q2 eārum nōn bibētis vīnum.
+\q1 \v 12 \x - \xo 5:12 \xt Soph. 1:13.|link-href="ZEP 1:13"\xt*\x*Nam vestra tot tantaque peccāta ac scelera nōvī,
+\q1 quī premitis īnsontēs, accipiendō pretium ob absolvendum
+\q2 et pauperēs in senātū labefactandō.
+\q1 \v 13 Itaque \f g \fr 5:13 \ft Vēritās odium parit.\f*quī sapiet, hōc tempore tacēbit,
+\q2 quoniam tempus malum est.
+\b
+\q1 \v 14 Quaerite bonum, nōn malum,
+\q2 ut vīvātis,
+\q1 atque ita vōbīs adsit Iova Deus armipotēns,
+\q2 quemadmodum petitis.
+\q1 \v 15 \x - \xo 5:15 \xt Rom. 12:9.|link-href="ROM 12:9"\xt* \xt Psal. 97:10.|link-href="PSA 97:10"\xt*\x*Ōderītis malum, amāte bonum
+\q2 et aequitātem in cūriā cōnstituite,
+\q1 sī forte grātiam faciat Iova Deus armipotēns
+\q2 reliquiīs Iōsēpheōrum.
+\p
+\v 16 Ergō sīc dīcit Iova Deus armipotēns Dominus:
+\q1 “Per omnia fora plangor erit
+\q2 perque vīcōs omnēs eiulābitur,
+\q1 et ad lūctum vocābuntur agricolae,
+\q2 et ad plangōrem, lāmentandī perītī.
+\q1 \v 17 \x - \xo 5:17 \xt Ierem. 30:7.|link-href="JER 30:7"\xt* \xt Iōēl 2:11.|link-href="JOL 2:11"\xt* \xt Soph. 1:15.|link-href="ZEP 1:15"\xt*\x*Inque vīneīs omnibus erit plangor,
+\q2 mē inter vōs grassante,”
+\q4 inquit Iova.
+\b
+\q1 \v 18 Heu quī Iovae diem cupitis!
+\q1 Quōrsum vōbīs tandem Iovae diem?
+\q2 Quī \f h \fr 5:18 \ft trīstis, nōn laetus.\f*tenebricōsus est, nōn lūcidus,
+\q1 \v 19 perinde ac sī quis leōnem ēlāpsus
+\q2 occurrat ursō,
+\q1 aut eum, cum domum vēnerit
+\q2 et manum ad parietem applicuerit,
+\q2 mordeat anguis;
+\q1 \v 20 nīmīrum tenebrōsus est Iovae diēs, nōn lūcidus,
+\q2 cālīginōsus et splendōris expers.
+\b
+\q1 \v 21 \x - \xo 5:21 \xt Esa. 1:11.|link-href="ISA 1:11"\xt* \xt Malach. 2:2.|link-href="MAL 2:2"\xt*\x*“Ōdī, respuō vestra fēsta,
+\q2 nec fēriās vestrās olfaciō.
+\q1 \v 22 Et quamvīs mihi solidās hostiās immolētis et ferta obmoveātis,
+\q2 nōn mactus fīō,
+\q2 nec opīma ista prō salūte sacrificia aspiciō.
+\q1 \v 23 Apagesīs ā mē carminum vestrōrum turbam;
+\q2 neque nablōrum vestrōrum cantum audiō.
+\q1 \v 24 \x - \xo 5:24 \xt Actor. 7:42.|link-href="ACT 7:42"\xt*\x*\f a \fr 5:24 \ft abundet.\f*Fluat ut aqua iūs,
+\q2 et iūstitia ut fluvius vehemēns.
+\b
+\q1 \v 25 “Num mihi victimās et fertum obmōvistis
+\q2 in sōlitūdine annīs quadrāgintā, domus Isrāēlis?\f + \fr 5:25 \fq Num mihi victimās. \ft Quod vōs annīs quadrāgintā dēfendī, nōn id fēcī propter vestra sacrificia, quippe cum nūlla adhūc facerētis; nē forte putētis nunc prōfutūra quae tum nōn prōfuērunt.\f*
+\q1 \v 26 Immō vestrī rēgis umbrāculum tulistis
+\q2 signumque vestrōrum simulācrōrum,
+\q2 sīdus deī vestrī,
+\q2 quod vōbīs fēcerātis.
+\q1 \v 27 Itaque vōs ultrā Damascum relēgābō,”
+\q4 inquit Iova nōmine Deus armipotēns.
+\c 6
+\cd Sīōn et Samarīae montēs geminī, illūstrēs. Iovae iūsiūrandum. Iacōbeī Deō invīsī, cadendī. Isrāēlīta vexandus miserē.
+\q1 \v 1 \x - \xo 6:1 \xt Luc. 6:24.|link-href="LUK 6:24"\xt*\x*Heu sēcūrōs in Sīōne
+\q2 et fīdentēs in monte Samarīae,
+\q1 quī montēs sunt omnium (quī usquam gentium exstant) illūstrissimī atque prīmī,
+\q2 et in quōs vēnērunt Isrāēle prōgnātī!
+\q1 \v 2 Cōnferte vōs Calanem et vidēte,
+\q2 atque illinc īte Hēmatham magnam
+\q2 et ad Getham Palaestīnōrum dēscendite,
+\q1 \f a \fr 6:2 \ft quī rēgna illa vestrō maiōra dēlēvī et vestrum dēlēre possum, nē forte vestrīs montibus cōnfīdātis.\f*num sītis rēgnīs istīs praestantiōrēs,
+\q2 \v 3 an potius eōrum fīnēs fuerint vestrīs fīnibus ampliōrēs?
+\b
+\q1 Quī ā sē trīste tempus āmovent
+\q2 et iniūstitiae sēde ūtuntur,\f + \fr 6:3 \fq Ā sē trīste tempus āmovent. \ft Voluptātī indulgent et iniūstī sunt.\f*
+\q1 \v 4 quī in lectīs cubantēs eburneīs
+\q2 luxuriantur in suīs cubīlibus,
+\q1 et ovīlium agnōs
+\q2 et ex mediō sagīnāriō vitulōs comedunt,
+\q1 \v 5 quī nablō numerōs modulantur,
+\q2 sibi Dāvīdis rītū īnstrūmenta mūsica commentī,
+\q1 \v 6 quī phialīs vīnum pōtant,
+\q2 praecipuīs unguentīs dēlibūtī,
+\q2 neque Iōsēpheōrum calamitātem dolent!
+\q1 \v 7 Quamobrem iamiam relēgābuntur inter exsulum praecipuōs,
+\q2 āmōtīs luxuriōsōrum epulīs.
+\p
+\v 8 \x - \xo 6:8 \xt Ierem. 51:14.|link-href="JER 51:14"\xt*\x*Iūrat Dominus Iova per sēmet ipsum, ait Iova Deus armipotēns:
+\q1 “Abōminor ego Iacōbeōrum superbiam
+\q2 eōrumque et arcēs ōdī
+\q1 et urbem quodque eā continētur ita afficiam,
+\m
+\v 9 ut, sī superfuerint, in ūnā domō hominēs decem moriantur,
+\v 10 et eōs eōrum patruus sublātōs cremābit, ut efferat ossa domō, dīcetque eī quī erit ad latera domūs: ‘Superestne ūllus apud tē?’ ‘Nēmō,’ inquiet. Et ille: ‘\f b \fr 6:10 \ft nē tum quidem ad Iovam redībunt.\f*Pāx,’ inquiet. ‘Neque enim commemorandum est Iovae nōmen.’
+\q1 \v 11 “Nam futūrum est ut Iova maiōrem domum ruīnīs,
+\q2 minōrem rīmīs cūret labefactandam.
+\b
+\q1 \v 12 “Num per rūpēs aut equī current
+\q2 aut bōbus arābitur,
+\q1 ut vōs iūs in fel
+\q2 et aequitātis frūctum in absinthium verterītis,\f + \fr 6:12 \fq Num per rūpēs. \ft Tam absurdē facitis, quam sī quis rūpēs būbus aret, etc.\f*
+\q1 \v 13 quī ab rē gaudētis,
+\q2 iactantēs vōs vestrīs vīribus comparāsse vōbīs cornua?
+\b
+\q1 \v 14 “Ego vērō in vōs suscitābō, domus Isrāēlis,”
+\q2 inquit Iova Deus armipotēns,
+\q1 “gentem quae vōs ab Hēmathae regiōne ad occiduum fluvium vexābit.”
+\c 7
+\esb
+\p Lōcustae per Iovam fictae. Cōnsūmptae penitus herbae. Prō Iacōbeō vātēs ad Iovam. Ignis Iovānus omnia incendēns. Cum rēgulā Deus, Amasiās contrā vātem. Amasiae vātēs respondēns. Uxor Amasiae stupranda, fīliī trucīdandī, Isrāēlītae in captīvitātem trahendī.
+\esbe
+\p
+\v 1 Huiusmodī quiddam ostendit mihi Dominus Iova. Fingēbat lōcustās initiō incrēmentī faenī cordī. Erat autem cordum post rēgis faenisicium.
+\v 2 Igitur cum terrestrēs plānē cōnsūmerentur herbae, ego ita dīxī: “Domine Iova, ignōsce, quaesō; quis Iacōbeum ēriget, quī tantillus est?”
+\p
+\v 3 In eō continuit sē Iova. “Nōn fīet,” inquit Iova.
+\p
+\v 4 Huiusmodī quiddam ostendit mihi Dominus Iova. Vocābat ad certandum ignem Dominus Iova, quī vāstum pelagus quīque agrum cōnsūmēbat.
+\v 5 Et ego: “Domine Iova, dēsine, quaesō; quis Iacōbeum ēriget, quī tantillus est?”
+\p
+\v 6 Continuit sē in eō Iova. “Nē hoc quidem fīet,” inquit Dominus Iova.
+\p
+\v 7 Tāle quid ostendit mihi. Stābat Dominus super mūrō rēgulārī, habēns in manū rēgulam.
+\v 8 Et Iova mihi: “Quid tū vidēs,” inquit, “Amōse?”
+\p
+“Rēgulam,” inquam.
+\p
+Et Dominus:
+\q1 “Ēn ego \f a \fr 7:8 \ft immūtābilī dēcrētō statuam.\f*pōnam rēgulam,” inquit, “inter meōs Isrāēlītās,
+\q2 quam nōn amplius trānscendam,
+\q1 \v 9 ut Isaacidārum sacella vāstentur
+\q2 et Isrāēlītārum sacrāria dēsōlentur,
+\q2 cōnsurgamque gladiō in Ieroboamī domum.”
+\p
+\v 10 Mīsit autem Amasiās sacerdōs Bēthēl, ita significātum rēgī Ieroboamō: “Coniūrat in tē Amōsus apud Isrāēlītās garrulitāte gentī intolerandā.
+\v 11 Sīc enim dīcit Amōsus, Ieroboamum ferrō moritūrum et Isrāēlītās ā suā patriā relēgandōs.”
+\p
+\v 12 Itemque ipsum Amōsum sīc est allocūtus Amasiās: “Fātidice, abī, aufuge in Iūdaeam terram, et ibi cibum cape, ibi vāticināre.
+\v 13 Bēthēle quidem nōlītō amplius vāticinārī; nam rēgia domus rēgiumque fānum est.”
+\p
+\v 14 At Amōsus sīc Amasiae respondit: “Neque vātēs ego neque vātis fīlius eram, sed bubulcus et caprifīcārius.
+\v 15 Vērum abdūxit mē Iova ab agendīs ovibus mihique mandāvit ut īrem vāticinātum in suōs Isrāēlītās.
+\v 16 Quāpropter audī Iovae dictum. Tū mē vetās in Isrāēlītās et in Isaacī domum vāticinārī ac \f b \fr 7:16 \ft ōrācula fundere.\f*fluere.
+\p
+\v 17 “Ergō sīc dīcit Iova:
+\q1 “‘Uxor tua in urbe stuprābitur,
+\q2 tuīque fīliī ac fīliae armīs occumbent,
+\q1 et tua terra līneā dīvidētur,
+\q2 et tū in impūrā terrā moriēris,
+\q1 et Isrāēlītae ā suā patriā exsulābunt.’”
+\c 8
+\cd Aestīva corbis. Eiulātus Isrāēlītārum impendēns. Contrā pauperum vexātōrēs. Occiduus in merīdiē sōl. Terra et āēr obscūrandus.
+\p
+\v 1 Tāle quid ostendit mihi Dominus Iova. Erat corbis aestīva.
+\v 2 Atque ille: “Quid tū vidēs, Amōse?” inquit.
+\p
+Cui ego: “Corbem aestīvam.”
+\p
+Et Iova: “Vēnit exitus Isrāēlītīs meīs,” inquit mihi, “quem ego exitum iam nōn trānscendam.
+\v 3 Eiulābuntque \f a \fr 8:3 \ft quī in dēlūbrō cantant.\f*dēlūbrī carmina illō diē,” inquit Dominus Iova, “multīs ubīque locōrum prōstrātīs cadāveribus, \f b \fr 8:3 \ft quae rēs stupōrem et silentium faciet.\f*pāx.”
+\q1 \v 4 Audīte hoc, quī pauperēs pessundatis
+\q2 et regiōnis inopēs abolētis, \f c \fr 8:4 \ft vellent nūllās esse fēriās, ut cottīdiē lucrum facerent.\f*dīcentēs:
+\q1 \v 5 “Ecquandō praeterierit novilūnium,
+\q2 quō cibāria vēnundēmus,
+\q1 et sabbatum,
+\q2 quō far aperiāmus,
+\q1 \f d \fr 8:5 \ft curtīs mēnsūrīs vēndunt et pondere graviōrī nummōs accipiunt.\f*imminūtō ephi,
+\q2 auctō siclō
+\q2 et fallāciter vitiātā trutinā,
+\q1 \v 6 ut tenuēs argentō,
+\q2 ut pauperēs ob calceōs emāmus
+\q2 ac farris quisquiliās vēndāmus?”
+\p
+\v 7 \x - \xo 8:7 \xt Tob. 2:6.|link-href="TOB 2:6"\xt* \xt 1 Mach. 1:41.|link-href="1MA 1:41"\xt*\x*Iūrat Iova \f e \fr 8:7 \ft Cōnfer cum \+xt capite 6|link-href="AMO 6"\+xt*.\f*dē Iacōbeōrum superbiā numquam sē tot eōrum facinora oblītūrum.
+\q1 \v 8 “Scīlicet nōn contremīscet hanc ob rem terra,
+\q2 nōn lūgēbunt eius omnēs incolae,
+\q1 et tōta flūminis in mōrem tumēns
+\q2 disiciētur ac redundābit ut Aegyptium flūmen?
+\b
+\q1 \v 9 “Atque illā diē,” inquit Dominus Iova,
+\q2 “\f f \fr 8:9 \ft calamitātēs et trīstia importābō.\f*faciam ut occidat in merīdiē sōl,
+\q2 terramque clārā diē tenebrīs obdūcam.
+\q1 \v 10 Vestraque et fēsta in lūctum
+\q2 et carmina omnia in lāmentātiōnem convertam,
+\q1 atque omnia et latera centōnibus
+\q2 et capita glabrētō obtegam,
+\q1 eamque ad extrēmum in eum statum redigam quī est cum acerbā diē lūgētur ūnicus fīlius.
+\b
+\q1 \v 11 “Futūrum est,” inquit Dominus Iova,
+\q2 “ut immittam famem in terram,
+\q1 nōn famem pānis aut aquae sitim,
+\q2 sed audiendī \f g \fr 8:11 \ft ōrācula. Vidē \+xt Mich. 3|link-href="MIC 3"\+xt*.\f*Iovae dicta,
+\q1 ita ut ab alterō marī ad alterum pererrent,
+\q2 \v 12 et ā septentriōnibus ad orientem peragrent
+\q1 quaerendō Iovae dicta,
+\q2 nec tamen inveniant.
+\b
+\q1 \v 13 “Cum quidem fōrmōsae virginēs iuvenēsque
+\q2 sitī exanimābuntur,
+\q1 \v 14 quī per Samarītānum \f h \fr 8:14 \ft deum in quō crīmen inest.\f*crīmen iūrant
+\q2 dīcuntque: ‘Vīvat deus tuus, Dan,
+\q2 et vīvat \f i \fr 8:14 \ft is deus quī Bērsabam adītur.\f*Bērsabānum iter,’
+\q2 iī cadent, nōn amplius surrēctūrī.”
+\c 9
+\cd Stāns in ārā Deus, īrātus in impiōs. Nūllum praesidium Iovā cēdente. Illīus omnipotentia. Iacōbeī servandī.
+\p
+\v 1 \x - \xo 9:1 \xt Psal. 139:8.|link-href="PSA 139:8"\xt*\x*Vīdī stantem super ārā Dominum et dīcentem:
+\q1 “Percute tholum,
+\q2 ut commoveantur līmina,
+\q1 eōsque ūniversōs in caput cōnfice.
+\q2 Quōs ego ad extrēmum ita ferrō perimam,
+\q1 ut eōrum nēmō effugiat,
+\q2 nēmō ēvādat.
+\q1 \v 2 Etiamsī ad īnferōs penetrāverint,
+\q2 eōs illinc mea manus petet;
+\q1 etiamsī caelum scanderint,
+\q2 illinc eōs dētraham;
+\q1 \v 3 et licet in Carmēlī vertice latitent,
+\q2 eōs ego inde perscrūtātus petam;
+\q1 licet sēsē ex oculōrum meōrum cōnspectū in fundō maris abstrūdant,
+\q2 illīc \f a \fr 9:3 \ft Leviathan, hoc est bālaena.\f*serpēns, iubente mē, mordēbit eōs;
+\q1 \v 4 \x - \xo 9:4 \xt Ierem. 44:11 et 12.|link-href="JER 44:11-12"\xt*\x*et sī captīvī ante suōs hostēs abierint,
+\q2 illīc eōs ēnsis mandante mē trucīdābit,
+\q1 dabōque operam ut laedantur,
+\q2 nōn ut iuventur.”
+\b
+\q1 \v 5 \x - \xo 9:5 \xt Suprā 5:8.|link-href="AMO 5:8"\xt*\x*Est autem is Dominus Iova armipotēns,
+\q1 \f b \fr 9:5 \ft Cōnfer cum \+xt capite 4|link-href="AMO 4"\+xt*.\f*quō tangente terra liquefit,
+\q2 lūgentibus eius omnibus incolīs,
+\q1 tōtaque flūminis in mōrem tumēns
+\q2 stagnat ut amnis Aegyptius,
+\q1 \v 6 quī suōs in caelō gradūs aedificāvit
+\q2 suumque \f c \fr 9:6 \ft Terram solidam firmamque quasi nōdum quendam fīxit, ubi pedēs pōneret.\f*nōdum fundāvit in terrā,
+\q1 quī ēvocātīs maris aquīs
+\q2 terram perfundit,
+\q2 nōmine Iova.
+\b
+\q1 \v 7 “Nīmīrum \f d \fr 9:7 \ft Quamvīs tam sītis improbī quam nigrī sunt Aethiopēs, nōn tamen vōs ut aliōs dēlēbō. Vidē Abdiam et \+xt Ezechiel. 14|link-href="EZK 14"\+xt* et \+xt Ier. 30|link-href="JER 30"\+xt*.\f*vōs mihi perinde ac Aethiopēs estis, Isrāēlītae,”
+\q2 inquit Iova.
+\q1 “Nīmīrum et Isrāēlītās ex Aegyptō
+\q2 et Palaestīnōs ex Cappadociā
+\q2 et Syrōs ex Cȳrēnē ēdūxī.
+\b
+\q1 \v 8 “Cumque ego Dominus Iova dem operam
+\q2 ut improba rēgna ex orbe terrārum aboleam,
+\q1 nōn tamen abolēbō Iacōbeōrum genus,”
+\q4 inquit Iova.
+\b
+\q1 \v 9 “Sed cūrābō quidem agitandum per omnēs gentēs genus Isrāēlīticum,
+\q1 \f e \fr 9:9 \ft ut acerēs ex vannō, nōn grāna, ēiciuntur, sīc ego malōs perdēns servābō ēlēctōs.\f*sīcut agitātur vannus,
+\q2 nec tamen cadunt ad terram grāna.
+\q1 \v 10 Armīs occumbent omnēs meōrum improbī,
+\q2 quī sibi negant ēventūrum aut occursūrum esse malum.
+\b
+\q1 \v 11 “Illō tempore ērigam collāpsum Dāvīdis tabernāculum,
+\q2 eiusque et interrupta obstruam
+\q2 et dīruta ērigam,
+\q2 et id in prīstinum statum repōnam,
+\q1 \v 12 ut possideant Idūmaeōrum
+\q2 omniumque \f f \fr 9:12 \ft Iovānārum, hoc est meārum.\f*ā mē dēnōminātārum gentium reliquiās,”
+\q4 inquit huius reī auctor Iova.
+\b
+\q1 \v 13 \x - \xo 9:13 \xt Actor. 15:16.|link-href="ACT 15:16"\xt*\x*“Futūrum est,” inquit Iova,
+\q2 “ut et messōrem arātor
+\q2 et ūvārum calcātor satōrem attingat,
+\q1 fluantque latice montēs,
+\q2 et collēs omnēs circumfluant.
+\q1 \v 14 Meōrumque Isrāēlītārum captīvōs revocābō,
+\q2 quī vāstātās urbēs īnstaurābunt et incolent,
+\q1 vīneāsque pangent ac eārum vīnum bibent;
+\q2 et hortōs facient eōrumque frūctibus vēscentur.
+\q1 \v 15 Eōsque sīc in suā terrā pangam,
+\q2 ut nōn amplius ēvellantur ex suā terrā,
+\q2 quam eīs dederō,”
+\q4 inquit Iova Deus tuus.
