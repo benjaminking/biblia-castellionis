@@ -129,9 +129,11 @@ whole set ([html/index.html](html/index.html)). The pages need no server: open t
 repository. Every page can switch to the same book in the other two versions.
 
 The pages follow the PDFs in one column: red chapter numbers dropped beside the first lines, chapter summaries in
-small italic, verse set as verse, the words of Jesus in dark red. Lines are set ragged right, and long words carry
-soft hyphens at the places the PDFs' Latin hyphenation allows (text copied from a page leaves them out). As in the
-PDFs, a footnote's letter follows the word it explains. Footnotes are hidden: click a note's letter to open it under
+small italic, verse set as verse, the words of Jesus in dark red. Lines are justified, and long words carry soft
+hyphens at the places the PDFs' Latin hyphenation allows (text copied from a page leaves them out). The bar at the top
+stays in view: it shows the book and the chapter being read, each a button that opens a list of books or of chapters
+(the chapter changes as the page scrolls), with arrows to the books before and after. As in the PDFs, a footnote's
+letter follows the word it explains. Footnotes are hidden: click a note's letter to open it under
 the line the letter stands in (the line itself doesn't move), and click the letter again or the note's × to close it;
 **Notes** at the top opens them all. On a wide screen the topic notes stand in the left margin and the
 cross-references in the right. On a narrow screen the topic notes stand in the text, and **Cross-references** at the

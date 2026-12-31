@@ -1,6 +1,7 @@
 /* castellio.js: footnotes opened and closed by their letters (or a note's ×) and set under the line their letter
-   stands in, all notes at once, cross-references on a narrow screen, a dark or light page, and side headings in the
-   left margin kept from running into each other. */
+   stands in, all notes at once, cross-references on a narrow screen, a dark or light page, the lists of books and
+   chapters and the chapter shown in the bar, and side headings in the left margin kept from running into each
+   other. */
 (function () {
   "use strict";
   var root = document.documentElement;
@@ -25,7 +26,8 @@
 
   // ---- Footnotes -----------------------------------------------------------------------------------------------
   // An opened note is moved to the end of the line its letter stands in: the text before it, the letter included,
-  // stays as it was (the page is set ragged right), and the rest of the paragraph goes on below the note.
+  // stays as it was, and the rest of the paragraph goes on below the note. The note is an inline box as wide as the
+  // paragraph (CSS), so the line before it ends as a line that wraps, still justified.
   function noteOf(a) { return document.getElementById(a.getAttribute("aria-controls")); }
   function callerOf(note) { return document.querySelector('a.fn[aria-controls="' + note.id + '"]'); }
 
@@ -65,10 +67,20 @@
         var i = firstBelow(n, limit);
         if (i >= 0) {
           var s = n.data;
-          // broken inside a word (at a soft hyphen; the browser may count a letter or two after the break as still
-          // on the upper line): the whole word goes below
+          // broken inside a word, at a soft hyphen: the note goes right after it, so the line still ends with the
+          // hyphen. (The browser may count the letter after the break as still on the upper line: the break is the
+          // last soft hyphen of the word whose letter before it stands on the upper line.)
           if (i > 0 && !/[\s\-\u2013\u2014\/]/.test(s.charAt(i - 1))) {
-            while (i > 0 && !/\s/.test(s.charAt(i - 1))) i--;
+            var w = i, at = -1;
+            while (w > 0 && !/\s/.test(s.charAt(w - 1))) w--;
+            for (var k = i - 1; k > w; k--) {
+              if (s.charAt(k) !== "\u00ad") continue;
+              range.setStart(n, k - 1);
+              range.setEnd(n, k);
+              var r = range.getClientRects();
+              if (r.length && r[0].top <= limit) { at = k + 1; break; }
+            }
+            i = at > 0 ? at : w;
           }
           return { node: n, offset: i };
         }
@@ -94,7 +106,7 @@
           n = next(n, true);
           continue;
         }
-        return { before: n };                  // a block in the text (a side heading on a narrow screen)
+        return { before: n, block: true };     // a block in the text (a side heading on a narrow screen)
       }
       n = next(n, false);
     }
@@ -102,7 +114,18 @@
   }
 
   function place(note, block, at) {
-    if (!at) { block.appendChild(note); return; }
+    // after the paragraph's last line, or a line that a block in the text ends: a line break keeps that line
+    // unjustified, as it was
+    var br = null;
+    if (!at || at.block) {
+      br = document.createElement("br");
+      br.className = "nbr";
+    }
+    if (!at) {
+      block.appendChild(br);
+      block.appendChild(note);
+      return;
+    }
     var start = at.before || at.node;
     if (at.before || at.offset === 0) {        // at an element's start: split above it, not inside it
       while (start.parentNode !== block && !start.previousSibling) start = start.parentNode;
@@ -112,6 +135,7 @@
     }
     range.setEnd(block, block.childNodes.length);
     var rest = range.extractContents();        // (the inline elements the line end falls in are split in two)
+    if (br) block.appendChild(br);
     block.appendChild(note);
     block.appendChild(rest);
   }
@@ -139,7 +163,11 @@
 
   function closeNote(a) {
     var note = noteOf(a);
-    if (note) note.classList.remove("open");
+    if (note) {
+      note.classList.remove("open");
+      var br = note.previousSibling;
+      if (br && br.nodeType === 1 && br.classList.contains("nbr")) br.parentNode.removeChild(br);
+    }
     a.setAttribute("aria-expanded", "false");
   }
 
@@ -147,10 +175,12 @@
   // the last up, so that each insertion leaves the places still to fill as they were measured (a note only moves
   // what comes after it); notes whose letters share a line go in together, in the letters' order.
   function openNotes(list) {
-    var plans = [];
+    var plans = [], drop = [];
     list.forEach(function (a) {
       var note = noteOf(a);
       if (!note || note.classList.contains("open")) return;
+      // (beside a dropped chapter number a note changes the lines after it: those notes are set one by one, below)
+      if (blockOf(a).classList.contains("drop")) { drop.push(a); return; }
       var block = blockOf(a), at = lineEnd(a, block);
       plans.push({ a: a, note: note, block: block, at: at });
     });
@@ -171,6 +201,7 @@
     });
     // A word an earlier note took down to the next line can push a later line's end past its note: such a note is
     // set again, measured afresh (in the text's order, so each check sees the notes before it in place)
+    drop.forEach(openNote);
     plans.forEach(function (p) {
       if (!fits(p.a, p.note)) { closeNote(p.a); openNote(p.a); }
     });
@@ -230,6 +261,50 @@
     placeSideHeadings();
   });
 
+  // ---- The book and chapter buttons: one list open at a time; closed by a choice, a click elsewhere or Escape ----
+  function closeMenus(except) {
+    document.querySelectorAll("details.pick[open]").forEach(function (d) { if (d !== except) d.open = false; });
+  }
+  document.addEventListener("toggle", function (e) {
+    if (e.target.matches && e.target.matches("details.pick") && e.target.open) closeMenus(e.target);
+  }, true);
+  document.addEventListener("click", function (e) {
+    var d = e.target.closest && e.target.closest("details.pick");
+    if (!d) closeMenus();
+    else if (e.target.closest(".menu a")) d.open = false;
+  });
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeMenus(); });
+
+  // The chapter (or section) shown: the last whose start has gone up past the bar
+  var marks = [], curLabel = null, curLink = null, shown = null;
+  function setupMarks() {
+    curLabel = document.querySelector(".pick.chap .cur");
+    if (!curLabel) return;
+    marks = Array.prototype.map.call(document.querySelectorAll(".pick.chap .menu a"), function (a) {
+      return { el: document.getElementById(decodeURIComponent(a.getAttribute("href").slice(1))), a: a };
+    }).filter(function (m) { return m.el; });
+  }
+  function trackChapter() {                   // (a binary search: a few positions read on each scroll event)
+    if (!marks.length) return;
+    var bar = document.querySelector(".bar"), line = (bar ? bar.getBoundingClientRect().bottom : 0) + 12;
+    var lo = 0, hi = marks.length - 1, k = 0;
+    while (lo <= hi) {
+      var mid = (lo + hi) >> 1;
+      if (marks[mid].el.getBoundingClientRect().top <= line) { k = mid; lo = mid + 1; } else hi = mid - 1;
+    }
+    var m = marks[k];
+    if (m === shown) return;
+    shown = m;
+    curLabel.textContent = m.a.textContent;
+    if (curLink) curLink.removeAttribute("aria-current");
+    m.a.setAttribute("aria-current", "location");
+    curLink = m.a;
+  }
+  function barHeight() {                       // links to a verse or a chapter land below the bar, not under it
+    var bar = document.querySelector(".bar");
+    if (bar && getComputedStyle(bar).position === "sticky") root.style.scrollPaddingTop = (bar.offsetHeight + 8) + "px";
+  }
+
   // A link to a note (#n12) opens it
   function openTarget() {
     var id = location.hash.slice(1);
@@ -277,11 +352,16 @@
     timer = setTimeout(function () {
       if (window.innerWidth !== width) { width = window.innerWidth; replaceNotes(); }
       placeSideHeadings();
+      barHeight();
+      trackChapter();
     }, 120);
   });
+  window.addEventListener("scroll", trackChapter, { passive: true });
   window.addEventListener("hashchange", openTarget);
   if (darkQuery && darkQuery.addEventListener) darkQuery.addEventListener("change", showTheme);
-  document.addEventListener("DOMContentLoaded", function () { showTheme(); openTarget(); placeSideHeadings(); });
+  document.addEventListener("DOMContentLoaded", function () {
+    showTheme(); barHeight(); setupMarks(); openTarget(); placeSideHeadings(); trackChapter();
+  });
   if (document.fonts && document.fonts.ready) {
     document.fonts.ready.then(function () { replaceNotes(); placeSideHeadings(); });
   }
