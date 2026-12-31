@@ -1,0 +1,529 @@
+DAG 1:1	Annō tertiō rēgnī Iōacimī Iūdaeae rēgis, adortus Nabūchodonosor Babylōniae rēx Hierosolymam, eam obsēdit.
+DAG 1:2	Et Iōacimō Iūdaeae rēge dante Dominō potītus, eum ūnā cum parte vāsōrum fānī in terram Sanaaram trādūxit, et vāsa in deī suī templum illāta, in eius fiscum intulit.
+DAG 1:3	Tum Asphenazō, spadōnum suōrum magistrō, mandāvit ut ex Isrāēlītīs addūceret rēgiō et nōbilī genere ortōs iuvenēs,
+DAG 1:4	omnis vitiī expertēs, fōrmā praestantēs, omnibus scientiīs et disciplīnīs ērudītōs ac prūdentēs, necnōn vīribus praeditōs, quī dēgerent in rēgis palātiō litterāsque et linguam Chaldaeam docērentur.
+DAG 1:5	Atque iīs cottīdiānum vīctum ex rēgiō penū vīnīque pōtū rēx assignāvit, ut triennium ēducārentur et eō fīnītō ministrārent rēgī.
+DAG 1:6	In hīs fuērunt ex Iūdae genere Daniēl, Ananiās, Misaēl et Azariās, quibus nōmina imposuit magister spadōnum.
+DAG 1:7	Vocāvitque Daniēlem Baltasarem, Ananiam Sidracum, Misaēlem Misacum, Azariam Abdenagōnem.
+DAG 1:8	Daniēl autem in animum indūxit rēgiō cibō et vīnī pōtū nōn inquinārī. Quod ut licēret ā spadōnum magistrō contendit.
+DAG 1:9	Spadōnum magister, ad clēmentiam et misericordiam ergā Daniēlem dīvīnitus impulsus, cum eō sīc locūtus est:
+DAG 1:10	“Ego dominum meum rēgem metuō, quī vōbīs cibum pōtiōnemque assignāvit, nē, sī faciēs vestrās animadverterit trīstiōrēs quam sunt vestrae condiciōnis iuvenum, in causā sītis ut ā rēge capite plectar.”
+DAG 1:11	At Daniēl Malasarem, quem magister spadōnum Daniēlī, Ananiae, Misaēlī et Azariae praefēcerat, sīc est allocūtus:
+DAG 1:12	“Fac, quaesō, nostrī perīculum per decem diēs, nōbīsque et legūmina ad cibum et aquam ad pōtiōnem darī iubē.
+DAG 1:13	Deinde tibi spectābuntur et nostrae faciēs et iuvenum quī rēgiō vīctū ūtuntur, ac prō eō quod animadverteris agitō nōbīscum.”
+DAG 1:14	Igitur ille, eīs hāc in rē obsecūtus, eōs per decem diēs perīclitātus est.
+DAG 1:15	Quibus decem diēbus praeteritīs, appāruērunt et fōrmā laetiōrēs et corpore pinguiōrēs quam ūllī iuvenum quī rēgiō vīctū ūtēbantur.
+DAG 1:16	Itaque Malasar eīs cibī vīnīque dēmēnsum dētrāxit et legūmina dedit.
+DAG 1:17	Hōs quattuor iuvenēs Deus cognitiōne et prūdentiā omnium litterārum ac doctrīnārum dōnāvit, et Daniēlem omnium vīsōrum et somniōrum perītum reddidit.
+DAG 1:18	Fīnītō tempore quō rēx eōs ad sē iusserat addūcī, eōs spadōnum magister in cōnspectum Nabūchodonosoris addūcit.
+DAG 1:19	Et allocūtō eōs rēge nūllus omnium inventus est cum Daniēle, Ananiā, Misaēle et Azariā cōnferendus. Itaque iī rēgī administrārunt.
+DAG 1:20	Ac quācumque eōs dē rē quae doctrīnae esset et ingeniī rēx interrogāvit, comperit omnibus et coniectōribus et dīvīnīs, quī in ūniversō eius rēgnō erant, decuplō praestantiōrēs.
+DAG 1:21	Fuit autem Daniēl usque ad prīmum Cȳrī rēgis annum.
+DAG 2:1	Annō autem rēgnī suī secundō somniāvit rēx Nabūchodonosor somnia, quibus cum ānxium animum habēret, eī somnus excussus est.
+DAG 2:2	Itaque iussit ēvocārī coniectōrēs, hariolōs, praestīgiātōrēs et Chaldaeōs, quī rēgī dēclārārent eius somnia.
+DAG 2:3	Quī postquam vēnērunt et in rēgis cōnspectū stetērunt, sīc eōs allocūtus est rēx: “Somniāvī somnium, cuius somniī cognōscendī cupiditāte ānxiō sum animō.”
+DAG 2:4	Et Chaldaeī rēgī Syriacē sīc dīxērunt: “Rēx, in perpetuum vīve! Dīc tū tuīs nōbīs somnium, et nōs quid id sibi velit expōnēmus.”
+DAG 2:5	At rēx Chaldaeīs respondēns: “Excidit mihi rēs,” inquit.
+DAG 2:6	“Quod nisi mihi et somnium et eius sententiam ostenderitis, et vōs fimus fīētis et vestrae domūs in lātrīnās redigentur. Sīn autem somnium eiusque sententiam prōtuleritis, magna mūnera et praemia honōremque accipiētis ā mē. Quāpropter somnium eiusque sententiam explicāte.”
+DAG 2:7	At illī rūrsum respondent: “Rēx somnium nōbīs ēloquātur; nōs interpretātiōnem afferēmus.”
+DAG 2:8	Tum rēx: “Enimvērō intellegō ego vōs inde occāsiōnem aucupārī, quod mihi rem vidētis excidisse.
+DAG 2:9	Quod nisi mihi somnium ostenditis, est profectō vōbīs ūna sententia atque prōpositum, fallācem perversumque sermōnem habēre apud mē dōnec mūtētur tempus. Quārē somnium mihi ēdisserite, ut sciam vōs interpretātiōnem eius afferre posse.”
+DAG 2:10	At Chaldaeī sīc rēgī respondent: “Nēmō est in terrīs quī rem istam, ō rēx, possit expōnere; sīquidem nūllus rēx, prīnceps aut praeses tālia ab ūllō coniectōre dīvīnōve aut Chaldaeō quaesīvit umquam.
+DAG 2:11	Estque quod tū, rēx, rogās ita difficile, ut nōn sit alius quī id tibi explicāre valeat praeter deōs, quōrum nōn est cum mortālibus habitātiō.”
+DAG 2:12	Hāc rē vehementī īrā percitus rēx iussit omnēs Babylōniōs sapientēs perdī.
+DAG 2:13	Hāc prōnūntiātā sententiā, restābat ut sapientēs interficerentur, et Daniēl eiusque sociī quaerēbantur ad necem.
+DAG 2:14	Tunc Daniēl dē eō cōnsiliō ac dēcrētō Ariōchum interrogāvit, rēgium magistrum equitum, quī ad interficiendōs sapientēs Babylōniōs exierat,
+DAG 2:15	et ex eō rēgiō praefectō quaesīvit cūr tam atrōx esset ā rēge sententia.
+DAG 2:16	Cumque rem eī dēmōnstrāsset Ariōchus, Daniēl rēgem adit; petit ut sibi tempus det, sēsē eī interpretātiōnem allātūrum.
+DAG 2:17	Deinde domum sē recipit et Ananiae, Misaēlī et Azariae, sociīs suīs, rem aperit.
+DAG 2:18	Caelestisque Deī misericordiam super eō arcānō implōrant nē Daniēl eiusque sociī ūnā cum reliquīs Babylōniae sapientibus perīrent.
+DAG 2:19	Igitur Daniēlī per nocturnum vīsum patefactum est id arcānum; itaque caelestī Deō grātiās ēgit hīs verbīs:
+DAG 2:20	“Praedicandum est Deī nōmen per omnem saeculōrum aeternitātem, cuius est sapientia atque virtūs,
+DAG 2:21	quī tempora permūtat et tempestātēs, quī īdem rēgēs et abrogat et creat, īdem sapientēs sapientiā et prūdentēs dōnat intellegentiā.
+DAG 2:22	Īdem profunda et abdita patefacit, vidēns quae sunt in tenebrīs, habitante apud eum lūce.
+DAG 2:23	Tibi, maiōrum meōrum Deus, grātēs agō; tē celebrō, quī mihi sapientiam fortitūdinemque contulerīs, et nunc quod ā tē rogāvimus ostenderīs, rēgis negōtium dēmōnstrāns.”
+DAG 2:24	Igitur profectus Daniēl ad Ariōchum, cui rēx perimendī Babylōniōs sapientēs negōtium dederat, ab eō petiit nē Babylōniōs sapientēs interimeret, sed sē ad rēgem dūceret, sēsē eī somniī sententiam dēclārātūrum.
+DAG 2:25	Tum Ariōchus Daniēlem continuō dēdūcit ad rēgem et eī dīcit repertum esse ex exsulibus Iūdaeīs hominem quī rēgī sit interpretātiōnem allātūrus.
+DAG 2:26	Rēx Daniēlem nōmine Baltasarem alloquitur: “Tūne mihi potes,” inquit, “et quod vīdī somnium et eius significātiōnem dēclārāre?”
+DAG 2:27	Et Daniēl rēgī respondēns: “Quod quaeris arcānum,” inquit, “ō rēx, nōn sapientēs, nōn hariolī, nōn coniectōrēs, nōn haruspicēs tibi possunt explicāre.
+DAG 2:28	Vērum est in caelō patefactor arcānōrum Deus, quī rēgī Nabūchodonosorī dēmōnstrat quid sit ōlim futūrum. Somnium tuum, et tuī capitis cubiculāria vīsa, sunt haec.
+DAG 2:29	“Tū, rēx, in cubīlī tuō in cōgitātiōnem vēnistī ecquid posthāc futūrum esset, et arcānōrum dēclārātor tibi futūra dēmōnstrat.
+DAG 2:30	Mihi vērō (nōn quidem per sapientiam quā mortālēs omnēs antecellam) patefactum est id arcānum, ut rēgī dēmōnstrētur ea sententia et tuī cordis cōgitāta perspiciās.
+DAG 2:31	“Tū, rēx, tibi spectāre vidēbāris magnum quoddam simulācrum, quod simulācrum, et magnitūdine ingēns et fōrmā excellēns, stābat cōram tē, aspectū terribilī.
+DAG 2:32	Eius simulācrī caput erat ex aurō probō; pectus et bracchia argentea; venter et femora aēnea;
+DAG 2:33	tībiae ferreae; pedēs partim ferreī, partim crētāceī.
+DAG 2:34	Intereā tē spectante, abscissus nūllīs manibus lapis simulācrī ferreōs crētāceōsque pedēs percussit atque contrīvit.
+DAG 2:35	Simulque contrītum est ferrum, crēta, aes, argentum atque aurum, et ea ventus, tamquam aestāte pulverem ex āreā, sīc sustulit, nē vestīgiō quidem eōrum exstante. Lapis autem quī simulācrum percussit factus est mōns tantus, ut tōtam terram implēverit.
+DAG 2:36	“Hoc est somnium, cuius significātiōnem nōs apud tē, rēx, dīcēmus.
+DAG 2:37	Tū, ō rēx, rēgum rēx es, cui caelestis Deus rēgnum, imperium, potestātem honōremque largītus est tantum,
+DAG 2:38	ut ubicumque dēgit hominum, ferārum, pecorum et āeriārum volucrum genus, omnia sub tuum imperium diciōnemque subiūnxerit. Tū caput es aureum.
+DAG 2:39	“Post tē surget aliud rēgnum tuō dēterius, et porrō tertium rēgnum aereum, quod tōtō orbe dominābitur.
+DAG 2:40	Quārtum autem rēgnum erit dūrum ut ferrum. Ut enim ferrum omnia conterit atque domat, sīc illud tamquam violentum ferrum omnia illa comminuet ac violābit.
+DAG 2:41	Quod autem pedēs pedumque digitōs vīdistī partim ex argillā fictilēs, partim ferreōs, rēgnum dissidēns erit, et ex parte ferreum rigōrem obtinēbit, sīcut vīdistī ferrum cum argillā figulārī mixtum.
+DAG 2:42	Quod autem pedum digitī partim erant ferreī, partim crētāceī, rēgnum ex parte firmum, ex parte fragile futūrum est.
+DAG 2:43	Quodque ferrum vīdistī argillae figulārī mixtum, illī quidem hūmānō sēmine miscēbuntur, sed inter sēsē nōn coalēscent, quōmodo ferrum crētae permiscērī nōn potest.
+DAG 2:44	“Istōrum autem rēgnōrum temporibus suscitābit Deus caelestis numquam ēvertendum rēgnum, cuius imperium nōn relinquētur alterī, quod quidem illa omnia rēgna comminuet ac cōnficiet, ipsum autem dūrābit aeternum,
+DAG 2:45	quemadmodum vīdistī dē monte abscissum nūllīs manibus lapidem, quī ferrum, aes, crētam, argentum aurumque contrīvit. “Deus maximus tibi, rēx, dēmōnstrat quid sit posthāc futūrum, estque somnium vērum et certae significātiōnis.”
+DAG 2:46	Tum rēx Nabūchodonosor Daniēlem prōnus accidit, eumque venerātus, fertum et odōrēs eī lībārī iussit, eum huiusmodī verbīs alloquēns:
+DAG 2:47	“Profectō Deus vester deōrum Deus est rēgumque dominātor et arcānōrum dēmōnstrātor, quī potuerīs hoc arcānum patefacere.”
+DAG 2:48	Itaque Daniēlem amplificāvit rēx, multīsque et magnīs dōnātum mūneribus, tōtīus Babylōnicae regiōnis imperiō praefēcit et omnium Babylōniae sapientum prīncipem cōnstituit.
+DAG 2:49	Daniēl vērō ā rēge obtinuit ut Sidracum, Misacum et Abdenagōnem praepōneret regiōnis Babylōnicae negōtiīs, et ipse Daniēl in aulā versārētur.
+DAG 3:1	Annō ūndēvīcēsimō fēcit Nabūchodonosor rēx aureum colossum altitūdine cubitōrum sexāgintā, lātitūdine sex, eumque in campō Durā, in Babylōniae fīnibus, ērēxit.
+DAG 3:2	Et satrapās, praefectōs, praetōrēs, praesidēs, tyrannōs, optimātēs, magistrātūs, dēnique omnēs regiōnis administrātōrēs congregandōs cūrāvit, ut adessent ad colossī dēdicātiōnem quem Nabūchodonosor rēx ērēxisset.
+DAG 3:3	Cumque convēnissent satrapae, praefectī, praesidēs, tyrannī, optimātēs, magistrātūs, dēnique omnēs regiōnis administrātōrēs ad colossī dēdicātiōnem quem rēx Nabūchodonosor ērēxisset, et ante eum colossum stārent,
+DAG 3:4	praecō clārā vōce ita prōclāmāvit: “Vōbīs ēdīcitur, populī, nātiōnēs atque linguae,
+DAG 3:5	ut, simulac sonitum audīverītis tubae, tībiae, citharae, sambūcae, psaltēriī, symphōniae omniumque mūsicōrum īnstrūmentōrum, prōcumbātis et ērēctum ā rēge Nabūchodonosore aureum colossum venerēminī.
+DAG 3:6	Quī vērō nōn prōcubuerit ac venerātus fuerit, is ē vestīgiō coniciētur in ārdentem igne fornācem.”
+DAG 3:7	Igitur simulac audīvērunt omnēs populī vōcem tubae, tībiae, citharae, sambūcae, psaltēriī, symphōniae, dēnique omnium mūsicōrum īnstrūmentōrum, prōcidērunt omnēs populī, nātiōnēs atque linguae, aureum venerantēs colossum ā Nabūchodonosore rēge ērēctum.
+DAG 3:8	Eōdem tempore Nabūchodonosorem rēgem aggressī quīdam Chaldaeī Iūdaeōs apud eum hāc ōrātiōne accūsārunt:
+DAG 3:9	“Rēx, in perpetuum vīve!
+DAG 3:10	Tū, rēx, ēdictum prōposuistī ut quisquis homō tubae, tībiae, citharae, sambūcae, psaltēriī, symphōniae, dēnique mūsicōrum omnium īnstrūmentōrum vōcem audīvisset, prōcideret et aureum venerārētur colossum,
+DAG 3:11	ac quī nōn prōcidisset ac venerātus fuisset, eum in ārdentem igne fornācem coniciendum esse.
+DAG 3:12	Sunt quīdam Iūdaeī, quibus tū Babylōnicae regiōnis prōcūrātiōnem mandāstī, Sidracus, Misacus et Abdenagō, quōs nūlla tuī, rēx, cūra tangit: tuōs deōs nōn colunt nec ērēctum ā tē colossum aureum venerantur.”
+DAG 3:13	Hīc Nabūchodonosor īrā ārdēns Sidracum, Misacum et Abdenagōnem addūcī iubet, adductōsque in suum cōnspectum hominēs alloquitur in haec verba:
+DAG 3:14	“Itane est, Sidrace, Misace et Abdenagō, ut vōs nec meum colātis deum nec ērēctum ā mē colossum aureum venerēminī?
+DAG 3:15	Quod sī tamen adhūc prōtinus audītā vōce tubae, tībiae, citharae, sambūcae, psaltēriī, symphōniae mūsicōrumque omnium īnstrūmentōrum prōcideritis, venerantēs factum ā mē colossum: sīn autem nōn venerābiminī, cōnfestim in mediam flagrantis ignis fornācem coniciēminī. Ecquis vērō deus est quī vōs ēripere possit ex manū meā?”
+DAG 3:16	At Sidracus, Misacus et Abdenagō rēgī respondērunt hīs verbīs: “Nōn equidem sumus sollicitī quōmodo tibi ad rem istam respondeāmus,
+DAG 3:17	cum sit eiusmodī Deus is quem nōs colimus, ut possit nōs ex incēnsae fornācis ārdōre servāre et ex tuā, ō rēx, manū servātūrus sit.
+DAG 3:18	Quod etsī nōn ita esset, scītō tamen, rēx, nōs neque tuōs adōrāre deōs nec ērēctum ā tē colossum aureum venerārī.”
+DAG 3:19	Tum Nabūchodonosor furōre plēnus, immūtātō in Sidracum, Misacum et Abdenagōnem vultūs colōre, iubet fornācem septuplō magis incendī quam prius erat accēnsa.
+DAG 3:20	Et suōrum mīlitum valentissimīs imperat ut Sidracum, Misacum et Abdenagōnem vīnctōs in ārdentem igne fornācem immittant.
+DAG 3:21	Ergō colligātī hominēs cum suīs saraballīs, tunicīs, capitālibus ac indūmentīs coniciuntur in flagrantem igne fornācem,
+DAG 3:22	adeō urgente rēgis mandātō, ut, cum esset tantopere incēnsa fornāx, hominēs illōs, quī Sidracum, Misacum et Abdenagōnem prōiciēbant, flamma ignis exstīnxerit.
+DAG 3:23	At illī trēs hominēs, Sidracus, Misacus et Abdenagō, vīnctī in ārdentem ignis fornācem dēlāpsī,
+DAG 3:24	ambulābant in mediā flammā, Deum laudantēs Dominumque celebrantēs.
+DAG 3:25	Ac stāns Azariās ita precātus est et in mediō igne sīc verba fēcit:
+DAG 3:26	“Praedicandus es, Domine Deus maiōrum nostrōrum, et laudābile glōriōsumque nōmen habēs in perpetuum.
+DAG 3:27	Nam quidquid nōbīs fēcistī, iūstē fēcistī; utque omnia tua facta vēra sunt et rēctī mōrēs et vērae sententiae, sīc in omnibus quae in nōs inque sānctam maiōrum nostrōrum cīvitātem Hierosolymam importāstī,
+DAG 3:28	vērō iūre ūsus es, vērēque et iūre haec omnia propter peccāta nostra invēxistī.
+DAG 3:29	“Peccāvimus enim et ā tē nefāriē dēfēcimus et errāvimus in omnibus,
+DAG 3:30	neque tua praecepta audīvimus neque cōnservāvimus neque fēcimus ut nōbīs praecēperās, quō bene nōbīs esset.
+DAG 3:31	Itaque quaecumque nōbīs importāstī, quaecumque nōbīs fēcistī, vērō iūre fēcistī.
+DAG 3:32	Trādidistī autem nōs in manūs nefāriōrum hostium, inimīcissimōrum perfugārum et rēgis iniūstī omniumque quī usquam sunt in terrīs dēterrimī.
+DAG 3:33	Nunc nōbīs hīscere nōn licet, tuīsque servīs et cultōribus probrō sumus et ignōminiae.
+DAG 3:34	“Nōlī sānē prōrsum prōdere nōs tuī nōminis grātiā.
+DAG 3:35	Nē violā pactum tuum, nēve misericordiam tuam ā nōbīs aufer, Ābrahamī grātiā dīlēctī tuī et Isaacī cultōris tuī sānctīque tuī Isrāēlis,
+DAG 3:36	quibus pollicitus es tē stirpem eōrum ad caelestium sīderum harēnaeque lītoris marīnī numerum amplificātūrum.
+DAG 3:37	“Etenim, ō Domine, nōs sumus īnfrā omnēs gentēs et hodiē tōtō orbe abiectissimī propter peccāta nostra.
+DAG 3:38	Nec est nōbīs hāc tempestāte prīnceps aut vātēs aut gubernātor; nōn rēs dīvīna, nōn sacrificium, nōn lībātiō, nōn suffītiō, nōn tibi frūgēs lībandī locus et misericordiam obtinendī.
+DAG 3:39	Vērum patere ut animō frāctō abiectāque mente litēmus
+DAG 3:40	prō arietum taurōrumque victimīs; ac prō multīs opīmōrum agnōrum mīlibus habeātur apud tē hodiernum nostrum sacrificium et officium ergā tē, cui cōnfīdentēs nōn frūstrantur.
+DAG 3:41	“Igitur tē tōtō animō sequentēs reverēmur tuumque cōnspectum requīrimus.
+DAG 3:42	Nē nōs frūstrāre, sed ūtere ergā nōs tuā clēmentiā et misericordiā singulārī,
+DAG 3:43	et nōs (ut es mīrificus) līberā atque eam tuō nōminī glōriam conciliā, Domine,
+DAG 3:44	ut cōnfūtentur omnēs quī tuōs malīs afficiunt, omnīque vī et potentiā frūstrentur, et eōrum frangātur potestās,
+DAG 3:45	ut intellegātur Dominum esse tē, Deum sōlum, tōtōque orbe glōriōsum.”
+DAG 3:46	Nōn dēsinēbant autem rēgis ministrī, quī eōs iniēcerant, camīnum naphthā, pice, stuppā sarmentīsque succendere,
+DAG 3:47	ita ut flamma in novem et quadrāgintā cubitōs suprā camīnum diffūsa ac ēvagāta
+DAG 3:48	cremāverit quōs Chaldaeōrum nacta est circum camīnum.
+DAG 3:49	Angelus autem Dominī dēscenderat ūnā cum Azariā et sociīs in camīnum,
+DAG 3:50	et, disiectā ex camīnō flammā ignis, mediam camīnum roseō et lēniter spīrante ventō refrīgerāverat, ita ut eōs ignis nec attingeret nec laederet aut offenderet.
+DAG 3:51	Tunc illī trēs Deum ūnō ōre celebrāre, praedicāre, collaudāre coepērunt in camīnō hīs verbīs:
+DAG 3:52	“Praedicandus es, Domine Deus maiōrum nostrōrum, et laude extollendus immortālī.
+DAG 3:53	Praedicandum est glōriōsum tuum sānctumque nōmen, et laude extollendum immortālī.
+DAG 3:54	Praedicandus es in sacrae tuae glōriae fānō, et summā immortālīque commendātiōne dignus et glōriā.
+DAG 3:55	Praedicandus es quī cherūbīs īnsidēns profunda cernis, et summā aeternāque commendātiōne efferendus.
+DAG 3:56	Praedicandus es in glōriōsō rēgnī tuī soliō, summāque et aeternā commendātiōne dignus et glōriā.
+DAG 3:57	Praedicandus es in aethere caelestī, et summā aeternāque commendātiōne dignus et glōriā.
+DAG 3:58	“Praedicāte, omnia opera Dominī, Dominum, et aeternā commendātiōne extollite.
+DAG 3:59	Praedicāte, caelī Dominī, Dominum, et aeternā commendātiōne extollite.
+DAG 3:60	Praedicāte, angelī Dominī, Dominum, et aeternā commendātiōne extollite.
+DAG 3:61	Praedicāte, omnēs aquae caelestēs, Dominum, et aeternā commendātiōne extollite.
+DAG 3:62	Praedicāte, omnēs Dominī potestātēs, Dominum, et aeternā commendātiōne extollite.
+DAG 3:63	Praedicāte, sōl et lūna, Dominum, et aeternā commendātiōne extollite.
+DAG 3:64	Praedicāte, caelestia sīdera, Dominum, et aeternā commendātiōne extollite.
+DAG 3:65	“Praedicāte, omnis imber et rōs, Dominum, et aeternā commendātiōne extollite.
+DAG 3:66	Praedicāte, omnēs spīritūs, Dominum, et aeternā commendātiōne extollite.
+DAG 3:67	Praedicāte, ignis et ārdor, Dominum, et aeternā commendātiōne extollite.
+DAG 3:68	Praedicāte, rōrēs et pruīnae, Dominum, et aeternā commendātiōne extollite.
+DAG 3:69	Praedicāte, noctēs diēsque, Dominum, et aeternā commendātiōne extollite.
+DAG 3:70	Praedicāte, lūmen tenebraeque, Dominum, et aeternā commendātiōne extollite.
+DAG 3:71	Praedicāte, gelū frīgusque, Dominum, et aeternā commendātiōne extollite.
+DAG 3:72	Praedicāte, glaciēs nivēsque, Dominum, et aeternā commendātiōne extollite.
+DAG 3:73	Praedicāte, fulgura nūbēsque, Dominum, et aeternā commendātiōne extollite.
+DAG 3:74	“Praedicet terra Dominum, et aeternā commendātiōne extollat.
+DAG 3:75	Praedicāte, montēs et collēs, Dominum, et aeternā commendātiōne extollite.
+DAG 3:76	Praedicāte, omnia ex terrā nāscentia, Dominum, et aeternā commendātiōne extollite.
+DAG 3:77	Praedicāte, fontēs, Dominum, et aeternā commendātiōne extollite.
+DAG 3:78	Praedicāte, mare fluviīque, Dominum, et aeternā commendātiōne extollite.
+DAG 3:79	Praedicāte, cētē omniaque in aquīs moventia, Dominum, et aeternā commendātiōne extollite.
+DAG 3:80	Praedicāte, omnēs volucrēs āeriae, Dominum, et aeternā commendātiōne extollite.
+DAG 3:81	Praedicāte, omnēs bēstiae pecoraque, Dominum, et aeternā commendātiōne extollite.
+DAG 3:82	“Praedicāte, hominum genus, Dominum, et aeternā commendātiōne extollite.
+DAG 3:83	Praedicent Isrāēlītae Dominum, et aeternā commendātiōne extollant.
+DAG 3:84	Praedicāte, Dominī sacerdōtēs, Dominum, et aeternā commendātiōne extollite.
+DAG 3:85	Praedicāte, Dominī cultōrēs, Dominum, et aeternā commendātiōne extollite.
+DAG 3:86	Praedicāte, iūstōrum mentēs animīque, Dominum, et aeternā commendātiōne extollite.
+DAG 3:87	Praedicāte, sānctī animō humilēs, Dominum, et aeternā commendātiōne extollite.
+DAG 3:88	“Praedicāte, Ananiā, Azariā, Misaēl, Dominum, et aeternā commendātiōne extollite.
+DAG 3:89	Quoniam ēripit nōs ex orcō et ā mortis iniūriā tuētur exque mediā camīnō, ārdente flammā mediōque igne līberat.
+DAG 3:90	Grātiās agite Dominō, quī bonus, quī aeternā est clēmentiā.
+DAG 3:91	Praedicāte, omnēs Dominī cultōrēs, deōrum Deum, eumque commendantēs eī grātiās agite, cuius clēmentia dūret in omnia saecula.”
+DAG 3:92	Tunc rēx Nabūchodonosor attonitus repente surgit et proceribus suīs dīcit: “Nōnne trēs virōs cōnstrictōs in ignem coniēcimus?” “Vērum,” inquiunt illī, rēgī respondentēs.
+DAG 3:93	“Atquī ego videō quattuor,” inquit, “virōs solūtōs per mediam ambulantēs fornācem illaesōs, quōrum quārtus fōrmam habet Deō nātī similem.”
+DAG 3:94	Deinde accessit Nabūchodonosor ad incēnsae fornācis praefurnium et, “Ō Sidrace,” inquit, “Misace et Abdenagō, suprēmī Deī cultōrēs, prōdīte et venīte.”
+DAG 3:95	Tunc prōdiērunt Sidracus, Misacus et Abdenagō ex igne, cum quidem congregātī satrapae, praefectī, praetōrēs cōnsiliāriīque rēgis hominēs illōs spectārent, in quōrum corpora nūllam vim habuisset ignis, nē capillō quidem capitis adustō, integrīs saraballīs et ab ignis afflātū intāctīs.
+DAG 3:96	Igitur Nabūchodonosor ita locūtus est: “Agō Sidracī, Misacī et Abdenagōnis Deō grātiās, quī missō angelō suō līberāverit suī cultōrēs, quī eō cōnfīsī rēgis dictum fēcērunt irritum suaque corpora dēdidērunt, nē cui deō, praeterquam suō, ūllum cultum aut honōrem habērent.
+DAG 3:97	Atque ā mē dēcrētum prōpōnitur ut quī, cuiuscumque sit populī, nātiōnis aut linguae, dē Sidracī, Misacī et Abdenagōnis Deō maledīxerit, is fimus fīat eiusque domus in lātrīnam redigātur, quandoquidem nōn est alius deus quī possit ita līberāre.”
+DAG 3:98	Deinde rēx Sidracum, Misacum et Abdenagōnem in regiōne Babylōniae auxit et omnibus Iūdaeīs, quotquot erant in eius rēgnō, praesidēre iussit.
+DAG 4:1	Nabūchodonosor rēx omnibus omnium linguārum populīs et nātiōnibus, tōtō orbe dēgentibus, salūtem plūrimam dīcit.
+DAG 4:2	Prōdigia ac mīrācula, quae in mē suprēmus fēcit Deus, vīsum est mihi dēclārāre, quod eius Deī adeō multa prōdigia
+DAG 4:3	adeōque ingentia sint mīrācula, eiusque rēgnum sempiternum rēgnum sit et imperium per saecula perennet.
+DAG 4:4	Ego Nabūchodonosor, cum domī meae, cum in meō palātiō fēlīciter flōrērem, somnium vīdī,
+DAG 4:5	quō equidem territus sum et cubiculāribus meīs cōgitātiōnibus capitisque meī vīsiōnibus perturbātus.
+DAG 4:6	Itaque mandātum dedī ut ad mē sisterentur omnēs Babylōniae sapientēs quī mihi somniī significātiōnem ostenderent.
+DAG 4:7	Cumque coniectōrēs, hariolī, Chaldaeī, haruspicēs convēnissent, eīs somnium retulī, sed eius significātiōnem mihi nōn dēmōnstrārunt.
+DAG 4:8	Postrēmō vēnit ad mē Daniēl, quī secundum deī meī nōmen Baltasar appellātur, sānctōrum spīritū deōrum praeditus, ad quem somnium dētulī:
+DAG 4:9	“Baltasar, coniectōrum prīnceps, quem ego sciō sānctōrum spīritū deōrum esse praeditum nec quidquam esse tam obscūrum quod tibi negōtium exhibeat,
+DAG 4:10	accipe quae ego vīsa per somnium vīderim et somniī sententiam ēloquere. Sunt autem meī capitis cubiculāria vīsa huiusmodī.
+DAG 4:11	Vidēbar mihi vidēre in mediā terrā magnae prōcēritātis arborem, quae arbor adeō crēvit et rōborāta est, ut fastīgiō caelum attingeret,
+DAG 4:12	ad extrēmum tōtīus orbis cōnspicua, pulchrās frondēs, cōpiōsum frūctum et omnibus alimentum habēns. Sub eā terrestrēs habitābant bēstiae, eius in rāmīs āeriae nīdulābantur avēs, eāque vēscēbantur mortālēs omnēs.
+DAG 4:13	“Hanc dum ego per meī capitis cubiculāria vīsa aspiciō, ecce vigil et sānctus dē caelō dēscendit.
+DAG 4:14	Quī vehementer clāmāvit et ita dīxit: ‘Excīdite arborem, eius rāmōs dētruncāte, frondēs excutite, dispergite frūctum; discēdant quae sub eā sunt bēstiae, et ex eius rāmīs volucrēs.
+DAG 4:15	Tantum eius rādīcum stirpem relinquite in terrā, ferreōque et aereō colligātus vinculō, in herbidā terrā caelestī rōre tingātur, et eandem cum pecoribus sortem in grāminōsō solō perferat,
+DAG 4:16	hūmānō prīvātus et brūtō praeditus animō, atque ita septem tempora trānsigat.
+DAG 4:17	Haec rēs dēcrētō vigilum, haec rogātiō prōnūntiātiōne sānctōrum perlāta est, idque eō cōnsiliō, ut sciant mortālēs Suprēmum illum in hominum rēgnō dominārī et id cui ipsī vīsum sit trādere eīque vel īnfimum hominum praeficere.’
+DAG 4:18	“Hoc somnium vīdī ego rēx Nabūchodonosor; tū vērō, Baltasar, interpretātiōnem ēdissere, quandoquidem omnēs rēgnī meī sapientēs mihi significātiōnem eius nōn potuērunt ostendere. At tū potes, quippe sānctōrum afflātū deōrum praeditus.”
+DAG 4:19	Tunc Daniēl, nōmine Baltasar, circiter ūnam hōram mente conturbātus tacuit. Et rēx: “Nōlī,” inquit, “somniō, Baltasar, et eius significātiōne perturbārī.” At Baltasar: “Āh, domine,” inquit, “somnium eiusque significātiōnem tuīs inimīcīs et hostibus imprecor.
+DAG 4:20	Quam tū arborem vīdistī, quae adeō crēvit atque convaluit, ut fastīgiō pertingeret ad caelum, tōtō orbe cōnspicua,
+DAG 4:21	pulchrā fronde, cōpiōsō frūctū, ferēns omnibus alimentum, sub quā bēstiae dēgēbant terrestrēs et in eius rāmīs āeriae habitābant volucrēs,
+DAG 4:22	tūte es, ō rēx, quī tantō incrēmentō corrōborātus es, ut tanta ista magnitūdō ad caelum, imperium autem ad ultimum orbem pertineat.
+DAG 4:23	“Quod autem vīdistī, rēx, vigilem et sānctum dē caelō dēscendere, quī iussit arborem excīdī atque ēvertī (relictā tamen eius rādīcum stirpe in terrā) ac ferrō atque aere vīnctum, in herbōsō solō caelestī rōre tingī et eiusdem cum bēstiīs terrestribus esse sortis, dōnec septem perēgisset tempora,
+DAG 4:24	haec est dēclārātiō, rēx, et Suprēmī sententia, quae in tē, domine rēx, competit.
+DAG 4:25	Tū ex hominibus dēpulsus versāberis inter bēstiās terrestrēs herbīsque boum rītū pāscēris et caelestī rōre tingēris, atque ita septem peragēs tempora, dōnec intellegās Suprēmum in hominum rēgnō dominārī et id cui velit trādere.
+DAG 4:26	Quod autem iussum est ut stirps rādīcum arboris relinquerētur, tuum tibi rēgnum manēbit, postquam caelestem recognōveris potentiam.
+DAG 4:27	Quōcircā, rēx, ō mī rēx, velīs peccāta culpāsque tuās benignitāte et ergā inopēs beneficentiā redimere, sī forte tuae salūtī cōnsulātur.”
+DAG 4:28	Haec omnia Nabūchodonosorī rēgī contigērunt.
+DAG 4:29	Praeteritīs enim duodecim mēnsibus, in rēgiō Babylōnis palātiō deambulāns rēx ita locūtus est:
+DAG 4:30	“Nempe haec est magna Babylōn, quam ego, ut mihi rēgnī domus et maiestātis decus esset, validīs opibus cōnstrūxī.”
+DAG 4:31	Adhūc ōrātiōnem habēbat rēx in ōre, cum vōx dē caelō dēlāpsa est: “Tibi dīcitur, ō Nabūchodonosor rēx:
+DAG 4:32	tū rēgnō exāctus et ex hominibus dēpulsus cum bēstiīs agrestibus dēgēs herbīsque rītū boum pāscēris, dōnec trānsāctīs temporibus septem recognōscās Suprēmum in hominum rēgnō dominārī et id cui libeat trādere.”
+DAG 4:33	Eōdem mōmentō contigit ea rēs Nabūchodonosorī, ex hominibusque dēpulsus herbās mōre boum comēdit, eiusque corpus caelestī rōre tīnctum est, adeō ut eī et pilī ut aquilīs et unguēs ut ālitibus incrēverint.
+DAG 4:34	Exāctō spatiō, ego Nabūchodonosor, sublātīs in caelum oculīs, in mentem rediī et Suprēmum illum atque immortālem grātiārum āctiōne, laudibus et honōre sum prōsecūtus, cuius imperium sempiternum imperium est, cuius rēgnum perpetuīs dūrat aetātibus,
+DAG 4:35	ad quem ūniversī terrārum incolae nihil sunt, quī arbitrātū suō et caelestī exercitū et terrae habitātōribus ūtitur, nec est quisquam quī eius manum impediat aut ab eō factī ratiōnem exigat.
+DAG 4:36	Eō tempore mēns mihi reddita et glōriōsa rēgnī maiestās ūnā cum prīstinā fōrmā restitūta est, atque ā meīs cōnsiliāriīs ac prīmātibus conquīsītus in rēgnum repositus sum et dignitāte auctus.
+DAG 4:37	Quārē ego Nabūchodonosor caelī rēgem laudō, extollō, honōrō, cuius opera et facta omnia vēra aequaque sunt quīque superbē sē gerentēs potest dēprimere.
+DAG 5:1	Balsasar rēx mīlle suīs proceribus lautum convīvium habuit, et apud eōs vīnō pōtus
+DAG 5:2	iussit inter pōcula prōferrī aurea argenteaque vāsa, quae eius avus Nabūchodonosor ex Hierosolymītānō fānō dēportāverat, in quibus biberent rēx eiusque procerēs et uxōrēs atque concubīnae.
+DAG 5:3	Itaque afferuntur vāsa aurea, quae ex Hierosolymītānō dēlūbrō fuerant trānslāta, et in eīs pōtat rēx ūnā cum suīs proceribus et uxōribus ac concubīnīs.
+DAG 5:4	Atque inter pōtandum vīnum, cum aureōs, argenteōs, aereōs, ferreōs, ligneōs lapideōsque laudārent dīvōs,
+DAG 5:5	repente exstitērunt hūmānae manūs digitī et apud candēlābrum in tēctōriō parietis rēgiī palātiī scrīpsērunt, ipsō rēge scrībentem manum summam īnspectante.
+DAG 5:6	Itaque mūtāvit colōrem rēx adeōque mente perturbātus est, ut ēnervātīs lateribus genua eius invicem cōnflīgerent.
+DAG 5:7	Ergō magnā vōce iussit arcessī dīvīnōs et Chaldaeōs et haruspicēs, eīsque Babylōniae sapientibus hoc prōnūntiāvit: quisquis scrīptum illud lēgisset eiusque fēcisset explānātiōnem, eum purpurā vestītum īrī aureamque torquem in collō gestātūrum et tertium in rēgnō dominātūrum.
+DAG 5:8	Sed cum convēnissent omnēs rēgiī sapientēs, scrīptum legere aut quid id sibi vellet rēgī ostendere nequīvērunt.
+DAG 5:9	Quā rē vehementer perturbātus rēx Balsasar colōrem mūtāvit, eius quoque proceribus attonitīs.
+DAG 5:10	Ob hoc rēgis et procerum negōtium, rēgīna in cēnātiōnem ingressa sīc loquitur: “Rēx, in perpetuum vīve! Nōlī mente perturbārī colōremve mūtāre.
+DAG 5:11	Vir est in rēgnō tuō sānctōrum afflātū deōrum īnstīnctus, cuius praeclāra perītia et dīvīna plānē sapientia tempore avī tuī comperta fuit, quem quidem rēx Nabūchodonosor avus tuus, ō rēx, coniectōrum, dīvīnōrum, Chaldaeōrum haruspicumque magistrum cōnstituit, quod eum Daniēlem, cui avus tuus Baltasarī nōmen imposuit,
+DAG 5:12	compertum esset in somniīs interpretandīs obscūrīsque explicandīs et ambiguīs ēnōdandīs, ingeniī esse scientiaeque et perītiae singulāris.
+DAG 5:13	Quāpropter ēvocētur Daniēl, quī prōferat interpretātiōnem.” Tum Daniēl ad rēgem sistitur, eumque rēx affātur hīs verbīs: “Tū es ille Daniēl ex exsulibus Iūdaeīs, quōs avus meus rēx ex Iūdaeā trānstulit.
+DAG 5:14	Audiō tē, ā sānctīs afflātum diīs, compertum esse praeclārae perītiae excellentisque sapientiae.
+DAG 5:15	Nam sapientēs quīdam hariolī, quī ad mē adductī sunt, ut mihi scrīptum hoc legerent ac interpretandō ēnucleārent, nōn potuērunt reī significātiōnem explānāre.
+DAG 5:16	Tē autem audiō sententiās dēclārāre et ambigua ēnōdāre posse. Quamobrem sī mihi scrīptum legere et interpretandō ēvolvere potueris, purpurā vestiēris et in collō torquem habēbis auream, ac tertius in rēgnō domināberis.”
+DAG 5:17	Tum Daniēl rēgī sīc respondit: “Tua tibi dōna et mūnera habētō aut in aliōs cōnfertō; tamen scrīptum tibi, rēx, legam et interpretātiōne illūstrābō.
+DAG 5:18	“Nabūchodonosorī avō tuō, ō rēx, suprēmus Deus tantam rēgnī magnitūdinem tantaeque maiestātis glōriam largītus erat,
+DAG 5:19	ut prae eā magnitūdine quam eī ille tribuerat, omnēs eum omnium linguārum populī atque nātiōnēs trepidē metuerent, quippe quī quem vellet occīderet, quem vellet caederet, quem vellet efferret, quem vellet dēprimeret.
+DAG 5:20	Sed cum ēlātus animō, spīritū superbō īnsolēsceret, dē rēgnī suī soliō dēturbātus est et dignitāte prīvātus ac ex hominum cōnsortiō exāctus.
+DAG 5:21	Eundem cum bēstiīs animum habuit et cum onagrīs habitāvit, herbīsque boum mōre pāstus, rōre caelestī tīnctum corpus habuit, dōnec cognōvit dominārī suprēmum Deum in hominum rēgnō et eī praeficere quem velit.
+DAG 5:22	“Tū quoque, eius nepōs Balsasar, nōn animum summīsistī, cum tamen haec scīrēs omnia.
+DAG 5:23	Ac contrā caelī Dominum superbiēns, eius templī vāsa tibi appōnenda cūrāstī, in quibus tū tuīque procerēs et uxōrēs ac concubīnae vīnum pōtāstis, argenteōsque et aureōs et aereōs et ferreōs et ligneōs et lapideōs (quī nec vident nec audiunt nec intellegunt) praedicāstis deōs, cum Deō (cuius in manū tua anima et āctiōnēs omnēs sunt) nōn habuerīs honōrem.
+DAG 5:24	Itaque ab eō missa est haec summa manus, quae scrīptum hoc exarāvit.
+DAG 5:25	“Quod quidem exarātum scrīptum sīc habet: ‘Mēnsus est, mēnsus est, ponderāvit et dīvīsit.’
+DAG 5:26	Cuius reī sententia est haec: ‘Mēnsus est’: mēnsus est Deus tuum rēgnum idque cōnsummāvit.
+DAG 5:27	‘Ponderāvit’: ponderātus es in trutinā et inventus levior.
+DAG 5:28	‘Dīvīsit’: dīvīsum est tuum rēgnum et Mēdīs Persīsque trāditum.”
+DAG 5:29	Tum iussit Balsasar Daniēlem purpurā vestīrī eiusque collum aureō torque induī ac eum tertium in rēgnō prīncipem prōclāmārī.
+DAG 5:30	Eādem nocte occīsus est Balsasar Chaldaeōrum rēx.
+DAG 5:31	Eiusque rēgnum occupāvit Dārīus Mēdus, annōs duōs et sexāgintā nātus.
+DAG 6:1	Vīsum est Dārīō centum vīgintī satrapās rēgnō praeficere, quī tōtī rēgnō praeessent, eīsque trēs praepōnere praesidēs,
+DAG 6:2	quōrum ūnus fuit Daniēl, ad quōs illī satrapae ratiōnēs referrent, nē rēx praegravārētur.
+DAG 6:3	Excellēbat autem is Daniēl praesidēs atque satrapās, quippe ingeniō praestāns; itaque fēcit rēx ut eum tōtī rēgnō praeficeret.
+DAG 6:4	Quamobrem praesidēs crīmen aliquod quaerēbant quod Daniēl in administrātiōne rēgnī commīsisset. Vērum cum nūllum crīmen aut culpam invenīre possent, quippe quī integrior esset quam ut ūllum facinus aut culpa in eō dēprehenderētur,
+DAG 6:5	ratiōnem comminīscuntur quā Daniēlem illum, sī nūllā aliā in rē, saltem in eius Deī religiōne crīminārentur.
+DAG 6:6	Itaque rēgem simul adortī praesidēs et satrapae sīc alloquuntur: “Dārī rēx, in perpetuum vīve!
+DAG 6:7	Statuērunt omnēs rēgnī praesidēs, praefectī, satrapae, cōnsiliāriī et praetōrēs dēcrētō rēgiō et lēge sanciendum esse ut quisquis rem ūllam ab ūllō vel deōrum vel hominum (praeterquam ā tē, rēx) per trīgintā diēs petīverit, is coniciātur in specum leōnum.
+DAG 6:8	Quāpropter, rēx, cōnfirmā dēcrētum et libellōs sancī, ita ut, quemadmodum fert irrevocābilis Mēdōrum Persārumque lēx, rescindī nōn possit.”
+DAG 6:9	Ita rēx Dārīus scrīptum dēcrētumque sancit.
+DAG 6:10	Quod scrīptum Daniēl ubi sancītum cognōvit, in domum suam sē cōnfert et, apertā conclāvis suī fenestrā Hierosolymam versus, ter cottīdiē flexīs genibus Deum collaudat ac ōrāns celebrat, ut anteā solitus erat facere.
+DAG 6:11	Tum hominēs illī congregātī, cum ōrantem Daniēlem ac Deō suō supplicantem dēprehendissent, rēgem conveniunt
+DAG 6:12	et cum eō dē rēgiō dēcrētō sīc agunt: “Nōnne dēcrētō sānxistī ut quisquis homō rem ūllam ab ūllō vel deō vel homine (praeterquam ā tē, rēx) per trīgintā diēs petiisset, is conicerētur in leōnum specum?” Et rēx: “Vēra rēs est,” inquit, “idque Mēdōrum et Persārum lēge irrevocābilī.”
+DAG 6:13	Tum illī: “Daniēl,” inquiunt rēgī, “quī est ex exsulibus Iūdaeīs, nūllam neque tuī neque sancītī ā tē dēcrētī ratiōnem habēns, ter in diē precibus ōrat.”
+DAG 6:14	Hīs verbīs audītīs, magnō inde dolōre affectus rēx animum ad Daniēlem līberandum adiēcit et dē eō ēripiendō ad occāsum usque sōlis labōrāvit.
+DAG 6:15	Sed hominēs ad rēgem congregātī dēmōnstrant Mēdōrum Persārumque īnstitūtum esse ut omne rēgis dēcrētum atque statūtum ratum esset ac immūtābile.
+DAG 6:16	Igitur rēx Daniēlem addūcī et in leōnum specum iubet conicī, eum hīs verbīs prōsequēns: “Deus tuus, quem tū assiduē colis, tē tueātur.”
+DAG 6:17	Deinde affertur saxum et spēluncae ōstiō admovētur ac rēgis procerumque ānulīs obsignātur, nē quod dē Daniēle placitum erat impedīrētur.
+DAG 6:18	Deinde in rēgiam profectus rēx mānsit incēnātus, nūllīs adhibitīs fidibus, caruitque somnō.
+DAG 6:19	Māne autem dīlūculō surrēxit et festīnanter ad leōnum spēluncam sē contulit.
+DAG 6:20	Et ad eam propinquāns Daniēlem trīstī vōce clāmāvit hīs verbīs: “Ō Daniēl, vīventis Deī cultor, potuitne tē Deus iste tuus, quem tū perpetuō coluistī, ā leōnibus dēfendere?”
+DAG 6:21	Et Daniēl cum rēge loquēns: “Rēx, in perpetuum vīve!” inquit.
+DAG 6:22	“Deus, missō angelō suō, ōra leōnum obstrūxit, ita ut mē nōn laeserint, quoniam et ergā eum innocēns inventus sum, nec adversum tē quidem, rēx, scelus commīsī.”
+DAG 6:23	Tum rēx ingentī inde laetitiā affectus Daniēlem ex specū iussit extrahī. Quō extractō, nūlla in eō exstitit laesiō, utpote quī Deō suō cōnfīdisset.
+DAG 6:24	Deinde iussit rēx hominēs addūcī, quī crīmen in Daniēlem cōnflāverant, et in leōnum antrum ūnā cum ipsōrum līberīs ac uxōribus conicī. Quōs antequam antrī solum contigissent, leōnēs corripuērunt eōrumque membra comminuērunt omnia.
+DAG 6:25	Deinde Dārīus rēx ad omnēs omnium linguārum populōs ac nātiōnēs, quī tōtō orbe dēgerent, ita scrīpsit: “Salvēte plūrimum.
+DAG 6:26	“Ēdictum ā mē pōnitur ut in ūniversā rēgnī meī diciōne terrōrī sit et formīdinī Daniēlis Deus, quī Deus est vīvēns aeternumque dūrāns, rēgnum imperditum et dominātum habēns īnfīnītum,
+DAG 6:27	cōnservātor, līberātor, ostentōrum et mīrāculōrum tum in caelō tum in terrā effector, quī Daniēlem dēfenderit ab iniūriā leōnum.”
+DAG 6:28	Flōruit autem is Daniēl rēgnante Dārīō et Cȳrō Persā.
+DAG 7:1	Annō Balsasaris Babylōniae rēgis prīmō, cum Daniēl per cubiculāria suī capitis vīsa somnium vīdisset, scrīpsit id somnium, cuius ōrātiōnis initium hoc erit:
+DAG 7:2	loquitur Daniēl in hunc modum: ego per nocturna vīsa mihi vīsus sum quattuor vidēre caelī ventōs in vāstō marī ruentēs
+DAG 7:3	et quattuor ingentia animālia ex marī exsistere, inter sē dissimilia.
+DAG 7:4	Eōrum prīmum simile erat leōnī, aquilīnīs ālīs, quibus eius ālīs intereā spectante mē revulsīs, ipsum sublātum est ex terrā et in pedēs tamquam homō cōnstitit, hūmānā mente dōnātum.
+DAG 7:5	Ecce autem aliud animal secundum, ursō simile, cōnstitit ūnā ex parte, habēns in ōre trēs costās inter dentēs, quae sīc eī dīcēbant: “Agedum, comede carnem affatim.”
+DAG 7:6	Deinde spectante mē ecce aliud animal pardī simile, quod animal habēbat in dorsō quattuor ālās volucrēs et quattuor habēbat capita, eīque datum est imperium.
+DAG 7:7	Posteā animadvertī per nocturna vīsa quārtum animal, terrificum, horribile ac praevalidum, dentibus ferreīs, magnīs, comedēns ac comminuēns et reliquum pedibus conculcāns, idque omnia excellēns animālia superiōra, habēns decem cornua.
+DAG 7:8	Ea cornua dum ego contemplor, ecce aliud parvulum cornū exstitit inter ea, ā quō tria ex superiōribus cornibus dēiecta sunt. Erant autem in eō cornū oculī quālēs hūmānī et ōs grandiloquum,
+DAG 7:9	atque id cornū bellum contrā sānctōs gerēbat. Intereā spectante mē positīs sellīs, sēdit Longaevus, veste nivis in mōrem candidā, capillō capitis nitidae lānae similī. Cuius solium erant igneae flammae, rotae autem flagrāns ignis.
+DAG 7:10	Ab eō mānāns proficīscēbātur igneus fluvius, eīque ministrābant deciēs centēna mīlia, et in eius cōnspectū stābant mīlliēs centēna mīlia, datōque iūdiciō apertī sunt librī.
+DAG 7:11	Ac dum ego spectō ob tam magniloquam verbōrum vōcem, quae cornū illud faciēbat, spectante mē perēmptum est animal, eiusque contrucīdātum corpus ignī trāditum est ad cremandum.
+DAG 7:12	Cētera autem animālia suā potestāte prīvāta sunt, concessō eīs certō aevī et temporis vīvendī spatiō.
+DAG 7:13	Spectābam per nocturna vīsa, cum in nūbibus āeriīs tamquam hominis fīlius veniēbat, quī ad Longaevum pervēnit, in eius cōnspectum adductus.
+DAG 7:14	Atque eī tanta potestās, dignitās, rēgnum datum est, ut omnēs omnium linguārum populī ac nātiōnēs eum colerent, aeternā ac immūtābilī potestāte imperditōque rēgnō praeditum.
+DAG 7:15	Hīc ego Daniēl vix animī compos (tanta fuit ratiōnis vīsa illa contuentis perturbātiō)
+DAG 7:16	accessī ad ūnum ex astantibus et ex eō quaesīvī illōrum omnium vēritātem, quam ille mihi dīxit et reī sententiam dēmōnstrāvit.
+DAG 7:17	“Animālia haec quae sunt quattuor,” inquit, “quattuor rēgēs sunt, quī in terrīs exsistent.
+DAG 7:18	Deinde occupābunt suprēmī sānctī rēgnum et rēgnum obtinēbunt in omnem saeculōrum perennitātem.”
+DAG 7:19	Tum mihi libuit vēritātem exquīrere animālis quārtī, omnium illōrum praestantissimī, tam terribilis, ferreīs dentibus, unguibus aēneīs, quod minūtātim comedēbat et reliquum pedibus obterēbat,
+DAG 7:20	item dē decem in capite cornibus ac dē aliō cornū, quod succrēverat, ā quō dēiecta fuerant tria, quod quidem cornū oculōs habēbat et ōs grandiloquum, eratque maiōris quam cētera statūrae.
+DAG 7:21	Quod cornū spectante mē cum sānctīs proelium gerēbat eōsque superābat,
+DAG 7:22	dōnec vēnit Longaevus, et iūdicium sānctīs suprēmīs datum est, vēnitque tempus quō rēgnum tenuēre sānctī.
+DAG 7:23	Atque ille: “Quārtum animal,” inquit, “quārtum rēgnum est, futūrum in terrā, quod omnium rēgnōrum potentissimum, tōtum orbem cōnficiet, contundet atque conteret.
+DAG 7:24	Decem autem cornua decem rēgēs sunt, quī ex eō rēgnō exsistent, post quōs surget alius, quī superiōrēs antecellēns, trēs rēgēs dēprimet,
+DAG 7:25	verba contrā Suprēmum faciet, suprēmōs sānctōs subiget et tempora lēgemque mūtāre cōgitābit, illīs eī in potestātem trāditīs ad tempus et tempora et dīmidium temporis.
+DAG 7:26	“Sed iūdiciō datō, potestāte prīvābitur ēversusque perībit funditus, atque ita imperiī, quod tōtī caelō subiacet,
+DAG 7:27	rēgnum, potestās, amplitūdō trādētur suprēmōrum sānctōrum populō, cuius rēgnum erit aeternum rēgnum, quemque potestātēs omnēs colent ac eī oboedient.”
+DAG 7:28	Hāctenus fīnem habet ōrātiō. Ego Daniēl mente admodum perturbātus et colōre immūtātus ōrātiōnem trādidī memoriae.
+DAG 8:1	Annō Balsasaris rēgis tertiō appāruit mihi Daniēlī vīsum, post illud quod mihi appāruerat prīncipiō, quod quidem huiusmodī vīdī.
+DAG 8:2	Cum essem Sūsīs in arce, quae est in Elamītide prōvinciā, vīsus sum mihi per vīsum (cum quidem essem ad Eulaeum fluvium) cernere arietem ūnum stantem ante fluvium,
+DAG 8:3	habentem duo cornua sublīmia, quōrum alterum alterō sublīmius erat, quod sublīme posterius crēvit.
+DAG 8:4	Eum arietem vidēbam ad occidentem, ad septentriōnēs et ad merīdiem arietāre, ita ut nūllum animālium eī resisteret nec esset quī contrā vim eius dēfenderet quōminus arbitrātū suō ageret ac magnus ēvāderet.
+DAG 8:5	Intereā cōnsīderante mē, ecce caprīnus hircus, quī ab occidente ita pervādēbat omnem terram, ut terram nōn attingeret, isque cornū habēns inter oculōs cōnspicuum.
+DAG 8:6	Is illum cornūtum arietem adortus, quem ego ante flūmen stantem vīderam, in eum efferātīs vīribus incurrit,
+DAG 8:7	ac vidente mē, cum ariete congressus, in eum ita dēsaeviit, ut eum vīcerit et eī ambō cornua frēgerit, cum ariēs ad obsistendum eī vīrēs nōn habēret, et humī prōstrātum conculcāvit arietem, nōn habentem ā quō contrā eius vīrēs dēfenderētur.
+DAG 8:8	Ita crēvit caprīnus hircus mīrum in modum; atque ubi invaluit, frāctum est illud ingēns cornū, cuius locō succrēvērunt quattuor ēminentia cornua, quattuor caelī plagās spectantia.
+DAG 8:9	Ex quōrum ūnō ortum est ūnum exiguum, quod in austrum atque occidentem et in nōbilitātem mīrum in modum incrēvit.
+DAG 8:10	Auctumque in caelestēs cōpiās, dē cōpiīs dēque stēllīs pessundedit ac prōculcāvit
+DAG 8:11	et in cōpiārum ducem eō usque īnsolēvit, ut ab eō sublātum sit perenne, illīusque sacrāriī prōstrāta sēdēs.
+DAG 8:12	Est autem datum certum spatium expiandī perennis, quō spatiō illud cornū humī prōstrātā vēritāte ageret prosperē.
+DAG 8:13	Audīvī enim loquentem ūnum sānctum, quī sānctus loquentem quendam interrogābat quousque fātāle esset perenne inexpiātum in calamitāte esse sacrumque et cōpiās prōculcārī.
+DAG 8:14	Atque ille mihi ita dīxit: “Ad vesperomātūtīna bis mīlle et trecenta. Deinde expiābitur sacrum.”
+DAG 8:15	Id vīsum cum ego Daniēl cernēns intellegentiam quaererem, ecce astitit contrā mē quasi quaedam virī speciēs.
+DAG 8:16	Audīvīque hominis vōcem, inter Eulaeum hīs verbīs clāmantem: “Gabriēl, docē hunc dē spectrō.”
+DAG 8:17	Atque ille ad eum locum vēnit ubi ego stābam. Cuius adventū perterritus cum prōnus cecidissem, ille mihi dīxit ita: “Attende, homō tū; nam ad ultimum tempus pertinet ōrāculum.”
+DAG 8:18	Intereā illō mēcum loquente, ego humī prōnus sōpiēbar.
+DAG 8:19	At ille mē tangēns ērēxit in vestīgia atque ita dīxit: “Ego tē iam docēbō quid sit extrēmō suppliciō futūrum; nam hoc ad ultimum tempus pertinet.
+DAG 8:20	Ariēs ille cornūtus quem vīdistī rēgēs sunt Mēdiae atque Persiae.
+DAG 8:21	Hircus caprīnus est Graeciae rēx. Cornū ingēns, quod est inter eius oculōs, est prīmus rēx.
+DAG 8:22	Quod autem eō frāctō quattuor eius locō cōnstitērunt, rēgna quattuor ex eā gente exsistent, sed illī vīribus imparia.
+DAG 8:23	“Sub extrēmum autem rēgnī illōrum, sontibus cōnsummātīs, exsistet inhūmānus et aenigmatum perītus rēx.
+DAG 8:24	Quī vīribus cōnfirmātus (nōn tamen illī paribus) mīra ēdet fūnera et successū ūtētur secundō, fortēs populumque sānctōrum dēpopulāns,
+DAG 8:25	ac ingeniī acūmine ad dolōs, et quidem prosperē, ūtēns animōque īnsolēns, multōs fortūnātus pervertet, et contrā prīncipem prīncipum stāns, nūllā manū frangētur.
+DAG 8:26	“Illud quoque dē vesperomātūtīnīs vīsiōnis effātum vērum est. Tū ōrāculum conclūde, quippe quod sit diūturnitātis.”
+DAG 8:27	Ego vērō Daniēl dēbilitātus aegrōtāvī diēs aliquot; atque ubi convaluī, ad rēgia mē negōtia contulī, attonitus vīsiōne nōn intellēctā.
+DAG 9:1	Annō prīmō rēgnī Dārīī Assūērī fīliī, Mēdō genere nātī, quī in Chaldaeōrum rēgnō imperāvit,
+DAG 9:2	ego Daniēl, cum advertissem in litterīs annōrum numerum per quōs dūrātūram esse Hierosolymae calamitātem Iova Iēremīae vātī praedīxerat, vidēlicet annōrum septuāgintā,
+DAG 9:3	ad Dominum Deum mē convertī, eum precibus suppliciter, ūsus ieiūniō, centōne ac pulvere, implōrāns,
+DAG 9:4	ac Iovam Deum meum, peccāta cōnfitēns, precātus sum hīs verbīs:
+DAG 9:5	“Ō Domine Deus magne et metuende, quī pactum clēmentiamque servās ergā tuī amantēs et tua praecepta servantēs, peccāvimus, culpam commīsimus, impiē et contumāciter ā tuīs praeceptīs et īnstitūtīs dēflectentēs,
+DAG 9:6	neque servōs tuōs vātēs audīvimus, quī nōmine tuō rēgēs, prīncipēs, patrēs nostrōs cūnctumque regiōnis populum commonefēcērunt.
+DAG 9:7	“Tua, Domine, est aequitās, nostra est (ut liquidō appāret) īnfāmia, vidēlicet Iūdaeōrum et Hierosolymītānōrum omniumque Isrāēlītārum, sīve propinquōrum sīve longinquōrum, quōcumque tū terrārum eōs ob commissum ab eīs in tē crīmen dissipāstī.
+DAG 9:8	Ō Domine, nostra est īnfāmia, nostrōrum rēgum, prīncipum atque patrum, quī adversum tē peccāverīmus.
+DAG 9:9	Dominī Deī nostrī est lēnitās et plācābilitās, in quem nōs rebellāvimus,
+DAG 9:10	neque Iovae Deō nostrō dictō audientēs fuimus, ut ex eius lēgibus vīverēmus, quās nōbīs servōrum vātum operā prōposuerat.
+DAG 9:11	Omnēsque Isrāēlītae contrā eius lēgem fēcērunt, eius dictīs oboedīre recūsantēs. “Itaque dēflūxērunt in nōs dīrae et exsecrātiōnēs quae scrīptae sunt in lēge Mōsis servī Deī, quoniam in eum peccāvimus.
+DAG 9:12	Praestititque quod nōbīs et nostrīs gubernātōribus, quī nōbīs praefuēre, minātus erat, tantum malī nōbīs īnferendō, ut nusquam sub caelō acciderint quālia Hierosolymīs accidērunt.
+DAG 9:13	Quemadmodum scrīptum in lēge Mōsis est, hoc omne malum nōbīs ēvēnit, neque tamen Iovam Deum nostrum interpellāvimus, ā nostrīs dēscīscendō vitiīs eiusque fidem scītē perpendendō.
+DAG 9:14	Ergō Iova Deus noster, malō invigilāns, id nōbīs invēxit. Est enim iūstus Iova Deus noster in omnibus quae facit operibus, cui nōs dictō audientēs nōn fuimus.
+DAG 9:15	“Quārē, ō Domine Deus noster, quī tuīs ex Aegyptō validā ēdūcendīs manū tibi nōminis clāritātem comparāstī, nōs peccāvimus, impiē ēgimus.
+DAG 9:16	Domine, prō tuā singulārī aequitāte inhibē quaesō īram saevitiamque tuam ab urbe tuā Hierosolymā, tuō sacrō monte; nam propter peccāta nostra maiōrumque nostrōrum vitia Hierosolyma tuusque populus īnfāmis est apud omnēs nostrōs fīnitimōs.
+DAG 9:17	“Quamobrem exaudī, Deus noster, meās, quī tuus sum, precēs et supplicātiōnem, tuōque vultū collūstrā fānum tuum vāstātum, propter Dominum.
+DAG 9:18	Praebē, mī Deus, aurem istam et audī; aperī oculōs istōs et nostrās respice calamitātēs urbemque dē tuō nōmine vocātam. Nec enim virtūtibus nostrīs, sed tuā praestantī lēnitāte frētī nōs hīsce tē supplicātiōnibus compellāmus.
+DAG 9:19	Domine, exaudī; Domine, ignōsce; Domine, attende et citrā cūnctātiōnem age propter tē ipsum, mī Deus, cuius dē nōmine tua urbs tuusque populus appellātur.”
+DAG 9:20	Hāc ego ōrātiōne precābar et tum mea tum meōrum populārium Isrāēlītārum peccāta cōnfitēbar et Iovam Deum meum, ad Deī meī sacrum montem conversus,
+DAG 9:21	suppliciter interpellābam, cum mē adhūc ōrandō loquente, vir ille Gabriēl, quem initiō in vīsiōne vīderam, advolāvit mēque tetigit vespertīnī fertī tempore,
+DAG 9:22	atque hīs verbīs alloquēns ēdocuit: “Daniēl, nunc profectus sum ut tē intellegere doceam.
+DAG 9:23	Initiō tuae supplicātiōnis ēditum est mandātum, id quod ego tibi indicātum vēnī, quoniam iūcundus es; itaque rem attende et ōrāculum percipe.
+DAG 9:24	“Septuāgintā septēnāriī dēstinātī sunt tuō populō tuaeque sacrae urbī, ad cōnsummandum peccātum, ad obsignanda dēlicta, ad ignōscendam culpam, et ad indūcendam aeternam iūstitiam, et ad obsignandam vīsiōnem ac vāticinātiōnem, et ad ungendum sānctōrum sānctissimum.
+DAG 9:25	“Sciēs igitur et intellegēs ab ēditō mandātō dē reditū et dē īnstaurandā Hierosolymā usque ad Messīam prīncipem fore septēnāriōs septem et sexāgintā duōs, quibus redībitur et vīcī ruīnaeque īnstaurābuntur, idque in difficultāte temporum.
+DAG 9:26	Post duōs autem et sexāgintā septēnāriōs perimētur Messīās, idque dēstitūtus, urbemque et sacrum quī dēpopulētur prīnceps veniet populus, eritque fīnis eius in grassātiōne, et ad bellī fīnem saevissimae calamitātēs.
+DAG 9:27	Cōnfirmābit autem foedus multīs ūnus septēnārius, dīmidiusque septēnārius sacrificium fertumque tollet, et pinnīs impōnentur calamitōsa scelera, idque ad interneciōnem, fluente ad vāstitātem saevitiā.”
+DAG 10:1	Annō Cȳrī Persārum rēgis tertiō rēs est patefacta Daniēlī, quī Baltasar nōminātus est, eaque vēra et longī spatiī, quam rem perspexit et praemōnstrātam intellēctū assecūtus est.
+DAG 10:2	Per id tempus ego Daniēl in lūctū fueram ter septem diēs,
+DAG 10:3	nec prīmāriō pāne vēscēns, nec vīctū carnis aut vīnī, nec unguentīs ūtēns tōtō illōrum ter septem diērum spatiō.
+DAG 10:4	Diē autem vīcēsimō quārtō mēnsis prīmī, cum essem apud magnum flūmen, vidēlicet Tigrim,
+DAG 10:5	sublātīs oculīs animadvertī virum quendam līnō vestītum, lateribus aurō obryzō succīnctīs,
+DAG 10:6	corpore chrȳsolithō similī, faciē fulguris in modum coruscā, oculīs igneārum facium similibus, bracchiīs pedibusque resplendentis aeris speciem referentibus, verbōrum sonō quālis turbae sonus est.
+DAG 10:7	Id spectrum sōlus ego Daniēl vīdī; quī autem mēcum aderant hominēs spectrum nōn vīdērunt, sed gravī terrōre perculsī latebram fugā quaesīvērunt.
+DAG 10:8	Ego sōlus relictus, vīsō tam ingentī spectrō, sum rōbore dēstitūtus; et mūtātā perditāque colōris ēlegantiā nihil retinuī vīrium.
+DAG 10:9	Tum illīus verbōrum vōcem audīvī, quā verbōrum vōce audītā, prōnus humī cōnsōpiēbar.
+DAG 10:10	Et ecce manus mē tetigit ac in genua manuumque palmās statuit, et mē sīc ille allocūtus est:
+DAG 10:11	“Daniēl, vir iūcunde, attende verba quae ego tibi dīcam et in vestīgia cōnsiste. Nunc enim ad tē missus sum.” Quae cum ille mēcum loquerētur, cōnstitī tremēns.
+DAG 10:12	At ille: “Nē metue, Daniēl,” inquit mihi. “Nam ex quō prīmum diē animum ad cōnsīderandum et tē Deō tuō summittendum appulistī, audīta est ōrātiō tua, atque equidem propter ōrātiōnem tuam vēnī.
+DAG 10:13	Tametsī rēgnī Persicī dux mihi contrā stetit diēs ūnum et vīgintī, cum quidem Michāēl, ūnus dē prīmīs ducibus, mihi suppetiās vēnit, cum essem illīc apud rēgēs Persiae relictus.
+DAG 10:14	Vēnī autem tuī docendī grātiā quid in posterum sit tuīs populāribus ēventūrum; nam adhūc ad certum tempus pertinet ōrāculum.”
+DAG 10:15	Huiusmodī verbīs cum ille mē alloquerētur, ego dēmissō ad terram vultū obmūtēscēbam,
+DAG 10:16	et ecce hominum similis imāgō mea labra tetigit, atque ego apertō ōre eum quī contrā mē stābat hīs verbīs allocūtus sum: “Domine, vel aspectū adeō mihi collabefactī sunt nervī, ut nihil vīrium retineam,
+DAG 10:17	nēdum ut tālis ego tuus tālem tē, domine, possim alloquī, cum mihi iam nunc exanimātō nūllae vīrēs cōnstent.”
+DAG 10:18	Hīc mē rūrsum attāctū suō cōnfirmāvit illud hominis simulācrum dīcēns:
+DAG 10:19	“Pōne metum, homō iūcunde; salvus es; recipe tē ac recollige.” Igitur eō mēcum loquente, collēgī mē et “Loquere sānē, domine,” inquam, “quandoquidem mē cōnfirmāstī.”
+DAG 10:20	Et ille: “Scīn cūr ad tē vēnerim?” inquit. “Iam reversūrus ad pugnandum cum duce Persiae, quī simulac profectus fuerō, dux aderit Graeciae.
+DAG 10:21	Sed tamen ēnūntiābō tibi quid sit in scrīptō vēritātis exarātum, quamquam in hīs nē ūnus quidem ā mē stat, exceptō Michāēle duce vestrō, ā quō ego quoque annō prīmō Dārīī Mēdī stetī eumque auxiliō iūvī; et nunc tibi vērum indicābō.
+DAG 11:1	“Cum trēs adhūc rēgēs exstiterint in Perside, quārtus erit omnium maximīs praeditus dīvitiīs, quārum opibus ūniversum Graeciae rēgnum concitābit.
+DAG 11:2	Sed exsistet rēx potēns, quī amplissimum adeptus imperium rērum potiētur.
+DAG 11:3	Quī postquam cōnstiterit, frangētur eius rēgnum et in quattuor caelī regiōnēs dīvidētur, nec id habēbunt eius posterī, nec erit tantī imperiī quantum habuerit ipse, quippe distrahētur eius rēgnum etiam in aliōs quam in illōs.
+DAG 11:4	“Invalēscet autem rēx austrālis et dē illīus prīncipibus ūnum superābit, ac prīncipātum adeptus lātē imperābit.
+DAG 11:5	Deinde praeteritīs aliquot annīs, societātem coībunt, venietque austrālis rēgis fīlia ad septentriōnālem rēgem ad aequum faciendum,
+DAG 11:6	sed rōbur illud vīrēs nōn retinēbit, nec stābit ipse aut eius prōlēs, sed dēdētur ipsa eiusque ductōrēs et parēns et adiūtor certīs temporibus.
+DAG 11:7	“Vērum succēdet illī dē stirpe rādīcum eius quī expedītiōnem faciet et arcem invādet rēgis septentriōnālis, efficietque ut illōs superet,
+DAG 11:8	adeō ut eōrum etiam deōs, cum eōrum prīmātibus, ūnā cum ēlegantī argenteā aureāque supellectile, in Aegyptum praedātus īnferat.
+DAG 11:9	Atque is quidem aliquot annōs rēgī septentriōnālī resistet sēque in rēgnum rēgis austrālis cōnferet ac patriam repetet.
+DAG 11:10	Sed incitātī illīus fīliī vim ingentem mīlitum colligent, et ille grassāns invādet ac pervādet iterumque usque ad illīus arcem incitābitur.
+DAG 11:11	“Ergō exacerbātus rēx austrālis exībit et cum septentriōnālī rēge pugnābit, magnīs coāctīs cōpiīs, ac potītus exercitū, victor animō superbiet exercitus; ac legiōnēs prōsternet, neque pollēbit.
+DAG 11:12	Nam septentriōnālis rēx iterum maiōrēs quam ante cōpiās cōnficiet, ac perāctō aliquot annōrum spatiō, veniet cum magnō exercitū multāque opulentiā.
+DAG 11:13	“Quibus sānē temporibus frequentēs austrālī rēgī obsistent, necnōn prōflīgātī hominēs populārēs tuī efferentur, ut comprobētur ōrāculum, ac offendent.
+DAG 11:14	Veniet igitur rēx septentriōnālis expressōque aggere mūnītam urbem capiet, nec habēbit manus austrālis lēctīque hominēs vīrēs ad resistendum quōminus eōs aggressus suō ūtātur arbitriō. Ita nūllō resistente in nōbilī terrā cōnsistet, quae per eum cōnficiētur.
+DAG 11:15	Tum eō sē vertet ut cum tōtīus rēgnī suī rōbore vādat, comitantibus eum probīs, facietque ut mulierem illī det ad eam corrumpendam, sed ea nōn stābit nec eius erit.
+DAG 11:16	Deinde sē convertet ad īnsulās capietque multās; sed rēctor ita illīus in sē contumēliam compescet, ut ille eam in ipsum contumēliam nōn iteret.
+DAG 11:17	Ergō referet sē ad mūnītiōnēs suae terrae, offendetque et ita lābētur, ut nusquam inveniātur.
+DAG 11:18	“Succēdet in eius locum trānslātūrus rēgiam maiestātem tyrannus, quī diēbus aliquot nūllā īrācundiā nūllōque bellō frangētur.
+DAG 11:19	“Huic porrō succēdet dēspectus quīdam, cui cum rēgia dignitās nōn fuerit tribūta, veniet fēlīciter rēgnumque per blanditiās adipīscētur,
+DAG 11:20	atque ab eō grassantēs manūs grassātūrā frangentur, necnōn auctor foederis, cum quō per speciem societātis dolō malō aget.
+DAG 11:21	Profectusque praevalēbit exiguā gente fēlīciter, ac regiōnis opulentissima pervādēns, faciet quae neque patrēs eius neque maiōrēs fēcerint:
+DAG 11:22	praedam, spolia, facultātēs illīs dispertiet inque mūnīta loca suōs cōnātūs cōnferet, idque ad tempus.
+DAG 11:23	“Deinde vīrēs animumque suum in austrālem rēgem magnō cum exercitū concitābit.
+DAG 11:24	Rēx autem austrālis ad proelium magnō exercitū impellētur valēbitque multum, neque tamen cōnsistet, quoniam īnsidiīs petētur
+DAG 11:25	et ā suīsmet convīctōribus frāctus, magnam prōflīgātō eius exercitū, ab illō clādem accipiet.
+DAG 11:26	Atque ambō illī rēgēs malitiōsīs animīs eādem in mēnsā falsum loquentur. Quod tamen nōn succēdet, quoniam adhūc fīnis differētur.
+DAG 11:27	Ille autem patriam cum magnīs facultātibus repetet, animō ad sacrum foedus adiectō, prōficietque, deinde patriam repetet.
+DAG 11:28	“Aliquantō post iterum in austrum veniet, sed nōn ut prius, sīc posterius accidet.
+DAG 11:29	Ībunt enim ad eum nāvēs Citiae; itaque dolēns revertētur et in sacrum foedus saeviet prōficietque, et iterum sē in dēsertōrēs sacrī foederis intendet.
+DAG 11:30	“Exsistentque ex eō manūs quae mūnītum sacrārium profānābunt sublātōque perennī, scelus calamitātis importābunt; foedifragōs autem blandīmentīs corrumpet.
+DAG 11:31	At hominēs Deī suī nōtitiam habentēs valēbunt ac prōficient.
+DAG 11:32	“Eōrumque perītiōrēs ērudient multōs, et gladiīs, flammā, captīvitāte, dīreptiōne succumbent diū.
+DAG 11:33	Succumbentibus autem eīs, exiguō subveniētur auxiliō, eīsque multī per blanditiās coniungentur,
+DAG 11:34	atque ex perītiōribus succumbent nōnnūllī, ut explōrentur, expūrgentur, dealbentur usque ad ultimum tempus; nam adhūc supererit tempus.
+DAG 11:35	“Aget autem rēx prō suā libīdine ēlātusque superbiet contrā omnem deum,
+DAG 11:36	et contrā deōrum Deum mīrificē loquētur et secundō successū ūtētur, dōnec perāctum sit supplicium; nam agētur saeviter.
+DAG 11:37	Neque vērō deōs ille patriōs, neque mulierum voluptātem, nec ūllum omnīnō deum cūrābit, quīn sēsē suprā omnia extollet.
+DAG 11:38	Cēterum Maōzim deum vice eius colet, et ignōtum maiōribus suīs deum aurō, argentō, gemmīs
+DAG 11:39	pretiōsīsque rēbus honōrābit, facietque ut mūnītōrēs Maōziōs necnōn illum peregrīnum, quem agnōverit, deum glōriā cumulet,
+DAG 11:40	et eīs imperium in multōs conciliābit ac terram pretiō dīvidet.
+DAG 11:41	“Extrēmō autem tempore cōnflīget cum eō rēx austrālis, in quem rēx septentriōnālis multīs cum curribus, equitibus ac nāvibus impetum dabit, ac terrās grassandō pervādet atque percurret invādetque terram nōbilem, et multī succumbent.
+DAG 11:42	Ēvādent autem eius manum Idūmaeī, Mōabītae et bona pars Ammōnītārum.
+DAG 11:43	Iniciet autem manum terrīs, nec terra ēvādet Aegyptia, thēsaurīsque potiētur aurī argentīque et omnibus quae in Aegyptō, Libyā, Aethiopiā, quācumque gressum īnferet, erunt pretiōsa.
+DAG 11:44	Sed nūntiīs ab oriente ac septentriōne conturbātus proficīscētur, vehementer incēnsus, ad multōs funditus perdendōs,
+DAG 11:45	et fīxīs castrōrum suōrum tentōriīs inter maria, ad sacrae nōbilitātis montem, veniet ad fīnem suum, nūllō eī succurrente.
+DAG 12:1	“Atque illō tempore exsistet Michāēl, prīnceps ille magnus, quī tuīs praeest populāribus, eritque temporis difficultās quanta nūlla umquam post hominēs nātōs ad id temporis fuerit. Ac illō tempore ēvādent populārēs tuī, quīcumque in librō scrīptī exstābunt.
+DAG 12:2	Multīque eōrum quī obdormīverint humātīque fuerint expergīscentur, aliī ad vītam aeternam, aliī ad dēdecus et miseriam aeternam.
+DAG 12:3	Perītī autem fulgēbunt ut fulgor aetherius, quīque multōs reddiderint iūstōs erunt stēllārum similēs in omnem aeternitātem.
+DAG 12:4	At tū, Daniēl, conclūde haec verba librumque cōnsignā ad tempus ultimum. Versābunt sēsē multī, crēscetque scientia.”
+DAG 12:5	Hīc ego Daniēl animadvertī duōs aliōs, alterum ad alteram flūminis rīpam stantēs,
+DAG 12:6	atque ille dīxit hominī līnigerō, quī erat suprā flūminis aquam: “Quandō tandem fīnis erit mīrāculōrum?”
+DAG 12:7	Audīvīque hominem līnigerum, quī erat suprā flūminis aquam, dextrā sinistrāque in caelum sublātā iūrantem per Immortālem fore ad tempus temporum et dīmidium, fīnītāque dispersiōne manūs populī sānctī fīnienda esse illa omnia.
+DAG 12:8	Id ego audītum cum nōn percēpissem, “Domine,” inquam, “quis erit istōrum exitus?”
+DAG 12:9	At ille: “Abī, Daniēl,” inquit. “Nam conclūsa cōnsignātaque sunt haec verba ad ultimum tempus.
+DAG 12:10	Expūrgābuntur, dealbābuntur et explōrābuntur multī, et impiē agent impiī, nec intellegent ūllī impiī; at perītī intellegent.
+DAG 12:11	“Ā tempore autem sublātī perennis usque ad illātum calamitātis nefās erunt diēs mīlle ducentī nōnāgintā.
+DAG 12:12	Beātus quī exspectābit et pertinget ad diēs mīlle trecentōs trīgintā quīnque.
+DAG 12:13	“Tū vērō perge ad fīnem, requiētūrus et stātūrus in tuā sorte ad fīnem diērum.”
+DAG 13:1	Vir quīdam Babylōnis incola fuit nōmine Iōacimus.
+DAG 13:2	Is uxōrem dūxit nōmine Sūsannam Helciae fīliam, fōrmōsam imprīmīs et Dominī reverentem,
+DAG 13:3	bonīsque ortam parentibus et ab iīsdem in lēge Mōsis ērudītam.
+DAG 13:4	Erat Iōacimus praedīves et hortōs habēbat domuī suae proximōs. Ad eum itābant Iūdaeī, quod erat omnium clārissimus.
+DAG 13:5	Quōdam autem annō creātī sunt iūdicēs duo dē populō seniōrēs, dē quibus locūtus est Dominus, cum ait iniūstitiam Babylōne ortam esse ā seniōribus iūdicibus, quī populum regere vidērentur.
+DAG 13:6	Hī domum Iōacimī frequentābant, ad eōsque commeābant omnēs quī lītēs habēbant.
+DAG 13:7	Cum autem iam abierat populus in merīdiē, solēbat Sūsanna in virī suī hortōs intrāre et ibi inambulāre.
+DAG 13:8	Eam cottīdiē intrantem et inambulantem cum aspicerent duo senēs, captī eius cupiditāte, ā rēctō mentēs dēflexērunt et oculōs,
+DAG 13:9	ut neque in caelum intuērentur neque iūris et aequitātis meminissent.
+DAG 13:10	Cumque ambō eam dēperīrent, suam tamen aegritūdinem inter sēsē nōn indicābant,
+DAG 13:11	quippe quōs pudēret tantam potiendī eā libīdinem ēnūntiāre.
+DAG 13:12	Illud quidem dīligenter observābant ut eam cottīdiē vidērent.
+DAG 13:13	Cumque invicem commonuissent ut domum īrent, quod hōra esset prandiī, dīgressī sunt.
+DAG 13:14	Post rūrsum eōdem congregātī, cum alter ex alterō causam percontārētur, cōnfessī sunt suam uterque libīdinem. Tunc commūniter dē tempore statuērunt quō sōlam possent nancīscī.
+DAG 13:15	Atque illīs accommodātum eī reī diem observantibus, ipsa cum duābus pedisequīs hortōs suō mōre ingressa in eīs lavāre cupiit; erat enim aestus.
+DAG 13:16	Et cum illīc nūllus esset praeter duōs seniōrēs latentēs et eam observantēs,
+DAG 13:17	iussit pedisequīs ut oleum sibi et unguenta peterent hortōrumque portās clauderent, ut lavāret.
+DAG 13:18	Illae dictō eius pārēbant, et clausō hortōrum ōstiō, per postīcum, quod erat ad latus, ad petenda ea quae erant iussae, exiērunt, neque seniōrēs advertērunt, quippe occultōs.
+DAG 13:19	Illī ēgressīs pedisequīs surgunt continuō ad eamque accurrunt et eī sīc dīcunt:
+DAG 13:20	“Vidēs hortōrum iānuam esse clausam, neque nōs quisquam cernit, et sumus tuī cupidī. Quāpropter concēde tē nōbīs in congressum.
+DAG 13:21	Aliōquī testificābimur tēcum fuisse iuvenem eāque dē causā pedisequās ā tē esse dīmissās.”
+DAG 13:22	Hīc Sūsanna ingemīscēns: “Angor undique,” inquit. “Nam sīve hoc faciō, mors mihi impendet; sīve dētrectō, nōn effugiam manūs vestrās.
+DAG 13:23	Sed mihi satius est dētrectandō in vestrās manūs incidere quam contrā Dominum peccāre.”
+DAG 13:24	Itaque magnum clāmōrem sustulit Sūsanna.
+DAG 13:25	At seniōrēs ambō contrā occlāmāre, et alter ad ōstium hortōrum aperiendum currere.
+DAG 13:26	Eō in hortīs audītō clāmōre, famulī quī domī erant per postīcum īnsiliunt, ut eius cāsum cognōscerent.
+DAG 13:27	Atque eōs quidem audītā seniōrum ōrātiōne dispuduit, quod nihil umquam tāle iactātum esset dē Sūsannā.
+DAG 13:28	Postrīdiē cum convēnisset populus ad virum eius Iōacimum, praestō fuērunt duo illī seniōrēs, nefāriā mente plēnī et mortem Sūsannae studentēs.
+DAG 13:29	Quī apud populum iussērunt arcessī Sūsannam Helciae fīliam, Iōacimī uxōrem.
+DAG 13:30	Eōrum ergō arcessītū vēnit ipsa eiusque parentēs et līberī et cognātī omnēs.
+DAG 13:31	Cum esset autem Sūsanna dēlicātissima et speciē fōrmōsissima, illī eam cōnscelerātī iussērunt dētegī
+DAG 13:32	(erat enim vēlāta) ut eius pulchritūdine explērentur,
+DAG 13:33	cum omnēs quī aderant quīque eam nōverant flērent.
+DAG 13:34	Tum duo illī seniōrēs in mediō populō cōnstitērunt, manibusque Sūsannae capitī impositīs,
+DAG 13:35	caelum cum multō flētū intuentis, quippe quae Dominō ex animō cōnfīderet, ita verba fēcērunt:
+DAG 13:36	“Cum nōs in hortīs sōlī deambulārēmus, haec cum duābus ancillīs ingressa est, iīsque clausā hortōrum iānuā, āmandātīs,
+DAG 13:37	vēnit ad eam iuvenis, quī in occultō latēbat, et cum eā concubuit.
+DAG 13:38	Nōs, quī in hortōrum angulō erāmus, vīsō flāgitiō, ad eōs accurrimus,
+DAG 13:39	et eōs vīdimus quidem coeuntēs, sed illum comprehendere nequīvimus. Nam cum esset nōbīs valentior, apertā iānuā exsiliit.
+DAG 13:40	Tantum hanc prehēnsam rogābāmus quis esset iuvenis; sed nōbīs nōluit ēnūntiāre. Haec nōs testificāmur.”
+DAG 13:41	Ita illīs, ut seniōribus et populī iūdicibus, habita ā conventū fidēs est, et damnātur reī capitālis Sūsanna.
+DAG 13:42	Quae tunc clārā vōce in haec verba exclāmāvit: “Ō Deus immortālis, quī occulta nōstī, quī omnia ante eōrum ortum perspicis,
+DAG 13:43	tū scīs hōs falsum contrā mē testātōs mēque morī cum nihil fēcerim eōrum quae contrā mē per malitiam commentī sunt.”
+DAG 13:44	Eius vōcem audīvit Deus.
+DAG 13:45	Itaque cum dūcerētur ad necem, excitāvit animum iuvenis cuiusdam puerī, cui nōmen erat Daniēl.
+DAG 13:46	Quī magnā vōce exclāmāvit in hunc modum: “In huius sanguine ego mē extrā omnem culpam pōnō.”
+DAG 13:47	Ad eum cum ūniversus populus sēsē convertisset et quidnam dīceret rogāvisset, ipse in mediō eōrum stāns ita fātus est:
+DAG 13:48	“Itane stultī estis, Isrāēlītae, ut neque quaestiōne habitā neque vēritāte compertā condemnāverītis Isrāēlītidem?
+DAG 13:49	Revertiminī in cūriam. Hī enim falsum contrā eam testimōnium dīxērunt.”
+DAG 13:50	Ergō omnis populus celeriter revertitur. Atque eī seniōrēs ita dīcunt: “Agedum, sedē in mediō nostrum et tuam nōbīs prōnūntiā sententiam, postquam tibi senātus dīvīnitus datur.”
+DAG 13:51	Tum Daniēl: “Disiungite eōs procul,” inquit, “ut ego eōs exāminem.”
+DAG 13:52	Deinde illīs disiūnctīs, alterum ēvocat et sīc alloquitur: “Vetule veterātor, nunc tua tē scelera petunt quae faciēbās anteā,
+DAG 13:53	cum īnsontibus condemnandīs et sontibus absolvendīs inīqua iūdicia facerēs, Dominō īnsontem et iūstum interficī vetante.
+DAG 13:54	Nunc igitur, sī quidem hanc vīdistī, dīc sub quā eōs arbore congressōs vīderīs.” “Sub lentiscō,” inquit.
+DAG 13:55	Et Daniēl: “Probē,” inquit, “in tuum caput mentītus es. Iam enim Deī nūntius, mandātō ab illō acceptō, discindet tē medium.”
+DAG 13:56	Deinde illō āmōtō, iubet prōdūcī alterum et cum eō sīc agit: “Genus Chananaeum, nōn Iūdaeum, tē venustās fefellit, tibi cupiditās mentem pervertit.
+DAG 13:57	Ita vērō agēbātis cum Isrāēlītidibus quae prae metū in vestrum congressum pertrahēbantur. Sed nōn Iūdae prōgeniēs vestrum flāgitium sustinuit.
+DAG 13:58	Nunc ergō dīc mihi sub quā eōs arbore congressōs dēprehenderīs.” “Sub īlice,” inquit ille.
+DAG 13:59	At Daniēl: “Tū quoque probē,” inquit, “in tuum caput mentītus es. Praestō est enim Deī nūntius cum frameā, quī tē medium dissecet vōsque perdat.”
+DAG 13:60	Hīc vērō ūniversus conventus clāmōrem efferre, Deō grātiās agendō, quī sibi cōnfīdentēs servet,
+DAG 13:61	et est factus in seniōrēs impetus, quōrum testimōnium Daniēl suīs ipsōrum verbīs refellisset.
+DAG 13:62	Suntque eādem, quam alterī per calumniam parāverant, poenā ex lēge Mōsis multātī, id est necātī, et est illō diē capitāle perīculum ab innocentis capite dēpulsum.
+DAG 13:63	Helciās autem et eius uxor Deum dē fīliā suā Sūsannā laudāvērunt, ūnā cum eius virō Iōacimō et cognātīs omnibus, quod in eā nūllīus reī fuisset dēprehēnsa turpitūdō.
+DAG 13:64	Quārē Daniēl apud populum deinceps erat in magnō nōmine et glōriā.
+DAG 14:1	Astyage rēge vītā dēfūnctō, Cȳrus Persa in eius rēgnum successit, cuius rēgis Daniēl erat convīctor, vir omnium illīus amīcōrum illūstrissimus.
+DAG 14:2	Erat autem Babylōniīs simulācrum nōmine Bēlus, in quod impendēbantur cottīdiē silīginis artabae duodecim, ovēs quadrāgintā et vīnī metrētae sex.
+DAG 14:3	Quod simulācrum etiam rēx venerābātur et singulīs diēbus ad adōrandum adībat. Daniēl autem suum Deum adōrābat. Ex quō cum rēx quaesīvisset cūr nōn adōrāret Bēlum,
+DAG 14:4	“Quoniam nōn veneror,” inquit, “simulācra manufacta, sed vīventem Deum, quī caelum creāvit et terram, tenetque omnium rērum hūmānārum prīncipātum.”
+DAG 14:5	Et rēx: “Nōn vidētur tibi Bēlus esse vīvēns deus? Nōn vidēs quantum edat et bibat cottīdiē?”
+DAG 14:6	At Daniēl subrīdēns: “Is vērō (nē tū errēs, ō rēx) intrīnsecus luteus est, extrīnsecus autem aereus, neque umquam comēdit.”
+DAG 14:7	Hīc īrātus rēx Bēlī sacerdōtēs convocat et mortem minātur vel eīs, nisi sibi dīxissent quis illum sūmptum cōnsūmeret,
+DAG 14:8	vel Daniēlī, sī illī eum Bēlum esse ostendissent, quoniam dē Bēlō maledīxisset. Et Daniēl: “Placet vērō,” inquit, “ista condiciō.”
+DAG 14:9	Erant autem Bēlī sacerdōtēs septuāgintā, praeter eōrum uxōrēs et līberōs. Vēnit ergō rēx cum Daniēle in aedem Bēlī, et cum eō sacerdōtēs sīc ēgērunt:
+DAG 14:10	“Nōs iam forās concēdēmus; tū vērō, rēx, cibīs eī appositīs et vīnō īnfūsō, ōstium clauditō et tuō ānulō obsignātō.
+DAG 14:11	Cumque māne redieris, nisi invēneris omnia ā Bēlō comēsa, morte poenās luēmus, aut ipse Daniēl, sī fuerit mentītus contrā nōs.”
+DAG 14:12	Erant autem sēcūrī animō, proptereā quod sub mēnsā fēcerant occultum aditum, per quem assiduē introībant et illa cōnsūmēbant.
+DAG 14:13	Ergō cum ēgressīs illīs cibum rēx Bēlō apposuisset, iussit Daniēl suīs famulīs ut cinerēs afferrent, quibus tōtīus templī solum, ūnō rēge praesente, cōnspersērunt. Deinde ēgressī clausērunt iānuam et, eā rēgis ānulō obsignātā, abiērunt.
+DAG 14:14	Sacerdōtēs autem dē nocte suō mōre vēnērunt ūnā cum uxōribus et līberīs, et omnia perēdērunt atque ēbibērunt.
+DAG 14:15	Māne rēx cum surrēxisset, Daniēlem, quī eum comitābātur, sīc alloquitur:
+DAG 14:16	“Salvane signa sunt, Daniēl?” “Plānē salva, rēx.”
+DAG 14:17	Et simulatque aperta est iānua, intuitus rēx in mēnsam magnā vōce exclāmāvit: “Magnus es, Bēle, et omnis dolī expers!”
+DAG 14:18	Hīc Daniēl rīdēns prehēnsum rēgem ab introeundō retinuit. “Et aspice,” inquit, “solum et cognōsce cuius haec sint vestīgia.”
+DAG 14:19	“Equidem videō vestīgia virōrum et mulierum et puerōrum.”
+DAG 14:20	Tunc īrātus rēx sacerdōtēs et eōrum coniugēs līberōsque comprehendit; et cum ab eīs occultōs introitūs didicisset, per quōs ingressī ea quae erant in mēnsā cōnsūmēbant,
+DAG 14:21	eōs interfēcit et Bēlum Daniēlī in potestātem dedit, quī eum eiusque dēlūbrum ēvertit.
+DAG 14:22	Erat et quōdam in locō dracō magnus, quem venerābantur Babylōniī.
+DAG 14:23	Dē quō rēx Daniēlī ita dīxit: “Num tū hunc quoque aereum esse dīcēs? Vidēs ut vīvat edatque et bibat? Nōn potes hunc negāre deum esse vīventem. Itaque adōrā eum.”
+DAG 14:24	At Daniēl: “Dominum Deum meum adōrābō, quī Deus est vīvēns.
+DAG 14:25	Sed tū, rēx, fac mihi potestātem, et ego dracōnem sine ūllō gladiō aut tēlō interficiam.” “Faciō,” inquit ille.
+DAG 14:26	Tum Daniēl picem et adipem et pilōs simul coxit et hinc cōnfectās offās dracōnī in ōs iniēcit, ex quō cum crepuisset ille, “Ecce vestra,” inquit Daniēl, “nūmina.”
+DAG 14:27	Eā rē audītā Babylōniī adeō offēnsī sunt, ut in rēgem conversī eum Iūdaeum esse factum dictitārent, quī et Bēlum dēturbāsset et interēmisset dracōnem et sacerdōtēs trucīdāsset.
+DAG 14:28	Itaque rēgem aggressī Daniēlem sibi dēdī postulābant, rēgī mortem et eius familiae minitantēs, nisi fēcisset.
+DAG 14:29	Rēx cum vidēret sē ita urgērī, coāctus est eīs dēdere Daniēlem, quem illī in specum leōnum iniēcērunt, ubi fuit sex diēs.
+DAG 14:30	Erant in eō specū leōnēs septem, quibus cum cottīdiē duo corpora et totidem ovēs darī solitum esset, tunc data nōn sunt, ut Daniēlem dēvorārent.
+DAG 14:31	Erat autem Habacūcus vātēs in Iūdaeā, quī edūlium quoddam, quod intrītō in catīnum pāne parāverat, rūs portābat ad messōrēs.
+DAG 14:32	Quem Dominī angelus interpellāvit hōc modō: “Dēfer istud prandium Babylōnem ad Daniēlem, in specum leōnum.”
+DAG 14:33	Cui Habacūcus: “Domine, Babylōnem numquam vīdī, specus ubi sit nesciō.”
+DAG 14:34	Tum angelus eum vertice prehēnsum et capitis comā sublātum, suī spīritūs mōmentō Babylōnem dēportāvit et super specum dēposuit.
+DAG 14:35	Atque hīc Habacūcus ita clāmāvit: “Daniēl, Daniēl, accipe prandium quod tibi mīsit Deus.”
+DAG 14:36	Atque ille: “Etiam meī,” inquit, “meministī, ō Deus, nec eōs dēseris quī tē cūrant et amant.”
+DAG 14:37	Hōc dictō surrēxit et comēdit. At Deī angelus Habacūcum statim in locum suum reposuit.
+DAG 14:38	Rēx autem septimō diē vēnit ad lūgendum Daniēlem. Et cum ad specum accessisset et Daniēlem sedentem aspexisset, clāmōrem magnum ēdidit.
+DAG 14:39	“Magnus es,” inquit, “Domine Deus Daniēlis, nec est alius praeter tē!”
+DAG 14:40	Deinde eum attrāxit et eius necis auctōrēs coniēcit in specum, quī extemplō ipsō praesente sunt dēvorātī.

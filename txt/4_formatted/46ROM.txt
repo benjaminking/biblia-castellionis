@@ -1,0 +1,431 @@
+ROM 1:1	Paulus, Iesu Christi servus, vocatus apostolus, ad evangelium Dei segregatus,
+ROM 1:2	quod ante promiserat per vates suos in sacris litteris,
+ROM 1:3	de Filio suo, orto ex Davidis semine quod ad carnem attinet,
+ROM 1:4	definito Dei Filio cum potentia, secundum Spiritum sanctificum, dum ex mortuis resurgit Iesus Christus Dominus noster,
+ROM 1:5	per quem gratiam sumus et apostolatum adepti, ut oboediatur fidei ob eius nomen apud omnes gentes,
+ROM 1:6	in quibus vos quoque estis vocati Iesu Christi.
+ROM 1:7	Omnibus qui Romae estis, Deo caris, vocatis sanctis, gratiam et pacem a Deo Patre nostro et Domino Iesu Christo.
+ROM 1:8	Primum ago Deo meo gratias per Iesum Christum de vobis omnibus, quod vestra fides toto orbe divulgatur.
+ROM 1:9	Testis enim mihi Deus est (quem ex animo in eius Filii evangelio colo) me sine intermissione mentionem vestri facere semper in meis supplicationibus,
+ROM 1:10	precantem ut (quod Dei voluntate fiat) tandem aliquando commoditatem adipiscar itineris ad vos visendos.
+ROM 1:11	Cupio enim videre vos, ut divinum aliquod beneficium vobis communicem, vestri confirmandi gratia,
+ROM 1:12	hoc est, ut una apud vos recreemur per utrorumque fidem, vestram et meam.
+ROM 1:13	Nolo enim vos ignorare, fratres, me saepe statuisse adire vos (sed hactenus prohibitus sum) ut profectum aliquem apud vos quoque faciam, quemadmodum apud ceteras nationes.
+ROM 1:14	Graecis iuxta ac barbaris, doctis ac imperitis debeo.
+ROM 1:15	Ita, quod in me est, paratus sum vos quoque qui Romae estis evangelio instituere.
+ROM 1:16	Nec enim me pudet evangelii Christi, quippe quod sit divina potentia, salutaris omni fidenti cum Graeco tum Iudaeo.
+ROM 1:17	Nam per id divina iustitia exseritur, perpetuanda fide, quemadmodum scriptum est: “Iustus autem fide vivet.”
+ROM 1:18	Exseritur enim ira Dei de caelo in omnem impietatem et iniustitiam hominum, veritatem iniuste supprimentium.
+ROM 1:19	Nam quod Dei cognosci potest, id apud eos manifestum est, utpote cum Deus eis patefecerit.
+ROM 1:20	Etenim quae eius sunt inaspectabilia, cuiusmodi est eius sempiterna potentia atque divinitas, ea ex mundi opificio, dum considerantur per opera, perspiciuntur, ut sint inexcusabiles,
+ROM 1:21	quoniam, cognito Deo, non ei dignam Deo gloriam gratiamque tribuerunt, sed vanis cogitationibus usi sunt, caligavitque eorum insipiens animus.
+ROM 1:22	Sapientes se professi stultos praestiterunt
+ROM 1:23	et immortalis Dei gloriam ad imagines similes hominis mortalis et volucrum et quadrupedum et serpentium transtulerunt.
+ROM 1:24	Quare Deus eos permisit animi sui cupiditatibus, in tantam impuritatem, ut ipsi sua corpora in sese deturpent,
+ROM 1:25	quod Dei veritatem in falsitatem transtulerint et res creatas supra creatorem venerati coluerint, qui est laudandus in sempiternum. Etiam.
+ROM 1:26	Hanc ob rem permisit eos Deus in turpes libidines, ut eorum feminae mutaverint usum naturalem in non naturalem,
+ROM 1:27	similiterque mares, omisso feminae usu naturali, exardescant mutua libidine, mares cum maribus obscena perpetrantes atque ita dignam errore suo mercedem in se accipientes.
+ROM 1:28	Ac quemadmodum Dei cognitione non probe usi sunt, ita permisit eos Deus in improbam mentem, ita ut nefaria faciant,
+ROM 1:29	pleni omnis iniustitiae, stupri, perversitatis, avaritiae, malitiae; referti invidia, caede, iurgio, fraudulentia, nequitia;
+ROM 1:30	susurrones, maledici, Dei osores, contumeliosi, superbi, arrogantes, malorum inventores, contumaces erga parentes,
+ROM 1:31	insipientes, insociabiles, inhumani, perfidiosi, immisericordes,
+ROM 1:32	qui, cum id esse divinum ius cognoscant, ut qui talia faciunt morte digni sint, non solum ea faciunt, sed etiam facientibus assentiuntur.
+ROM 2:1	Itaque inexcusabilis es, o homo, quicumque damnas; nam eo ipso quod alterum damnas, te ipsum condemnas, cum facias eadem tu qui damnas.
+ROM 2:2	Scimus autem severum Dei iudicium in eos futurum qui talia faciunt.
+ROM 2:3	An vero hoc putas, homo tu (qui eos damnas qui talia faciunt et facis eadem): te Dei iudicium evasurum?
+ROM 2:4	An divitem eius benignitatem et facilitatem ac lentitudinem contemnis, ignorans te Dei benignitate ad sanitatem invitari?
+ROM 2:5	Tu vero, quae tua est duritas et deploratus animus, congeris ipse tibi supplicium in supplicii diem et repraesentationis iusti Dei iudicii,
+ROM 2:6	qui suis cuique factis digna solvet:
+ROM 2:7	hoc est, iis qui in recte factis perseverantes gloriam honoremque et immortalitatem quaerunt, vitam sempiternam;
+ROM 2:8	contentiosis autem et in veritatem contumacibus, iniustitiae vero oboedientibus, imminet saevitia et poena,
+ROM 2:9	calamitas et angustia, omni hominis animae prave agentis, cum Graeci tum Iudaei.
+ROM 2:10	Gloria vero et honos et pax omni recte facienti cum Graeco tum Iudaeo.
+ROM 2:11	Nullum est enim apud Deum personarum discrimen.
+ROM 2:12	Nam quicumque sine lege peccaverint, sine lege etiam peribunt; item quicumque cum lege peccaverint, per legem damnabuntur.
+ROM 2:13	Non enim legis auditores erunt apud Deum insontes, sed legis exsecutores erunt insontes.
+ROM 2:14	Cum enim exterarum nationum homines, legem non habentes, natura legitima faciant, ii legem non habentes ipsi sibi lex sunt,
+ROM 2:15	qui quidem ostendant legis opus in suis animis inscriptum, id quod testabitur eorum conscientia; et utrorumque cogitationes eos vel accusabunt vel defendent,
+ROM 2:16	quo die iudicabit Deus arcana hominum, ex evangelio meo, per Iesum Christum.
+ROM 2:17	En tu Iudaeus nominaris, et in lege acquiescis ac de Deo gloriaris,
+ROM 2:18	et eius voluntatem cognoscis et praestabilia approbas, instructus lege,
+ROM 2:19	tibique persuades te caecorum esse ducem, lumen eorum qui sunt in tenebris,
+ROM 2:20	imprudentum praeceptorem, imperitorum magistrum, qui veram legis cognitionem prae te feras.
+ROM 2:21	Ergo qui alterum doces, te ipsum non doces? Qui praedicas non esse furandum, furaris?
+ROM 2:22	Qui adulterandum negas, adulteras? Qui deastros detestaris, sacrilegium committis?
+ROM 2:23	Qui in lege gloriaris, contra legem committendo Deum dedecoras?
+ROM 2:24	Per vos enim male audit Dei nomen apud exteras nationes, quemadmodum scriptum est.
+ROM 2:25	Nam ita demum prodest circumcisio, si legi pareas. Sin contra legem committas, tua circumcisio in praeputium abiit.
+ROM 2:26	Quod si praeputiatus legis instituta conservat, nimirum eius praeputium pro circumcisione habebitur,
+ROM 2:27	damnabitque qui natura praeputiatus legem exsequitur, te, qui litteram et circumcisionem habens, contra legem facis.
+ROM 2:28	Non enim is Iudaeus est qui manifesto est, nec ea circumcisio est quae manifesto in carne est,
+ROM 2:29	sed is Iudaeus est qui occulte est, et ea circumcisio est quae cordis est, Spiritu, non litteris; cuius Iudaei laus non ab hominibus est, sed a Deo.
+ROM 3:1	Quaenam est ergo Iudaei praestantia, aut quae circumcisionis utilitas?
+ROM 3:2	Multa omnino. Primum, quod eis credita sunt oracula divina.
+ROM 3:3	Quid enim, si diffiderunt nonnulli? Num eorum diffidentia Dei fidem abolebit?
+ROM 3:4	Absit. Quin sit Deus verax et omnis homo mendax, quemadmodum litteris proditum est: “Ut sis aequus in tuis dictis et causam obtineas.”
+ROM 3:5	Sed si iniustitia nostra Dei iustitiam commendat, quid dicemus? Num Deus iniustus est, qui supplicium irroget? Humano more loquor.
+ROM 3:6	Absit. Alioquin quomodo ius redderet Deus mundo?
+ROM 3:7	Verum si Dei veritas mea falsitate amplificatur ad eius gloriam, cur ego tandem ut nocens damnor?
+ROM 3:8	Quin potius faciamus mala, ut eveniant bona. Sic enim male de nobis dicitur, et sic aiunt quidam dicere nos, qui merito damnandi sunt.
+ROM 3:9	Quid ergo? Antecellimus? Nequaquam. Convicimus enim et Iudaeos et Graecos omnes peccato subesse,
+ROM 3:10	quemadmodum est in litteris: “Non est iustus, ne unus quidem.
+ROM 3:11	Non est qui sapiat, non est qui Deo studeat.
+ROM 3:12	Omnes pariter deflectunt nequamque sunt; non est qui recte faciat, non est, ne unus quidem.
+ROM 3:13	Sepulcrum patens eorum guttur est, linguis suis ad dolum utuntur; aspidum virus habent in labiis.
+ROM 3:14	Eorum os exsecratione amarulentiaque plenum est;
+ROM 3:15	pedes ad fundendum sanguinem veloces;
+ROM 3:16	exitium et calamitas est in eorum viis,
+ROM 3:17	et viam pacis nesciunt.
+ROM 3:18	Non habent sibi propositum Dei metum.”
+ROM 3:19	Scimus autem quaecumque lex dicit, iis loqui qui sunt in lege, ut omne os obmutescat obnoxiusque fiat totus orbis Deo.
+ROM 3:20	Quod per legis opera mortalium nemo iustus fiet apud eum. Nam ex lege oritur agnitio peccati.
+ROM 3:21	Nunc absque lege divina iustitia patefacta est, a lege ac vatibus testata,
+ROM 3:22	divina, inquam, iustitia, quam fide Iesu Christo habenda consequantur et obtineant omnes fidentes. Non enim est discrimen ullum; nam omnes peccaverunt divinaque gloria carent,
+ROM 3:23	iustificandi gratis, eius beneficio, per liberationem quae fit in Christo Iesu,
+ROM 3:24	quem proposuit Deus placamentum, per fidem in eius sanguine collocandam, ad demonstrationem iustitiae Dei, qui pro sua facilitate praeteritis peccatis veniam det,
+ROM 3:25	ut hoc tempore suam iustitiam demonstret, ut sit ipse et iustus et qui Iesu fidem habentes iustificet.
+ROM 3:26	Ubi est ergo gloriatio? Exclusa est. Qua lege? Operum? Non, sed fidei lege.
+ROM 3:27	Censemus ergo fide iustificari hominem absque legis operibus.
+ROM 3:28	An Iudaeorum solum Deus est, annon etiam extraneorum? Est etiam extraneorum,
+ROM 3:29	quandoquidem unus Deus est, qui et circumcisionem fide et praeputium per fidem iustificet.
+ROM 3:30	Ergo legem abrogamus per fidem? Absit; immo legem stabilimus.
+ROM 4:1	Quid ergo dicemus Abrahamum, nostrum (quod ad humanam naturam attinet) parentem, consecutum esse?
+ROM 4:2	Si enim Abrahamus operibus iustificatus est, habet quod glorietur, sed non apud Deum.
+ROM 4:3	Verum quid dicunt litterae? “Credidit autem Abrahamus Deo, id quod ei iustitiae ductum est.”
+ROM 4:4	In operante quidem merces non gratiae sed debiti locum habet.
+ROM 4:5	At non operanti, sed in eum credenti qui sontem iustificat, eius fides iustitiae ducitur,
+ROM 4:6	quemadmodum David quoque hominis beatitatem in eo statuit, si ei Deus iustitiam tribuat sine operibus.
+ROM 4:7	“Beati quorum remissa delicta, quorum obducta sunt peccata.
+ROM 4:8	Beatus homo cui non imputat Deus peccatum.”
+ROM 4:9	Haec igitur beatitudo in circumcisionemne cadit, an potius in praeputium? Dicimus enim fidem in Abrahamo habitam esse pro iustitia.
+ROM 4:10	Quomodo igitur habitam? Cum in circumcisione esset, an cum in praeputio? Non in circumcisione, sed in praeputio.
+ROM 4:11	Ac circumcisionis notam accepit, quae sigillum esset iustitiae fidei, quae fides fuit in praeputio, ut pater esset omnium fidentium, sive praeputiatorum (ut eis quoque iustitia duceretur) sive circumcisorum,
+ROM 4:12	pater esset, inquam, non iis solum qui essent a circumcisione, verum etiam gradientibus per fidei vestigia quam parens noster Abrahamus habuit in praeputio.
+ROM 4:13	Non enim per legem promissum est Abrahamo aut eius posteritati orbis heredem fore, sed per fidei iustitiam.
+ROM 4:14	Nam si, qui a lege sunt, heredes sunt, vana fides est et irrita promissio.
+ROM 4:15	Lex enim poenam parit. Siquidem ubi lex non est, ne delictum quidem.
+ROM 4:16	Ergo per fidem id fit, ut sit gratuitum, quo rata sit promissio omni posteritati, non solum quae a lege, verum etiam quae ab Abrahami fide sit, qui nostrum omnium pater est
+ROM 4:17	(ut habetur scriptum: “Te multarum gentium patrem effecturus sum”), videlicet apud eum cui credidit Deum, qui mortuis vitam dat et quae non sunt, perinde ac si essent, vocat.
+ROM 4:18	Qui Abrahamus contra spem spe credidit fore se multarum patrem gentium, ut erat promissum: “Sic erit tua posteritas.”
+ROM 4:19	Itaque fide non infirmus, non consideravit suum corpus iam emortuum (qui propemodum centenarius esset) aut enectam Sarae vulvam,
+ROM 4:20	verum de Dei promisso non dubitavit diffidentia, sed fide valuit Deoque gloriam tribuit,
+ROM 4:21	exploratum habens eum quae promisisset etiam praestare posse.
+ROM 4:22	Itaque id ei iustitiae ductum est.
+ROM 4:23	Non est autem scriptum propter eum solum ei ductum esse,
+ROM 4:24	sed etiam propter nos, quibus futurum est ut ducatur, credentibus in eum qui Iesum Dominum nostrum suscitavit ex mortuis,
+ROM 4:25	qui Iesus propter nostra delicta traditus, propter nostram iustitiam revixit.
+ROM 5:1	Igitur fide iustificati pacem habemus cum Deo per Dominum nostrum Iesum Christum,
+ROM 5:2	per quem fide aditum habuimus ad hoc beneficium in quo stamus, et divinae gloriae spe gloriamur.
+ROM 5:3	Neque id solum, sed etiam gloriamur in calamitatibus, illud scientes: quod calamitas patientiam parit,
+ROM 5:4	patientia probationem, probatio spem.
+ROM 5:5	Spes autem non pudefacit, quod Dei amore perfusi sunt animi nostri per Spiritum Sanctum nobis datum.
+ROM 5:6	Nam Christus, cum nos adhuc essemus per tempus infirmi, pro sontibus mortuus est,
+ROM 5:7	cum vix quisquam etiam pro insonte moriatur; nam pro viro bono fortassis aliquis mori sustineat.
+ROM 5:8	At Deus suum erga nos amorem in eo commendat, quod, cum adhuc nocentes essemus, Christus pro nobis mortuus est.
+ROM 5:9	Ergo multo magis nunc eius sanguine iustificati defendemur per eum a supplicio.
+ROM 5:10	Si enim, hostes cum essemus, reconciliati sumus Deo per eius Filii mortem, multo magis reconciliati servabimur per eius vitam.
+ROM 5:11	Quin etiam (quod plus est) in Deo gloriamur per Dominum nostrum Iesum Christum, per quem nunc reconciliationem sumus assecuti.
+ROM 5:12	Propterea quemadmodum per unum hominem peccatum in mundum intravit, et per peccatum mors, atque ita ad omnes homines pervasit mors, quatenus omnes peccarunt.
+ROM 5:13	Nam usque ad legem peccatum erat in mundo; atqui peccatum non ducitur, nisi est lex.
+ROM 5:14	Et tamen ab Adamo ad Mosem usque etiam in eos qui non peccaverant, regnavit mors propter similitudinem delicti Adami, qui futuri exemplum est.
+ROM 5:15	Sed non eadem beneficii quae delicti ratio est. Si enim unius delicto multi mortui sunt, multo magis Dei beneficium atque donum unius hominis Iesu Christi beneficio in multos exuberavit.
+ROM 5:16	Neque est eadem condonationis ratio quae est eius quod accidit per unum qui peccavit. Nam unus in causa fuit ut iudicium et porro damnatio consequeretur; at beneficium peperit multorum delictorum absolutionem.
+ROM 5:17	Si enim unius delicto mors per unum regnavit, multo magis qui tam excellens iustitiae beneficium atque donum fuerint adepti, in vita regnabunt per unum Iesum Christum.
+ROM 5:18	Ergo quemadmodum unius delicto factum est ut omnes homines damnarentur, sic etiam unius iustitia fit ut omnes homines absolvantur atque vivant.
+ROM 5:19	Ut enim unius hominis contumacia sontes effecti sunt multi, sic etiam unius oboedientia iusti efficientur multi.
+ROM 5:20	Lex autem supervenit, quo plus esset delicti; quo plus autem fuit peccati, eo magis excelluit gratia,
+ROM 5:21	ut, quemadmodum morte regnavit peccatum, sic gratia quoque per iustitiam regnet ad sempiternam vitam per Iesum Christum.
+ROM 6:1	Quid ergo dicemus? Manebimus in peccato, quo plus sit gratiae?
+ROM 6:2	Nequaquam. Qui peccato mortui sumus, quomodo adhuc viveremus in eodem?
+ROM 6:3	An ignoratis quicumque sumus Christi Iesu nomine baptizati, ad eius mortem esse baptizatos?
+ROM 6:4	Sumus ergo una cum eo per baptisma ad mortem sepulti, ut, quemadmodum Christus ex mortuis in paterna gloria resurrexit, sic et nos in vitae novitate gradiamur.
+ROM 6:5	Si enim eius mortis similitudine insiticii facti sumus, etiam resurrectionis erimus,
+ROM 6:6	illud scientes: veterem nostrum hominem simul esse crucifixum, ut peccati corpus aboleatur, ne nos amplius peccato serviamus.
+ROM 6:7	Nam qui mortuus est, is peccato absolutus est.
+ROM 6:8	Quod si una cum Christo mortui sumus, etiam cum eo victuros credimus,
+ROM 6:9	scientes Christum ex mortuis excitatum non iam moriturum esse, non iam morti esse obnoxium.
+ROM 6:10	Quod enim mortuus est, peccato mortuus est semel; quod autem vivit, Deo vivit.
+ROM 6:11	Sic vos quoque existimate vos ipsos mortuos quidem esse peccato, sed vivos Deo per Iesum Christum Dominum nostrum.
+ROM 6:12	Ne regnet ergo peccatum in mortali vestro corpore, ita ut peccato in corporis cupiditatibus pareatis.
+ROM 6:13	Neve membra vestra iniustitiae arma peccato praebete, sed Deo vos, ut ex mortuis vivos, et vestra membra iustitiae arma praebete.
+ROM 6:14	Non enim dominabitur vobis peccatum, quippe cum non sub lege sitis, sed sub gratia.
+ROM 6:15	Quid tum? Peccabimus, quoniam non sub lege sumus, sed sub gratia? Absit.
+ROM 6:16	An nescitis cui vos ipsos servos praebetis oboediendo, eius servos esse cui oboediatis, vel peccati ad mortem vel oboedientiae ad iustitiam?
+ROM 6:17	Sed est Deo gratia, quod, cum servi essetis peccati, paruistis ex animo ei doctrinae rationi quae vobis tradita est,
+ROM 6:18	ac peccato liberati mancipati estis iustitiae.
+ROM 6:19	Humano more dico propter vestrae humanae naturae imbecillitatem. Ut enim vestra membra impuritati ac sceleri serva praebuistis ad scelus, ita nunc quoque membra vestra serva praebete iustitiae ad sanctimoniam.
+ROM 6:20	Nam cum servi essetis peccati, eratis a iustitia liberi.
+ROM 6:21	Quem vero tum fructum percipiebatis eorum quorum nunc vos pudet? Illorum enim finis mors est.
+ROM 6:22	At nunc peccato liberati Deoque emancipati fructum vestrum percipitis ad sanctitatem, ad extremum vitam adepturi sempiternam.
+ROM 6:23	Etenim peccati stipendia mors est, at Dei beneficium sempiterna vita per Iesum Christum Dominum nostrum.
+ROM 7:1	An ignoratis, fratres (nam legis scientes alloquor), legem homini tamdiu imperare quamdiu ea vivit?
+ROM 7:2	Etenim marita mulier viventi viro lege obstricta est. Sed si vir mortuus fuerit, ea a viri lege soluta est.
+ROM 7:3	Itaque vivente viro appellabitur adultera, si fiat alterius viri. Verum si vir moriatur, libera est a lege, ita ut adultera non sit, si fiat alterius viri.
+ROM 7:4	Ad eundem modum, mei fratres, vos quoque perempti estis legi per Christi corpus, ita ut in ius alterius transieritis, eius qui ex mortuis excitatus est, ut fructum feramus Deo.
+ROM 7:5	Cum enim essemus in carne, peccatorum perturbationes a lege orientes in membris agebant nostris, ita ut morti fetificaremus.
+ROM 7:6	At nunc lege soluti sumus, ei mortui qua tenebamur ita ut serviamus in novo Spiritu, non in vetere littera.
+ROM 7:7	Quid ergo dicemus? Lex peccatum est? Minime; sed peccatum non nossem nisi per legem. Nam cupiditatem nescirem, nisi diceret lex: “Ne concupiscito.”
+ROM 7:8	Peccatum autem, occasionem nactum per praeceptum, effecit in me omnem cupiditatem. Siquidem absque lege peccatum est mortuum.
+ROM 7:9	Ego vero aliquando sine lege vivebam. Sed adventu praecepti peccatum revixit,
+ROM 7:10	ego mortuus sum; atque ita praeceptum vitae causa comparatum, compertum est mihi mortiferum.
+ROM 7:11	Peccatum enim, occasionem nactum per praeceptum, decepit me et per praeceptum interfecit.
+ROM 7:12	Itaque lex quidem sancta est, et praeceptum sanctum et iustum et bonum.
+ROM 7:13	Ergo quod bonum est id mihi mors fuit? Nequaquam; sed peccatum, quod, ut appareret peccatum, per bonum mihi mortem peperit, ut esset quam peccantissimum peccatum per praeceptum.
+ROM 7:14	Scimus enim legem esse spiritualem; ego vero carnalis sum, peccato emancipatus.
+ROM 7:15	Quod enim ago, non agnosco. Non enim quod volo, id ago, sed quod odi, id facio.
+ROM 7:16	Quod si quod nolo, id facio, legem bonam esse consentio.
+ROM 7:17	Nunc non iam ego id ago, sed habitans in me peccatum.
+ROM 7:18	Scio enim non habitare in me, hoc est in mea carne, bonum. Nam velle inest mihi, sed quomodo bonum faciam non invenio.
+ROM 7:19	Non enim quod volo facio bonum, sed quod nolo malum, id ago.
+ROM 7:20	Quod si quod nolo ego, id facio, non iam ego id ago, sed habitans in me peccatum.
+ROM 7:21	Itaque reperio per legem mihi bonum facere volenti inesse malum.
+ROM 7:22	Delector enim Dei lege, quod ad interiorem hominem attinet,
+ROM 7:23	sed aliam video legem in membris meis, repugnantem legi mentis meae, quae me captivum reddat legi peccati, quae lex est in membris meis.
+ROM 7:24	Miser ego homo, quis me ab huius mortis corpore liberet?
+ROM 7:25	Ago Deo gratias per Iesum Christum Dominum nostrum. Ergo ego idem et mente servio legi Dei et carne legi peccati.
+ROM 8:1	Igitur nulli iam damnationi sunt obnoxii qui in Christo Iesu non carnis sed Spiritus arbitrio parent.
+ROM 8:2	Nam lex Spiritus vitalis in Iesu Christo liberavit me a lege peccati atque mortis.
+ROM 8:3	Quod enim a lege fieri non poterat, quoniam ipsa in eo propter carnem infirma erat, id Deus praestitit suo ipsius Filio misso, carne sontis simili, et pro peccato peccatum damnavit in carne,
+ROM 8:4	ut legis iustificatio in nobis perageretur, qui non carni obtemperamus sed Spiritui.
+ROM 8:5	Nam qui ad carnis arbitrium vivunt, secundum carnem affecti sunt; qui ad Spiritus, secundum Spiritum.
+ROM 8:6	Carnis autem affectio est mors, at Spiritus affectio vita est atque pax,
+ROM 8:7	siquidem carnis affectio inimicitiae sunt adversus Deum, quippe quae Dei legi non pareat; nec enim potest.
+ROM 8:8	Qui sunt autem in carne, Deo placere nequeunt.
+ROM 8:9	At vos non estis in carne, sed in Spiritu, si modo Dei Spiritus habitat in vobis. Quod si quis Christi Spiritum non habet, is Christi non est.
+ROM 8:10	Si vero Christus in vobis est, corpus quidem mortuum est per peccatum, sed spiritus vivus est per iustitiam.
+ROM 8:11	Quod si Spiritus eius qui Iesum ex mortuis excitavit, habitat in vobis, is qui Christum ex mortuis excitavit, etiam vestra mortalia corpora revocabit in vitam per inhabitantem in vobis Spiritum suum.
+ROM 8:12	Quapropter, fratres, debemus non carni, ut ad carnis libidinem vivamus.
+ROM 8:13	Nam si carnis arbitrio vixeritis, morituri estis. Sin Spiritu corporis actiones peremeritis, vivetis.
+ROM 8:14	Nam quicumque Dei Spiritu aguntur, ii Dei filii sunt.
+ROM 8:15	Non enim servitutis spiritum accepistis rursus ad metum, sed Spiritum accepistis adoptionis, per quem clamamus: “Abba, Pater.”
+ROM 8:16	Is Spiritus animis nostris testatur nos esse Dei liberos.
+ROM 8:17	Quod si liberos, etiam heredes, heredes, inquam, Dei, Christi autem coheredes, si modo simul patiamur, ut simul etiam gloriosi fiamus.
+ROM 8:18	Censeo autem ea quae hoc tempore patienda sunt nequaquam esse paria gloriae qua sumus afficiendi.
+ROM 8:19	Ea est enim rerum naturae exspectatio, ut filiorum Dei patefactionem praestoletur.
+ROM 8:20	Nam vanitati natura rerum subiecta est, non sua sponte, sed per eum qui eam spei summisit, fore ut ipsa quoque rerum natura ab interitus servitute asseratur in gloriosam liberorum Dei libertatem.
+ROM 8:21	Scimus enim omnem rerum naturam hactenus congemiscere atque condolere.
+ROM 8:22	Quin etiam nos quoque, qui Spiritus primitias habemus, intra nos ipsos gemimus, adoptionem exspectantes, liberationem nostri corporis.
+ROM 8:23	Nam spe servati sumus. Spes autem eorum quae cernuntur spes non est. Quod enim cernit quis, cur speret?
+ROM 8:24	Quod si quod non cernimus, id speramus, per patientiam exspectamus.
+ROM 8:25	Adde quod Spiritus quoque nostris succurrit infirmitatibus. Nam quid oremus, ut fieri debet, nescimus, sed ipse Spiritus pro nobis supplicat gemitibus ineffabilibus.
+ROM 8:26	Animorum autem indagator novit quae sit Spiritus affectio, qui quidem sic, ut Deus postulat, pro sanctis oret.
+ROM 8:27	Scimus autem Dei amantibus omnia ad bonum conferre, qui divino decreto sunt vocati.
+ROM 8:28	Quos enim praenovit, etiam destinavit imaginis Filii sui consimiles, ut sit is in multis fratribus primogenitus.
+ROM 8:29	Item quos destinavit, hos etiam vocat; et quos vocat, hos etiam iustificat; et quos iustificat, hos etiam gloriosos efficit.
+ROM 8:30	Quid ergo dicemus ad haec? Si Deus a nobis est, quis contra nos?
+ROM 8:31	Qui suo ipsius Filio non pepercerit, sed eum pro nobis omnibus tradiderit, potestne non una cum eo nobis omnia largiri?
+ROM 8:32	Quis Dei electos accuset? Deus est qui absolvit,
+ROM 8:33	quis est qui damnet? Christus est qui mortuus est, vel potius qui resurrexit, qui etiam est ad Dei dexteram et pro nobis supplicat,
+ROM 8:34	quis nos divellat ab amore Dei? Calamitas, an angustia, an vexatio, an fames, an nuditas, an periculum, an gladii? Quemadmodum scriptum est:
+ROM 8:35	“Tua causa necamur cottidie, pro lanioniis ovibus ducimur.”
+ROM 8:36	Et tamen in his omnibus exuperamus per eum qui nos adamavit.
+ROM 8:37	Nam (quomodo mihi persuasum est) neque mors neque vita neque angeli neque principatus neque potestates neque instantia neque futura
+ROM 8:38	neque sublimia neque demissa nec ulla alia rerum natura possit nos ab amore Dei divellere, qui amor est in Christo Iesu Domino nostro.
+ROM 9:1	Verum dico in Christo, non mentior, testis est mihi mea conscientia, in Spiritu Sancto.
+ROM 9:2	Magno me animi dolore et irremisso cruciatu affici.
+ROM 9:3	Optarem enim me ipsum a Christo infeliciter alienatum esse pro meis fratribus, meis, quod ad carnem attinet, cognatis,
+ROM 9:4	qui sunt Israelitae, quorum est adoptio et gloria et foedera et legislatio et cultus et promissiones,
+ROM 9:5	quorum sunt patres, et ex quibus est Christus, quod ad carnem attinet, qui est super omnia Deus collaudandus in sempiternum. Etiam.
+ROM 9:6	Neque id eo dico, quod Dei dictum exciderit. Non enim omnes ab Israele orti, sunt Israelitae.
+ROM 9:7	Neque quia sunt Abrahami progenies, ideo sunt omnes filii. Sed: “Ab Isaaco tibi denominabitur progenies.”
+ROM 9:8	Hoc est, non carnis filii, ii sunt Dei filii, sed promissionis filii, progenies habentur.
+ROM 9:9	Promissionis enim est hoc dictum: “Cum revisam te hoc tempore, habebit Sara filium.”
+ROM 9:10	Neque vero illi solum, sed etiam Rebeccae ex uno Isaaco parente nostro uterum ferenti,
+ROM 9:11	fetibus nondum natis nec ullo bono malove functis, ut Dei per electionem decretum, non ex operibus,
+ROM 9:12	sed ex vocante ratum esset, Rebeccae, inquam, dictum est: “Maior serviet minori.”
+ROM 9:13	Quemadmodum scriptum est: “Iacobum amavi, Esaum vero odio habui.”
+ROM 9:14	Quid ergo dicemus? Estne in Deo iniustitia? Nihil minus.
+ROM 9:15	Mosi enim dicit: “Gratiam facio et misericordiam tribuo cuicumque mihi collibitum est.”
+ROM 9:16	Ergo non est volentis neque currentis, sed gratiam facientis Dei.
+ROM 9:17	Sic enim in litteris Pharaoni dicitur: “Te ad hoc ipsum excitavi, ut in te meam ostendam potentiam utque meum nomen toto orbe praedicetur.”
+ROM 9:18	Ergo quem vult miseratur, et quem vult indurat.
+ROM 9:19	Dices mihi: “Quid iam queritur? Nam eius voluntati quis resistat?”
+ROM 9:20	Eho homo, tu quis es qui cum Deo disceptes? Scilicet dicet ficta res fictori: “Cur me sic fecisti?”
+ROM 9:21	Quasi vero non liceat figulo ex eadem luti massa aliud facere vas ad honesta, aliud ad inhonesta.
+ROM 9:22	Quid Deus, si volens suam iram exercere potentiamque declarare, tulit multa cum patientia irae vasa ad exitium composita,
+ROM 9:23	simul ut suam opulentam gloriam declararet in vasa misericordiae, quae praeparavit ad gloriam,
+ROM 9:24	hoc est, in nos, quos etiam non solum ex Iudaeis, sed et ex ceteris nationibus vocavit?
+ROM 9:25	Quemadmodum et in Osea dicit: “Vocabo non populum meum, populum meum, et non amatam, amatam;
+ROM 9:26	ac quo loco negati fuerint meus esse populus, illic Dei viventis filii vocabuntur.”
+ROM 9:27	Esaias vero sic de Israelitis vociferatur: “Etiamsi fuerint Israelitae marina numerosiores harena, evadent tantum reliquiae.
+ROM 9:28	Nam rem severe atque semel, idque cum iustitia, rem, inquam, severam faciet Dominus in terra.”
+ROM 9:29	Ac quemadmodum iam dixerat Esaias: “Nisi nobis Dominus armipotens semen reliquisset, idem nobis quod Sodomae ac Gomorrae accidisset.”
+ROM 9:30	Quid ergo dicemus? Ceteras nationes, iustitiam non persequentes, iustitiam consecutas esse, iustitiam, inquam, quae a fide manat.
+ROM 9:31	Israelitas autem, iustitiae legem persequentes, ad iustitiae legem non pervenisse.
+ROM 9:32	Cur? Quoniam non per fidem, sed per legis opera. Impegerunt enim in lapidem impactorium,
+ROM 9:33	quemadmodum scriptum est: “Positurus sum in Sione lapidem impactorium et petram illisoriam, cui quicumque confidet, non frustra erit.”
+ROM 10:1	Fratres, equidem animi mei propensio et ad Deum supplicatio ad salutem spectat Israelitarum.
+ROM 10:2	Nam de eis hoc testor: eos Dei studium habere, sed id inscite facere.
+ROM 10:3	Ignorantes enim divinam iustitiam, suam autem iustitiam statuere conantes, divinae iustitiae non subiciuntur.
+ROM 10:4	Finis enim legis Christus est, ad omnium fidentium iustitiam.
+ROM 10:5	Nam de ea quidem iustitia quae in lege sita est, scribit Moses hominem qui iussa praestiterit victurum esse per ea.
+ROM 10:6	At quae a fide proficiscitur iustitia, sic dicit: “Ne dixeris cum animo tuo: ‘Quis ascendet in caelum?’” Hoc est Christum devocare.
+ROM 10:7	“‘Aut quis in Tartara descendet?’” Hoc est Christum ex mortuis educere.
+ROM 10:8	Sed quid aiunt litterae? “Oratio tibi prope adest, tibi in ore est et animo.” Haec est quam de fide publice habemus orationem:
+ROM 10:9	quod si et ore Dominum Iesum confessus fueris et a Deo ex mortuis excitatum animo credideris, servabere.
+ROM 10:10	Nam et animo creditur ad iustitiam, et ore fit confessio ad salutem.
+ROM 10:11	Sic enim dicunt litterae: “Quisquis ei confidet, non frustra futurum.”
+ROM 10:12	Nullum quidem Iudaei Graecique discrimen est, cum idem sit omnium Dominus, dives omnibus qui eum invocant.
+ROM 10:13	Quisquis enim Domini nomen invocaverit, servabitur.
+ROM 10:14	Sed possuntne invocare eum in quem non credunt, aut credere ei de quo non audierunt, aut audire sine praecone,
+ROM 10:15	aut praedicare, nisi qui erunt legati? Quemadmodum exstat in litteris: “O quam elegantes sunt pedes nuntiantium pacem, nuntiantium bona!”
+ROM 10:16	Sed non omnes obtemperant evangelio. Esaias enim dicit: “Domine, quis credit orationi nostrae?”
+ROM 10:17	Ergo fides est ex auditione, auditio autem ex divina oratione.
+ROM 10:18	Sed annon audiverunt, inquam? Quid ni, cum in omnes terras pervenerit eorum sonus eorumque verba ad ultimum orbem?
+ROM 10:19	Sed annon noverunt Israelitae, inquam? Primus Moses dicit: “Ego vos per non gentem provocabo; vos per imperitam gentem irritabo.”
+ROM 10:20	Esaias vero dicere audet: “Repertus sum non quaerentibus me; perspicuus factus sum non curantibus me.”
+ROM 10:21	Ad Israelitas vero sic dicit: “Pando meas manus totum diem ad contumacem contradicentemque populum.”
+ROM 11:1	Num ergo reiecit Deus populum suum, inquam? Absit. Etenim ego Israelita sum, ex Abrahami semine, tribus Beniamiticae.
+ROM 11:2	Non reiecit Deus suum populum, quem praenovit. An nescitis de Elia quid dicant litterae, ut Deum contra Israelitas appellet?
+ROM 11:3	“Domine, tuos,” inquit, “vates interfecerunt et aras everterunt, me solo relicto quem postulant ad necem.”
+ROM 11:4	Verum quid ei dicit oraculum? “Mihi reliqua feci septem hominum milia qui Baali genua non summiserunt.”
+ROM 11:5	Similiter hoc tempore supersunt per gratuitam electionem reliquiae.
+ROM 11:6	Quod si gratuito, ergo non per opera; alioquin gratia non iam esset gratia. Sin per opera, non iam est gratia; alioquin opus non iam esset opus.
+ROM 11:7	Quid ergo? Quod conquirunt Israelitae, id non sunt assecuti; at electi assecuti sunt, reliqui excaecati sunt.
+ROM 11:8	Sicuti litteris proditum est: “Dedit eis Deus torpentem animum, oculos ita ut non videant, et aures ita ut non audiant,” id quod ad hunc diem durat.
+ROM 11:9	Item David dicit: “Sit eis ipsorum mensa laqueus et decipula et offendiculum atque supplicium.
+ROM 11:10	Caligent eorum oculi, ita ut non videant, eorumque dorsum iugiter incurva.”
+ROM 11:11	Quaero igitur an impegerint ut caderent. Nequaquam. Sed eorum casu ceteris gentibus parta salus est, ut ipsi provocentur.
+ROM 11:12	Quod si eorum lapsus sunt orbis divitiae, si eorum inopia reliquarum gentium opes sunt, quanto magis eorum plena copia?
+ROM 11:13	Vobis enim dico extraneis: quatenus equidem sum extraneorum apostolus, ministerium meum illustro,
+ROM 11:14	si qua meos possim pellicere consanguineos et eorum servare nonnullos.
+ROM 11:15	Nam si eorum reiectio, mundi est reconciliatio, quid erit cooptatio, nisi vita ex mortuis?
+ROM 11:16	Quod si primitiae sanctae sunt, ergo et massa; et si sancta radix est, ergo et rami.
+ROM 11:17	Quod si ramorum quidam avulsi sunt, et tu oleaster in eos insitus es et particeps factus radicis ac pinguedinis oleae,
+ROM 11:18	noli contra ramos gloriari. Quod si gloriaris, non tu radicem fers, sed radix te.
+ROM 11:19	Dices: “Avulsi sunt rami, ut ego insererer.”
+ROM 11:20	Recte. Diffidentia evulsi sunt; tu fide stas. Ne insolesce, sed time.
+ROM 11:21	Si enim Deus naturalibus ramis non pepercit, quid si ne tibi quidem parcat?
+ROM 11:22	Vide ergo Dei benignitatem et severitatem: in lapsos severitatem, in te benignitatem, si modo in benignitate permanseris. Alioquin et tu resecaberis;
+ROM 11:23	et illi, nisi in diffidentia permanserint, inserentur. Potest enim Deus eos rursus inserere.
+ROM 11:24	Nam si tu, ex naturali amputatus oleastro, insitus es contra naturam in bonam olivam, quanto magis illi secundum naturam in propriam inserentur oleam?
+ROM 11:25	Nolo enim vos ignorare, fratres, arcanum hoc, ne ipsi vobis placeatis: caecitatem ex parte Israelitis contigisse, donec ceterarum gentium plenus intret numerus,
+ROM 11:26	atque ita omnes Israelitae serventur, quemadmodum memoriae proditum est: “Veniet ex Sione liberator qui a sceleribus Iacobeos vindicet.
+ROM 11:27	Atque haec est pactio quam ego cum eis facio: videlicet me eorum peccata sublaturum.”
+ROM 11:28	Quod ad evangelium attinet, sunt propter vos inimici; quod vero ad electionem, sunt cari propter maiores.
+ROM 11:29	Sunt enim irrevocabilia Dei munera et vocatus.
+ROM 11:30	Ut enim vos, qui aliquando non paruistis Deo, horum contumacia misericordiam estis consecuti,
+ROM 11:31	sic hi nunc, tributa vobis misericordia, non parent, ut ipsis quoque tribuatur misericordia.
+ROM 11:32	Conclusit enim Deus omnes in inoboedientiam, ut omnium misereatur.
+ROM 11:33	O altam sapientiae cognitionisque Dei opulentiam! Quam penitus recondita eius iudicia, quam abstrusae sunt rationes!
+ROM 11:34	Quis enim Domini mentem novit, aut quis ei fuit a consilio,
+ROM 11:35	aut quis illi ante contulit, ut ei gratia referatur?
+ROM 11:36	Nam ab eo et per eum et propter eum omnia; ei gloria in sempiternum. Etiam.
+ROM 12:1	Quare cohortor vos, fratres, per Dei misericordiam, ut praestetis corpora vestra hostiam viventem, sanctam, acceptam Deo, qui vester sit cultus rationalis.
+ROM 12:2	Neve similes vos huic saeculo praestate, sed vestrae mentis renovatione transfiguramini, ut quod velit Deus, quod bonum, acceptum perfectumque sit, id approbetis.
+ROM 12:3	Edico enim, per beneficium quod mihi collatum est, vestrum cuivis ne sibi plus arroget quam arrogare debeat, sed tantum arroget, ut sobrie arroget, pro fidei modo quem cuique Deus impertivit.
+ROM 12:4	Ut enim uno in corpore multa membra habemus, quae membra non omnia idem opus habeant,
+ROM 12:5	sic multi sumus unum corpus in Christo, invicem alii aliorum membra,
+ROM 12:6	sed qui dotes pro collato in nos beneficio varias habeamus: ut divinationem pro fidei portione;
+ROM 12:7	ut ministerium, ad ministrandum; sive quis doceat, ad docendum;
+ROM 12:8	sive cohortetur, ad cohortandum; sive sit distributor, ut sincere; sive praesit, ut sedulo; sive largiatur, ut hilare faciat.
+ROM 12:9	Caritas simulationis expers: vitii osores, virtutis tenaces,
+ROM 12:10	ad fraternum mutuumque amorem proclives, honore praevenientes alius alium,
+ROM 12:11	studio impigri, ferventes animo, tempori servientes,
+ROM 12:12	spe gaudentes, in adversis patientes, in precibus assidui,
+ROM 12:13	sanctorum egestatibus opitulantes, hospitalitatem exercentes.
+ROM 12:14	Bene precamini vos insectantibus, bene precamini et ne imprecamini.
+ROM 12:15	Gaudete cum gaudentibus et cum plorantibus plorate,
+ROM 12:16	eodem modo invicem animati, non vos animo efferentes, sed humilibus accommodantes. Ne vobis placete,
+ROM 12:17	nemini malum pro malo reddite, date operam ut vos apud omnes homines honeste geratis.
+ROM 12:18	Si fieri potest (quantum in vobis est), pacem cum omnibus exercete,
+ROM 12:19	non vos ipsos ulciscentes, o mihi carissimi, sed supplicio locum dantes. Exstat enim scriptum: “Mea est ultio, ego remunerabor,” inquit Dominus.
+ROM 12:20	Si itaque esurit inimicus tuus, da ei comedere; si sitit, da bibere. Id enim faciens, candentes carbones in eius caput congeres.
+ROM 12:21	Noli maleficio vinci, sed beneficio vince maleficium.
+ROM 13:1	Omnes mortales superioribus potestatibus pareant. Nulla est enim potestas nisi a Deo; ac quae sunt potestates, eae a Deo sunt institutae.
+ROM 13:2	Itaque qui potestati repugnat, Dei institutioni resistit; quique restiterint, poenas dabunt.
+ROM 13:3	Non enim recte factis metuendi sunt magistratus, sed prave factis. Vis potestatem non timere? Bene facito, et ab ea laudem consequeris.
+ROM 13:4	Nam Dei minister est, tibi quod sit bono. Verum si malefeceris, formida. Nec enim sine causa gladium gestat, quippe cum sit Dei minister ad irrogandas poenas iis qui malefaciunt.
+ROM 13:5	Quapropter parere necesse est, non solum supplicii metu, sed etiam quia officii est.
+ROM 13:6	Siquidem hanc ob causam tributa penditis; sunt enim publici Dei ministri, in hoc ipso assidui.
+ROM 13:7	Quocirca solvite quod cuique debetis: cui tributum, tributum; cui vectigal, vectigal; cui metum, metum; cui honorem, honorem.
+ROM 13:8	Nihil cuiquam debete, nisi ut ametis vos inter vos. Nam qui alios amat, is lege perfunctus est.
+ROM 13:9	Etenim “Ne adulterato, ne occidito, ne furator, ne falsum testator, ne concupiscito,” et si quod aliud praeceptum est, id in hoc dicto summatim comprehenditur: “Alterum ut te ipsum amato.”
+ROM 13:10	Caritas alteri non malefacit. Itaque legis perfunctio caritas est,
+ROM 13:11	praesertim cum sciamus venisse tempus et horam qua iam sit nobis a somno expergiscendum. Nunc enim propius nos est salus quam tum cum credidimus.
+ROM 13:12	Discessit nox, dies adest. Quare deponamus opera tenebrarum et induamus arma lucis.
+ROM 13:13	Honeste nos, ut in die, geramus: non comissationibus et ebrietatibus, non concubitibus et libidinibus, non iurgiis et aemulatione.
+ROM 13:14	Sed induite Dominum Iesum Christum, neve carnis curam gerite, cupiditatibus indulgendo.
+ROM 14:1	Si quis autem imbecilla fide est, huic nulla cum animi dubitatione opitulamini.
+ROM 14:2	Alius omnibus vesci fas esse credit, alius infirmus vescitur oleribus.
+ROM 14:3	Qui vescitur, non vescentem ne contemnito. Item qui non vescitur, vescentem ne damnato, cum ei Deus subvenerit.
+ROM 14:4	Tu quis es qui alienum famulum damnes? Suo domino stat aut cadit. Consistet autem; potest enim Deus eum stabilire.
+ROM 14:5	Alius diem diemque discernit, alius dies omnes eodem loco habet. Suam quisque sententiam exploratam habeat.
+ROM 14:6	Qui dierum rationem habet, Domino habet; item qui dierum rationem non habet, Domino non habet. Qui vescitur, Domino vescitur; agit enim Deo gratias. Item qui non vescitur, Domino non vescitur, et agit Deo gratias.
+ROM 14:7	Nullus enim vestrum sibi ipsi vivit, nullus item sibi ipsi moritur.
+ROM 14:8	Sive enim vivimus, Domino vivimus; sive morimur, Domino morimur. Sive igitur vivimus sive morimur, Domini sumus.
+ROM 14:9	Nam ideo Christus et mortuus est et resurrexit ac revixit, ut et mortuis dominetur et vivis.
+ROM 14:10	Tu vero cur tuum fratrem damnas, aut tu cur tuum fratrem despicis, cum simus omnes ad Christi tribunal adfuturi?
+ROM 14:11	Scriptum est enim: “Sic vivam,” inquit Dominus, “ut mihi se flectet omne genu, omnisque lingua Deum celebrabit.”
+ROM 14:12	Itaque nostrum quisque causam pro se dicet apud Deum.
+ROM 14:13	Quamobrem ne iam damnemus alius alium, sed hoc potius statuite: non esse fratri offensioni aut incommodo.
+ROM 14:14	Scio et per Dominum Iesum persuasum habeo nihil per se profanum esse, nisi quod putanti aliquid profanum esse, ei profanum est.
+ROM 14:15	Verum si propter esum frater tuus offenditur, tu non iam caritatis officio fungeris. Noli eum tuo esu perdere, pro quo mortuus Christus est.
+ROM 14:16	Ne committite igitur ut male audiat vestrum bonum.
+ROM 14:17	Non est enim Dei regnum cibus et potio, sed iustitia et pax et gaudium in Spiritu Sancto.
+ROM 14:18	In his enim qui Christo servit, is et Deo acceptus et hominibus probatus est.
+ROM 14:19	Quamobrem persequamur ea quae ad pacem mutuamque utilitatem pertinent.
+ROM 14:20	Noli esus causa Dei opus abolere. Omnia quidem pura sunt, sed in eo malum est, si quis cum alterius offensione vescitur.
+ROM 14:21	Decet neque carnes comedere neque vinum bibere neque quidquam quo tuus frater vel impingat vel laedatur vel infirmetur.
+ROM 14:22	Tu fidem habes; apud te habe in Dei conspectu. Felix qui se ipsum non damnat in eo quod probat.
+ROM 14:23	Qui vero dubitat, si comedit, damnandus est, quoniam non facit id cum fiducia; et quidquid cum fiducia non fit, peccatum est.
+ROM 15:1	Debemus autem nos, qui fortes sumus, imbecillorum infirmitates tolerare neque nobis ipsis indulgere.
+ROM 15:2	Quisque nostrum alteri indulgeat, boni causa, ad eius utilitatem.
+ROM 15:3	Etenim Christus non ipse sibi indulsit, sed, quemadmodum memoriae proditum est, “Tuorum conviciatorum conviciis impetor.”
+ROM 15:4	Quaecumque enim ante scripta sunt, ad nostram doctrinam scripta sunt, ut per patientiam et litterarum consolationem spem habeamus.
+ROM 15:5	Faxit autem Deus, et patientiae et consolationis auctor, ut idem inter vos sentiatis, sicuti Christo Iesu dignum est,
+ROM 15:6	ut uno animo unoque ore concelebretis Deum et Patrem Domini nostri Iesu Christi.
+ROM 15:7	Quocirca opitulamini mutuo, ut et Christus nobis ad Dei gloriam opitulatus est.
+ROM 15:8	Dico autem Iesum Christum ministrum fuisse circumcisionis propter Dei veritatem, ad ea confirmanda quae maioribus fuerant promissa,
+ROM 15:9	utque ceterae gentes Deum ob eius misericordiam celebrarent, quemadmodum scriptum exstat: “Quare te celebrabo apud gentes tuumque nomen cantabo.”
+ROM 15:10	Item: “Laetamini, gentes,” inquit, “cum eius populo.”
+ROM 15:11	Item: “Laudate Dominum, gentes omnes, eumque collaudate, omnes populi.”
+ROM 15:12	Itemque Esaias: “Erit Isaea radix, exsistetque qui gentibus imperet, in quo gentes spem habebunt.”
+ROM 15:13	Ceterum Deus spei omni vos laetitia atque pace compleat, fidentes, ut spe abundetis, vi Spiritus Sancti.
+ROM 15:14	Equidem hoc de vobis persuasum habeo, mei fratres: vos omnis esse bonitatis plenos, omni refertos cognitione, qui alius alium commonefacere possitis.
+ROM 15:15	Sed ideo vobis aliquanto audacius scripsi, fratres, ut vos in memoriam revocarem, pro eo quod in me divinitus collatum est beneficio,
+ROM 15:16	ut sim Iesu Christi publicus minister ad extraneos, sacrum Dei administrans evangelium, ut extraneorum libatio accepta sit, per Sanctum consecrata Spiritum.
+ROM 15:17	Itaque habeo quod in Christo Iesu glorier, apud Deum quidem.
+ROM 15:18	Nam ne quidem eloqui ausim quam nihil non (ad efficiendum ut gentes oboedirent) effecerit per me Christus, tum verbis tum re,
+ROM 15:19	tanta prodigiorum ac miraculorum, tanta divini Spiritus vi, ut a Hierosolyma per circuitum usque ad Illyricum omnia Christi evangelio repleverim;
+ROM 15:20	idque ita, ut evangelium docere contenderem, non ubi nominatus esset Christus, ne alieno fundamento superstruerem.
+ROM 15:21	Sed quemadmodum scriptum exstat: “Quibus de eo non erat nuntiatum, aspicient; et qui non audiverant, intellegent.”
+ROM 15:22	Itaque saepenumero impeditus sum quominus ad vos venirem.
+ROM 15:23	At nunc cum iam in his tractibus locum non habeam et vestri visendi cupiditate iam a multis annis tenear,
+ROM 15:24	si quando in Hispaniam proficiscar, adibo vos. Spero enim in itinere visurum vos et a vobis illo deductum iri, si prius meam vestri aviditatem aliquantum explevero.
+ROM 15:25	Nunc quidem proficiscor Hierosolymam, ministraturus sanctis.
+ROM 15:26	Visum est enim Macedonibus et Achaeis collectam quandam conficere ad sanctorum pauperes qui sunt Hierosolymis.
+ROM 15:27	Visum est, inquam, et sane eis debent. Nam si extranei illorum spiritualia participarunt, debent vicissim carnalibus rebus subvenire illis.
+ROM 15:28	Hoc igitur ubi perfecero eisque fructum hunc consignavero, istac me conferam in Hispaniam.
+ROM 15:29	Scio autem, cum veniam ad vos, venturum cum plena Christiani evangelii ubertate.
+ROM 15:30	Exhortor autem vos, fratres, per Dominum nostrum Iesum Christum perque Spiritus caritatem, ut me faciendis ad Deum pro me supplicationibus adiuvetis,
+ROM 15:31	ut eos evadam qui sunt in Iudaea contumaces, utque id cuius administrandi gratia Hierosolymam peto, gratum sit sanctis,
+ROM 15:32	quo vos cum laetitia, Dei voluntate, visam vobiscumque recreer.
+ROM 15:33	Deus pacis vobis omnibus adsit. Amen.
+ROM 16:1	Commendo autem vobis Phoebam, sororem nostram, Cenchreensis ecclesiae ministram,
+ROM 16:2	ut eam per Dominum accipiatis, sicuti sanctis dignum est, eique adsitis quacumque in re ei vobis erit opus. Nam ea cum multis aliis, tum mihi adfuit.
+ROM 16:3	Salutate Priscam et Aquilam, meos in Christo Iesu adiutores
+ROM 16:4	(qui pro mea vita suas obiecere cervices, quibus non ego solus gratias ago, verum etiam omnes extraneorum ecclesiae),
+ROM 16:5	et eorum domesticam ecclesiam. Salutate Epaenetum, mihi carissimum, qui est Achaiae primitiae in Christo.
+ROM 16:6	Salutate Mariam, quae multum nostra causa laboravit.
+ROM 16:7	Salutate Andronicum et Iuniam, meos cognatos et aliquando mecum una captos, qui sunt in apostolis insignes, qui etiam ante me Christo accesserunt.
+ROM 16:8	Salutate Ampliam, mihi in Domino carissimum.
+ROM 16:9	Salutate Urbanum, nostrum in Christo adiutorem, et Stachym, mihi carissimum.
+ROM 16:10	Salutate Apellem, in Christo probatum. Salutate eos qui sunt ex Aristoboli familia.
+ROM 16:11	Salutate Herodionem, cognatum meum. Salutate eos qui sunt ex Narcissi familia, qui sunt in Domino.
+ROM 16:12	Salutate Tryphaenam et Tryphosam, quae in Domino laborant. Salutate Persidem carissimam, quae multum in Domino laboravit.
+ROM 16:13	Salutate Rufum, hominem in Domino lectum, eiusque et meam matrem.
+ROM 16:14	Salutate Asyncritum, Phlegontem, Hermam, Patrobam, Hermem et eorum socios fratres.
+ROM 16:15	Salutate Philologum et Iuliam, Nereum et eius sororem, et Olympam, et eorum socios omnes sanctos.
+ROM 16:16	Salutate vos inter vos osculo sancto. Salutant vos Christi ecclesiae.
+ROM 16:17	Cohortor autem vos, fratres, ut ab eis qui seditiones et offensiones contra eam quam accepistis doctrinam excitant, caveatis eosque declinetis.
+ROM 16:18	Nam eiusmodi homines non Domino Iesu Christo, sed suo ventri serviunt et blanda speciosaque oratione fallunt animos non malitiosorum.
+ROM 16:19	Nam vestra oboedientia apud omnes increbuit, id quod vestra causa gaudeo. Sed volo vos, ut ad malum simplices, sic ad bonum esse sapientes.
+ROM 16:20	Deus autem pacis Satanam brevi sub vestris pedibus conteret. Adsit vobis Domini nostri Iesu Christi favor.
+ROM 16:21	Salutant vos Timotheus, meus adiutor, et Lucius et Iason et Sosipater, mei cognati.
+ROM 16:22	Saluto vos ego Tertius, qui hanc epistulam in Domino scripsi.
+ROM 16:23	Salutat vos Caius, meus hospes et totius ecclesiae. Salutat vos Erastus, procurator civitatis, et Quartus frater.
+ROM 16:24	Favor Domini nostri Iesu Christi adsit vobis omnibus. Amen.
+ROM 16:25	Ei autem qui potest confirmare vos secundum meum evangelium et Iesu Christi praedicationem, secundum patefactionem mysterii aeternis temporibus taciti,
+ROM 16:26	nunc autem declarati et per vaticinas litteras ex Dei immortalis instituto, ad oboediendum fidei, ad gentes omnes explicati,
+ROM 16:27	soli sapienti Deo per Iesum Christum gloria in perpetuum. Amen. Scripta est Corinthi, missa per Phoebam, Cenchreensis ecclesiae ministram.

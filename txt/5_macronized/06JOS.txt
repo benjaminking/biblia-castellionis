@@ -1,0 +1,656 @@
+JOS 1:1	Postquam Iovae servus Mōsēs mortuus est, Iova Mōsis administrum Iosuam Nunis fīlium allocūtus est in hunc modum:
+JOS 1:2	“Quandoquidem meus servus Mōsēs mortuus est, age tū, trāice Iordānem istum, ūnā cum omnī istō populō Isrāēlīticō, in terram quam ego eīs dōnō.
+JOS 1:3	Quōcumque vōs in locō pedum vestīgia urgēbitis, eum vōbīs ego dō, sīcut Mōsī sum pollicitus.
+JOS 1:4	Ā sōlitūdine et Libanō illō ad fluvium magnum Euphrātem, quae omnis Hettaeōrum terra est, et ad mare, quī sōlis est occāsus, vestrī fīnēs patēbunt.
+JOS 1:5	Nēmō ante tē cōnsistet, quamdiū vīvēs. Ac quemadmodum Mōsī adfuī, ita tibi aderō, nec umquam tē dēstitūtum relinquam.
+JOS 1:6	Collige tē et cōnfirmā; nam tū istī populō terrae, quam ego mē eīs datūrum esse maiōribus eōrum iūrāvī, hērēditātem hercīscēris.
+JOS 1:7	“Tantum fortis īnfrāctusque estō et dā operam ut omnī lēgī, quam tibi Mōsēs meus tulit, ita oboediās, ut neque ad dextram neque ad sinistram dēflectās, quō prūdenter, quōcumque ībis, tē gerās,
+JOS 1:8	lēgis eius librum numquam nōn in ōre habendō dēque eō diēs noctēsque cōgitandō, ut omnia in eō scrīpta cūrēs exsequenda. Nam ita tibi rēs et prosperē cadent et prūdenter gerentur.
+JOS 1:9	Ego tē iubeō firmō et cōnstantī esse animō ab omnīque terrōre et formīdine vacuō, quoniam tibi Iova Deus tuus ubīque est adfutūrus.”
+JOS 1:10	Tum Iosua populī magistrātibus mandāvit ut castra obīrent populōque praeciperent ut sibi commeātum praeparārent.
+JOS 1:11	Nam post trīduum trāiectūrōs esse Iordānem illum et terrae possessiōnem invāsūrōs, eīs ā Iovā Deō suō datam.
+JOS 1:12	Deinde cum Rūbēnītīs et Gadīnīs et dīmidiā tribū Manassis ita locūtus est:
+JOS 1:13	“Recordāminī quid vōbīs Iovae servus Mōsēs praecēperit, scīlicet ut, quoniam vōbīs Iova quiētem et terram istam dedisset,
+JOS 1:14	ipsī (dēpositīs in terrā vōbīs ab ipsō Mōse cis Iordānem datā, vestrīs mulieribus et parvulīs) expedītī ante vestrōs cōnsanguineōs trāicerētis eīsque auxilium ferrētis, quīcumque ad mīlitiam essētis idōneī,
+JOS 1:15	dōnec ipsī quoque, ut et vōs, ā Iovā quiētem essent adeptī et terrae sibi ā Iovā Deō vestrō datae possessiōnem cōnsecūtī, ut deinde in vestrae possessiōnis terram redīrētis eamque possidērētis vōbīs ā Iovae servō Mōse tribūtam cis Iordānem ad orientem.”
+JOS 1:16	Tum illī Iosuae respondent quidquid ipse iussisset esse factūrōs et quōcumque mīsisset itūrōs,
+JOS 1:17	eīque plānē, ut Mōsī obtemperāssent, esse obtemperātūrōs; adesset modo eī Iova Deus eius, sīcut adfuerat Mōsī.
+JOS 1:18	Quisquis eius imperium dētrectāsset et praecepta omnia nōn exsecūtus esset, moritūrum; tantum fortis esset atque strēnuus.
+JOS 2:1	Deinde mīsit Iosua Nunis fīlius ex Sittimō hominēs duōs, explōrātōrēs occultōs, quibus mandāvit ut explōrātum īrent cum cēteram regiōnem tum Hierichūntem. Quī cum eō vēnissent, dīvertērunt in domum meretrīcis cuiusdam mulieris, Rachabae nōmine, ut ibi cubārent.
+JOS 2:2	Cum autem esset Hierichūntis rēgī nūntiātum hominēs illō in eam noctem ex Isrāēlītīs vēnisse ad explōrandam regiōnem,
+JOS 2:3	mīsit quī Rachabae iubērent ut hominēs quī domum ad eam vēnissent prōdūceret, quī quidem ad explōrātiōnem tōtīus regiōnis vēnissent.
+JOS 2:4	Mulier, cum ambōs occuluisset, respondet ad sē quidem vēnisse hominēs, quī cuiātēs essent nescīret.
+JOS 2:5	Sed eōs, cum contenebrāret et esset claudenda porta, ēgressōs esse; quō īverint sē nescīre; sī celeriter persequantur, assecūtūrōs esse.
+JOS 2:6	Subdūxerat autem eōs in tēctum et līnī fasciculīs occultārat, quōs in tēctō repositōs habēbat.
+JOS 2:7	Igitur illī eōs versum vada Iordānis īnsecūtī sunt, eīsque ad persequendum ēgressīs clausa porta est.
+JOS 2:8	At ipsa ad eōs nōndum cubantēs in tēctum ascendit et cum eīs loquitur in hunc modum:
+JOS 2:9	“Sciō ego Iovam hanc vōbīs dedisse terram nōsque tantō vestrī terrōre perculsōs esse, ut omnēs incolae animōs abiēcerint.
+JOS 2:10	Audīvimus enim ut vōbīs ex Aegyptō migrantibus Iova Rubrī maris aquās siccāverit, utque vōs duōs Amorraeōrum rēgēs Trānsiordānīnōs, Sēhōnem et Ōgum, tractāverītis, quōs quidem funditus dēlēvistis.
+JOS 2:11	Quae rēs audīta tantō nostrōs animōs terrōre labefactāvit, ut nēmō iam contrā vōs animō cōnsistat, quōrum Deus Iova et suprā in caelō et īnfrā in terrīs Deus sit.
+JOS 2:12	“Quōcircā iūrāte mihi per Iovam, sī ego vōs beneficiō meō dēmerita fuerō, vōs quoque meae domuī paternae parem esse grātiam relātūrōs.
+JOS 2:13	Et mihi certum signum date, quō meōs parentēs, frātrēs, sorōrēs quaeque habent omnia cōnservētis animāsque nostrās ā morte dēfendātis.”
+JOS 2:14	Cui illī sīc respondent: “Vītam nostram prō vōbīs ad mortem offerimus (sī modo vōs hoc nostrum negōtium nōn indicābitis), nī tibi istam grātiam, cum nōbīs terram Iova dederit, fidēliter referēmus.”
+JOS 2:15	Tum illa eōs per fūnem dēmīsit per fenestram (erat enim domus eius coniūncta moenibus, utpote quae esset summoenia)
+JOS 2:16	monuitque ut in montem contenderent, nē quī eōs persequēbantur in eōs incurrerent, ibique trīduum latērent, dōnec, reversīs quī persequēbantur, posteā pergerent.
+JOS 2:17	Illī autem cum eā ita locūtī sunt: “Nōs istīus, quō tū nōs obstrīnxistī, iūrisiūrandī religiōne līberābimur hāc ratiōne:
+JOS 2:18	cum nōs terram hanc invāserimus, tū laqueum istum coccineum fenestrae, per quam nōs dēmīsistī, alligābis, tuīs parentibus frātribusque et ūniversā paternā familiā domum ad tē congregātā.
+JOS 2:19	Quisquis autem extrā domūs tuae forēs exierit, suō perīculō fēcerit, et nōs aberimus ā culpā. Quidquid vērō domī apud tē erit, id sī quis attigerit, nōs luēmus.
+JOS 2:20	Quod sī hanc rem palam fēceris, nōs erimus ab hōc, quō tū nōs obstrīnxistī, sacrāmentō līberī.”
+JOS 2:21	Tum illa condiciōnem accēpit illōsque dīmīsit, et eīs dīgressīs laqueum coccineum fenestrae alligāvit.
+JOS 2:22	Illī in montem īre contendērunt, illīcque trīduum commorātī,
+JOS 2:23	cum iam quī persecūtī fuerant, tōtā viā pervestīgātā iīsque nōn inventīs, revertissent, ambō conversō itinere dē monte dēscendunt et flūmine trāiectō ad Iosuam Nunis fīlium perveniunt.
+JOS 2:24	Eīque omnia quae sibi accidissent expōnunt et tōtam regiōnem ostendunt ā Iovā ipsōrum subicī potestātī, omnibus incolīs eōrum metū labefactātīs.
+JOS 3:1	Igitur postrīdiē Iosua, ubi surrēxit, ā Sittimō castra mōvit et ad Iordānem cum omnibus Isrāēlītīs pervēnit, ibique, antequam trāicerent, pernoctārunt.
+JOS 3:2	Praeteritīs tribus diēbus magistrātūs per castra eunt
+JOS 3:3	populōque praecipiunt ut, cum arcam foederis Iovae Deī suī ā sacerdōtibus Lēvītīs portārī vīderint, locō sē moveant eamque sequantur,
+JOS 3:4	sed interpositō inter ipsōs et arcam tantō spatiō, ut ad eam nōn accēdant propius quam ad circiter bis mīlle cubitōs, quō viam per quam sint itūrī videant; neque enim eā viā ingredī solitōs esse anteā.
+JOS 3:5	Tum Iosua populō ut lūstrārētur indīxit, quoniam postrīdiē apud eōs mīra factūrus esset Iova.
+JOS 3:6	Deinde sacerdōtibus mandāvit ut foederis arcam tollerent populōque anteīrent. Itaque illī arcam portantēs populum antecessērunt.
+JOS 3:7	Iosuae autem sīc Iova dīxerat: “Ego tē hodiernō diē in oculīs Isrāēlītārum magnum facere incipiam, ut intellegant mē, quemadmodum Mōsī adfuī, sīc tibi adfutūrum esse.
+JOS 3:8	Tū praecipe sacerdōtibus foederis arcam gestantibus ut, cum ad aquae Iordānis extrēmum vēnerint, in ipsō Iordāne cōnsistant.”
+JOS 3:9	Et Iosua Isrāēlītīs ita locūtus est: “Adeste et Deī vestrī Iovae dicta audīte.
+JOS 3:10	Hinc sciētis Deum immortālem inter vōs versārī et vōbīs Chananaeōs, Hettaeōs, Hevaeōs, Pherezaeōs, Gergesaeōs, Amorraeōs et Iebūsaeōs exāctūrum esse.
+JOS 3:11	Iam arca foederis Dominī tōtīus orbis ante vōs per Iordānem trānsitūra est.
+JOS 3:12	Quārē adhibēte virōs duodecim ex tribubus Isrāēlītārum, singulōs ex singulīs.
+JOS 3:13	Nam simulatque sacerdōtēs arcam foederis Iovae tōtīus orbis Dominī portantēs pedum vestīgia in Iordānis aquā posuerint, fīet ut, dīvīsō Iordānis amne, aqua supernē dēfluēns restet in ūnum cumulum.”
+JOS 3:14	Igitur populō dē suīs tabernāculīs ad Iordānem trāiciendum proficīscente, sacerdōtibus foederis arcam populō praeferentibus,
+JOS 3:15	simulac foederis arcam gestantēs sacerdōtēs ad Iordānem pervēnērunt et eōrum pedēs extrēmā aquā tīnctī sunt (solet autem Iordānis tōtō messis tempore ad summās abundāre rīpās),
+JOS 3:16	restitit supernē dēfluēns aqua et in cumulum assurrēxit longissimē, ab Adamā oppidō ad latus Sarthanis positō; et ab eā dīvulsa īnferior in salsum plānitiēī lacum dīlāpsa exhaustaque est.
+JOS 3:17	Populus autem contrā Hierichūntem trāiēcit, sacerdōtibus, quī Iovae foederis arcam portābant, in siccō, mediō in Iordāne fīxīs astantibus, omnibus Isrāēlītīs per siccum trānseuntibus, dōnec gēns tōta Iordānem pertrānsiit.
+JOS 4:1	Trāductīs omnibus, Iova Iosuae mandāvit ut hominēs duodecim dē singulīs tribubus singulōs dēligerent,
+JOS 4:2	quibus praeciperent ut inde ex mediō Iordānis ex eō ipsō vestīgiō, in quō sacerdōtum fīxī pedēs steterant,
+JOS 4:3	lapidēs duodecim caperent, quōs sēcum ferrent et in proximae noctis statiōne pōnerent.
+JOS 4:4	Et Iosua, convocātīs illīs duodecim virīs quōs ex singulīs Isrāēlītārum tribubus dēstinārat,
+JOS 4:5	negōtium dedit ut ante Iovae Deī suī arcam in medium Iordānem prōcēderent et singulōs lapidēs in umerōs suōs tollerent prō numerō tribuum Isrāēlītārum:
+JOS 4:6	“Ut hōc apud vōs manente,” inquit, “indiciō, sī quandō vestrī nātī ex suīs patribus quaesīverint quōrsum vōbīs pertineant istī lapidēs,
+JOS 4:7	respondeātis, arcā Iovae foederis Iordānem trānseunte, dispertītās fuisse Iordānis aquās eius adventū, cuius reī monumentum lapidēs istōs Isrāēlītīs esse sempiternum.”
+JOS 4:8	Igitur Isrāēlītae Iosuae mandātō pāruērunt lapidēsque duodecim ex mediō Iordāne sustulērunt, ut Iova Iosuae mandāverat, ad Isrāēlīticārum tribuum numerum, quōs sēcum in statiōnem dēportārunt et illīc posuērunt.
+JOS 4:9	Iosua quoque duodecim lapidēs ērēxit in mediō Iordāne, quō locō steterant pedēs sacerdōtum foederis arcam portantium, quī lapidēs illīc adhūc manent.
+JOS 4:10	Sacerdōtēs autem arcam portantēs in mediō Iordāne stetērunt, dōnec omnia quae Iova Iosuae populō dīcenda et eīdem Iosuae Mōsēs praecēperat, ad illīus praescrīptum perācta sunt.
+JOS 4:11	Deinde trāductō celeriter omnī populō, antecessit arca Iovae et sacerdōtēs populum.
+JOS 4:12	Rūbēnītae quoque Gadīnīque et dīmidia tribus Manassis, expedītī ante Isrāēlītās, sīcut eōs Mōsēs fuerat hortātus, in Hierichūntium campum trānsmīsērunt cōram Iovā,
+JOS 4:13	hominum circiter quadrāgintā mīlia, ad bellum prōcīnctī.
+JOS 4:14	Illō diē Iova Iosuam ita magnum apud omnēs Isrāēlītās reddidit, ut eum, quamdiū vīxit, timuerint, sīcut anteā Mōsem fēcerant.
+JOS 4:15	Igitur Iosua ex Iovae mandātō sacerdōtibus ōrāculī arcam ferentibus iussit ut ex Iordāne exīrent.
+JOS 4:16	Quī simulac Iovae foederis arcam portantēs ēgressī pedum vestīgia in siccō pressērunt, rediit aqua Iordānis in suum statum et omnibus rīpīs abundāns, sīcut anteā solēbat, dēflūxit.
+JOS 4:17	Discessit autem populus ā Iordāne decimō diē mēnsis prīmī et in Galgalīs in extrēmō orientis Hierichūntis castra posuērunt.
+JOS 4:18	Illōs vērō duodecim lapidēs quōs ex Iordāne sustulērunt ērēxit Iosua in Galgalīs
+JOS 4:19	et Isrāēlītās admonuit ut, sī quandō parentēs ā nātīs interrogārentur quid sibi vellent illī lapidēs,
+JOS 4:20	dēmōnstrārent eīs Isrāēlītās Iordānem illum per siccum trāiēcisse,
+JOS 4:21	cum quidem Iova Deus ipsōrum Iordānis aquās exsiccāvisset ad eōrum trāiectiōnem,
+JOS 4:22	quemadmodum īdem marī Rubrō fēcerat, quod ad eōs trādūcendōs siccāverat,
+JOS 4:23	ut et omnēs terrārum nātiōnēs quam esset Iovae manus potēns intellegerent
+JOS 4:24	et illī Iovam Deum suum semper metuerent.
+JOS 5:1	Postquam intellēxērunt rēgēs omnēs Amorraeī Cisiordānīnī occidentālēs et omnēs Chananaeī rēgēs maritimī ut Iova Iordānis aquam ad Isrāēlītārum trānsmissiōnem siccāvisset, incrēdibilī Isrāēlītārum terrōre exanimātī sunt.
+JOS 5:2	Eō tempore Iosua, ex Iovae mandātō, factīs cultrīs lapideīs, Isrāēlītās iterātō circumcīdit in colle praepūtiōrum.
+JOS 5:3	Cuius circumcīsiōnis ratiō fuit
+JOS 5:4	quod omnibus maribus, quī ex Aegyptō exierant, quī modo arma ferre possent (quī quidem fuerant omnēs circumcīsī) mortuīs in itinere per dēserta, quotquot in eō itinere per dēserta post ēmigrātiōnem ex Aegyptō nātī fuerant, nōn erant circumcīsī.
+JOS 5:5	Nam quadrāgintā annīs iter fēcērunt Isrāēlītae per dēserta usque ad interneciōnem ūniversī generis eōrum quī ad mīlitiam idōneī ex Aegyptō migrāverant.
+JOS 5:6	Quōs Iova, quoniam sibi dictō audientēs nōn fuissent, iūrāverat nōn esse terrā potītūrōs, quam lacte melleque scatentem maiōribus nostrīs sēsē nōbīs datūrum esse iūrāverat.
+JOS 5:7	Quōrum in locum substitūtōs ab eō fīliōs eōrum Iosua circumcīdit. Erant enim praepūtiātī, utpote in itinere nōn circumcīsī.
+JOS 5:8	Igitur perāctā tōtīus gentis circumcīsiōne, commorātī sunt ibīdem in castrīs, dōnec revalēscerent.
+JOS 5:9	Dīxit autem Iova Iosuae sēsē eōs eō diē exuisse probrō Aegyptiō; unde locus ille Galgala ad hunc diem vocātur.
+JOS 5:10	Igitur in Galgalīs castra habentēs Isrāēlītae Pascha ēgērunt decimō quārtō diē mēnsis, vespere, in campō Hierichūntiō.
+JOS 5:11	Dēque illīus terrae frūgibus postrīdiē Paschae, hōc, inquam, diē comēdērunt sine fermentō pānēs et tostās frūgēs.
+JOS 5:12	Ac postrīdiē eius diēī quō terrae frūgēs gustāvērunt, dēsiit manna, neque eam deinceps habuērunt Isrāēlītae; eōque annō Chananaeae prōventū ūsī sunt.
+JOS 5:13	Intereā, cum esset apud Hierichūntem Iosua, animadvertit hominem sibi ex adversō stantem strictumque ēnsem manū tenentem, ad quem accessit et eī ita dīxit: “Nosterne es an hostium?” Cui ille:
+JOS 5:14	“Immō ego dux exercitūs Iovae nunc veniō,” inquit. Tum Iosua ad terram prōnus accidere honōremque eī praebēre et ita dīcere: “Quid tū mēcum, domine, loqueris?”
+JOS 5:15	Cui ille dux exercitūs Iovae ita dīcit: “Dētrahe tibi calceōs dē pedibus,” inquit, “nam locus iste sacer est.” Et Iosua ita fēcit.
+JOS 6:1	Erat autem Hierichō propter Isrāēlītās ita clausa et praesidiīs mūnīta, ut nēmō vel exīret vel intrāret.
+JOS 6:2	Ergō Iova cum Iosuā locūtus est ita: “Scītō mē Hierichūntem et eius rēgem et mīlitēs in tuam manum trādere.
+JOS 6:3	Cēterum vōs omnēs mīlitēs urbem semel in ambitum circuīte idemque sex diēbus facite,
+JOS 6:4	septem sacerdōtibus septem tubās buccinās arcae praeferentibus. At diē septimō urbem septiēs circuīte, sacerdōtibus tubīs sonantibus.
+JOS 6:5	Cumque cornū buccinō prōlixē clangente tubae sonitum audiētis, ūniversus populus ingentī clāmōre ovet, et concident urbis moenia eōdem vestīgiō, invādetque populus quā quisque erit.”
+JOS 6:6	Tum Iosua Nunis fīlius, ēvocātīs sacerdōtibus, mandat ut arcam tollant et eōrum septem totidem buccinās tubās Iovae arcae praeferant.
+JOS 6:7	Deinde populō praecipit ut ad circumeundam urbem prōcēdant, armātīs Iovae arcam praecēdentibus.
+JOS 6:8	Igitur Iosuā populum allocūtō, septem sacerdōtēs totidem tubās buccinās ferentēs arcam Iovae foederis antecēdēbant tubīsque clangēbant, arcā eōs canentēs subsequente,
+JOS 6:9	armātīs autem praecēdentibus et prōmiscuō vulgō arcam sequente, cum inter eundum tubīs sonārētur.
+JOS 6:10	Praecēperat autem Iosua populō nē ovārent aut vōcem ēmitterent aut verbum ūllum ōre prōferrent usque ad diem quō ipse eīs ovāre imperāret; tunc enim ovārent.
+JOS 6:11	Postquam Iovae arca urbem ūnō ambitū circuīvit, in castra reditum est et in eīs pernoctātum.
+JOS 6:12	Postrīdiē quoque, ubi Iosua surrēxit, sustulērunt sacerdōtēs arcam Iovae,
+JOS 6:13	et septem sacerdōtēs totidem tubās ante arcam ferentēs arcam praecēdēbant et clangendō tubīs incēdēbant, armātīs eōs antecēdentibus, vulgō autem arcam subsequente, clangentibus inter eundum tubīs.
+JOS 6:14	Ad hunc modum semel diē secundō circuitā urbe castra repetīvērunt idemque sex diēbus fēcērunt.
+JOS 6:15	Septimō diē ad ortum aurōrae surrēxērunt urbemque eōdem modō septiēs circuīvērunt, id quod sōlō septimō diē fēcērunt.
+JOS 6:16	Septimō autem circuitū sonuēre tubīs sacerdōtēs, et Iosua populō dīxit: “Ovāte, nam urbem vōbīs addīcit Iova,
+JOS 6:17	ita ut et ipsa et quaecumque sunt in eā Iovae dēvōta sint, Rachabā dumtaxat meretrīce et omnibus quae domī apud eam sunt cōnservātīs, quoniam missōs ā nōbīs nūntiōs occultāvit.
+JOS 6:18	Vōs vērō ā dēvōtīs abstinēte, nē, sī quid inde cēperītis, magnās istō sacrilegiō turbās et exitium castrīs Isrāēlītārum cōnflētis.
+JOS 6:19	Omne argentum, aurum, aēnea ferreaque vāsa Iovae sacra sunt, in eius fiscum referenda.”
+JOS 6:20	Tum illī, cum sacerdōtēs tubīs clangerent, audītō tubae sonitū, ingentī cum clāmōre ovāre, collāpsīsque eōdem vestīgiō moenibus, in urbem, quā quisque in parte erat, ascendere eamque capere,
+JOS 6:21	et omnia quae in urbe erant, virōs, mulierēs, iuvenēs, senēs, bovēs, ovēs, asinōs, ferrō perimere.
+JOS 6:22	Mandāverat autem Iosua duōbus illīs quī regiōnem explōrāverant ut meretrīcis illīus domum adīrent eamque illinc cum suīs omnibus ēdūcerent, sīcut eī iūrāverant.
+JOS 6:23	Itaque adīvērunt illī iuvenēs explōrātōrēs Rachabam eamque cum suīs parentibus, frātribus et omnibus suīs cumque omnī suā propinquitāte forās in castra Isrāēlītārum ēdūxērunt et ibi relīquērunt.
+JOS 6:24	Urbem autem et quae in eā erant omnia ignī cremāvērunt, dumtaxat argentō et aurō aereīsque et ferreīs vāsīs in Iovānae aedis fiscum relātīs.
+JOS 6:25	Rachabam autem meretrīcem eiusque paternam familiam et facultātēs omnēs Iosua cōnservāvit, eaque inter Isrāēlītās ad hunc usque diem mānsit ob occultātōs ab eā nūntiōs, quōs Iosua Hierichūntem explōrātum mīserat.
+JOS 6:26	Eō tempore Iosua dīram dēprecātiōnem prōnūntiāvit hīs verbīs: “Īnfēlīx sit apud Iovam homō quī hanc urbem Hierichūntem īnstaurāre aggressus fuerit.
+JOS 6:27	Is eius fundāmenta in suī prīmōgenitī interitum iaciat et portās in suōrum fīliōrum nātū minimī perniciem collocet.”
+JOS 6:28	Et Iosuae quidem aderat Iova, eiusque fāma tōtō orbe ferēbātur.
+JOS 7:1	Sed contrāxērunt Isrāēlītae culpam sacrilegiō. Cēpit enim Achan Charmis fīlius, Zabdis nepōs, Zarae pronepōs, ex tribū Iūdae, dē rēbus dēvōtīs; unde succēnsuit Isrāēlītīs Iova, sīcutī iam nārrābō.
+JOS 7:2	Mīsit Iosua hominēs ab Hierichūnte ad Haim, sitam apud Bethaven, ab oriente Bēthēlis, eīsque mandāvit ut regiōnem illam īrent explōrātum. Illī profectī sunt, explōrātāque Haī ad Iosuam redeunt eīque referunt nihil opus esse ut omnēs illō proficīscantur,
+JOS 7:3	sed circiter tantum duo aut tria hominum mīlia, quī Haim expugnent, nēve omnēs eō ductōs fatīget; esse enim paucōs Haiēnsēs.
+JOS 7:4	Ita eō profectī sunt ex populō circiter tria hominum mīlia, iīque fūsī sunt ab Haiēnsibus,
+JOS 7:5	caesīs suōrum ad trīgintā sex in dēscēnsū, Haiēnsibus eōs ā portā ad Sabarim usque persecūtīs. Haec rēs hominum animōs nōn mediocrī terrōre labefactāvit.
+JOS 7:6	Tum Iosua, scissīs vestīmentīs, humī prōnus iacuit ante arcam Iovae ad vesperum, ūnā cum Isrāēlītārum senātōribus, pulvere cōnspersīs eōrum capitibus, atque ita questus est:
+JOS 7:7	“Ēheu, Domine Iova, cūr hunc populum Iordānem trādūxistī, ut nōs Amorraeīs perdendōs addīcerēs? Quī utinam potius trāns Iordānem remānsissēmus!
+JOS 7:8	Ō Domine, quid dīcam, postquam Isrāēlītae terga vertērunt hostibus?
+JOS 7:9	Quod cum audīverint Chananaeī et omnēs incolae, circumsedēbunt nōs nostrumque nōmen dē orbe terrārum auferent. Ecquid tū istō magnō nōmine faciēs?”
+JOS 7:10	Cui ita Iova respondit: “Surge. Cūr tū ita prōnus iacēs?
+JOS 7:11	Peccāvērunt Isrāēlītae contrāque foedus eīs ā mē praeceptum fēcērunt et ex dēvōtīs cēpērunt; fūrātī sunt, mentītī sunt, convāsārunt.
+JOS 7:12	Ideōque hostium suōrum vim nōn sustinentēs terga vertunt, utpote sacrātī; neque ego deinceps vōbīs adfutūrus sum, nisi dē mediō vestrī sacrilegum sustuleritis.
+JOS 7:13	“Surge, lūstrā populum et iubē ut in crāstinum lūstrātī sint. Sīc enim Iovam Isrāēlītārum Deum dīcere: sacrilegum esse inter Isrāēlītās, ante quem dē suōrum numerō sublātum nōn poterunt hostium impetum sustinēre.
+JOS 7:14	“Quamobrem crāstinō māne sortīminī in tribūs; ac quam tribum ā Iovā dēsignārī contigerit, sortīminī in eius cognātiōnēs, et porrō dē cognātiōne in domum, indeque in virōs.
+JOS 7:15	Quīque sacrilegiī compertus fuerit, is cum suīs omnibus ignī cremētur, quī Iovānum foedus violāverit et in Isrāēlītīs scelus commīserit.”
+JOS 7:16	Igitur māne Iosua, ubi surrēxit, in Isrāēlītārum tribūs sortēs iēcit.
+JOS 7:17	Captāque Iūdae tribū, sortītus est in eius cognātiōnēs; et compertā Zarānā cognātiōne, sortītus est in virōs.
+JOS 7:18	Dēsignātōque Zabdī, sortītus est in eius domum virītim; compertusque est Achan Charmis fīlius, Zabdis nepōs, Zarae pronepōs, tribūs Iūdae.
+JOS 7:19	Et Iosua Achanem sīc alloquitur: “Fīlī, tribue hanc Iovae Isrāēlītārum Deō glōriam, ut apud eum cōnfiteāre vērum et mihi quid fēcerīs sine ūllā simulātiōne dēclārēs.”
+JOS 7:20	Achan vērō apud Iosuam sēsē in Isrāēlītārum Deum Iovam peccāsse cōnfitētur et quemadmodum fēcerit dēmōnstrat.
+JOS 7:21	Sēsē enim, cum in praedā animadvertisset ēgregiam chlamydem Babylōnicam et ducentōs argentī siclōs aureamque linguam quīnquāgintā siclōs pendentem,
+JOS 7:22	inductum cupiditāte, ea cēpisse; et nunc obruta esse terrā in mediō suō tabernāculō, argentumque subter esse.
+JOS 7:23	Tum missī ā Iosuā nūntiī in tabernāculum currunt, illīsque inventīs in tabernāculō abditīs, argentō subter positō, ea inde capiunt et ad Iosuam adque omnēs Isrāēlītās relāta cōram Iovā effundunt.
+JOS 7:24	Et Iosua Achanem Zarae fīlium argentumque et chlamydem et auream linguam et eius fīliōs et fīliās et bovēs et asinōs et pecus et tabernāculum et quidquid habēbat ille, comitantibus omnibus Isrāēlītīs, in vallem Achōris subdūcit.
+JOS 7:25	Cumque haec verba prōnūntiāsset: “Quoniam tū nōs perturbāstī, Iova tē hodiernō diē perturbābit,” illum omnēs Isrāēlītae lapidārunt eaque ignī combusta lapidibus obruērunt,
+JOS 7:26	et super eum magnum tumulum lapidum aggessērunt, quī etiamnum manet. Ita sēdāta Iovae īra est, indeque locus ille vallis Achōris ad hunc usque diem nōminātur.
+JOS 8:1	Deinde Iova Iosuae mandat ut, omissō timōre atque formīdine, Haim omnibus cōpiīs adoriātur; sēsē enim eī in manum trāditūrum esse Hais rēgem eiusque hominēs et oppidum atque terram,
+JOS 8:2	ita ut Haī eiusque rēge ūtātur, quōmodo Hierichūnte et eius rēge ūsus esset, sīc tamen ut eius praedam et pecudēs ipsī sibi dīriperent; iubetque ut adversus Haim īnsidiās post eam collocet.
+JOS 8:3	Igitur Iosua cum omnibus mīlitibus Haim parat aggredī; dēlēctīsque trīgintā hominum fortissimōrum mīlibus, eōs noctū dīmittit eīsque ita imperat:
+JOS 8:4	“Attendite: vōs post oppidum in īnsidiīs eritis omnēs parātī, neque ab oppidō longius discēdētis.
+JOS 8:5	Ego cum omnibus cōpiīs ad oppidum accēdam, illīsque in nōs, ut ante fēcērunt, ērumpentibus, fugiēmus.
+JOS 8:6	Tum illīs in nōs ēgressīs et extrā oppidum pellectīs (nōbīs enim fugam simulantibus, arbitrābuntur nōs fugere sīcut ante),
+JOS 8:7	vōs ex īnsidiīs īnsurgētis et oppidum occupābitis, Iovā id vōbīs in potestātem trādente.
+JOS 8:8	Eō autem potītī, id incendite Iovaeque mandātō obtemperāte. Hoc ego vōbīs mandō.”
+JOS 8:9	Illī ā Iosuā dīmissī ad īnsidiās pergunt et inter Bēthēl et Haim ab occidente Hais sēsē collocant.
+JOS 8:10	Iosua autem, illā nocte trāductā in exercitū, māne surgit recēnsītīsque mīlitibus sub oppidum ūnā cum senātōribus Isrāēlītīs accēdit ante exercitum.
+JOS 8:11	Quī ūniversus eum subsecūtus prōcessit in oppidī cōnspectum et ā septentriōne castra fēcit, valle inter eum et Haim sitā.
+JOS 8:12	Igitur Iosua, cum circiter quīnque hominum mīlia inter Bēthēl et Haim ab occidente oppidī in īnsidiīs disposuisset
+JOS 8:13	et mīlitēs ita ūniversum agmen posuissent, ut ā septentriōnibus essent, īnsidiīs ad occāsum oppidī collocātīs, eā nocte in mediam vallem prōcessit.
+JOS 8:14	Quod cum esset ab Hais rēge animadversum, continuō in Isrāēlītās ūnō tempore cum omnibus oppidānīs māne excitātīs ēruptiōnem facit in apertum campum, nescius īnsidiās contrā sē post urbem esse positās.
+JOS 8:15	Ita cum Iosua et omnēs Isrāēlītae ab eīs fūsī in silvam fugerent, ēvocātī sunt omnēs oppidānī
+JOS 8:16	et ex oppidō ad eōs persequendōs pellectī, ita ut, nēmine Haī aut Bēthēle relictō,
+JOS 8:17	omnēs ad Isrāēlītās persequendōs ēgrederentur oppidumque apertum relinquerent.
+JOS 8:18	Et Iosua, mandante Iovā et oppidum eī in potestātem trādente, hastam, quam manū gerēbat, extulit versus Haim,
+JOS 8:19	et īnsidiae, eō manum extendente, relictā prōtinus statiōne, in oppidum cursū contendunt captumque cōnfestim incendunt.
+JOS 8:20	At Haiēnsēs, cum respexissent, animadversō oppidī fūmō in altum ēvectō, omnem hūc aut illūc fugiendī potestātem āmīsērunt.
+JOS 8:21	Tum quī in silvam refūgerant conversī sunt in persequentēs; et Iosua omnēsque Isrāēlītae ex fūmō excitātō intellegentēs captum esse ab īnsidiīs oppidum, conversī in Haiēnsēs impetum faciunt, quibus illī rūrsum ex oppidō ēgressī occurrunt.
+JOS 8:22	Ita dēprehēnsōs hinc inde Isrāēlītae sīc concīdunt, ut illōrum nūllus superfuerit aut ēvāserit.
+JOS 8:23	Rēgem autem Hais vīvum captum ad Iosuam addūcunt.
+JOS 8:24	Postquam Isrāēlītae Haiēnsēs omnēs in agrīs et silvīs, quō illī eōs persecūtī fuerant, funditus interēmērunt, omnibus ad interneciōnem ferrō trucīdātīs, ūniversī in Haim conversī eam ferrō excīdunt.
+JOS 8:25	Fuit autem omnium Haiēnsium numerus, quī eō diē cecidērunt, duodecim mīlia, tum virōrum tum fēminārum.
+JOS 8:26	Nec ante Iosua dē manū hastam dēposuit quam omnēs Haiēnsēs funditus ēvertit.
+JOS 8:27	Cēterum pecudēs et illīus oppidī praedam sibi dīripuērunt Isrāēlītae, quemadmodum Iosuae in mandātīs dederat Iova.
+JOS 8:28	Ita Iosua Haim cremāvit et in rūdus sempiternae sōlitūdinis redēgit, quod ad hunc diem manet.
+JOS 8:29	Rēgem autem Haiēnsem in crucem ēgit usque ad tempus vespertīnum; deinde sub occāsum sōlis eius corpus dē cruce dīmittī iussit, eōque ad oppidī portam abiectō, ingentem lapidum cumulum super id excitārī, quī etiamnum exstat.
+JOS 8:30	Deinde Iovae Isrāēlītārum Deō āram cōnstrūxit in Ebale monte, quemadmodum Iovae servus Mōsēs Isrāēlītīs praecēperat,
+JOS 8:31	ut scrīptum est in librō lēgis Mōsaicae, āram ex rudibus saxīs, nūllō adhibitō ferrāmentō, in quā Iovae solida sacrificia et prō salūte fēcērunt.
+JOS 8:32	Illīc in hīs saxīs īnscrīpsit exemplar lēgis ā Mōse cōnscrīptae, praesentibus Isrāēlītīs.
+JOS 8:33	Deinde, ūniversīs Isrāēlītīs et senātōribus et magistrātibus et iūdicibus arcam hinc atque hinc circumstantibus apud sacerdōtēs Iovae foederis arcam gestantēs, tum peregrīnīs tum indigenīs, ita ut eōrum dīmidia pars esset obversa montī Garizimō, altera autem montī Ebalī,
+JOS 8:34	sīcut Iovae servus Mōsēs anteā praecēperat ad bene precandum Isrāēlīticō populō, omnia lēgis verba, faustam precātiōnem dīrāsque, perlēgit, prōrsus ut erat in librō lēgis dēscrīptum.
+JOS 8:35	Nec omissum est ūllum verbum ex omnibus ā Mōse praeceptīs quod nōn Iosua apud ūniversam Isrāēlītārum cīvitātem perlēgerit, praesentibus fēminīs, parvulīs et quī inter eōs versābantur peregrīnīs.
+JOS 9:1	Hīs audītīs, omnēs cis Iordānem rēgēs montānī et campestrēs et quī tōtam maris ōram Libanō obiacentem tenēbant, Hettaeī, Amorraeī, Chananaeī, Pherezaeī, Hevaeī et Iebūsaeī,
+JOS 9:2	societātem coīvērunt et cōnspīrārunt ad bellum gerendum cum Iosuā et Isrāēlītīs.
+JOS 9:3	At Gabaōnītae, postquam audīvērunt quid Iosua Hierichūntī fēcisset et Haī, fēcērunt callidē sānē.
+JOS 9:4	Simulātā enim lēgātiōne, exolētōs saccōs asinīs impōnunt utrēsque vīnāriōs obsolētōs, lacerōs et resartōs.
+JOS 9:5	Tum calceāmenta vetera et maculāta pedibus induunt, paenulīs vetustīs sē tegunt, omnīque in commeātum pāne siccō et mūcidō sūmptō,
+JOS 9:6	ita ad Iosuam in castra Galgalēnsia sē cōnferunt eīque et Isrāēlītīs nūntiant sēsē ex longinquā terrā profectōs velle cum eīs foedus percutere.
+JOS 9:7	Cumque Isrāēlītae Hevaeīs illīs dīcerent eōs fortassis in suīs fīnibus habitāre, quod sī ita sit, sēsē cum eīs nōn posse foedus percutere,
+JOS 9:8	dīxērunt Iosuae sēsē in eius fore potestāte; ab eōque interrogātī cuiātēs et unde adessent, respondērunt in hunc modum:
+JOS 9:9	“Nōs ex fīnibus hinc remōtissimīs ad Iovae Deī tuī nōmen vēnimus; nam eius fāmam audīvimus et quanta in Aegyptō fēcerit
+JOS 9:10	utque duōs Amorraeōrum rēgēs Trānsiordānīnōs tractāverit, Sēhōnem Hesebōnis et Ōgum Basanae rēgem apud Astarōtha.
+JOS 9:11	Hanc ob rem mandāvēre nōbīs senātōrēs nostrī et omnēs nostrātēs ut, sūmptō viāticō, vōbīs obviam prōcēderēmus nostrumque servitium vōbīs offerentēs rogārēmus ut nōbīscum foedus inīrētis.
+JOS 9:12	Hunc pānem domī adhūc calentem sūmpsimus in commeātum, quō diē ad vōs profectī sumus, quem nunc āruisse vidētis atque mūcuisse.
+JOS 9:13	Hī quoque vīnī utrēs, quōs novōs implēvimus, iam lacerī sunt; et hae nostrae paenulae calceīque obsoluērunt; tanta est itineris longitūdō.”
+JOS 9:14	Tum hominēs dē eōrum commeātū accipiunt, Iovā nōn cōnsultō.
+JOS 9:15	Eīsque Iosua, pāce cum eīs factā et ictō foedere, vītam concēdit, iīsdemque reī pūblicae prīncipēs iūrant.
+JOS 9:16	Deinde trīduō post initum cum illīs foedus, intellēctum est vīcīnōs esse et eāsdem sēdēs incolere.
+JOS 9:17	Cumque profectī Isrāēlītae ad eōrum oppida tertiō diē pervēnissent (erant autem haec: Gabaōn, Caphira, Bērōtha et Cariathiarimum),
+JOS 9:18	illōs nōn occīdērunt, quod eīs cīvitātis prīmōrēs per Iovam Deum Isrāēlītārum iūrāssent.
+JOS 9:19	Quā ex rē cum ūniversa multitūdō contrā prīmōrēs murmurāret, respondērunt omnēs prīmōrēs sēsē, cum Iovam Deum Isrāēlītārum illīs iūrāvissent, nōn posse eōs violāre.
+JOS 9:20	“Sed ita cum eīs agēmus,” inquiunt, “ut eīs, quemadmodum prōmīsimus, cōnservātīs, in nōs nōn saeviātur propter datum eīs ā nōbīs iūsiūrandum.
+JOS 9:21	Vīvant, sed sint lignātōrēs et lixae pūblicī.” Igitur hoc cīvitās prīmōribus concessit.
+JOS 9:22	Et Iosua vocātīs illīs ita locūtus est: “Cūr nōs dēcēpistis, dīcendō vōs ā nōbīs abesse longissimē, cum apud nōs habitētis?
+JOS 9:23	Itaque īnfēlīcēs eritis, nec umquam dēerunt ex vōbīs quī serviant et lignātōrēs ac lixās agant fānī.”
+JOS 9:24	Illī vērō Iosuae in hunc modum respondent: “Cum relātum nōbīs esset quid Iova Deus tuus Mōsī suō in praeceptīs trādidisset, sēsē vōbīs hanc esse terram datūrum et incolās omnēs adventū vestrō perditūrum, nōs vītae nostrae ā vōbīs praemetuentēs hanc rem fēcimus.
+JOS 9:25	Et nunc ecce nōs in tuā potestāte; ūtere nōbīs tuō arbitrātū.”
+JOS 9:26	Tum Iosua ita eīs fēcit eōsque ab Isrāēlītārum iniūriā et nece dēfēnsōs,
+JOS 9:27	eō diē lignātōrēs et lixās pūblicōs et altāris Iovae dēstināvit in locum quem ille dēlēgisset; quae rēs manet ad hunc diem.
+JOS 10:1	Postquam intellēxit Hierosolymae rēx Adōnisedecus Iosuam cēpisse Haim et funditus ēvertisse eāque et eius rēge ūsum esse, quōmodo Hierichūnte et eius rēge fuerat ūsus, tum autem Gabaōnītās, cum Isrāēlītīs pāce factā, inter eōs agere, magnō metū perculsus est.
+JOS 10:2	Erat enim Gabaōn oppidum magnitūdine rēgālibus pār, Haī maius, hominum omnium bellicōsōrum.
+JOS 10:3	Ergō ad Hoamum Hebrōnis, Pharamum Ierimothī, Iaphiam Lachis et Dabirem Eglōnis rēgēs mittit,
+JOS 10:4	quī petant ut sibi auxiliātum veniant, ut Gabaōnem excīdant, quae cum Iosuā et Isrāēlītīs pācem fēcerit.
+JOS 10:5	Igitur hī quīnque Amorraeī rēgēs, vidēlicet Hierosolymae, Hebrōnis, Ierimothī, Lachis et Eglōnis, collātīs cōpiīs omnibus expedītiōnem faciunt et Gabaōnem, positīs apud eam castrīs, oppugnant.
+JOS 10:6	Tum Gabaōnītae ad Iosuam in castra ad Galgala mittunt ōrātum nē in suōrum Gabaōnītārum causā manum remissam habeat; quīn celeriter accēdat sēque auxiliō suō dēfendat, adversum quōs omnēs Amorraeī rēgēs montānī convēnerint.
+JOS 10:7	Ita Iosua ā Galgalīs cum omnibus mīlitum cōpiīs proficīscitur et, ā Iovā admonitus nē illōs metueret (nēminem enim eōrum ante eum stātūrum esse, ipsō Iovā illōs eī in potestātem trādente),
+JOS 10:8	illōs dē imprōvīsō adorītur et, ā Galgalīs tōtā nocte itinere continuātō, illīs ā Iovā in adventum Isrāēlītārum conturbātīs, magnam eīs clādem apud Gabaōnem īnfert.
+JOS 10:9	Eōsque versus clīvum Bethōrōnis persecūtus, usque ad Azēcam et Macēdam concīdit.
+JOS 10:10	Cumque illī Isrāēlītās fugiendō in dēscēnsū Bethōrōnis essent, Iova in eōs ingentēs dē caelō lapidēs ad Azēcam dēiēcit.
+JOS 10:11	Quibus grandinis lapidibus plūrēs periērunt quam ab Isrāēlītīs ferrō interfectī sunt.
+JOS 10:12	Et Iosua Iovam allocūtus, quō diē Iova Amorraeōs Isrāēlītīs subdidit, praesentibus Isrāēlītīs ita prōnūntiāvit: “Sōl, apud Gabaōnem restā, et lūna, ad vallem Aialōnem.”
+JOS 10:13	Tum sōl restitit lūnaque stetit, dum illī suōs hostēs ulcīscuntur. Atque ita scrīptum exstat in librō Rēctī; stetitque sōl in mediō caelō, nec mātūrāvit occumbere, spatiō circiter ūnīus integrae diēī,
+JOS 10:14	quālis sānē diēs neque ante neque posteā fuit, ut ita hominis vōcem exaudīret Iova; nīmīrum Iova prō Isrāēlītīs pugnābat.
+JOS 10:15	Cēterum Iosuae cum omnibus Isrāēlītīs in castra ad Galgala reversō,
+JOS 10:16	cum quīnque rēgēs illī fugā dīlāpsī in spēluncam apud Macēdam sēsē abdidissent,
+JOS 10:17	nūntiātur inventōs esse quīnque rēgēs in spēluncā apud Macēdam latentēs.
+JOS 10:18	Et Iosua iubet ingentia saxa ad spēluncae ōs advolvī hominēsque ad eam statuī, quī eōs custōdiant.
+JOS 10:19	Ipsīs autem imperat ut hostēs persequī et extrēmōs carpere nōn dēsinant neque eīs receptum in oppida permittant, Iovā ipsōrum Deō illōs eōrum potestātī subiciente.
+JOS 10:20	Deinde, post hostēs ā Iosuā et Isrāēlītīs tantā strāge ad interneciōnem concīsōs, eīs quī ēvāserant, in oppida mūnīta dīlāpsīs,
+JOS 10:21	omnēs ad Iosuam in castra ad Macēdam incolumēs revertuntur, nēmine prōrsus contrā Isrāēlītās vel mūtiente.
+JOS 10:22	Tum Iosua iubet, patefactō spēluncae ōstiō, quīnque rēgēs illōs ad sē ex spēluncā extrahī.
+JOS 10:23	Quod cum factum esset, prōtractīs ad eum quīnque rēgibus illīs, scīlicet Hierosolymae, Hebrōnis, Ierimothī, Lachis et Eglōnis rēgibus, convocat omnēs Isrāēlītās
+JOS 10:24	et bellī proceribus, quī sē fuerant comitātī, iubet ut accēdant et pedēs suōs rēgum illōrum cervīcibus impōnant.
+JOS 10:25	Quod cum illī fēcissent, “Nōlīte,” inquit Iosua, “metū perterrefierī; este fortēs et īnfrāctī; nam sīc faciet Iova omnibus hostibus vestrīs, cum quibus vōs bellum geritis.”
+JOS 10:26	Deinde illōs necī dedit Iosua et in crucēs quīnque sustulit.
+JOS 10:27	Cumque suspēnsī ad vesperum fuissent, occidente sōle iussit eōs dē patibulīs dēmissōs in spēluncam in quā latuerant abicī et spēluncae faucēs ingentibus saxīs oppīlārī, quae etiamnum manent.
+JOS 10:28	Macēdam quoque cēpit eō diē Iosua eamque et eius rēgem et omnēs in eā hominēs ferrō corrūpit et stirpitus ēvertit, nē ūnō quidem relictō; rēgīque fēcit, quemadmodum Hierichūntiō rēgī fēcerat.
+JOS 10:29	Ā Macēdā comitantibus omnibus Isrāēlītīs dīgressus Lebnae bellum intulit.
+JOS 10:30	Eāque ā Iovā quoque Isrāēlītīs cum suō rēge trāditā, omnēs in eā mortālēs ferrō trucīdāvit, nē ūnō quidem relictō; eiusque rēgem eōdem quō Hierichūntium modō tractāvit.
+JOS 10:31	Ā Lebnā cum omnibus Isrāēlītīs ad Lachim prōgressus eam positīs castrīs oppugnāvit.
+JOS 10:32	Et Iovā eam Isrāēlītīs trādente, alterō diē captam ūnā cum omnibus oppidānīs ferrō concīdit, quōmodo Lebnae fēcerat.
+JOS 10:33	Tum Horamum Gazeris rēgem (quī Lachī suppetiās vēnerat) eiusque cōpiās occīdiōne occīdit.
+JOS 10:34	Deinde ā Lachī ad Eglōnem profectī eam castrīs positīs oppugnant; eōdemque diē expugnātā, omnēs oppidānōs ferrō ā stirpe dēlent, ut Lachī fēcerant.
+JOS 10:35	Ab Eglōne ad Hebrōnem profectī eam oppugnant captamque ferrō pervertunt,
+JOS 10:36	eiusque rēgem et mūnicipia omnia et omnēs oppidānōs, nūllō omissō, quemadmodum Eglōnī fēcerant,
+JOS 10:37	eamque et omnēs quī in eā erant funditus ēvertunt.
+JOS 10:38	Inde ad Dabir reversī eam ex oppugnātiōne captam eiusque rēgem et omnia mūnicipia ferrō dēlent
+JOS 10:39	et omnēs oppidānōs prōrsus interimunt ad interneciōnem.
+JOS 10:40	Idemque Dabirī et eius rēgī faciunt quod Hebrōnī et Lebnae eārumque rēgibus fēcerant.
+JOS 10:41	Ita dēpopulātus est Iosua omnem montānum et merīdiānum tractum, plānaque et clīvōsa; eōrumque rēgēs omnēs ad interneciōnem omnēsque mortālēs ibi dēlēvit, sīcut Isrāēlītārum Deus imperāverat.
+JOS 10:42	Superātīsque, quī erant ā Cadēsbarnēā ad Gāzam, omnīque terrā Gosene, et usque ad Gabaōnem, captīs eōdem impetū omnibus illīs rēgibus eōrumque terrīs,
+JOS 10:43	quippe Iovā Isrāēlītārum Deō prō Isrāēlītīs prōpugnante, comitantibus omnibus Isrāēlītīs ad castra in Galgala reversus est.
+JOS 11:1	Hīs audītīs, Iabin Hasōris rēx arcessit Iōbabum Madōnis rēgem et rēgem Semerōnis et rēgem Axaphī,
+JOS 11:2	rēgēsque septentriōnālēs, tum montānōs tum quī erant in plānīs ab austrō Cenerethī, et quī in dēpressiōribus locīs inque Dōriō tractū ab occidente,
+JOS 11:3	Chananaeōs ab oriente et occidente, et Amorraeōs et Hettaeōs et Pherezaeōs et Iebūsaeōs montānōs et Hevaeōs sub Hermōne in regiōne Masphae.
+JOS 11:4	Hī cum omnibus suīs cōpiīs harēnā lītoreā numerōsiōribus, cumque equōrum curruumque multitūdine nōn mediocrī, domō ēgressī sunt.
+JOS 11:5	Collātīsque vīribus omnēs illī rēgēs castra simul fēcērunt apud aquās Merōmiās, ut cum Isrāēlītīs proeliō dēcertārent.
+JOS 11:6	Tum Iosuam Iova monuit nē illōs formīdāret; sēsē enim postrīdiē eā hōrā effectūrum esse ut omnēs ab Isrāēlītīs interficerentur, utque Iosua, cōnfossīs equīs illōrum, currūs ignī cremāret.
+JOS 11:7	Itaque Iosua illōs cum omnibus cōpiīs ad aquās Merōmiās imparātōs aggreditur et, Iovā eōs Isrāēlītīs vincendōs trādente, fundit.
+JOS 11:8	Et ad Sīdōnem maiōrem et ad aquārum incendia et ad convallem Masphae ad orientem persecūtus, ad interneciōnem concīdit eīsque fēcit sīcut eī Iova praedīxerat.
+JOS 11:9	Nam eōrum et equōs cōnfōdit et currūs ignī cremāvit.
+JOS 11:10	Eōdemque tempore reversus, Hasōr cēpit eiusque rēgem ferrō interēmit, quod quidem Hasōr fuerat anteā omnium rēgnōrum illōrum caput.
+JOS 11:11	Hoc, omnibus incolīs ferrō trucīdātīs et ad interneciōnem perversīs, ignī cremāvit.
+JOS 11:12	Omniaque rēgum illōrum oppida ipsōsque rēgēs omnēs cēpit et ferrō ā stirpe dēlēvit, sīcutī Iovae servus Mōsēs praecēperat.
+JOS 11:13	Cēterum oppidōrum quae in integrō mānsērunt nūllum combussērunt Isrāēlītae, praeter ūnum Hasōr ā Iosuā combustum.
+JOS 11:14	Omnem autem oppidōrum illōrum praedam et pecudēs dīripuērunt, omnibus tamen hominibus ferrō stirpitus et ad interneciōnem perēmptīs.
+JOS 11:15	Atque ita quae et Iova Mōsī suō et porrō Mōsēs Iosuae praecēperat, ea omnia Iosua, nūllā omnīnō rē omissā, exsecūtus est.
+JOS 11:16	Cēpitque tōtam illam regiōnem montānam et merīdiānam et Gosenem et campestria et plāna Isrāēlisque montem et eius campestria,
+JOS 11:17	ā monte glabrō, quā in Sēir ascenditur, ad Baalgadum in Libanī valle sub Hermōne monte positum; et eōrum rēgēs omnēs captōs, bellō cum eīs diū gestō, necāvit.
+JOS 11:18	Neque fuit ūlla cīvitās quae pācem cum Isrāēlītīs faceret, praeter Hevaeōs Gabaōnītās.
+JOS 11:19	Itaque omnia armīs expugnārunt, ita nīmīrum volente Iovā ut obstinātīs animīs bellō Isrāēlītīs occurrerent,
+JOS 11:20	quō ēverterentur et citrā ūllam misericordiam perderentur, quemadmodum Mōsī Iova praecēperat.
+JOS 11:21	Per ea tempora aggressus Iosua Enaquīnōs, eōs ex montānīs, ex Hebrōne, ex Dabire, ex Anabō et ex omnibus Iūdaeōrum et Isrāēlītārum montānīs excīdit
+JOS 11:22	et cum suīs oppidīs ita ēvertit, ut in Isrāēlītārum terrā nūllī superessent Enaquīnī, praeterquam Gāzae, Gethae et Azōtī.
+JOS 11:23	Captamque omnem terram (quemadmodum Mōsī Iova praecēperat) Isrāēlītīs in classēs tribuum dīvīsīs, terrā ā bellō quiētā, distribuit possidendam.
+JOS 12:1	Rēgēs autem quōrum fīnēs Isrāēlītae, eīs superātīs, trāns Iordānem occupārunt ad ortum sōlis, ab Arnōne fluviō ad montem Hermōnem omnemque orientālem plānitiem, fuērunt hī:
+JOS 12:2	Sēhōn Amorraeōrum rēx, Hesebōnis incola, quī imperiō tenēbat ab Aroēre ad rīpam Arnōnis fluviī positō, ea quae mediō fluviō continēbantur dīmidiamque Galaadītidem usque ad Iabbocum fluvium, Ammōnītārum terminum,
+JOS 12:3	tum plānitiem ad lacum Cenerethum ad orientem et ad plānum lacum, hoc est, lacum salsum, ad orientem versus Bethiesimōtha, et ā merīdiē quā sē Phasga prōtendit.
+JOS 12:4	Tum fīnēs Ōgī Basanae rēgis dē gigantum reliquiīs, quī Astarōtha et Edreim incolēbat,
+JOS 12:5	imperium habēns in montem Hermōnem, in Salecham, in tōtam Basanam, ad fīnēs Gessūraeōs et Maachathaeōs inque dīmidiam Galaadītidem, quā terminus erat Sēhōnis Hesebōniī rēgis.
+JOS 12:6	Illōs Deī servus Mōsēs et Isrāēlītae dēbellārant; eamque terram Rūbēnītīs, Gadīnīs et dīmidiae tribuī Manassis possidendam Mōsēs tribuerat.
+JOS 12:7	Sequuntur rēgēs quōrum terram Iosua cum Isrāēlītīs dēbellāvit cis Iordānem ad occidentem, ā Baalgadō per Libanī vallem ad montem glabrum, quā Sēir ascenditur, eiusque possessiōnem Isrāēlītārum tribubus in classēs dīvīsīs dedit,
+JOS 12:8	quae terra est partim montāna, partim dēmissa, partim plāna, partim clīvōsa, partim silvestris, partim merīdiāna, Hettaeōrum, Amorraeōrum, Chananaeōrum, Pherezaeōrum, Hevaeōrum et Iebūsaeōrum.
+JOS 12:9	Sunt igitur hī rēgēs: rēx Hierichūntis, rēx Hais, quae est ad latus Bēthēlis,
+JOS 12:10	rēx Hierosolymae, rēx Hebrōnis,
+JOS 12:11	rēx Ierimothius, rēx Lachis,
+JOS 12:12	rēx Eglōnis, rēx Gazeris,
+JOS 12:13	rēx Dabiris, rēx Gaderis,
+JOS 12:14	rēx Hormae, rēx Aradī,
+JOS 12:15	rēx Lebnae, rēx Adullamī,
+JOS 12:16	rēx Macēdae, rēx Bēthēlis,
+JOS 12:17	rēx Taphūae, rēx Hephris,
+JOS 12:18	rēx Aphecī, rēx Lasarōnis,
+JOS 12:19	rēx Madōnis, rēx Hasōris,
+JOS 12:20	rēx Semerōmerōnis, rēx Axaphī,
+JOS 12:21	rēx Thanachī, rēx Mageddōnis,
+JOS 12:22	rēx Cadis, rēx Iachanamae in Carmēlō,
+JOS 12:23	rēx Dōris in tractū Dōriō, rēx Goiōrum in Galgalīs,
+JOS 12:24	et rēx Thersae. Quōrum rēgum summa est ūnus et trīgintā.
+JOS 13:1	Cum autem Iosua iam aetāte prōvectā cōnsenuisset, Iova cum eō ita locūtus est: “Tū quidem iam aetāte prōgressā et senex es, et tamen permulta terra superest adhūc occupanda:
+JOS 13:2	nempe omnēs Palaestīnōrum prōvinciae omnisque Gessūraea ā Sihore contrā Aegyptum positō
+JOS 13:3	usque ad fīnēs Accarōnis in septentriōnēs, quae in Chananaeā habentur, quīnque Palaestīnōrum praefectūrae, Gāzaea, Azōtēnsis, Ascalōnēnsis, Gethēnsis, Accarōnēnsis et Hevaeēnsis;
+JOS 13:4	ā merīdiē omnis terra Chananaea et Sīdōnius recessus ab Aphece ad fīnēs Amorraeōrum;
+JOS 13:5	tum terra Giblaea tōtusque Libanus ad orientem, ā Baalgadō, sub monte Hermōne, adusque Hēmatham,
+JOS 13:6	omnēs montānī ā Libanō ad aquārum incendia, omnēs Sīdōniī, quōs ego Isrāēlītīs exterminābō.
+JOS 13:7	“Tū modo eius terrae hērēditātem sortīre Isrāēlītīs, ut ego tibi praecēpī, eamque dīvide novem tribubus et dīmidiae tribuī Manassis.”
+JOS 13:8	Cum cuius alterā dīmidiā Rūbēnītae et Gadīnī hērēditātem crēvērunt, ut est eīs ā Iovae servō Mōse tribūta, trāns Iordānem ad orientem,
+JOS 13:9	vidēlicet ab Aroēre ad Arnōnis fluviī rīpam positō, oppidum ipsum in mediō fluviō situm tōtumque campum Mēdabae ad Dibōnem
+JOS 13:10	et omnia oppida Sēhōnis Amorraeōrum rēgis, quī Hesebōne rēgnāverat, ad cōnfīnia Ammōnītārum.
+JOS 13:11	Tum Galaadītidem et Gessūraeōs Maachathaeōsque fīnēs tōtumque montem Hermōnem et ūniversam Basanam usque ad Salecham,
+JOS 13:12	ūniversum rēgnum Ōgī in Basanā, quī Astarōthīs et Edrei rēgnāverat, ex gigantum reliquiīs superstes.
+JOS 13:13	Hās nātiōnēs dēvictās Mōsēs extermināvit, Gessūraeīs Maachathaeīsque ab Isrāēlītīs nōn exterminātīs, quippe quōs inter adhūc incolunt.
+JOS 13:14	Cēterum Lēvīticae tribuī hērēditātem nōn dedit, quod eī Iovae Deī Isrāēlītārum rēs dīvīna hērēditās est, quemadmodum eī prōmīsit.
+JOS 13:15	At Rūbēnītārum tribuī dedit prō suā cuique gentīlitāte.
+JOS 13:16	Quōrum fīnēs sunt ab Aroēre ad rīpam Arnōnis fluviī positō, oppidum ipsum in mediō situm fluviō tōtusque campus Mēdabānus,
+JOS 13:17	Hesebōn eiusque mūnicipia omnia in campō sita, Dibōn et Bamōthbaal, Bethbaal, Meōn,
+JOS 13:18	Iasa, Cedēmōtha, Mephaatha,
+JOS 13:19	Cariathaimum, Sabama, Sarathasar in monte vallis,
+JOS 13:20	Bethphogōr, Phasgae clīvus et Bethiesimōtha,
+JOS 13:21	omniaque oppida campestria et tōtum rēgnum Sēhōnis Amorraeī rēgis, quī Hesebōne rēgnāvit, quem Mōsēs occīdit, prīncipēsque Madianītārum Ēvim, Recemum, Sūrem, Hūrem et Rebam, Sēhōnis satrapās incolās.
+JOS 13:22	Balaamum quoque Beōris fīlium, dīvīnum, Isrāēlītae in cēterōrum strāge ferrō trucīdārunt.
+JOS 13:23	Igitur Rūbēnītārum terminus fuit Iordānis. Atque hī quidem fīnēs sunt Rūbēnītārum hērēditās, prō ratiōne gentīlitātum dīvīsīs oppidīs eōrumque pāgīs.
+JOS 13:24	Gadīnōrum quoque tribuī distribuit Mōsēs hērēditātem in gentīlitātēs.
+JOS 13:25	Eōrumque fīnēs sunt Iazēr omniaque oppida Galaadītica et dīmidia terra Ammōnītārum, ad Aroēr positum contrā Rabbam;
+JOS 13:26	tum ab Hesebōne ad Ramōtha, Maspham et Betonim, tum ā Mahanaimō ad fīnēs Dabiris,
+JOS 13:27	tum in valle Betharama et Bethnemra, Sochōtha et Saphon, reliquum rēgnī Sēhōnis rēgis Hesebōniī, et Iordānis fīnitima ad extrēmum Cenerethī lacūs trāns Iordānem ad orientem.
+JOS 13:28	Haec est Gadīnōrum hērēditās, prō ratiōne gentīlitātum oppidīs eōrumque mūnicipiīs distribūtīs.
+JOS 13:29	Dīmidiae autem tribuī Manassis hērēditātem ita dedit Mōsēs, ut eōrum fīnēs sint in gentīlitātēs distribūtī,
+JOS 13:30	ā Mahanaimō quidquid rēgnī Ōgī Basanae rēgis est, Basana omnēsque vīcī Iairis in Basanā sitī, oppida sexāgintā.
+JOS 13:31	Dīmidium autem Galaadītidis et Astarōtha et Edreim, oppida rēgnī Ōgī in Basanā, tribuit dīmidiae partī posterōrum Machiris Manassis fīliī, prō ratiōne cognātiōnum eōrum.
+JOS 13:32	Haec sunt quae Mōsēs in hērēditātem dīvīsit in campō Mōabīticō, trāns Iordānem Hierichūntium ad orientem.
+JOS 13:33	Nam Lēvīticae quidem tribuī nōn dedit hērēditātem, cum sit eīs Isrāēlītārum Deus hērēditās, sīcut eīs prōmīsit.
+JOS 14:1	Sequitur dē eīs quae Isrāēlītae hērēditāte sorte tenuērunt in Chananaeā, dīvīsōribus Eleazarō pontifice et Iosuā Nunis fīliō et prīncipibus familiārum Isrāēlīticārum tribuum,
+JOS 14:2	quemadmodum Iova per Mōsem darī praecēperat novem tribubus et dīmidiae tribuī.
+JOS 14:3	Reliquīs enim duābus tribubus et dīmidiae hērēditātem dederat Mōsēs trāns Iordānem, Lēvītīs nūllā inter illōs hērēditāte datā.
+JOS 14:4	Nam Iōsēpheī, quae duae tribūs erant, Manassēnsis et Ephraimīna, nūllam partem Lēvītīs in suā regiōne dedērunt, praeterquam oppida ad habitandum cum suīs pōmēriīs, ad eōrum pecora atque facultātēs.
+JOS 14:5	Igitur quemadmodum Mōsī Iova praecēperat, ita Isrāēlītae fēcērunt in dīvidendā terrā.
+JOS 14:6	Et Iūdā quidem prōgnātī Iosuam in Galgalīs convēnērunt, cumque eō Calebus Iephonis fīlius Cenezaeus ita locūtus est: “Tū scīs quid Iova Mōsī dīvīnō dē mē et dē tē mandāverit in Cadēsbarnēā.
+JOS 14:7	Ego nātus annōs quadrāgintā ā Iovae servō Mōse missus sum ā Cadēsbarnēā explōrātum regiōnem, eīque negōtium retulī ut sentiēbam.
+JOS 14:8	Meīsque agnātīs, quī mēcum profectī fuerant, populī animōs mollientibus, meum tamen officium Iovae Deō meō praestitī.
+JOS 14:9	Eamque ob rem Mōsēs eō diē iūrāvit eam terram, per quam ego meīs pedibus ingressus fueram, meam fore hērēditātem meōrumque nātōrum in perpetuum, quod officiō meō ergā Iovam Deum suum fūnctus essem.
+JOS 14:10	“Itaque Iova mē, sīcutī prōmīserat, cōnservāvit, ut vidēs, per hōsce quadrāgintā quīnque annōs, ex quō Iova Mōsī hanc rem dēmōnstrāvit, quibus annīs in dēsertīs versātī sunt Isrāēlītae.
+JOS 14:11	Et nunc scītō mē hodiē annōs nātum octōgintā quīnque, tam fortem esse tamen quam tum eram, cum mē mīsit Mōsēs, nec aliās tum fuisse meās vīrēs quam nunc sunt, seu pugnandum seu quō eundum sit.
+JOS 14:12	Quamobrem dā mihi montem illum dē quō tum Iova locūtus est, in quō tū ipse tum Enaquīnōs esse audīvistī magnaque et mūnīta oppida, sī forte eōs secundō Iovā possum extermināre, ut ipse Iova pollicitus est.”
+JOS 14:13	Tum Iosua Calebum Iephonis fīlium faustīs ōminibus prōsecūtus, Hebrōnem eī dedit in hērēditātem.
+JOS 14:14	Ita cessit Hebrōn Calebō Iephonis fīliō Cenezaeō in hērēditātem ad hunc usque diem, quoniam suum Iovae Isrāēlītārum Deō praestiterat officium.
+JOS 14:15	Fuerat autem anteā nōmen Hebrōnis Cariatharba, ab Arbā homine Enaquīnōrum maximō sīc dicta. Ita ā bellō requiēvit ea regiō.
+JOS 15:1	Tribūs autem Iūdaicae sors, ducta per gentīlitātēs, pertinet ad cōnfīnia Idūmaeōrum in Sinem sōlitūdinem, in merīdiem, ab extrēmō austrālī.
+JOS 15:2	Patetque terminus eius merīdiānus ab extrēmō salsī lacūs, ā sinū in merīdiem versō, porrigiturque in merīdiem ad clīvum scorpiōnum et pertingit ad Sinem.
+JOS 15:3	Ā merīdiē autem ascendit ad Cadēsbarnēam; hinc ad Hesrōnem prōgressus et ēvectus in Adar, Carcaam circuit,
+JOS 15:4	et ad Asmōnem perductus, exit in flūmen Aegyptium atque ita in mare dēsinit. Et hic quidem est eōrum terminus merīdiānus.
+JOS 15:5	Orientālis autem terminus est salsus lacus ad extrēmum Iordānem.
+JOS 15:6	Septentriōnālis vērō ā sinū, ab extrēmō Iordāne, ēvehitur in Bethaglam; inde ā septentriōne prōductus ad Betharabam, ascendit ad saxum Bohenis Rūbēnis fīliī.
+JOS 15:7	Inde in Dabir ēlātus ā valle Achōris, in septentriōnēs spectat ad Galgala, posita contrā clīvum Adummim ā merīdiē fluviī; inde ad aquam Ensemis prōtentus, dēsinit in Enrōgēl.
+JOS 15:8	Deinde per vallem fīliī Hennomī ēvectus ā merīdiē ad latus Iebūsis (quae eadem Hierosolyma est) effertur in iugum montis positī ē regiōne vallis Hennomī, ad occidentem, quī est ad extrēmum vallis gigantum ad septentriōnēs.
+JOS 15:9	Ab illīus montis vertice circumflectitur ad fontem aquae Nephtōae exitque in oppida montis Ephrōnis; inde flectitur ad Baalam, quae eadem est Cariathiarimum.
+JOS 15:10	Ā Baalā curvātur in occidentem ad montem Sēir, porrēctusque ad latus montis Iarimī ā septentriōne, quī īdem Cesalōn, et inde dēlātus in Bethsemen, prōtenditur ad Thamnam.
+JOS 15:11	Inde prōgressus ad latus Accarōnis in septentriōnēs, flectitur ad Sechrōnem; prōductusque ad montem Baalae, exit in Iabneel atque ita dēsinit in mare.
+JOS 15:12	Ab occidente terminātur ipsō marī. Atque hīs undique fīnibus continentur Iūdae posterī, in gentīlitātēs dīvīsī.
+JOS 15:13	Calebō autem Iephonis fīliō pars assignāta est inter Iūdaeōs ex Iovae ad Iosuam mandātō, scīlicet Cariatharba, quae ab Arbā Enaquī patre sīc est appellāta; eademque est Hebrōn.
+JOS 15:14	Inde expulit Calebus trēs Enaquī fīliōs, Sesaim, Achimanem et Tholmaim, Enaquō prōgnātōs.
+JOS 15:15	Hinc adortus incolās Dabiris, cuius anteā nōmen fuerat Cariathsepher,
+JOS 15:16	Axam fīliam suam prōmīsit in mātrimōnium eī quī Cariathsepher superāsset cēpissetque.
+JOS 15:17	Id cēpit Othoniēl Cenezī frātris Calebī fīlius, atque ita illīus fīliam Axam in mātrimōnium dūxit.
+JOS 15:18	Haec inter eundum (cum ā marītō impetrāsset ut ā patre suō agrum peteret) gemēbat ex asinō et, ā Calebō interrogāta quid habēret, ita respondit:
+JOS 15:19	“Hoc mihi concēde beneficium, ut, quī mihi aestuōsam terram dedistī, etiam aquātiōnem dēs.” Itaque ille eī et superiōrem et īnferiōrem aquātiōnem dedit.
+JOS 15:20	Et haec quidem est hērēditās tribūs Iūdaeōrum in gentīlitātēs distribūta.
+JOS 15:21	Quōrum extrēma oppida sunt merīdiāna, Idūmaeīs fīnitima: Cabseēl, Eder, Iagur,
+JOS 15:22	Cina, Dimōna, Adada,
+JOS 15:23	Cedes, Hasōr, Iethnan,
+JOS 15:24	Ziph, Telem, Baloth,
+JOS 15:25	Hasōrhadata, Cariōthesrōn, quae aliās Hasōr,
+JOS 15:26	Aman, Sama, Mōlada,
+JOS 15:27	Hasergadda, Hassemon, Bethphelet,
+JOS 15:28	Hazersūal, Bērsaba, Baziothia,
+JOS 15:29	Baala, Iiim, Ezem,
+JOS 15:30	Eltōlad, Chesil, Horma,
+JOS 15:31	Siceleg, Medemena, Sesenna,
+JOS 15:32	Lebaoth, Selin, Ain et Remmōn. Quōrum omnium oppidōrum summa est ūndētrīgintā cum eōrum pāgīs.
+JOS 15:33	In dēpressīs autem locīs Estaol, Saraa, Asena,
+JOS 15:34	Zanōa, Ēngannim, Taphūa, Ēname,
+JOS 15:35	Ierimoth, Adullam, Sōchō, Azēca,
+JOS 15:36	Saraim, Adithaim, Gedēra et Gederothaim, oppida quattuordecim cum suīs pāgīs.
+JOS 15:37	Sānam, Hadassa, Magdalgad,
+JOS 15:38	Delean, Maspha, Iecthēl,
+JOS 15:39	Lachis, Baschat, Eglōn,
+JOS 15:40	Chabbon, Leheman, Cethlis,
+JOS 15:41	Gedērōth, Bēthdagōn, Naama et Macēda, oppida sēdecim cum suīs pāgīs.
+JOS 15:42	Lebna, Ether, Asan,
+JOS 15:43	Iephta, Esna, Nezib,
+JOS 15:44	Ceila, Axib et Maresa, quae sunt oppida novem cum suīs pāgīs.
+JOS 15:45	Accarōn cum suīs mūnicipiīs et pāgīs.
+JOS 15:46	Ab Accarōne in mare omnia quae vergunt ad Azōtum, et eōrum pāgī.
+JOS 15:47	Azōtus cum suīs mūnicipiīs atque pāgīs. Gāza cum suīs vīcīs atque pāgīs, ad fluvium Aegyptī et mare quā patent fīnēs.
+JOS 15:48	In montānīs autem Samir, Iattir, Sōchō,
+JOS 15:49	Danna, Cariathsenna, sīve Dabir,
+JOS 15:50	Anab, Estemo, Anim,
+JOS 15:51	Gosen, Holon et Gilō, quae sunt oppida ūndecim, praeter eōrum pāgōs.
+JOS 15:52	Arab, Dūma, Esaan,
+JOS 15:53	Ianum, Bethtaphūa, Apheca,
+JOS 15:54	Humta, Cariatharba, quae est Hebrōn, et Sior, oppida novem cum suīs pāgīs.
+JOS 15:55	Maōn, Carmēl, Ziph, Iota,
+JOS 15:56	Iezrael, Iucadam, Zanōa,
+JOS 15:57	Cain, Gabaa et Thamna, oppida decem et eōrum pāgī.
+JOS 15:58	Halhūl, Bethsūr, Gedōr,
+JOS 15:59	Mareth, Bethanol et Eltecon, oppida sex cum suīs pāgīs.
+JOS 15:60	Cariahbaal, quae eadem est Cariathiarimum, et Rabba, oppida duo cum suīs pāgīs.
+JOS 15:61	In silvīs Betharaba, Meddin, Sachacha,
+JOS 15:62	Nebsan, oppidum salis, et Engaddi, oppida sex cum suīs pāgīs.
+JOS 15:63	Sed Iebūsaeōs Hierosolymae incolās nōn potuērunt Iūdaeī expellere; itaque habitant Iebūsaeī Hierosolymīs inter Iūdaeōs ad hunc usque diem.
+JOS 16:1	Iōsēphidīs autem sors obtigit ā Iordāne Hierichūntiō, apud aquās Hierichūntiās, ab oriente sōlitūdō, quae ab Hierichūnte per montem effertur ad Bēthēl.
+JOS 16:2	Inde ad Lūzam ēvādit sors, prōgressaque ad cōnfīnia Arciatarōthōrum,
+JOS 16:3	dēvergit in occidentem ad cōnfīnia Iephletī, usque ad cōnfīnia Bethōrōnis īnferiōris et ad Gazer, atque ita marī terminātur.
+JOS 16:4	Crēvērunt autem hērēditātem Iōsēphō prōgnātī Manassēnsēs et Ephraimītae.
+JOS 16:5	Ac Ephraimītārum quidem hērēditātis per gentīlitātēs ductae fīnēs sunt ab oriente, Atarōthaddar, ad Bethōrōnem superiōrem,
+JOS 16:6	patentque in occidentem ad Machmetam ā septentriōne, circumductīque orientem versus ad Tanathsiluntem; inde ab oriente prōtenduntur ad Ianōam.
+JOS 16:7	Ā Ianōā ad Atharōtha et Naaratham dēvexī, pertinent ad Hierichūntem et in Iordānem dēsinunt.
+JOS 16:8	Ā Taphūā in occidentem perveniunt ad flūmen Canam, dēsinunt in mare. Atque haec quidem est hērēditās tribūs Ephraimītārum, ducta per gentīlitātēs.
+JOS 16:9	Habent praetereā Ephraimītae oppida sēparātim inter Manassēnsium patrimōnium, eaque omnia cum suīs pāgīs.
+JOS 16:10	Quamquam Gazerēnsēs Chananaeōs nōn ēiēcērunt, habitantque adhūc Chananaeī inter Ephraimītās, sed tribūtāriī.
+JOS 17:1	Porrō ex sorte tribūs Manassis, quī prīmōgenitus fuit Iōsēphī, Machiris posterī Manassis prīmōgenitī, Galaadī patris, quī Machir vir fuit bellicōsus, Galaadītidem Basanamque tenuērunt.
+JOS 17:2	Cēterī Manasse prōgnātī generātim tenuērunt, Abiezere, Helecō, Esriēle, Sechemō, Hephre, Semidā nātī, quī fuērunt fīliī Manassis Iōsēphī fīliī, marēs, totidem gentīlitātum conditōrēs.
+JOS 17:3	Nam Salphaadus quidem Hephris fīlius, Galaadī nepōs, Machiris pronepōs, Manassis trinepōs, fīliōs nōn habuit, sed fīliās, quārum nōmina sunt Maala, Noa, Hegla, Melcha et Thersa.
+JOS 17:4	Hae Eleazarum pontificem Iosuamque Nunis fīlium et magistrātūs convēnērunt eīsque dēmōnstrārunt Iovam Mōsī mandāsse ut sibi hērēditās inter suōs agnātōs darētur. Itaque eīs hērēditās inter agnātōs paternōs ex Iovae mandātō data est.
+JOS 17:5	Acciditque Manassēnsium partēs esse decem praeter Galaadītidem et Basanam, trāns Iordānem sitās.
+JOS 17:6	Nam Manassis nātae hērēditātem inter eius nātōs crēvērunt, reliquīs Manasse prōgnātīs Galaadītidem sortītīs.
+JOS 17:7	Igitur Manassēnsium fīnēs ab Asēre ad Machmetam positam ante Sichemam patent ad dextram ad Entaphūae incolās.
+JOS 17:8	Cuius Taphūae terra est Manassēnsium, Ephraimītīs fīnitima.
+JOS 17:9	Hinc ad Canam fluvium dēclīvēs in austrum patent ad fluvium illōrum oppidōrum Ephraimītārum, Manassēnsibus oppidīs interiectōrum; patentque Manassēnsium fīnēs ā septentriōnibus ad fluvium et dēsinunt in mare;
+JOS 17:10	suntque Ephraimītae merīdiānī, Manassēnsēs autem septentriōnālēs, et marī fīniuntur, Asēriānīs ā septentriōne, Issachariānīs ab oriente coniūnctī.
+JOS 17:11	Et habent Manassēnsēs in Issachariānīs et Asēriānīs Bethsanem et Ieblaamam cum eārum mūnicipiīs, necnōn Dōriōs, Endōriōs, Thanachēnsēs et Mageddōnēnsēs, trēs tractūs cum suīs quemque mūnicipiīs.
+JOS 17:12	Quamquam haec oppida dēpopulārī nōn potuēre Manassēnsēs, ausīque sunt Chananaeī eam terram incolere.
+JOS 17:13	Tametsī victōrēs Isrāēlītae Chananaeōs tribūtāriōs redēgērunt, sed eōs nōn exterminārunt.
+JOS 17:14	Iōsēphidae autem cum Iosuā expostulārunt, quod eīs ūnīus sortis hērēditātem et partem dedisset, cum tam multī essent et ā Iovā tantopere fēcundātī.
+JOS 17:15	Quibus Iosua respondit ut, sī tam multī erant, ascenderent in silvam et illīc sēdem sibi quaererent in terrā Pherezaeōrum et gigantum, sīquidem angustior eīs esset mōns Ephraimīticus.
+JOS 17:16	Tum illī: “Nōn satis erit nōbīs mōns,” inquiunt, “et omnēs Chananaeī, quī vallem incolunt quīque sunt Bethsane et in eius mūnicipiīs inque valle Iezraelis, currūs habent ferreōs.”
+JOS 17:17	Et Iosua: “Sī tot tantāque potentiā estis,” inquit Iōsēphī posterōs, id est Ephraimītās et Manassēnsēs, alloquēns, “nōn ūnam sortem habēbitis;
+JOS 17:18	quīn montem adeptī succīsāque silvā, quae in eō est, fīnēs vestrōs prōpāgābitis eō acquīsītō, sī modo Chananaeōs istōs extermināveritis, quī et currūs ferreōs et tantum rōbur habent.”
+JOS 18:1	Cum autem ūniversa Isrāēlītārum multitūdō Siluntem convēnisset et ibi, subāctā ab eīs terrā, ōrāculī tabernāculum cōnstituisset,
+JOS 18:2	cum superessent Isrāēlītārum tribūs septem, quae hērēditātem sortītae nōn erant, Iosua cum Isrāēlītīs ita locūtus est:
+JOS 18:3	“Quousque neglegētis invādere in possessiōnem terrae, vōbīs ā Iovā maiōrum vestrōrum Deō datae?
+JOS 18:4	Dēligite trēs hominēs ex singulīs tribubus, quōs ego mittam ad obeundam terram; quī cum eam ad ratiōnem hērēditātum dēscrīpserint, ad mē redeant,
+JOS 18:5	eā in septem partēs dīvīsā, Iūdaeīs intereā suōs ad merīdiem fīnēs tenentibus, itemque Iōsēphī posterīs ad septentriōnēs.
+JOS 18:6	Vōs igitur dēscrībite terram in septem partēs et mihi hūc referte; ego vōbīs hīc cōram Iovā Deō nostrō sortēs dūcam.
+JOS 18:7	Nam Lēvītae quidem inter vōs partem nōn habent, quoniam Iovae sacerdōtium eōrum est patrimōnium. Gadīnī autem et Rūbēnēnsēs dīmidiaque tribus Manassis hērēditātem crēvērunt trāns Iordānem ad orientem, eīs ā Iovae servō Mōse datam.”
+JOS 18:8	Tum hominēs profectī sunt, cum quidem Iosua eīs in mandātīs dedisset ut, perlūstrātā terrā dēscrīptāque, ad sē reverterentur; sēsē eīs ibi sortēs cōram Iovā apud Siluntem iactūrum.
+JOS 18:9	Igitur profectī hominēs terram peragrāvērunt; eāque oppidātim in scidā in septem partēs dēscrīptā, ad Iosuam in castra ad Siluntem reversī sunt.
+JOS 18:10	Ibi Iosua, iactīs apud Iovam sortibus, terram Isrāēlītīs prō suā cuique classe dīvīsit.
+JOS 18:11	Et Beniamītārum quidem tribuī, ductā per gentīlitātēs sorte, fīnēs obtigērunt inter Iūdaeōs et Iōsēpheōs.
+JOS 18:12	Quī fīnēs ā latere septentriōnālī ā Iordāne ēvehuntur ad Hierichūntis latus septentriōnāle, et inde in montem ad occidentem ēvectī, in dēserta Bethavenis dēsinunt.
+JOS 18:13	Illinc profectī ad Lūzae sīve Bēthēlis latus merīdiānum, dēferuntur in Atarōthadar, ad montem quī īnferiōrī Bethōrōnī est ā merīdiē.
+JOS 18:14	Hinc curvātī et circumflexī ad maris latus merīdiānum, ā monte quī Bethōrōnī ā merīdiē obiacet, dēsinunt in Cariathbaal, id est Cariathiarimum, quod oppidum est Iūdaicum. Atque hoc est latus occidentāle.
+JOS 18:15	Merīdiānum autem ab extrēmō Cariathiarimī patet ad mare et ad fontem aquārum Nephtōae pertinet.
+JOS 18:16	Illinc dēlātum ad montis extrēmum quī obiacet vallī fīliī Hennomī, in valle gigantum positus ad septentriōnēs, dēvergit in vallem Hennomī ad merīdiānum latus Iebūsis, dēclīnatque ad Enrōgēl.
+JOS 18:17	Ā septentriōne porrigitur ad Ensemen, exitque ad Gelilōtha secundum clīvum Adummim posita et ad saxum Bohenis Rūbēnis fīliī dēfertur.
+JOS 18:18	Hinc prōgressum ad latus positum in fronte septentriōnālis campī, dēvehitur in campum; prōgressumque ad septentriōnāle Bethaglae latus,
+JOS 18:19	terminātur sinū lacūs salsī ad septentriōnēs, ad merīdiānum Iordānis caput. Atque hic est terminus merīdiānus.
+JOS 18:20	Ab oriente autem Iordāne continentur. Haec est Beniamītārum ducta per gentīlitātēs hērēditās, suīs undique terminīs circumscrīpta.
+JOS 18:21	Sunt autem Beniamīticae tribūs in gentīlitātēs distribūtae oppida: Hierichō, Bethagla, vallis Casis,
+JOS 18:22	Betharaba, Samaraim, Bēthēl,
+JOS 18:23	Avim, Para, Ophra,
+JOS 18:24	Cepharammonai, Ophni et Gaba, quae sunt oppida duodecim, praeter eōrum pāgōs.
+JOS 18:25	Gabaōn, Rama, Bērōtha,
+JOS 18:26	Maspha, Caphira, Mōsa,
+JOS 18:27	Recem, Iarephel, Tharela,
+JOS 18:28	Sēla, Eleph, Iebūsi, aliās Hierosolyma, Gabaatha et Cariathaim, quae sunt quattuordecim cum suīs pāgīs. Haec est Beniamītārum ducta per gentīlitātēs hērēditās.
+JOS 19:1	Secunda sors obtigit Simeōniōrum tribuī, ducta per cognātiōnēs, quibus hērēditās accidit inter Iūdaeōrum hērēditātem, in quā haec īnsunt:
+JOS 19:2	Bērsaba, Saba, Mōlada,
+JOS 19:3	Hazersūal, Bala, Ezem,
+JOS 19:4	Eltōlad, Bethūl, Horma,
+JOS 19:5	Siceleg, Bethmarcabōth, Hasersūsa,
+JOS 19:6	Bethlebaoth et Sarohen, oppida trēdecim cum suīs pāgīs.
+JOS 19:7	Ain, Remmōn, Athar et Asan, oppida quattuor cum suīs pāgīs.
+JOS 19:8	Omnēsque pāgī hīs oppidīs undique fīnitimī, usque ad Baalath Beerramath in merīdiem.
+JOS 19:9	Atque haec est tribūs Simeōniōrum ductae per gentīlitātēs hērēditās, eaque in fīnibus Iūdaeōrum comprehēnsa.
+JOS 19:10	Nam Simeōniī inter Iūdaeōrum possessiōnem (quam illī ampliōrem quam prō suō captū sortītī erant) possessiōnem tenuērunt.
+JOS 19:11	Tertia sors obtigit Zabūlōniīs in cognātiōnēs, quōrum possessiōnis fīnēs patent ad Sarid. Inde ad mare et ad Marealam ēvectī, pertinent ad Debaseth et ad fluvium quī Iecanam praeterfluit.
+JOS 19:12	Ā Saride in ortum sōlis reflexī, in cōnfīnia Cheselethabōris, exeunt ad Dabereth, et in Iaphiam ēlātī;
+JOS 19:13	indeque orientem versus ad Gethepher, Ittam et Casin prōductī, pertingunt ad Remmōnem, Methoar et Neam.
+JOS 19:14	Atque ā septentriōnibus ad Nathōnem circumductī, Iephthahēlis valle fīniuntur.
+JOS 19:15	In quibus sunt et Cateth, Nahalōl, Semerōn, Idala et Bethlehema, oppida duodecim cum suīs pāgīs.
+JOS 19:16	Haec est Zabūlōniōrum generātim distribūta possessiō: haec oppida eōrumque pāgī.
+JOS 19:17	Issachariānīs quārta sors accidit, ducta per cognātiōnēs.
+JOS 19:18	Quōrum fīnēs sunt Iezrael, Casalōth, Sūnam,
+JOS 19:19	Hapharaim, Seōn, Anaharath,
+JOS 19:20	Rabbith, Cesiōn, Abes,
+JOS 19:21	Rameth, Ēngannim, Ēnhadda et Bēthpheses.
+JOS 19:22	Pertingunt autem ad Thabōr, Sehesimam et Bethsemen, et in Iordānem dēsinunt, oppida sēdecim cum suīs pāgīs.
+JOS 19:23	Haec est tribūs Issachariānōrum per cognātiōnēs distribūta hērēditās, oppida eōrumque pāgī.
+JOS 19:24	Quīnta sors obvēnit tribuī Asēriānōrum in cognātiōnēs dīvīsae.
+JOS 19:25	Quōrum fīnēs sunt Helcath, Chali, Beten, Axaph,
+JOS 19:26	Elmelech, Amaad, Messal; pertingunt ad Carmēlum in occidentem et ad Sihor Labanath.
+JOS 19:27	Inde versus ortum sōlis ad Bēthdagōnem reversī, pertinent ad Zabūlōniōs et ad vallem Iephthahēlis in septentriōnēs, in Bethemec et Nehiēl, et in Cabul exeunt ad sinistram,
+JOS 19:28	et Ebron, Rohōb, Hammōn et Cana, ad Sīdōnem maiōrem.
+JOS 19:29	Reductīque in Ramam usque ad Tyrum mūnītam urbem, reflectuntur in Hosam, dēsinuntque fīnēs in mare ā sorte Axibae,
+JOS 19:30	Ammam, Aphec et Rohōb complexī. Oppida sunt vīgintī duo, praeter eōrum pāgōs.
+JOS 19:31	Haec est Asēriānōrum tribūs generātim ducta hērēditās, oppida cum suīs pāgīs.
+JOS 19:32	Nephthalēnsibus sexta sors ēvēnit, ducta per cognātiōnēs.
+JOS 19:33	Quōrum fīnēs patent ab Heleph, ab Allone per Saanannim, Adami, Neceb et Iabnel ad Lecum; dēsinuntque in Iordānem.
+JOS 19:34	Tum in occidentem reversī ad Azanothabōr et inde perductī ad Hucuca, coniunguntur cum Zabūlōniīs ā merīdiē et Asēriānīs ab occidente et Iūdaeīs Iordāne orientālī.
+JOS 19:35	Oppida sunt mūnīta Sedim, Ser, Hemath, Reccath, Cenereth,
+JOS 19:36	Adama, Harama, Hasōr,
+JOS 19:37	Cedes, Hedrei, Enhasor,
+JOS 19:38	Iereōn, Magdael, Hōrem, Bethanath et Bethsemes, oppida ūndēvīgintī cum suīs pāgīs.
+JOS 19:39	Haec est tribūs Nephthalēnsium generātim ducta possessiō, oppida eōrumque pāgī.
+JOS 19:40	Daniae tribuī septima sors contigit per cognātiōnēs.
+JOS 19:41	Quōrum possessiōnis fīnēs sunt Saraa, Estaol, Irsemes,
+JOS 19:42	Selebim, Aialōn, Iethalō,
+JOS 19:43	Elōn, Thamnatha, Accarōn,
+JOS 19:44	Eltece, Gabathōn, Baalath,
+JOS 19:45	Iehud, Banebarac, Gethremmōn,
+JOS 19:46	Meiercōn, Raccon cum tractū in Ioppae fronte positō.
+JOS 19:47	Ēgressī autem suīs fīnibus Daniī Lesemam bellō adortī sunt, captamque et ferrō vāstātam occupāvērunt atque incoluērunt, et Lesemam Danem ā Danis suī conditōris nōmine vocārunt.
+JOS 19:48	Haec est tribūs Daniōrum in cognātiōnēs distribūta hērēditās, oppida illa eōrumque pāgī.
+JOS 19:49	Cum autem iam terram in suōs fīnēs partītī essent Isrāēlītae, Iosuae Nunis fīliō possessiōnem in mediō suārum ex Iovae praeceptō dedērunt,
+JOS 19:50	scīlicet Thamnathseram, quod oppidum in monte Ephraimīticō positum poposcit, idque aedificāvit ac incoluit.
+JOS 19:51	Hae sunt possessiōnēs quās Eleazarus pontifex et Iosua Nunis fīlius et familiārum prīncipēs Isrāēlītārum tribubus sorte dīvīsērunt apud Siluntem, cōram Iovā, prō ōrāculī tabernāculō.
+JOS 20:1	Post dīvīsam terram Iova cum Iosuā ita locūtus est:
+JOS 20:2	“Admonē Isrāēlītās ut dēligant oppida perfugiī, dē quibus vōbīscum per Mōsem locūtus sum,
+JOS 20:3	ut eō perfugiant percussōrēs, sī quis hominem errōre et imprūdenter occīderit, quibus oppidīs ad sanguinis vindicēs effugiendōs ūtāminī.
+JOS 20:4	Fugiet percussor in aliquod istōrum oppidōrum et, ad oppidī portam astāns, apud eius oppidī senātōrēs causam suam dīcet, et illī eī ad sē in oppidum receptō locum dabunt ubi apud ipsōs habitet.
+JOS 20:5	Quod sī sanguinis vindex eum persequētur, nē dēdant eī, quoniam īnscienter alterum occīderit, quem nūllō anteā prōsequēbātur odiō.
+JOS 20:6	Maneat autem in eō oppidō, dōnec causam in conciliō dīxerit, usque ad mortem pontificis quī erit temporibus illīs. Tunc reveniat domum in oppidum suum, ex quō aufūgerat.”
+JOS 20:7	Igitur ad eam rem cōnsecrārunt Cedesam in Galilaeā, in monte Nephthalēnsī, et Sichemam in monte Ephraimīticō et Cariatharbam, id est Hebrōnem, in monte Iūdaeae.
+JOS 20:8	Trāns Iordānem autem Hierichūntium ad orientem assignārunt Bosor in sōlitūdine in plānō ex tribū Rūbēnēnsī et Ramōtha in Galaadītide ex tribū Gadīnā et Gaulōnem in Basanā ex tribū Manassēnsī.
+JOS 20:9	Haec sunt oppida omnibus et Isrāēlītīs et apud eōs peregrīnantibus dēstināta ad perfugium, sī quis hominem per errōrem occīderit, nē ā vindice sanguinis indictā causā perimātur.
+JOS 21:1	Prīncipēs autem Lēvīticārum familiārum Eleazarum sacerdōtem et Iosuam Nunis fīlium et prīncipēs familiārum Isrāēlīticārum tribuum convēnērunt
+JOS 21:2	eīsque apud Siluntem in Chananaeā dēmōnstrārunt Iovam per Mōsem praecēpisse ut sibi darentur oppida ad habitandum cum suīs pōmēriīs, propter pecudēs.
+JOS 21:3	Itaque Lēvītīs dedērunt Isrāēlītae dē suō patrimōniō, ex Iovae mandātō, oppida quae iam dīcentur, cum suīs pōmēriīs.
+JOS 21:4	Cumque sors Cahathīnōrum cognātiōnibus contigisset, sortītī sunt Aharōnis pontificis fīliī Lēvītae ex Iūdae, Simeōnis et Beniaminis tribubus oppida trēdecim.
+JOS 21:5	Reliquī Cahathīnī ex cognātiōnibus tribuum Ephraimī, Danis et dīmidiae Manassis oppida decem.
+JOS 21:6	Gērsōniī ex cognātiōnibus tribuum Issacharis, Asēris, Nephthalis et dīmidiae Manassis in Basanā trēdecim.
+JOS 21:7	Merarēnsium cognātiōnēs ex Rūbēnis, Gadī et Zabūlōnis tribubus duodecim.
+JOS 21:8	Haec igitur oppida cum suīs pōmēriīs sorte dedērunt Isrāēlītae Lēvītīs, sīcutī Iova per Mōsem praecēperat.
+JOS 21:9	Et ex Iūdae quidem et Simeōnis tribubus dedērunt haec oppida quae iam suīs nōminibus appellābuntur:
+JOS 21:10	Aharōnis fīliīs, Cahathīnōrum gentīlibus Lēvītīs (hīs enim prīmō sors accidit),
+JOS 21:11	dedērunt Cariatharbam, ab Arbā Enaquī patre dēnōminātam, id est Hebrōnem, in monte Iūdaeae, et eius circumquāque pōmēria.
+JOS 21:12	Agrum autem oppidānum et pāgōs Calebō Iephonis fīliō dedērunt in possessiōnem.
+JOS 21:13	Igitur Aharōnis sacerdōtis fīliīs oppidum dedērunt ad percussōrum perfugium, Hebrōnem cum suīs pōmēriīs,
+JOS 21:14	Lebnan, Iattir, Estemoan,
+JOS 21:15	Holonem, Dabir,
+JOS 21:16	Ain, Iotam et Bethsemen, cum suīs quodque pōmēriīs, oppida novem, ex hīs duābus tribubus.
+JOS 21:17	Ex Beniaminis autem tribū Gabaōnem, Gabam,
+JOS 21:18	Anathōtha et Almonem, oppida quattuor cum suīs quodque pōmēriīs.
+JOS 21:19	Summa oppidōrum Aharōnis fīliōrum sacerdōtum efficitur trēdecim ūnā cum eōrum pōmēriīs.
+JOS 21:20	Reliquīs Cahathīnōrum Lēvītārum cognātiōnibus, quī ex Ephraimī tribū sunt oppida sortītī,
+JOS 21:21	dedērunt oppidum percussōrum asȳlum, Sichemam in monte Ephraimīticō,
+JOS 21:22	Gazer, Cibsaim et Bethōrōnem, oppida quattuor cum suīs quodque pōmēriīs.
+JOS 21:23	Ex Danis autem tribū Eltece, Gabathōnem, Aialōnem et Gethremmōnem, oppida quattuor cum suīs quodque pōmēriīs.
+JOS 21:24	Ex dīmidiā tribū Manassis duo:
+JOS 21:25	Thanachum et Gethremmōnem cum suīs pōmēriīs.
+JOS 21:26	Summa oppidōrum quae reliquōrum Cahathīnōrum cognātiōnibus data sunt est decem.
+JOS 21:27	Gērsōniīs autem Lēvītārum gentīlibus ex dīmidiā tribū Manassis datum est oppidum perfugiī Gaulōn in Basanā et Beestera, oppida duo cum suīs pōmēriīs.
+JOS 21:28	Ex Issachariānā tribū Cesiōn, Dabereth, Ierimoth et Ēngannim, oppida quattuor cum suīs quodque pōmēriīs.
+JOS 21:29	Ex tribū Asēris Messal, Abdōn, Helcath et Rohōb, oppida quattuor cum suīs pōmēriīs.
+JOS 21:30	Ex tribū Nephthalis oppidum perfugiī Cedes in Galilaeā,
+JOS 21:31	Hammothor et Carthan, oppida tria cum suīs pōmēriīs.
+JOS 21:32	Oppidōrum Gērsōniīs cognātiōnibus datōrum summa est trēdecim cum eōrum pōmēriīs.
+JOS 21:33	Reliquōrum Lēvītārum, scīlicet Merarēnsium, cognātiōnibus ex tribū Zabūlōnis,
+JOS 21:34	Iecanam, Chartha, Damna et Nahalōl, oppida quattuor cum suīs pōmēriīs.
+JOS 21:35	Ex tribū Rūbēnis Bosor, Iasa, Cedēmōtha et Mephaatha, oppida quattuor cum suīs pōmēriīs.
+JOS 21:36	Ex tribū Gadī oppidum perfugiī Ramōtha in Galaadītide, Mahanaim, Hesebōn et Iazēr, oppida omnīnō quattuor cum suīs pōmēriīs.
+JOS 21:37	Oppidōrum quae Merarēnsium cognātiōnibus (quae reliquae erant ex Lēvītārum familiīs) sorte obtigērunt,
+JOS 21:38	summa est duodecim. Lēvītārum oppida inter Isrāēlītārum possessiōnēs sita
+JOS 21:39	sunt omnīnō duodēquīnquāgintā, eaque omnia suīs undique circumdata pōmēriīs.
+JOS 21:40	Atque ita Iova Isrāēlītīs omnem terram, quam sē datūrum esse maiōribus eōrum iūrāverat, occupandam dedit atque incolendam.
+JOS 21:41	Eōsque ita quiētōs undique reddidit, sīcut eōrum maiōribus iūrāverat,
+JOS 21:42	ut hostium nēmō eōs sustinuerit, quīn omnēs eīs dēderet, nūllā prōrsus omissā rē eōrum bonōrum quae Isrāēlis domuī prōmīserat, quīn ēvenīrent omnia.
+JOS 22:1	Tum Iosua, vocātīs Rūbēnītīs, Gadīnīs et dīmidiā tribū Manassis, cum eīs ita locūtus est:
+JOS 22:2	“Vōs quidem omnia vōbīs ā Iovae servō Mōse praecepta exsecūtī, mihi per omnia dictō audientēs fuistis,
+JOS 22:3	neque ad hunc diem frātrēs vestrōs hōc tantō tempore dēseruistis, Iovaeque Deī vestrī mandātum cūrāstis exsequendum.
+JOS 22:4	Nunc postquam Iova Deus vester frātrēs vestrōs, quemadmodum eīs prōmīserat, in requiētem vindicāvit, redīte iam domum in terram vestrae possessiōnis, vōbīs ā Iovae servō Mōse trāns Iordānem tribūtam.
+JOS 22:5	Cēterum etiam atque etiam cūrāte ut disciplīnae lēgīque vōbīs ā Mōse Iovae servō trāditae pāreātis, ut Iovam Deum vestrum amantēs, huius viīs omnibus gradiāminī, huius praecepta cōnservētis, huic haereātis, hunc tōtō corde tōtōque animō colātis.”
+JOS 22:6	Tum eōs faustīs ōminibus prōsecūtus dīmīsit. Illī domum discessērunt.
+JOS 22:7	Dīmidiam quoque tribum Manassis, cui Mōsēs possessiōnem in Basanā dederat (nam alterī dīmidiae Iosua cis Iordānem ad occidentem cum eōrum frātribus dedit), domum dīmīsit Iosua.
+JOS 22:8	Eīsque bene precātus monuit ut domum cum multīs opibus, cum maximō pecorum, argentī, aurī, aeris, ferrī, vestis numerō reversī, hostium spolia cum suīs frātribus partīrentur.
+JOS 22:9	Igitur Rūbēnītae, Gadīnī et dīmidia tribus Manassis ab Isrāēlītīs Silunte, quae in Chananaeā sita est, dīgressī, in Galaadītidem, suae possessiōnis terram, quam ā Mōse possidendam ex Iovae mandātō accēperant, revertī contendērunt.
+JOS 22:10	Atque ubi ad rīpam Iordānis, quae est in Chananaeā, pervēnērunt, illīc ingentī mōle āram ad Iordānem cōnstrūxērunt.
+JOS 22:11	Quod ut intellēxērunt Isrāēlītae, Rūbēnītās, Gadīnōs et Manassis tribum dīmidiam cōnstrūxisse āram in fronte Chananaeae, in rīpā Iordānis exadversum Isrāēlītīs,
+JOS 22:12	omnī multitūdine ad Siluntem convēnērunt, ut adversus illōs expedītiōnem facerent,
+JOS 22:13	et ad eōs in Galaadītidem Phineem Eleazarī fīlium sacerdōtem mīsērunt,
+JOS 22:14	et cum eō decem prīncipēs suae quemque familiae, ex singulīs Isrāēlīticārum cōpiārum tribubus prīmāriōs.
+JOS 22:15	Quī ad eōs in Galaadītidem profectī, cum eīs locūtī sunt in hunc modum:
+JOS 22:16	“Haec vōbīs dīcit ūniversa Iovāna rēs pūblica: ‘Quid tantum scelus contrā Isrāēlītārum Deum Iovam suscēpistis, ut hodiē ab eō dēficientēs, āram ad rebelliōnem contrā eum excitāverītis?
+JOS 22:17	Parumne nōbīs erat Phegōrium illud crīmen, ā quō nōndum pūrificātī sumus (tantum Iovāna rēs pūblica vulnus accēpit),
+JOS 22:18	nisi vōs hodiē ā Iovā dēficientēs, eum vestrā rebelliōne irrītārētis ad saeviendum paulō post in ūniversam Isrāēlītārum rem pūblicam?
+JOS 22:19	“‘Quod sī vestrae possessiōnis immunda terra est, migrāte in terram possessiōnis Iovae, in quā Iovae tabernāculum habētur, eamque inter nōs possidēte; nēve Iovam nēve nōs irrītāte, dum vōbīs āram praeter āram Iovae Deī nostrī exstruitis.
+JOS 22:20	Annōn, cum Zarae fīlius Achan sacrilegiō dēlīquisset, saevītum est in ūniversam Isrāēlītārum cīvitātem, neque sōlus ille suā culpā periit?’”
+JOS 22:21	At Rūbēnītae et Gadīnī et Manassis tribus dīmidia cōpiārum Isrāēlīticārum prīncipibus respondērunt in haec verba:
+JOS 22:22	“Deum deōrum Iovam, Deum deōrum Iovam contestāmur (et hoc sciant Isrāēlītae) ut, sī per rebelliōnem et per scelus contrā Iovam fēcimus ut āram nōbīs exstruerēmus ad dēficiendum ā Iovā et ad solida sacrificia aut ad fertum aut ad rem dīvīnam in eā prō salūte faciendam,
+JOS 22:23	tum Iova ipse nōbīs nōn modo nōn subveniat, vērum etiam poenās irroget.
+JOS 22:24	“Quīn hoc eō cōnsiliō atque ratiōne fēcimus nē quandō posterī vestrī negent posterīs nostrīs quidquam esse reī cum Iovā Isrāēlītārum Deō,
+JOS 22:25	quī quidem Rūbēnītās et Gadīnōs ab Isrāēlītīs interpositō Iordāne distermināverit; itaque nihil eōs habēre iūris cum Iovā; atque ita eōs ā Iovae metū abstrahant.
+JOS 22:26	“Hanc ob rem statuimus āram nōbīs aedificandam esse, nōn ad solidum sacrificium, nōn ad sacrificium,
+JOS 22:27	sed ut testis sit inter nōs et vōs interque posterōs nostrōs, ad Iovae cultum cōram ipsō prōcūrandum, sīve solida sacrificia sīve sacrificia sīve prō salūte faciēmus, nē quandō nātī vestrī nostrīs obiciant nihil eōs habēre commerciī cum Iovā.
+JOS 22:28	Id sī nōbīs aut aliquandō posterīs nostrīs obiēcerint, ut oppōnāmus eīs exemplar altāris Iovae ā maiōribus nostrīs nōn ad solidum sacrificium factī, nōn ad sacrificium, sed quō inter nōs et vōs testis esset.
+JOS 22:29	“Absit ā nōbīs ut hodiē rebellēs, ā Iovā dēficientēs, āram cōnstruāmus ad solidum sacrificium aut ad fertum aut ad sacrificium, praeter āram Iovae Deī nostrī, quae ante eius tabernāculum sita est.”
+JOS 22:30	Hīs Rūbēnītārum, Gadīnōrum et Manassēnsium verbīs audītīs, dēlectātī sunt Phinees sacerdōs et reī pūblicae prīmōrēs cōpiārumque Isrāēlīticārum prīncipēs quī ūnā erant.
+JOS 22:31	Eīsque Phinees ita respondit: “Hodiē vidēmus Iovam inter nōs versārī, postquam vōs istud scelus in eum nōn commīsistis, in quō Isrāēlītās ab eius manū līberāstis.”
+JOS 22:32	Tum rediērunt Phinees Eleazarī fīlius sacerdōs et prīmātēs illī ā Rūbēnītīs et Gadīnīs, ex Galaadītide in Chananaeam ad Isrāēlītās, eīsque negōtium renūntiārunt.
+JOS 22:33	Quā rē dēlectātī Isrāēlītae Deō grātiās ēgērunt, neque statuērunt expedītiōnem in illōs facere ad vāstandam terram quam Rūbēnītae et Gadīnī incolēbant.
+JOS 22:34	Vocārunt autem Rūbēnītae et Gadīnī āram Ed, quod ea testis esset inter eōs Iovam esse Deum.
+JOS 23:1	Longō tempore postquam Iova Isrāēlītās ab omnibus undique hostibus quiētōs reddidit, Iosua iam aetāte ad senectūtem prōvectā,
+JOS 23:2	omnēs Isrāēlītās senātōrēs et prīncipēs et iūdicēs et magistrātūs convocāvit et apud eōs ita verba fēcit: “Ego quidem cōnsenuī et aetāte prōcessī,
+JOS 23:3	et vōs vidētis quae facinora Iova Deus vester adversus hās nātiōnēs vestrā causā fēcerit; nam Iova Deus vester is est quī prō vōbīs pugnāvit.
+JOS 23:4	Attendite: ego vōbīs per tribūs sortītus sum hērēditātem tam reliquārum adhūc hārum nātiōnum quam omnium ā mē ēversārum, ā Iordāne ad mare occiduum.
+JOS 23:5	Cēterum ipse Iova Deus vester eās vōbīs fugāvit extermināvitque, et vōs eārum terram occupāstis, sīcut ipse vōbīs prōmīserat.
+JOS 23:6	“Igitur prō vīribus etiam atque etiam cūrāte ut omnia in lēgis Mōsaicae librō dēscrīpta sīc exsequāminī ut ab eīs nec ad dextram nec ad sinistram dēflectātis,
+JOS 23:7	nec cum istīs reliquīs apud vōs nātiōnibus versantēs, deōrum eārum nōmen ūsurpētis eōsve iūrētis, colātis, adōrētis,
+JOS 23:8	sed Iovae Deō vestrō adhaereātis.
+JOS 23:9	“Quod cum hāctenus fēcerītis, ipse vōbīs magnās potentēsque nātiōnēs sīc expulit ut hāctenus nēmō contrā vōs stāre potuerit,
+JOS 23:10	singulīs vestrum mīllēnōs persequentibus, utpote Iovā Deō vestrō prō vōbīs, ut prōmīserat, pugnante.
+JOS 23:11	Quamobrem cūrāte dīligenter, sī salvī esse vultis, ut Iovam Deum vestrum amētis.
+JOS 23:12	“Nam sī mūtātī cum reliquīs hīs nātiōnibus apud vōs relictīs cohaeseritis cumque eīs cōnūbia miscueritis et mūtuam necessitūdinem habueritis,
+JOS 23:13	scītōte Iovam Deum vestrum nōn iam vōbīs istās omnēs nātiōnēs expulsūrum esse, sed eās vōbīs fore tamquam dēcipulam quandam et obicem et laterum stimulum et ad oculōs spīnās, eō usque ut auferāminī ex hāc tam bonā terrā, vōbīs ā Iovā Deō vestrō datā.
+JOS 23:14	“Equidem iamiam eō discēdō quō solet omne genus hūmānum; vōs haec tōtō animō attendite et memoriae penitus īnfīgite:
+JOS 23:15	vidēlicet quemadmodum omnia bona, quae Iova Deus vester sēsē in vōs collātūrum esse prōmīserat, ita vōbīs ēvēnērunt ut nūllum prōrsus omissum sit, sīc futūrum esse ut īdem vōbīs tot rēs adversās importet ut vōs ex hāc tam bonā terrā, vōbīs ā sē datā, perditōs auferat,
+JOS 23:16	sī, violātō Iovae Deī vestrī vōbīs mandātō foedere, deōs aliēnōs secūtī adōrāverītis, utque, vōbīs īrāscente Iovā, celeriter ex tam bonā terrā, vōbīs ab eō datā, pereātis.”
+JOS 24:1	Igitur omnibus Isrāēlītārum tribubus Sichemam congregātīs, ēvocāvit Iosua Isrāēlītās senātōrēs et prīncipēs et iūdicēs et magistrātūs, iīsque cōram Deō astantibus, ad ūniversum populum hanc ōrātiōnem habuit:
+JOS 24:2	“Sīc dīcit Iova Deus Isrāēlītārum: ‘Trāns flūmen ōlim incoluērunt maiōrēs vestrī, Thara, Ābrahamī Nachōrisque pater, coluēruntque deōs aliēnōs.
+JOS 24:3	Sed ego illinc patrem vestrum Ābrahamum flūmen trādūxī et per omnem Chananaeōrum terram dūxī, eumque numerōsā prōgeniē dōnāvī et eī Isaacum dedī.
+JOS 24:4	Isaacō autem Iacōbum et Ēsaum. Ēsaō Sēir montem occupandum assignāvī. Iacōbus eiusque fīliī dēscendērunt in Aegyptum.
+JOS 24:5	“‘Inde ego vōs posteā, missō Mōse et Aharōne, cum īnsignēs illās Aegyptiīs clādēs intulissem, ēdūxī.
+JOS 24:6	Cumque ā mē ēductī ex Aegyptō, ad mare vēnissent maiōrēs vestrī et, Aegyptiōrum quadrīgāriīs equitibusque eōs ad mare Rubrum persequentibus, Iovam invocārent,
+JOS 24:7	ego, inter vōs et Aegyptiōs interiectā cālīgine, illōs immissō marī obruī, spectantibus oculīs vestrīs mea in Aegyptiōs facinora.
+JOS 24:8	“‘Deinde cum diū in sōlitūdine fuissētis, addūxī vōs in terram Amorraeōrum Trānsiordānīnōrum, eōsque vōbīscum armīs dīmicantēs vōbīs dēdidī; eīsque vestrā causā dēlētīs, eōrum terram vōbīs tenendam dedī.
+JOS 24:9	Exstitit etiam Balacus Sephōris fīlius, Mōabītārum rēx, quī Isrāēlītās bellō lacesseret. Quī cum Balaamum Beōris fīlium ad vōs dēvovendōs arcessīvisset,
+JOS 24:10	ego nōn sōlum Balaamum audīre nōluī, sed vōs ab eō ita līberāvī ut etiam vōs faustīs ōminibus prōsequerētur.
+JOS 24:11	“‘Deinde cum trāiectō Iordāne pervēnissētis ad Hierichūntem, ego vōbīs bellō repugnantēs Hierichūntiōs, Amorraeōs, Pherezaeōs, Chananaeōs, Hettaeōs, Gergesaeōs et Iebūsaeōs dēdidī.
+JOS 24:12	Praemissīsque crābrōnibus, duōs Amorraeōs rēgēs vōbīs, nūllō vestrō nec ēnse nec arcū, fugāvī.
+JOS 24:13	Vōbīsque et terram nōn vestrō labōre cultam et oppida nōn ā vōbīs exstrūcta habitanda dedī, effēcīque ut vīneīs et olīvētīs, quae nōn cōnsēvistis, vēscāminī.’
+JOS 24:14	“Quamobrem Iovam metuite, eīque sincērē et vērē servientēs, cultōs ā maiōribus vestrīs trāns flūmen et in Aegyptō deōs tollite, Iovamque colite.
+JOS 24:15	Quod sī vōbīs Iovam colere nōn placet, dēligite vōbīs hodiē quōs sītis cultūrī deōs: eōsne quōs maiōrēs vestrī trāns flūmen coluērunt, an deōs Amorraeōrum, quōrum vōs terram incolitis; nam ego quidem domusque mea Iovae serviēmus.”
+JOS 24:16	Tum populus in hanc sententiam respondit: “Absit ut nōs, Iovā relictō, diīs serviāmus aliēnīs;
+JOS 24:17	nam Iova Deus noster is est quī nōs maiōrēsque nostrōs ex domiciliō servitūtis Aegyptiae ēripuit; īdem fēcit in oculīs nostrīs ingentia illa mīrācula, nōsque in omnī nostrō itinere et inter omnēs, per quās iter fēcimus, nātiōnēs cōnservāvit.
+JOS 24:18	Iova nōbīs omnēs populōs Amorraeōsque montānōs extermināvit; et nōs Iovam, quippe Deum nostrum, colēmus.”
+JOS 24:19	At Iosua: “Nōn poteritis servīre Iovae. Etenim est Deus sānctus, Deus obtrectātor; nōn feret vestra peccāta et dēlicta.
+JOS 24:20	Quod sī, Iovā relictō, deōs peregrīnōs colētis, aliēnābitur ā vōbīs; et quibus bene fēcit, eōsdem vōs malīs cōnficiet.”
+JOS 24:21	At populus: “Immō Iovae serviēmus,” inquiunt.
+JOS 24:22	Et Iosua: “Ergō hodiē testāminī vōs Iovam vōbīs dēligere ad colendum?” Et illī: “Testāmur.”
+JOS 24:23	“Ergō sublātīs istīs, quī sunt apud vōs, diīs externīs, animōs vestrōs ad Isrāēlītārum Deum Iovam appellite.”
+JOS 24:24	Atque illī: “Iovae Deō nostrō serviēmus et dictō audientēs erimus.”
+JOS 24:25	Igitur Iosua foedus eō diē cum populō feriit eīsque īnstitūta atque iūra Sichemae imposuit.
+JOS 24:26	Cumque ea verba librō dīvīnae lēgis īnscrīpsisset, saxum ingēns ibīdem sub quercū, apud Iovae sacrārium sitā, ērēxit:
+JOS 24:27	“Et ecce saxum hoc,” inquit ad ūniversum populum, “nōbīs testis erit (etenim audīvit omnia quae Iova nōbīscum locūtus est), testis erit, inquam, adversum vōs, nē datam Deō vestrō fidem fallātis.”
+JOS 24:28	Deinde eōs ad suum quemque patrimōnium dīmīsit.
+JOS 24:29	Hīs ita gestīs mortuus est Iosua Nunis fīlius, Iovae servus, annōs nātus decem suprā centum,
+JOS 24:30	et sepultus in fīnibus suī patrimōniī, Thamnathserae, in monte Ephraimīticō sitae ad septentriōnem Gaassī montis.
+JOS 24:31	Coluērunt autem Iovam Isrāēlītae tōtō tempore Iosuae et senum quī post Iosuam prōdūxēre vītam quīque tot illa Iovae ergā Isrāēlītās facinora vīderant.
+JOS 24:32	Iōsēphī autem ossa ab Isrāēlītīs ex Aegyptō dēportāta sepeliērunt Sichemae, in agrī fundō, quem Iacōbus ā fīliīs Hemōris patris Sichemī centum quessitīs ēmerat, quīque Iōsēpheīs hērēditāte cesserat.
+JOS 24:33	Eleazarus quoque Aharōnis fīlius mortuus est et sepultus in colle Phineis fīliī suī, quī fuerat eī datus in monte Ephraimīticō.

@@ -106,6 +106,55 @@ Deuteronomy 33:2, Psalm 68:2) are set at the end of their books, marked with a d
 the 1697 sets them: in columns, each entry's turned lines indented, a capital over each letter, and the first and last
 headwords on the page in the running head.
 
+## Plain text
+
+[txt/](txt/) holds each stage as plain text: one file for each USFM file, with the same name
+(`txt/5_macronized/01GEN.txt`), in UTF-8.
+
+- In the books with verses, one line for each verse, in two columns separated by a tab: the reference and the text.
+  The reference is `GEN 1:1`, by the book's USFM code and this edition's chapter and verse numbers (a bridge stays one
+  line: `GEN 10:13-14`). The text is the verse's own words. Notes, cross-references, headings, chapter summaries and
+  the books' arguments are left out. Lines of verse and paragraphs within a verse run on with a space; in 4_formatted
+  and 5_macronized a verse that runs on into a new paragraph keeps the opening quotation mark those stages add there.
+- In the files without verses (the front matter, *Quae via sit recta*, the histories from Josephus, the *Defensio* and
+  the indexes), one line for each paragraph, headings included, with no reference. Notes and cross-references are
+  left out here too.
+
+## HTML
+
+[html/](html/) holds three of the stages as web pages, for reading: the **1697 original** (1_transcribed), **modern
+spelling** (4_formatted) and **with macrons** (5_macronized). There is one page for each USFM file
+(`html/5_macronized/01GEN.html`), a contents page for each version (`html/5_macronized/index.html`) and one for the
+whole set ([html/index.html](html/index.html)). The pages need no server: open them in a browser from a copy of the
+repository. Every page can switch to the same book in the other two versions.
+
+The pages follow the PDFs in one column: red chapter numbers dropped beside the first lines, chapter summaries in
+small italic, verse set as verse, the words of Jesus in dark red. Lines are set ragged right, and long words carry
+soft hyphens at the places the PDFs' Latin hyphenation allows (text copied from a page leaves them out). As in the
+PDFs, a footnote's letter follows the word it explains. Footnotes are hidden: click a note's letter to open it under
+the line the letter stands in (the line itself doesn't move), and click the letter again or the note's × to close it;
+**Notes** at the top opens them all. On a wide screen the topic notes stand in the left margin and the
+cross-references in the right. On a narrow screen the topic notes stand in the text, and **Cross-references** at the
+top shows the cross-references. In the modern-spelling versions, references in the notes, the margins and the indexes
+are links, to other books too. The page is light, in the PDFs' colours, or dark: as the system is set, or as
+**Dark** at the top switches it (the choice is remembered).
+
+The type is [Cardo](https://fonts.google.com/specimen/Cardo), a Google font close to the PDFs' Castellio Caption,
+which has the text's Greek and Hebrew too. `html/assets/fonts` holds subsets of it, with its licence (SIL Open Font
+License).
+
+## E-books (EPUB)
+
+[epub/](epub/) holds the whole volume as an EPUB 3 e-book in each of the three versions the web pages give:
+`epub/1_transcribed/BibliaCastellionis.epub`, `epub/4_formatted/…` and `epub/5_macronized/…`. A Kindle reads it sent
+by Amazon's Send to Kindle (or copied over USB), as do Apple Books, Kobo and other readers.
+
+Each book opens with links to its chapters; the reader's table of contents lists the books and, under each, its
+chapters. Footnotes are pop-up notes: tap a note's letter. They also stand at the end of each chapter or group of
+chapters, where a long note (Romans 9:12) can be read whole. The e-books leave out the cross-references, but
+references in the notes and the indexes are links. Castellio's topic notes stand as small headings between the
+paragraphs. The type is Cardo, embedded; a reader can choose its own type, size, spacing and alignment.
+
 ## Files
 
 Each file is named with its Paratext book number and USFM book code (`46ROM.usfm`). Sorted by

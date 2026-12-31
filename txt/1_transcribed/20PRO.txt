@@ -1,0 +1,926 @@
+PRO 1:1	SOlomonis Davidis filii Israelitarum regis sententiae,
+PRO 1:2	Ad sapientiam disciplinamque discendam, ad intelligenda scite dicta,
+PRO 1:3	Ad adipiscendam ingenii disciplinam, justitiam, aequitatem ac probitatem,
+PRO 1:4	Ad conciliandam incautis cautionem, juvenibus doctrinam ac solertiam.
+PRO 1:5	Audiendo sapiens eruditione crescit, et peritus industriam comparat,
+PRO 1:6	Ad sententias ac orationem, ad dicta et obscuras quaestiones sapientum intelligendas.
+PRO 1:7	Jovae metus caput est scientiae: sapientiam disciplinamque stulti contemnunt.
+PRO 1:8	Audi, mi fili, disciplinam patris tui, neve matris tuae doctrinam desere:
+PRO 1:9	Nam ea tuo capiti gratiam, colloque torquem praestabunt.
+PRO 1:10	Fili mi, si te allicient improbi, ne obsequere:
+PRO 1:11	Si dicent: Comitare nos: insidiabimur sanguini: occulti observabimus insontes sine causa:
+PRO 1:12	Eos vivos integrosque devorabimus, sicut Orcus humatos:
+PRO 1:13	Omne genus preciosas opes nacti, replebimus nostras domos spoliis:
+PRO 1:14	Tu sortem tuam conferes nobiscum: unam crumenam omnes habebimus:
+PRO 1:15	Fili mi, ne habeto cum eis iter: contine tuum pedem ab eorum tramite,
+PRO 1:16	Quorum pedes ad malum currant, et ad sanguinem fundendum properent.
+PRO 1:17	Frustra autem tenditur rete ante oculos cujusquam alati.
+PRO 1:18	Illi quidem suo ipsorum sanguini insidiantur, suam ipsorum vitam insidentes.
+PRO 1:19	Ejusmodi est omnis avari mos, ut ei, in quo est, vitam adimat.
+PRO 1:20	Vociferatur in foro sapientia vicatim vocem edens apud frequentiores turbas:
+PRO 1:21	Clamat in portarum ingressibus per urbem, sic verba faciens:
+PRO 1:22	Quousque imperiti amabitis imperitiam: et scurrae scurrilitatis erunt cupidi? et stulti scientiam oderint?
+PRO 1:23	Convertite vos ad castigationem meam, quae vos afflabo spiritu meo, vobis mea dicta demonstrans.
+PRO 1:24	Quandoquidem clamantem me respuitis, nec quisquam me manum intendente attentus est,
+PRO 1:25	Et omne meum consilium rescinditis, castigationemque repudiatis, ego vicissim in vestro exitio ridebo, illudens quum venerit pavor vester.
+PRO 1:26	Quum venerit et aderit quasi quaedam vastitas ac tempestas pavor, exitiumque vestrum,
+PRO 1:27	Quum vos invaserit angustia atque necessitas,
+PRO 1:28	Tunc invocantes me non exaudiam, nec mihi invigilantes me invenient, quoniam exosi scientiam,
+PRO 1:29	Jovae metum non elegerint, et meum renuentes consilium, omnem castigationem meam fuerint aspernati.
+PRO 1:30	Itaque suarum actionum fructu vescentur, suisque saturabuntur consiliis.
+PRO 1:31	Nam imperitos sua occidet perversitas, stultosque sua perdet felicitas.
+PRO 1:32	At qui me audiet, is tutus aget, quietus a pavore mali.
+PRO 2:1	MI fili, si mea dicta praeceptaque admittes, ac apud te condes,
+PRO 2:2	Praebens aurem sapientiae, applica animum ad prudentiam.
+PRO 2:3	Nam si intelligentiam vocabis, si prudentiam voce tua interpellabis,
+PRO 2:4	Si eam ut argentum atque pecuniam quaeres ac vestigabis,
+PRO 2:5	Ita Jovae metum percipies, Deique cognitionem invenies.
+PRO 2:6	Etenim Jova dat sapientiam, ex ejus ore scientia est atque prudentia,
+PRO 2:7	Isque probis profectum reservat, protegens gerentes se sincere,
+PRO 2:8	Mores aequos piorumque suorum institutum tuens atque conservans.
+PRO 2:9	Ita justitiam, jus, aequitatem, omnes bonas artes tenebis.
+PRO 2:10	Si tibi sapientia in mente insederit, animoque tuo placuerit scientia,
+PRO 2:11	Te solertia et prudentia custodiet ac tuebitur,
+PRO 2:12	Te contra malos mores defendens, contra perverse loquentes homines,
+PRO 2:13	Qui omissis certis semitis, per tenebrosas gradiuntur vias:
+PRO 2:14	Qui malefacere gaudent, exultantes in perversitate mala:
+PRO 2:15	Qui pravis perditisque sunt moribus et institutis.
+PRO 2:16	Te ab aliena ac non tua muliere defendet, quae verbis utitur blandis,
+PRO 2:17	Quae juventutis suae ducem deserit, foederis Dei sui oblita,
+PRO 2:18	Cujus domus atque mores ad mortem et ad manes sunt proclives,
+PRO 2:19	Ita ut eorum qui ei congrediuntur nullus redeat, aut vitae vias assequatur.
+PRO 2:20	Vt bonorum gradiare via, justorumque semitas custodias.
+PRO 2:21	Nam probi integrique terram incolent, in ea superstites.
+PRO 2:22	At impii perfidiosique ex terra funditus exterminabuntur.
+PRO 3:1	FIli mi, disciplinam meam ne obliviscere, meaque praecepta mente retine:
+PRO 3:2	Nam tibi longum aevum vitaeque annos et pacem conciliabunt.
+PRO 3:3	Noli benignitate et fide destitui: eas et collo tuo illiga, et tabulae mentis inscribe,
+PRO 3:4	Et gratiam ingeniumque bonum invenies tum apud Deum, tum apud homines.
+PRO 3:5	Confide Jovae toto corde, neve tuae prudentiae innitere:
+PRO 3:6	Eum in omnibus tuis actionibus agnosce, et is tua diriget instituta.
+PRO 3:7	Ne tibi videare sapiens, metue Jovam, malumque declina:
+PRO 3:8	Erit hoc tibi pro umbilici medicina, proque membrorum aspersione.
+PRO 3:9	Honora Jovam tuis facultatibus totiusque proventus primitiis,
+PRO 3:10	Et implebuntur horrea tua copia, mustoque tua torcularia circumfluent.
+PRO 3:11	Jovae disciplinam aut castigationem, fili mi, ne respue, neve fastidi:
+PRO 3:12	Nam quem amat Jova, et quo sicut pater filio delectatur, eum castigat.
+PRO 3:13	O felicem hominem qui sapientiam prudentiamque invenit ac obtinuit:
+PRO 3:14	Nam melior est ejus negociatio ac proventus, quam argentum, aut obrizum.
+PRO 3:15	Ea est gemmis preciosior, nec quicquam possis expetere quod sit cum ea comparandum.
+PRO 3:16	Ei ad dextram est aevi longitudo, ad sinistram divitiae et gloria.
+PRO 3:17	Ejus viae semitaeque omnes amoenae sunt atque pacatae.
+PRO 3:18	Ea vitalis arbor est ipsam tenentibus: quique eam prehenderunt, beati sunt.
+PRO 3:19	Sapientia Jova terram fundavit, prudentia coelum condidit.
+PRO 3:20	Ejusdem scientia finduntur profunda, et rore fluit aethra,
+PRO 3:21	Mi fili, ne recedant ab oculis tuis, tene rationem ac industriam,
+PRO 3:22	Et haec erunt animae tuae vita, colloque gratia.
+PRO 3:23	Ita tutus iter facies, neque pes tuus impinget:
+PRO 3:24	Si cubabis, non pavebis, cubansque suaviter dormies.
+PRO 3:25	Non tu repentinum terrorem, non veniens ab impiis damnum formidabis.
+PRO 3:26	Nam Jova tibi ad latus aderit, tuumque pedem custodiet, ne capiatur.
+PRO 3:27	Ne alteri suum bonum denega, quum tibi sit in manu facere:
+PRO 3:28	Ne alteri dicito ut abeat, deinde redeat, te, ei cras daturum esse, quum sit penes te: nescis enim quid crastina pariet.
+PRO 3:29	Ne machinare alteri malum, quum is apud te securus agat.
+PRO 3:30	Ne contende cum quoquam sine causa, qui de te male meritus non sit.
+PRO 3:31	Ne aemulare hominem inhumanum, aut ullam ejus viam eligito:
+PRO 3:32	Nam ab improbis abhorret Jova, et cum probis arcana sua communicat.
+PRO 3:33	Infelicitat Jova domos impiorum, et justorum sedes fortunat.
+PRO 3:34	Derisoribus se derisorem praebet, et facit humilibus gratiam.
+PRO 3:35	Gloriam sapientes obtinebunt: at stulti auferent infamiam.
+PRO 4:1	AVdite filii disciplinam patris, et este ad discendam prudentiam intenti.
+PRO 4:2	Nam bonam eruditionem vobis trado, nolite doctrinam meam relinquere.
+PRO 4:3	Nam quum me pater meus filium haberet delicatum, matri meae charissimum, erudiebat me hujusmodi verbis:
+PRO 4:4	Concipe mente dicta mea, conserva mea praecepta, et vives.
+PRO 4:5	Compara sapientiam, compara prudentiam, noli orationem meam oblivisci, aut ab ea deflectere.
+PRO 4:6	Ne eam relinque, et te conservabit: ama eam, et te tuebitur.
+PRO 4:7	Principio sapiendi compara sapientiam, et summa ope compara prudentiam.
+PRO 4:8	Eam extolle, et ipsa te evehet: te decorabit, si eam fueris amplexatus.
+PRO 4:9	Addet tuo capiti additamentum gratiae: te decoris corona muniet.
+PRO 4:10	Audi mi fili, et admitte mea dicta, et tibi vitae prorogabuntur anni, ut multas habeas vivendi vias.
+PRO 4:11	Nam per sapientiae viam dirigo te, per rectos ducens tramites:
+PRO 4:12	Quum incedes, non prementur tua vestigia: et si curres, non impinges.
+PRO 4:13	Ita teneto disciplinam, ne remittas: retine eam, nam ea est vita tua.
+PRO 4:14	Per impiorum semitam ne ito, neve te in malorum via jactato.
+PRO 4:15	Eam evitato: per eam ne transito: declina eam ac praeteri.
+PRO 4:16	Etenim non dormiunt, nisi malefecerint: insomnesque sunt, nisi damnum dederint:
+PRO 4:17	Vescuntur enim pane impietatis, et injustitiae vinum bibunt.
+PRO 4:18	At justorum via lucis modo splendet, magis magisque lucentis usque ad conditum diem.
+PRO 4:19	Impiorum via quasi caligo est, qui quo impingant nesciunt.
+PRO 4:20	Fili mi, attende verbis meis, praebe meis dictis aurem.
+PRO 4:21	Ne recedant ab oculis tuis, ea penitus in mente tua custodi.
+PRO 4:22	Nam haec salutaria sunt iis, a quibus inventa sunt, et toti eorum corpori salubria.
+PRO 4:23	Omni cura tuere mentem tuam, nam ex ea vitae est origo.
+PRO 4:24	Aufer a te pravitatem oris, labrorumque perversitatem procul a te remove.
+PRO 4:25	Oculos habeto aequum intuentes, et lumina recte prorsum directa.
+PRO 4:26	Libra pedum tuorum callem, omnesque viae tuae certae sint.
+PRO 4:27	Nec ad dextram deflecte, nec ad laevam, abstine pedes tuos a maleficio.
+PRO 4:28	Dextras enim vias novit Deus, sinistrae vero sunt perversae.
+PRO 4:29	Ipse vero diriget tuas semitas, tuosque gressus feliciter promovebit.
+PRO 5:1	FIli mi, attende sapientiae meae, accommoda aurem meae prudentiae,
+PRO 5:2	Vt industriam custodias, et tuis labiis tueare scientiam.
+PRO 5:3	Nam favo fluunt alienae labra, ejusque fauces oleo sunt molliores:
+PRO 5:4	Sed ejus exitus tam est amarus quam absynthium, tamque acutus, quam gladius anceps.
+PRO 5:5	Ejus pedes ad mortem descendunt, ejus vestigia tendunt in Orcum.
+PRO 5:6	Vitae viam non librat, errantibus nescio quo ejus itineribus.
+PRO 5:7	Quare, nati, audite me, et ab oris mei dictis ne recedite.
+PRO 5:8	Procul ab ea iter facito, neve ad ejus aedium fores accedito,
+PRO 5:9	Ne honorem tuum aliis, ne tuos annos addicas crudelibus.
+PRO 5:10	Ne tuis facultatibus satientur alieni, sintque tui labores in peregrina domo,
+PRO 5:11	Et tu postremo tuo corpore, victuque consumpto gemas,
+PRO 5:12	Atque ita dicas: Cur odi disciplinam, et castigationem animo fastidivi?
+PRO 5:13	Nec magistrorum meorum dictis obtemperavi: nec praeceptoribus aurem praebui?
+PRO 5:14	Propemodum sum in omnibus malis, in medio vulgo atque coetu.
+PRO 5:15	Bibe ex tuis cisternis aquam et latices, et ex medio tuo puteo:
+PRO 5:16	Scateant aquae rivis fontes tui foris vicatim,
+PRO 5:17	Quos tu solus habeas, non etiam alieni tecum.
+PRO 5:18	Sit tuus fons felix, et fruere tuae juventutis uxore,
+PRO 5:19	Amabili cerva, lepidaque dama, cujus te omni tempore irrigent ubera, cujus amore potiare semper.
+PRO 5:20	Cur autem potiare, mi fili, aliena? cur in gremio non tuae haereas?
+PRO 5:21	Quum ob oculos positas habeat Jova vias hominis, et ejus gressus libret omnes.
+PRO 5:22	Ipse suis criminibus capitur impius, suorumque peccatorum restibus implicatur,
+PRO 5:23	Moriturus sine correctione, et suam tantam luiturus insaniam.
+PRO 6:1	FIli mi, si alteri fidejusseris, et alii manum praebueris,
+PRO 6:2	Irretitus es oris tui verbis, captus es oris tui verbis.
+PRO 6:3	Hoc agedum, effice mi fili, ut libereris, qui veneris in alterius manum,
+PRO 6:4	I, insta, urge alterum, ne concede tuis oculis et palpebris somnum et soporem:
+PRO 6:5	Elabere veluti caprea de manu, aut ut avis e manu aucupis.
+PRO 6:6	Audi formicam, piger, aspice ejus mores ut sapias:
+PRO 6:7	Quae quum rectorem, praefectum, aut dominum non habeat,
+PRO 6:8	Condit aestate victum suum, congerit in messe alimentum.
+PRO 6:9	Aut apem adi, et disce quam operosa sit, quamque augustum opus exerceat.
+PRO 6:10	Cujus laboribus et reges et privati vescuntur salubriter,
+PRO 6:11	Eaque omnibus est et amabilis et illustris:
+PRO 6:12	Et quamvis viribus infirma sit, sic tamen sapientiae studio promovit.
+PRO 6:13	Quousque piger cubabis? quando ex isto somno surges?
+PRO 6:14	Paulisper dormiendo, paulisper dormitando, paulisper manus ad quietem complicando,
+PRO 6:15	Veniet tibi more viatoris aut hominis scutati indigentia ac egestas.
+PRO 6:16	Sin autem impiger fueris, veniet ut fons messis tua, egestas autem procul aufugiet ut cursor.
+PRO 6:17	Homo improbus, vir nequam, ore perverso graditur,
+PRO 6:18	Oculis annuit, loquitur pedibus, docet digitis suis,
+PRO 6:19	Perversitate mentis machinatur malum, serens omni tempore dissidia.
+PRO 6:20	Itaque de improviso veniet ejus exitium, repentina et irremediabili clade.
+PRO 6:21	Sex ac septem sunt, quae perosus Jova animo abominatur:
+PRO 6:22	Elatos oculos, linguam mendacem, et manus insontem fundentes sanguinem,
+PRO 6:23	Mentem improbos conatus machinantem, pedes veloces ad currendum ad maleficium,
+PRO 6:24	Falsiloquum testem, vanum et serentem inter fratres dissidia,
+PRO 6:25	Retine, mi fili, patris tui praeceptum, neve omitte matris tuae disciplinam.
+PRO 6:26	Ea semper alligata pectori et collo annexa habeto.
+PRO 6:27	Haec te ambulantem ducant, haec cubantem custodiant:
+PRO 6:28	In hac meditatione experrectus versare (nam praeceptio et disciplina lucerna est atque lux, et vitae via est disciplinae castigatio)
+PRO 6:29	Vt a mala foemina, a blanda alienae lingua caveas,
+PRO 6:30	Neve ejus pulchritudinem animo concupiscas, aut ejus capiare palpebris.
+PRO 6:31	Nam meretrix et libidinosa mulier, quum valeat ipsa unum panem, preciosam venatur animam.
+PRO 6:32	Scilicet fovebit quisquam ignem in gremio suo, ut non ejus crementur vestimenta?
+PRO 6:33	Aut ingredietur per carbones, nec ejus pedes adurentur?
+PRO 6:34	Sic est qui cum alterius uxore congreditur, ut non impune ferat quisquis eam attigerit.
+PRO 6:35	Non tractatur contumeliose vir, qui furatus est ut appetitioni satisfaceret, quum esuriret.
+PRO 6:36	Deprehensus quidem reddit septuplum, solvit vel omnes suae domus opes.
+PRO 6:37	Qui cum muliere adulterat, mente captus est; perdit ipse se qui id facit,
+PRO 6:38	Plagas et ignominiam invenit, ejus probro nunquam delendo.
+PRO 6:39	Nam obtrectatione furens vir nihil parcit in ulciscendo,
+PRO 6:40	Nullius habet redemptionis rationem: et quamvis multa dones, renuit.
+PRO 7:1	FIli mi, audi mea dicta, meaque praecepta apud te conde.
+PRO 7:2	Custodi mea praecepta ut vivas, meamque disciplinam tanquam oculorum tuorum pupillam.
+PRO 7:3	Ea et digitis alligata, et in tabula cordis inscripta habeto.
+PRO 7:4	Appella sapientiam sororem tuam, et prudentiam voca cognatam,
+PRO 7:5	Cavendo alienam et non tuam mulierem, blandiloquam.
+PRO 7:6	Quum per fenestram aedium mearum, per transennam prospicerem,
+PRO 7:7	Vidi inter imperitos, animadverti inter juvenes excordem adolescentem,
+PRO 7:8	Transeuntem per angiportum apud angulum,
+PRO 7:9	Et versus illius aedes gradientem sub vespertinum diei crepusculum, in noctis obscuritate atque caligine.
+PRO 7:10	Et ecce ei obviam mulierem habitu meretriceo, et mente astutam.
+PRO 7:11	Garrula erat, profligata, cujus pedes domi non habitarent:
+PRO 7:12	Nunc in foro, nunc in vicis et passim in angulis insidiari.
+PRO 7:13	Haec illum prehensum suaviata impudenti vultu sic alloquitur:
+PRO 7:14	Rem divinam pro salute feci, hodie solvi vota mea,
+PRO 7:15	Ideoque tibi obviam egressa sum, tuum vultum videre maturans:
+PRO 7:16	Itaque te inveni. Stragulis stravi lectum meum picturatis textis Aegyptiacis.
+PRO 7:17	Suffivi cubile meum myrrha, aloe et cinnamomo.
+PRO 7:18	Ades, circumfundamur amplexibus usque in crastinum, indulgeamus amoribus.
+PRO 7:19	Nam vir abest domo, longum iter ingressus, ferens secum fiscum pecuniae, reversurus domum ad solennem diem.
+PRO 7:20	Hac orationis suae copia, verborumque blandimentis, illum pellexit ac impulit, ut se confestim sequeretur,
+PRO 7:21	Vt bos ad caedem vadit, aut compede coercetur insanus,
+PRO 7:22	Donec transfigat ei sagitta jecur, quemadmodum properat avis ad laqueum, nesciens hic agi suam vitam.
+PRO 7:23	Quamobrem nati audite me, et oris mei verbis attendite.
+PRO 7:24	Noli mentem ad illius vias inclinare, aut in ejus errare semitis.
+PRO 7:25	Nam multos sauciatos dejicit, et ingens est tam multorum ab ea caesorum copia.
+PRO 7:26	Ejus domus via est ad inferos, in lethi penetralia deferens.
+PRO 8:1	CLamat videlicet sapientia, et prudentia vocem emittit:
+PRO 8:2	In tumulorum vertice, ad viam inter semitas, astans apud portas,
+PRO 8:3	In urbis faucibus, in hostiorum aditu vociferatur.
+PRO 8:4	Ad vos homines clamo, humanum genus appello.
+PRO 8:5	Discite imperiti calliditatem, et stulti discite cordati esse.
+PRO 8:6	Audite: nam nobilia loquor, et de virtute verba facio.
+PRO 8:7	Nam vera faucibus sono, impietatem labiis abhorrens.
+PRO 8:8	Inest in omnibus verbis oris mei justitia citra pravitatem aut perversitatem,
+PRO 8:9	Suntque omnia intelligentibus et scientiam assequutis certa atque recta.
+PRO 8:10	Accipite disciplinam meam ac scientiam, potius quam argentum aut aurum lectissimum.
+PRO 8:11	Nam melior est sapientia gemmis, cum hac quaecunque expetuntur non sunt conferenda.
+PRO 8:12	Ego sapientia callide dego, et solertiae cognitionem inveni.
+PRO 8:13	Jovae metus est odisse malum: superbiam, arrogantiam, malos mores, et os perversum odi.
+PRO 8:14	Meum est consilium et ratio: ego prudentia sum: mea est fortitudo.
+PRO 8:15	Per me reges regnant, et gubernatores justa sciscunt.
+PRO 8:16	Per me principes imperant, illustresque sunt omnes orbis praesides.
+PRO 8:17	Ego amatores meos amo: meque qui diligenter quaerunt, inveniunt.
+PRO 8:18	Me penes sunt divitiae et gloria, firmae opes et justitia.
+PRO 8:19	Melior est meus fructus auro atque obrizo, meusque proventus argento lectissimo.
+PRO 8:20	Per justitiae viam, per medios juris tramites duco,
+PRO 8:21	Vt rem meis amatoribus donem possidendam, eorumque cellas referciam.
+PRO 8:22	Me Jova principio sui instituti habuit, jam olim ante sua opera.
+PRO 8:23	Ab omni aeternitate constituta fui principio ante ortum terrae.
+PRO 8:24	Quum profunda non essent, ego genita eram, quum aqua gravidi fontes non essent.
+PRO 8:25	Priusquam defixi montes essent, ante colles ego genita fui.
+PRO 8:26	Quum nondum terram et fora et humi mundanae caput fecisset,
+PRO 8:27	Quum coelum conderet, ego aderam, quum globum supra profunda circinaret,
+PRO 8:28	Quum aethera superne firmaret, quum profundi fontes stabiliret,
+PRO 8:29	Quum mari legem diceret, ita ut aquae ejus praescriptum non transirent, quum jaceret fundamenta terrae,
+PRO 8:30	Ei ego fidelis aderam, quotidiana voluptate fruens, ludens coram eo jugiter, ludens in orbe ejus terrae:
+PRO 8:31	Et mihi voluptati est esse cum hominum genere.
+PRO 8:32	Quare nati audite me, cujus instituta qui conservant, beati sunt,
+PRO 8:33	Audite disciplinam et sapite, neve negligentes este.
+PRO 8:34	Beatus homo qui me audit, excubans ad meas fores quotidie, observando ostiorum postes meorum.
+PRO 8:35	Nam qui me invenit, vitam invenit, et obtinet a Jova favorem.
+PRO 8:36	At qui in me peccat, is vitae suae facit injuriam: quicunque me oderunt, mortem amant.
+PRO 9:1	SApientia domum suam extruxit, excisis septem ejus columnis:
+PRO 9:2	Victimam suam immolavit, vinum libavit, instruxitque mensam,
+PRO 9:3	Et dimissis pedissequis suis clamat ex urbis arce summa:
+PRO 9:4	Qui imperitus est, huc divertat: amentes adeste (inquit eis)
+PRO 9:5	Vescimini meo pane, meaeque libationis vinum bibite.
+PRO 9:6	Desinite incauti esse, et vivetis, aeternumque regnabitis, et quaerite prudentiam ut vivatis, et per prudentiae viam ambulate.
+PRO 9:7	Qui scurram arguit, despectionem: qui castigat impium, maculam sibi conflat.
+PRO 9:8	Ne castiga scurram, ne te oderit: castiga sapientem, et amabit te.
+PRO 9:9	Da sapienti, et sapiet magis: doce justum, et doctrinam acquiret.
+PRO 9:10	Sapientiae principium est Jovae metus, et scientia sanctorum est prudentia.
+PRO 9:11	Nam per me tua aetas prorogabitur, tibique vitae addentur anni.
+PRO 9:12	Si sapies, sapies tibi: sin scurraberis, ipse solus lues. Filius eruditus sapiens erit, et vesano utetur famulo.
+PRO 9:13	Qui mendaciis nititur, ventos pascit atque idem volantes sectatur aves.
+PRO 9:14	Reliquit enim suae vineae vias, et a praedii sui orbitis aberrat, ac per aridam solitudinem siticulosamque terram graditur, et manibus congerit sterilitatem.
+PRO 9:15	Mulier vesana, garrula, pellax, omnium ignara, sedet pro foribus suae domus in sella in edito urbis loco,
+PRO 9:16	Vocans iter habentes qui recta viam eunt (qui incautus est, deflectat huc) et amentem sic alloquens:
+PRO 9:17	Furtiva aqua dulcior est, et clandestinus panis suavior.
+PRO 9:18	Ille vero nescit ibi manes esse, et ejus invitatos in imo Orco, Verum resili, neve cunctatus fueris in ejus loco, neve ad eam oculum adjeceris.
+PRO 9:19	Sic enim transibis in alienam aquam, et alium fluvium trajicies.
+PRO 9:20	Ab aqua vero aliena abstineto, neve ex alieno fonte biberis, ut longo vivas tempore, multorumque annorum vitam consequare.
+PRO 10:1	FIlius sapiens patrem exhilarat: stultus filius matris suae moeror est.
+PRO 10:2	Nihil prosunt improbe parta: at justitia a morte defendit.
+PRO 10:3	Non sinit fame laborare Jova hominem justum, at impiorum noxas repellit.
+PRO 10:4	Egestatem parit remissa manus, strenua manus ditat.
+PRO 10:5	Aestate congerit filius industrius: in messe stertit filius pudendus.
+PRO 10:6	Felicitas capiti justi: at impiorum os tegit inhumanitatem.
+PRO 10:7	Justi memoria fausta est: at impiorum nomen foetet.
+PRO 10:8	Cui cor sapit, is admittit praecepta: cui vero labra desipiunt, vapulabit.
+PRO 10:9	Qui bona fide graditur, tuto graditur: qui vero perverse se gerit, deprehendetur.
+PRO 10:10	Qui nictat oculo, negocium facesset, et stultus labiis vapulabit.
+PRO 10:11	Vitae fons est os justi: impiorum os tegit inhumanitatem.
+PRO 10:12	Odium contentiones excitat: charitas omnia peccata tegit.
+PRO 10:13	In labiis prudentis invenitur sapientia: at dementis tergo virga.
+PRO 10:14	Sapientes celant quod sciunt: stulti ori imminet contusio.
+PRO 10:15	Divitis opes sunt ejus urbs potentiae: tenuium verberatio est ipsorum egestas.
+PRO 10:16	Justi opus ad vitam, impii foetus ad peccatum tendit.
+PRO 10:17	Ad vitam tendit qui disciplinam custodit: sed qui reprehensionem relinquit, errat.
+PRO 10:18	Tegunt odium labra mendacia, et qui profert infamiam, is insanus est.
+PRO 10:19	In verborum multitudine non abest peccatum: et qui labia sua cohibet, sapit.
+PRO 10:20	Lectum argentum est lingua justi: cor impiorum parvi est.
+PRO 10:21	Justi labra multos pascunt: stulti vecordia moriuntur.
+PRO 10:22	Jovae favor ipse locupletat, nec ullam secum affert molestiam.
+PRO 10:23	Insano pro ludo est scelus facere: homini prudenti res est seria.
+PRO 10:24	Quod horret impius, id ei accidet: et quod sperant justi, dabitur.
+PRO 10:25	Praetereuntis ritu procellae perit impius: at justus aeternum fixus est.
+PRO 10:26	Quod acetum dentibus, quod oculis fumus est, id est piger iis a quibus mittitur.
+PRO 10:27	Jovae metus aetatem conciliat: at impiorum anni decurtantur.
+PRO 10:28	Justorum expectatio gaudium est: at impiorum spes perit.
+PRO 10:29	Et integris firmamento, et maleficis detrimento est Jovae institutio.
+PRO 10:30	Justus nunquam commovebitur: at impii terram non incolent.
+PRO 10:31	Justi os sapientiam propagat: at perversa lingua excindetur.
+PRO 10:32	Justi labia favorem, os impiorum perversitatem scit.
+PRO 11:1	FRaudulentam trutinam abominatur Jova: eidem placet pondus perfectum.
+PRO 11:2	Vbi adest superbia, adest et despectio: at modestiae comes est sapientia.
+PRO 11:3	Probos sua ducit integritas: perfidos sua perdit malitia.
+PRO 11:4	Nihil prosunt opes tempore supplicii: at justitia defendit a morte.
+PRO 11:5	Integri justitia ejus viam dirigit: at impietate sua cadit impius.
+PRO 11:6	Sua probos justitia defendit: perfidi improbitate capiuntur.
+PRO 11:7	Moriente homine impio perit spes, interitque injustorum expectatio.
+PRO 11:8	Justus ex periculo liberatur, eique succedit impius.
+PRO 11:9	Ore simulator perdit alios: at justi scite liberant.
+PRO 11:10	Justorum bono exultat civitas, et impiorum interitu triumphat.
+PRO 11:11	Proborum benedictis evehitur civitas, et impiorum ore evertitur.
+PRO 11:12	Alios spernit amens: prudens vero tacet.
+PRO 11:13	Qui se garrulum praebet, detegit arcanum: sed qui fidelis est animi, rem tegit.
+PRO 11:14	Industriae defectu cadit populus: at in consultorum multitudine salus est.
+PRO 11:15	Malo mulctatur qui pro altero fidejubet: qui vero fidejussores odit, tutus est.
+PRO 11:16	Mulier venusta gloriam, feroces divitias comparant.
+PRO 11:17	Bene de se ipso meretur homo benignus: inclemens autem semetipsum perturbat.
+PRO 11:18	Impius facit opus fallax: sed serentis justitiam certa merces est.
+PRO 11:19	Vt justitia ad vitam, sic mali sectator ad mortem suam tendit.
+PRO 11:20	Abominatur Jova mente perversos, eidemque placent bene morati.
+PRO 11:21	Manus manum comitans non immunis erit mali: sed justorum semen evadet:
+PRO 11:22	Monile aureum in rostro suis, est mulier formosa, eademque socors.
+PRO 11:23	Justorum cupiditas est duntaxat bonum: impiis expectandum est supplicium.
+PRO 11:24	Est qui largitur, et tamen fit copiosior: est qui praeter aequum parcit, et tamen fit indigentior.
+PRO 11:25	Qui munificus est, reddetur unctior: et qui irrigat, ipse quoque irrigabitur.
+PRO 11:26	Qui far retinet, eum vulgo execrantur: qui vendit, hujus capiti fausta exoptant.
+PRO 11:27	Qui bono invigilat, quaerit favorem: qui malo studet, id ei continget.
+PRO 11:28	Qui suis divitiis confidit, cadet: at justi frondium more vernabunt.
+PRO 11:29	Qui fortunas suas conturbat, possidebit ventum, servietque stultus cordato.
+PRO 11:30	Justi fructus est vitalis arbor, animosque capit sapiens.
+PRO 11:31	Etiam justus in terris punitur, nedum impius et improbus.
+PRO 12:1	QVi correctionem amat, scientiam amat: qui vero reprehensionem odit, stolidus est.
+PRO 12:2	Bonus a Jova favorem impetrabit: sed flagitiosus homo ab eo damnabitur.
+PRO 12:3	Non erit fixus homo in impietate: at justorum stirps erit immota.
+PRO 12:4	Strenua mulier, mariti sui ornamentum est: at pudenda, est quasi quoddam pus in ejus membris.
+PRO 12:5	Justorum cogitata aequa, impiorum commenta fraudulenta sunt.
+PRO 12:6	Impiorum verba insidiantur sanguini: at proborum os eum defendit.
+PRO 12:7	Eversi peribunt impii: at justorum domus stabit.
+PRO 12:8	Ob suam industriam laudatur homo: sed vecors est despectui.
+PRO 12:9	Praestat ignobilis qui servum habet, quam nobilis qui victu caret.
+PRO 12:10	Habet rationem justus vel jumenti sui: impiorum affectiones sunt inclementes.
+PRO 12:11	Qui suam colit humum, saturabitur victu: sed qui ignavos imitatur, excors est.
+PRO 12:12	Cupit impius quod venantur mali: justorum radix pullulabit.
+PRO 12:13	Labiorum peccato irretitur malus: justus ex angustiis emergit.
+PRO 12:14	Ex oris sui fructu bonis satiabitur homo, et suarum cuique actionum meritum rependetur.
+PRO 12:15	Stulto sui mores probi videntur: sed sapiens audit consilium.
+PRO 12:16	Stulti iracundia cognoscitur interim: sed cautus indignitatem tegit.
+PRO 12:17	Qui verum eloquitur, justitiam indicat: at falsus testis fraudem.
+PRO 12:18	Est qui effutit quasi gladii cuspides: at sapientum lingua medicamentosa est.
+PRO 12:19	Labium verax perpetuo fixum est: lingua mendax, momentanea.
+PRO 12:20	Fraus est in corde machinantium malum: et salubriter consulentibus gaudium.
+PRO 12:21	Justos nullum laedit incommodum: impii malo pleni sunt.
+PRO 12:22	Abominatur Jova labra mendacia, eidemque placent qui verum faciunt.
+PRO 12:23	Cautus homo tegit quod scit: insanorum mens stultitiam praedicat.
+PRO 12:24	Strenua manus imperat: ignava fit tributaria.
+PRO 12:25	In hominis mente solicitudo mentem affligit: oratio laeta exhilarat.
+PRO 12:26	Excellit alios justus: impios suum seducit institutum.
+PRO 12:27	Non torrebit ignavia ferinam suam, hominis strenui preciosae sunt opes.
+PRO 12:28	In semita justitiae est vita: via devia ducit ad mortem.
+PRO 13:1	Filius sapiens patris reprehensionem audit: derisor objurgationem non audit.
+PRO 13:2	Ex sui quisque oris fructu vescetur bono: at perfidi homines inhumanitate.
+PRO 13:3	Qui os suum tuetur, seipsum servat: qui labiis est futilibus, huic accidet infortunium.
+PRO 13:4	Appetit et caret pigrorum appetitus: strenui homines saginantur.
+PRO 13:5	Verbum mendax odit justus: impius putidum se turpemque praebet.
+PRO 13:6	Justitia bene moratos tuetur: impietas pervertit improbos.
+PRO 13:7	Sunt qui se divites simulent, quum nihil habeant: sunt qui pauperes, quum sint opulenti,
+PRO 13:8	Hominem suae redimunt divitiae: pauper non audit objurgationem.
+PRO 13:9	Justorum lux exhilarat: impiorum lucerna extinguitur.
+PRO 13:10	Superbia nihil nisi jurgia dat: consulti sunt praediti sapientia.
+PRO 13:11	Opes nequitiae minuentur: manu congesta augebuntur.
+PRO 13:12	Prorogata expectatio mentem cruciat: vitalis arbor est quum adsunt optata.
+PRO 13:13	Qui mandatum contemnit, detrimentum capiet: qui praeceptum veretur, praemio afficietur.
+PRO 13:14	Sapientis disciplina est vitae fons ad mortis declinandos laqueos.
+PRO 13:15	Bonum ingenium gratiam conciliat: perfidorum mores sunt truces.
+PRO 13:16	Cautus omnis scite agit: insanus stultitiam prodit.
+PRO 13:17	Improbus nuncius incidet in malum: fidelis legatus est salutaris.
+PRO 13:18	Reprehensionem declinantis comes est paupertas et despicatio: castigationis custos honorabitur.
+PRO 13:19	Adeptum esse quod optaveris recreat animum, insani maleficiorum declinationem abhorrent.
+PRO 13:20	Qui cum sapientibus versatur, fit sapiens: insanorum familiaris malo afficietur.
+PRO 13:21	Nocentes insequitur malum: insontibus reddetur bonum.
+PRO 13:22	Bonus nepotes relinquet haeredes, suntque innocenti repositae nocentis copiae.
+PRO 13:23	Abundant victu novalia pauperum: sed sunt quae inique percipiantur.
+PRO 13:24	Qui virgae suae parcit, filium suum odit: qui vero eum amat, correctionem maturat.
+PRO 13:25	Justus ad appetitus sui satietatem comedit: impiorum venter indiget.
+PRO 14:1	SApiens mulier domum suam instruit: stulta manibus suis evertit.
+PRO 14:2	Qui probe se gerit, Jovam metuit: qui ab ejus institutis recedit, eum contemnit.
+PRO 14:3	In ore stulti baculus est superbiae: sapientes suis servantur labiis.
+PRO 14:4	Absque bubus praesepe mundum est, et in boum viribus sita est proventus copia.
+PRO 14:5	Fidus testis non mentitur: profert falsus testis mendacia.
+PRO 14:6	Quaerens scurra sapientiam, non adipiscitur: prudenti scientia facilis est.
+PRO 14:7	Hominis insani praesentiam evita, si quidem scitam orationem ignoras.
+PRO 14:8	Cautorum sapientiae est suas actiones, insanorum stultitiae fraudes perpendere.
+PRO 14:9	Stulti crimina loquuntur: inter probos est benevolentia.
+PRO 14:10	Sua cujusque mens animi tristitiam novit, nec ejus laetitiae consors est alius.
+PRO 14:11	Impiorum domus evertetur: proborum tabernaculum vernabit.
+PRO 14:12	Nonnulla instituta hominibus recta videntur, quorum exitus tendit ad mortem.
+PRO 14:13	Etiam in risu dolet mens, gaudiique exitus est angor.
+PRO 14:14	Suis moribus et vecors satiabitur et vir bonus.
+PRO 14:15	Imperitus quibuslibet verbis credit: cautus gressus suos perpendit.
+PRO 14:16	Sapiens maleficium timet et declinat: insanus pergit audacter.
+PRO 14:17	Iracundus temere agit, et versutus homo est odiosus.
+PRO 14:18	Habent incauti stultitiam: cauti scientia ornantur.
+PRO 14:19	Summittentur mali bonis, et impii ad justorum fores.
+PRO 14:20	Etiam familiari suo invisus est pauper: divitis amici multi sunt.
+PRO 14:21	Contemnit alios improbus: qui miseratur inopes, is est beatus.
+PRO 14:22	Nimirum aberrabunt, qui malum moliuntur: bonum molientium comes est benignitas atque fides.
+PRO 14:23	Omnem laborem comitatur abundantia: labiorum verba tantum ad egestatem spectant.
+PRO 14:24	Suae sapientibus divitiae sunt ornamento: stultitia insanorum, stultitia est.
+PRO 14:25	Animas liberat verax testis: falsiloquus fraudulentus est.
+PRO 14:26	In Jovae metu tuta est potentia, ejusque filiis erit perfugium.
+PRO 14:27	Jovae metus fons est vitae, ad mortis declinandos laqueos.
+PRO 14:28	In hominum multitudine sita est regis majestas: in populi defectu occasus imperii.
+PRO 14:29	Ad iram tardus est multae prudentiae: iracundus stultitiam evehit.
+PRO 14:30	Vita corporis est sana mens: membrorum pus est invidia.
+PRO 14:31	Qui tenui facit injuriam, dedecorat ejus conditorem, eundemque honorat qui miseretur pauperis.
+PRO 14:32	Sua pravitate profligabitur impius: justus in morte sua spem habet.
+PRO 14:33	In mente prudentis residet sapientia: in insanorum pectoribus ignoratur.
+PRO 14:34	Gentem extollit liberalitas, populorumque benignitas est piaculum.
+PRO 14:35	Regis oblectamentum est servus solers: eidemque stomachum facit turpis.
+PRO 15:1	REsponsio mollis bilem compescit: oratio molesta iram excitat.
+PRO 15:2	Sapientum lingua quod scit eo bene utitur: insanorum os ebullit stultitiam.
+PRO 15:3	Vbique sunt oculi Jovae speculantes malos atque bonos.
+PRO 15:4	Sana lingua vitalis arbor est: at in qua improbitas inest, ea est animi calamitas.
+PRO 15:5	Stultus patris sui admonitionem respuit: qui castigationem servat, is cautus est.
+PRO 15:6	Domi justi multae sunt facultates: in impii redditibus est conturbatio.
+PRO 15:7	Sapientum labra spargunt scientiam, insanorum mens non item.
+PRO 15:8	Ab impiorum sacrificio abhorret Jova, idemque proborum precibus oblectatur.
+PRO 15:9	Abhorret ab impii moribus Jova, et justitiae sectatorem amat.
+PRO 15:10	Male mulctabitur qui viam deserit: reprehensionis osor morietur.
+PRO 15:11	Orcus et interitus Jovae patent, nedum humani generis mentes.
+PRO 15:12	Non amat eum scurra a quo castigatur: sapientes non adit.
+PRO 15:13	Laeta mens vultum exhilarat: in mentis dolore cruciatur animus.
+PRO 15:14	Prudentis mens scientiae studet: insanorum os stultitiam alit.
+PRO 15:15	Tota inopum aetas mala est: sed laeta mens perpetuum est convivium.
+PRO 15:16	Praestat tenuitas cum Jovae metu, quam multae opes turbulentae.
+PRO 15:17	Praestant olusculi epulae ubi adsit charitas, quam bos altilis cum odio conjunctus.
+PRO 15:18	Biliosus homo concertationes excitat: lentus sedat lites.
+PRO 15:19	Pigri via, est quasi spinosa sepes: proborum iter est expeditum.
+PRO 15:20	Sapiens filius patrem exhilarat: insanus homo matrem suam despicatur.
+PRO 15:21	Stultitia dementibus gaudio est: prudens vir recte gratitur.
+PRO 15:22	Absque consilio irriti sunt conatus, et iidem in consiliariorum multitudine rati.
+PRO 15:23	Gaudet homo oris sui responso, et tempestive dictum perbonum est.
+PRO 15:24	Tenet iter vitae sursum prudens, ut inferum declinet Orcum.
+PRO 15:25	Superborum domum demolietur Jova, et viduarum fines stabiliet.
+PRO 15:26	Abominatur Jova cogitationes malas, eique jucunda sunt pura verba.
+PRO 15:27	Conturbat domum suam avarus: sed qui odit dona, vivet.
+PRO 15:28	Justi mens meditatur quid respondendum sit: impiorum os effutit mala.
+PRO 15:29	Procul abest ab impiis Jova, justorumque preces exaudit.
+PRO 15:30	Lumen oculorum mentem exhilarat: bona fama corpus saginat.
+PRO 15:31	Auris quae salutarem audit castigationem, inter sapientes degit.
+PRO 15:32	Qui admonitionem vitat, vitam suam repudiat: qui castigationem audit, cordatus est.
+PRO 15:33	Jovae metus est sapientiae disciplina, et gloriam praecedit modestia.
+PRO 16:1	HOminis est mentis compositio: sed a Jova est linguae responsio.
+PRO 16:2	Suae hominibus actiones purae videntur: sed animos componit Jova.
+PRO 16:3	Committe Jovae tuas res, et tua conata perficientur.
+PRO 16:4	Omnia fecit Jova propter seipsum, etiam impios ad poenarum diem.
+PRO 16:5	Abominatur Jova omnes mente superbos; manus manui juncta non erit impunita.
+PRO 16:6	Clementia et fide venia culpae impetratur: et Jovae metu declinatur malum.
+PRO 16:7	Quum delectatur Jova cujuspiam moribus, etiam ejus inimicos ei pacat.
+PRO 16:8	Praestat cum justitia tenuitas, quam multi proventus absque aequitate.
+PRO 16:9	Mens hominis de ejus via deliberat: sed ejus gressum componit Jova.
+PRO 16:10	Oraculum habet in labiis rex, cujus os in jure crimen non committit.
+PRO 16:11	Statera et trutina sunt juris Jovae, ejusdemque opus sunt omnia pondera.
+PRO 16:12	Impie agere, regibus est invisum: nam justitia solium aptum est.
+PRO 16:13	Placent regibus justa labra, et probe loquentes amant.
+PRO 16:14	Regia bilis est mortis nuncius, et eam vir sapiens diluit.
+PRO 16:15	In serenitate vultus regis vita est, ejusque favor est quasi quaedam serotina nubes.
+PRO 16:16	Habere sapientiam, longe est praestantius quam aurum: et prudentiam habere, excellentius est quam argentum.
+PRO 16:17	Proborum iter est, declinare malum: qui seipsum curat, is viam suam tuetur.
+PRO 16:18	Calamitatem superbia, ruinam fastus animi praecedit.
+PRO 16:19	Praestat animum summittere cum modestis, quam spolia participare cum superbis.
+PRO 16:20	Qui rem callet, inveniet bonum: et qui Jovae confidit, felix est.
+PRO 16:21	Cui mens sapit, vocatur prudens: et labiorum suavitas acquirit eruditionem.
+PRO 16:22	Ingenium suis est vitae fons: stultorum admonitio stultitia est.
+PRO 16:23	Cor sapiens os suum erudit, labiisque suis peritiam conciliat.
+PRO 16:24	Favus mellis est amoena oratio, et animo dulcis, et corpori salubris.
+PRO 16:25	Probantur interdum homini mores, quorum exitus tendit ad mortem.
+PRO 16:26	Qui laborat, sibi laborat, quippe quem suum cogit os.
+PRO 16:27	Improbus homo malum effodit, et habet in labiis quasi accensum ignem.
+PRO 16:28	Homo perversus dissidium excitat, et sycophantae abalienant primates.
+PRO 16:29	Inhumanus homo decipit alterum, et per improbam viam ducit.
+PRO 16:30	Qui nictat oculis, improba comminiscitur: agitans labra maleficium patrat.
+PRO 16:31	Honestum ornamentum est canities inventa in virtutis via.
+PRO 16:32	Praestantior est lentus quam fortis: et qui animo suo imperat, quam qui urbem capit.
+PRO 16:33	In gremium conjicitur sors, sed a Jova est totum ejus judicium.
+PRO 17:1	MElior est cum incolumitate buccella sicca, quam domus jurgiosis referta victimis.
+PRO 17:2	Servus cordatus turpi filio familiae imperabit, et inter fratres haereditatem participabit.
+PRO 17:3	Aurifex argentum, fornax aurum, corda probat Jova.
+PRO 17:4	Malus orationem nequam attendit: mendax improbae linguae obtemperat.
+PRO 17:5	Qui pauperem deridet, ejus creatorem vituperat: qui pernicie gaudet, non feret impune.
+PRO 17:6	Senum ornamentum sunt nepotes, et parentum decus sunt liberi.
+PRO 17:7	Nec stultum praestabilis, nec primarium falsa decet oratio.
+PRO 17:8	Elegans gemma est donum in oculis suorum: quocunque se vertit, proficit.
+PRO 17:9	Qui peccatum celat, amorem quaerit: et qui rem iterat, primates abalienat.
+PRO 17:10	Centies plus absterret intelligentem objurgatio, quam insanum plagae.
+PRO 17:11	Nihil nisi malum quaerit contumax, in eumque immittetur immitis nuncius.
+PRO 17:12	Occurrat homo potius orbae ursae, quam vesano in ejus stultitia.
+PRO 17:13	Qui bonum malo pensat, ab ejus domo non facesset malum.
+PRO 17:14	Laxat aquam princeps seditionis: antequam misceatur lis, deserenda est.
+PRO 17:15	Et qui sontem absolvit, et qui insontem damnat, utrumque aeque detestatur Jova:
+PRO 17:16	Quorsum habet in manu precium insanus ad comparandam sapientiam, quum sit cordis expers?
+PRO 17:17	Qui altam facit domum suam, quaerit ruinam: et qui disciplinam detrectat, incidet in mala.
+PRO 17:18	Semper diligit amicus, et frater in adversis nascitur.
+PRO 17:19	Demens homo manum porrigit, fidejubens apud alterum.
+PRO 17:20	Qui peccatum amat, rixam amat: qui suas fores extollit, quaerit cladem.
+PRO 17:21	Qui perversae mentis est, non inveniet bonum: et qui prava lingua est, incidet in malum.
+PRO 17:22	Qui vesanum gignit, sibi angorem parit, nec fatui pater gaudebit.
+PRO 17:23	Mens hilaris bonam reddit habitudinem: at tristis animus corpus exiccat.
+PRO 17:24	Munus de sinu impius accipit, ut juris vias depravet.
+PRO 17:25	In vultu prudentis est sapientia: insanorum oculi sunt in extremo terrarum.
+PRO 17:26	Et patri suo molestiae, et genitrici acerbitati est filius insipiens.
+PRO 17:27	Nec justos premere, nec principes ferire ob aequitatem convenit.
+PRO 17:28	Qui verbis parcit, sciens est, et animi frigidi homo prudens est.
+PRO 17:29	Quamvis stultus, dum silet, sapiens habetur: qui labra sua comprimit, prudens est.
+PRO 18:1	QVi cupide dissociari studet, quavis ratione utitur.
+PRO 18:2	Non delectatur insanus prudentia, sed iis quae corde suo volutat.
+PRO 18:3	Vbi adest impietas, adest et contemptus: et despicationis comes est ignominia.
+PRO 18:4	Profunda aqua sunt hominis verba: fluvius torrens est sapientiae fluxio.
+PRO 18:5	Habere fontis rationem non convenit, insontem in jure opprimendo.
+PRO 18:6	Vesani labra veniunt in certamen, ejusque os colaphos provocat.
+PRO 18:7	Suum vesano os detrimento est, ipsiusque labra sunt ejus vitae tendicula.
+PRO 18:8	Calumniatoris verba sunt quasi seipsum ferientis, eaque in intima viscera descendunt.
+PRO 18:9	Etiam qui in suo negocio segnis est, germanus est decoctoris.
+PRO 18:10	Firma turris est Jovae nomen, in quam perfugiendo justus protegitur.
+PRO 18:11	Divitis opes sunt ejus firma urbs, et quasi alta moenia, ejus quidem opinione.
+PRO 18:12	Ante calamitatem insolescit mens hominis, et gloriam anteit modestia.
+PRO 18:13	Qui respondet antequam audiat, id ei stultitiae et pudori est.
+PRO 18:14	Hominis mens ejus morbum sustentat, sed animum aegrum quis toleret?
+PRO 18:15	Mens prudens scientiam comparat: sapientum auris studet scientiae.
+PRO 18:16	Hominem suum donum explicat, et reddit apud optimates quietum.
+PRO 18:17	Innocens est primus in sua causa, sed venit alius qui rimetur eam.
+PRO 18:18	Controversias sedat sors, et vehementes dirimit.
+PRO 18:19	Offensus frater munitam urbem superat, et ejusmodi contentiones sunt arcium claustris similes.
+PRO 18:20	Sui cujusque oris fructu suus satiabitur venter: proventu suorum laborum satiabitur.
+PRO 18:21	Mors et vita in linguae potestate sunt, et qui eam amat, ejus fructu vescetur.
+PRO 18:22	Qui uxorem invenit, bonum invenit, et Jovae favorem obtinuit.
+PRO 18:23	Suppliciter loquitur pauper: dives dure respondet.
+PRO 18:24	Necessarius necessitudini idoneus est, et haeret interdum magis amicus quam frater.
+PRO 19:1	PRaestat pauper integre se gerens improba labra habenti et vesano.
+PRO 19:2	Ne vita quidem sine scientia suavis est, et qui pedibus festinat, offendit.
+PRO 19:3	Sua hominis stultitia ejus institutum evertit, et tamen is mente succenset Jovae.
+PRO 19:4	Opes multos parant amicos: tenuis ab amico disjungitur.
+PRO 19:5	Testis falsus non impune feret: qui falsa eloquitur, non evadet.
+PRO 19:6	Multi illustrium personas suspiciunt, suntque omnes liberalibus amici.
+PRO 19:7	Pauperem omnes sui fratres oderunt, nedum familiares ab eo recedunt, verba persequente quae nusquam sunt.
+PRO 19:8	Qui cordatus est, seipsum amat: qui prudentiam servat, inventurus est bonum.
+PRO 19:9	Testis falsus non impune feret: et qui mendacia eloquitur, peribit.
+PRO 19:10	Nec vesanum deliciae, nec servum decet imperare principibus.
+PRO 19:11	Intelligens homo lenta est ira, ejusque decus est ignoscere peccato.
+PRO 19:12	Similis leonini fremitus est regis indignatio: favor autem quasi ros in herbas.
+PRO 19:13	Patris miseria est, vesanus filius: et rixosa uxor, stillicidium perfluens.
+PRO 19:14	Domus et opes sunt haereditas patria: sed intelligens uxor a Jova est.
+PRO 19:15	Pigritia soporem injicit, et ignavus homo famebit.
+PRO 19:16	Qui praeceptionem servat, vitam suam servat: qui suas actiones spernit, morietur.
+PRO 19:17	Jovam foenerat qui miseratur tenuem, eique meritum rependet ille.
+PRO 19:18	Castiga filium tuum dum spes est, et eum necare, animum ne induxeris.
+PRO 19:19	Tardus ad bilem damnum faciet: nam si siveris evadere, iterandum tibi erit.
+PRO 19:20	Audi consilium, et admonitionem admitte, ut ad extremum sapias.
+PRO 19:21	Multae sunt in hominis mente cogitationes: sed Jovae consilium ratum est.
+PRO 19:22	Homini cupienda est pietas, praestatque pauper homini mendaci.
+PRO 19:23	Jovae metus salutaris est, saturque deget inexpertus malo.
+PRO 19:24	Abdit piger manum suam in sinu, ne ad os quidem suum eam referens.
+PRO 19:25	Scurram feri, cautus fiet ex incauto: prudentem castiga, scire discet:
+PRO 19:26	Patrem perdit, matrem fugat pudendus probrosusque filius.
+PRO 19:27	Noli, mi fili, audire disciplinam a scitis dictis avocantem.
+PRO 19:28	Testis nequam jus deridet, et impiorum os crimen absorbet.
+PRO 19:29	Scurris paratae sunt poenae, et ictus insanorum tergo.
+PRO 20:1	SCurrile vinum, tumultuosum temetum: et quisquis eo decipitur, desipit.
+PRO 20:2	Quasi leonis rugitus est regis terror: eum qui irritat, peccat in seipsum.
+PRO 20:3	Homini honestum est vacare lite, cum qua stultis omnibus res est.
+PRO 20:4	Piger qui propter frigus non araverit, quod petet in messe non adipiscetur.
+PRO 20:5	Profunda aqua est in hominis mente consilium, quod tamen vir prudens exhaurit.
+PRO 20:6	Multi homines viri pii vocantur, sed fidelem virum quis inveniet?
+PRO 20:7	Qui sincere se gerit justus, beatos habet successores liberos.
+PRO 20:8	Rex in judiciali solio sedens, discutit oculis suis omne maleficium.
+PRO 20:9	Quis se mente purum, quis mundum a peccato dicat?
+PRO 20:10	Et dispar pondus, et dispar mensura, utrunque juxta invisum est Jovae.
+PRO 20:11	Ex ingenio suo puer quoque cognoscitur, an pura rectaque futura sint ejus opera.
+PRO 20:12	Vtrunque et aurem audientem, et oculum cernentem Jova fecit.
+PRO 20:13	Somnum ne ama, ne sis egens: aperi tuos oculos ut satiere victu.
+PRO 20:14	Etiam atque etiam vituperat emptor, sed digressus tum demum gloriatur.
+PRO 20:15	Sit aurum licet et gemmarum multitudo, preciosa quidem supellex sunt perita labra.
+PRO 20:16	Cape vestem ejus qui pro altero spopondit, et eum pro aliis pignera.
+PRO 20:17	Dulcis est homini panis iniquus: sed postea ejus os replet calculis.
+PRO 20:18	Cogitata consilio compone, et considerate gere bellum.
+PRO 20:19	Enunciat arcanum qui se loquacem praebet: cum pellace noli contrahere.
+PRO 20:20	Qui suo patri matrive imprecatur, hujus lumen extinguetur in mediis tenebris.
+PRO 20:21	Patrimonium principio properatum, ad extremum erit infortunatum.
+PRO 20:22	Ne statue injuriam rependere: expecta Jovam qui te vindicet.
+PRO 20:23	Jovae invisa sunt disparia pondera: fraudulenta trutina, res est non bona.
+PRO 20:24	A Jova pendent viri gressus, et quis hominum viam suam perspiciat?
+PRO 20:25	Detrimentosum est homini vorare sacrum, deinde vota quaerere.
+PRO 20:26	Profligat impios rex sapiens, et in eos vertit equuleum.
+PRO 20:27	Jovae perspicuus est hominis spiritus, omnia intima viscera perscrutanti.
+PRO 20:28	Clementia fidesque regem tuentur, ejusque solium nititur clementia.
+PRO 20:29	Juvenum decus, vires sunt: senum majestas, canities.
+PRO 20:30	Plagarum vibices, et in viscera penetrantes ictus, emendant malos.
+PRO 21:1	AQuae unda animus regis est in manu Jovae, eum quocunque libet inclinat.
+PRO 21:2	Sui cuique mores probantur, sed Jova mentes componit.
+PRO 21:3	Justum aequumque facere, Jovae acceptius est quam sacrificium.
+PRO 21:4	Supercilium, animique fastus, sunt impiorum luminis piaculum.
+PRO 21:5	Strenuorum conatus duntaxat ad abundantiam: omnes autem temerarii ad egestatem spectant.
+PRO 21:6	Rem facere lingua mendaci, frivola vanitas est mortem quaerentium.
+PRO 21:7	Impios suum terret periculum, quoniam aequum facere nolunt.
+PRO 21:8	Qui homo negocium invertit, is invisus est: puri opus probum est.
+PRO 21:9	Praestat in angulo tecti degere, quam uxorem habere rixosam et domum communem.
+PRO 21:10	Animus impii maleficium cupit, erga alios immisericors.
+PRO 21:11	Dum mulctatur scurra, sapit incautus, et sapientis successu scientiam comparat.
+PRO 21:12	Moderatus erga genus impium justus, impios deturbat in malum.
+PRO 21:13	Qui aurem suam vociferationi pauperis obducit, ipse vicissim clamabit, nec exaudietur.
+PRO 21:14	Donum clandestinum, iram: munus insinuatum, impotentem bilem restinguit.
+PRO 21:15	Aequum facere, et justis jucundum, et maleficis inamabile est.
+PRO 21:16	Homo, qui a via moderationis deerrat, in Manium coetu jacebit.
+PRO 21:17	Egens homo voluptatis amans, vini unguentique amans, non ditescet.
+PRO 21:18	Justorum redemptio sunt impii, proborum permutatio sunt perfidi.
+PRO 21:19	Satius est in deserta terra degere, quam cum uxore contentiosa ac irritabili.
+PRO 21:20	Elegantes opes et unguenta sunt in habitatione sapientis, ea vesanus homo abligurit.
+PRO 21:21	Qui liberalitatem clementiamque sequitur, is vitam, liberalitatem, et gloriam inveniet.
+PRO 21:22	Fortium urbem scandit sapiens, tutamque munitionem dejicit.
+PRO 21:23	Qui suum os linguamque custodit, is seipsum contra pericula custodit.
+PRO 21:24	Superbus petulans nomine scurra agit saeviter et superbe.
+PRO 21:25	Sua pigrum cupiditas occidit, quoniam nolunt ejus manus operari.
+PRO 21:26	Semper cupit cupidus: at justus largiri non parcit.
+PRO 21:27	Impiorum sacrificia nefaria sunt, praesertim si flagitiose fiant.
+PRO 21:28	Testis mendax peribit: sed auditor homo semper loquetur.
+PRO 21:29	Frontem perfricuit impius homo: probus suos mores componit.
+PRO 21:30	Non est sapientia, non prudentia, non consilium contra Jovam.
+PRO 21:31	Paratur ad pugnae diem equus, sed Jovae est victoria.
+PRO 22:1	Longe praeferenda est fama divitiis, estque argento atque auro gratia potior.
+PRO 22:2	Dives et pauper contrarii sunt, et utriusque tamen conditor est Jova.
+PRO 22:3	Cautus malum videt, et evitat: incauti pergunt, et laeduntur.
+PRO 22:4	Praemium modestiae metuentis Jovam sunt divitiae, gloria atque vita.
+PRO 22:5	Spinae et laquei sunt in prava vivendi via: qui suam vitam curat, ea declinabit.
+PRO 22:6	Instituendus puer est in ea vivendi ratione, a qua etiam, quum senuerit, non recedat.
+PRO 22:7	Dives pauperibus imperat, servitque creditori debitor.
+PRO 22:8	Qui serit iniquitatem, metet infortunium, saevitiaeque suae verbere conficietur.
+PRO 22:9	Bonus oculus fortunabitur, qui victum suum tenuibus impertiat.
+PRO 22:10	Victoriam honoremque parit, qui dona dat: sed idem animam aufert accipientium.
+PRO 22:11	Ejice scurram, et exibit dissidium, cessabitque lis et infamia.
+PRO 22:12	Qui et mentis puritatem amat, et elegantis est orationis, huic familiaris est rex.
+PRO 22:13	Jova suis oculis scientiam tuetur, idemque perfidorum verba pervertit.
+PRO 22:14	Dicit piger, Leo foris est, in mediis vicis interficiar.
+PRO 22:15	Gurges profundus est os alienarum, quo cadunt, quibus infensus est Jova.
+PRO 22:16	Annexa est puerorum pectori stultitia, quam castigatrix ferula ab eo propellit.
+PRO 22:17	Qui tenuem fraudat, ut abundet ipse, is diviti dat, sed inde carituro.
+PRO 22:18	Praebe aurem, et audi verba sapientum, et mentem adhibe meae disciplinae.
+PRO 22:19	Sunt enim amoena, si ea in pectore custodias, et simul in labris habeas composita:
+PRO 22:20	Quae quidem tibi quoque hodie, ut in Jova fiduciam habeas, ostendo.
+PRO 22:21	Nimirum praescribo tibi magnopere considerate atque scite,
+PRO 22:22	Demonstrando tibi certa veraciaque dicta, ut veracia dicta referas iis, qui tibi negocium mandaverint.
+PRO 22:23	Tenuem ne diripe, quoniam sit tenuis, neve inopem opprime in curia.
+PRO 22:24	Nam Jova eorum causam aget, eorumque spoliatores vita spoliabit.
+PRO 22:25	Noli amicitiam contrahere cum homine iracundo, aut cum bilioso versari.
+PRO 22:26	Ne ejus mores discas, atque ita animae tuae detrimentum patiaris.
+PRO 22:27	Noli eorum esse, qui manum praebent, qui debitorum sponsores sunt, ne si solvendo non sis, tibi lectus tuus subtrahatur.
+PRO 22:28	Ne summove terminum antiquum, quem tui fecere majores.
+PRO 22:29	Vides virum in negotio suo celerem, is regibus administrabit, non obscuris hominibus.
+PRO 23:1	QVum accumbes conviva principi, considera, quid tibi sit appositum.
+PRO 23:2	Et admove gutturi tuo cultellum, si tibi est appetentia.
+PRO 23:3	Ne concupisce ejus cupedias, qui cibus sit fallax.
+PRO 23:4	Ne labora ditescere: ista prudentia supersede.
+PRO 23:5	Scilicet in id oculos conjicies, quod non assequeris? quippe quod comparatis aquilinis alis avolat in coelum.
+PRO 23:6	Ne vescere cibo hominis sordidi, neve ejus cupedias concupisce.
+PRO 23:7	Nam (ut sunt ejus animi sordes) te ad edendum bibendumque invitabit ille quidem, sed animo a te alieno,
+PRO 23:8	Quam comederis bucceam, evomes, tuaque elegantia verba perdes.
+PRO 23:9	Audiente vesano ne loquere: nam orationis tuae ingenium contemnet.
+PRO 23:10	Antiquum limitem ne summove, neve in pupillorum agrum invade.
+PRO 23:11	Nam vindicem habent potentem, qui eorum causam tecum disceptabit.
+PRO 23:12	Adhibe mentem tuam disciplinae, et aures verbis peritis.
+PRO 23:13	Puerum castigatione privare noli, quem si ferula verberabis, non morietur:
+PRO 23:14	Tu ferula verberato, et ejus animam ab Orco defendes.
+PRO 23:15	Fili mi, si tibi mens sapuerit, et mihi quoque mens gaudebit:
+PRO 23:16	Meique renes exultabunt, tuis labris recte loquentibus.
+PRO 23:17	Improbis ne invideto, sed semper in Jovae metu agito.
+PRO 23:18	Etenim tandem finis erit, nec tua spes incidetur.
+PRO 23:19	Audi tu fili mi, ut sapias, tuamque mentem per viam dirigas.
+PRO 23:20	Ne sis ex vini potoribus, carnisque liguritoribus.
+PRO 23:21	Nam potatores liguritoresque fiunt pauperes, induitque pannos sopor.
+PRO 23:22	Audi patrem tuum qui te genuit, neve matrem quae senuerit vilipendito.
+PRO 23:23	Veritatem eme, non vende: sapientiam, disciplinam ac prudentiam.
+PRO 23:24	Laetitia gestit pater justi, quique sapientem progenuit, gaudet eo:
+PRO 23:25	Gaudeat tuus pater atque mater, et exultet tua genitrix.
+PRO 23:26	Praebe mihi, mi fili, tuam mentem, oculique tui meis delectentur institutis.
+PRO 23:27	Nam profundus gurges est meretrix, angustaque scrobs mulier aliena.
+PRO 23:28	Ea sane latronum more insidiatur, et hominum perfidos conficit.
+PRO 23:29	Cui heu? cui hei? cui jurgia? cui solicitudo? cui vulnera impune? cui oculorum rubor?
+PRO 23:30	Vini sectatoribus, compotationes rimatum euntibus.
+PRO 23:31	Nolite vino inebriari, sed cum bonis viris et se probe gerentibus, consuetudinem habete ac versamini.
+PRO 23:32	Vinum ne aspice quia rubeat, quia in poculo colorem suum ostentet, et specie sua blandiatur.
+PRO 23:33	Ejus exitus mordet ut coluber, et viperae modo pungit.
+PRO 23:34	Et oculi tui absurde videbunt, et animus inepte loquetur.
+PRO 23:35	Erisque quasi qui in medio mari, aut quasi qui in mali navis vertice cubet.
+PRO 23:36	Verberatus non doleo, ictus non sentio, experrectus idem iterum requiram.
+PRO 24:1	Malos homines ne aemulare, neve eorum comes esse concupisce.
+PRO 24:2	Nam et corde perniciosa comminiscuntur, et labris loquuntur facinorosa.
+PRO 24:3	Sapientia domus construitur, et prudentia componitur.
+PRO 24:4	Et scientia referciuntur penetralia omni genere preciosarum et amoenarum opum.
+PRO 24:5	Vir sapiens potentia, peritus homo viribus pollet.
+PRO 24:6	Nam industria bellum geres, et in consultorum multitudine sita victoria est.
+PRO 24:7	Adeo ardua est stulto sapientia, ut in senatu non hiscat.
+PRO 24:8	Qui maleficia excogitat, sceleratus vocandus est.
+PRO 24:9	Stulti conatus peccatum est, et homini abominandus est scurra.
+PRO 24:10	Si defetisceris in rebus angustis, angustae virtutis es.
+PRO 24:11	Libera eos qui ad mortem ducuntur, qui ad necem aguntur.
+PRO 24:12	Quod si praetermittes, quippe qui neges istud scire te, certe ipse mentium conditor perspiciet, ipse animi tui formator cognoscet, et homines pro ipsorum operibus remunerabitur.
+PRO 24:13	Comede, mi fili, mel quod bonum est, et favum tuo palato dulcem.
+PRO 24:14	Sic sapientiae cognitionem animo tuo si fueris adeptus, erit praemium, nec tua spes incidetur.
+PRO 24:15	Ne insidiare impie mansioni justi, ne vasta ejus cubile.
+PRO 24:16	Nam licet septies in die cadat justus, resurgit: quum impii corruant in malum.
+PRO 24:17	Inimici tui casu ne gaudeto, ne ejus lapsu animo exultato.
+PRO 24:18	Ne id videns Jova, improbet, et ab illo iram suam avertat.
+PRO 24:19	Noli ob malos indignari, aut impiis invidere.
+PRO 24:20	Nam non habebit malus posteritatem: impiorum lux extinguetur.
+PRO 24:21	Time Jovam, mi fili, et regem: cum inconstantibus ne habeto commercium.
+PRO 24:22	Nam insperatum venit ab eis exitium, incognita omnibus utriusque saevitia,
+PRO 24:23	Praecepta servans filius erit extra perniciem, quae ubi acceperit, nullum regi mendacium dicito, nihilque falsum lingua sua promito.
+PRO 24:24	Gladius est lingua regis, non carnea: ei quisquis traditur, conteritur.
+PRO 24:25	Nam si ea incanduit, cum nervis homines consumit, hominumque ossa exest, et quasi flamma comburit, ita ut aquilarum pullis non sint esui.
+PRO 24:26	Mea dicta fili reveretor, iisque admissis mores corrige.
+PRO 24:27	HAbere personarum rationem in judicio nefas.
+PRO 24:28	Qui nocentem dicit insontem esse, hunc populi detestantur, hunc execrantur homines.
+PRO 24:29	Qui vero arguunt, jucundi sunt, et faustis afficiuntur ominibus.
+PRO 24:30	Labra deosculabitur qui sana verba respondet.
+PRO 24:31	Compone foris rem tuam, et tibi ruri prospice, deinde tuam domum construes.
+PRO 24:32	Ne sis testis injurius in alterum, aut tuis labiis fallas.
+PRO 24:33	Ne cogita par pari referre, et homini digna ejus facto reddere.
+PRO 24:34	Quum hominis ignavi fundum, quum dementis vineam praeterirem,
+PRO 24:35	Animadverti enatas ubique urticas, ejusque solum ruscis obductum, diruta ejus lapidea maceria:
+PRO 24:36	Id quod ego contemplatus, in animum demisi: eo viso documentum cepi.
+PRO 24:37	Paulisper dormiendo, paulisper dormitando, paulisper manus ad quietem complicando, veniet tibi ambulans paupertas, et egestas more hominis scutati.
+PRO 25:1	Haec quoque sunt Solomonis sententiae, quas Hezechiae Judaeae regis homines composuerunt.
+PRO 25:2	DEo rem celare gloriosum est: regibus rem scrutari gloriosum est.
+PRO 25:3	Quam sublime coelum, quam profunda terra, tam est regum mens inexplicabilis.
+PRO 25:4	Tolle ex argento scoriam, et exibit fictori vas.
+PRO 25:5	Tolle ex conspectu regis impios, et aptabitur ejus solium justitia.
+PRO 25:6	Ne te apud regem ostenta, neve in optimatum loco steteris.
+PRO 25:7	Nam satius est ut tibi dicatur, Huc ascende: quam ut te apud principem dejici cernas ipse tuis oculis.
+PRO 25:8	Ne cito ad litigandum procede, ne tandem nescias quo te vertas, turpatus ab altero.
+PRO 25:9	Ita de causa tua disceptato cum altero, ut arcanum alii non patefacias:
+PRO 25:10	Ne te dedecoret qui audiverit, atque ita irrevocabili inuraris infamia.
+PRO 25:11	Gratia et amicitia defendunt, quas tibi compara, ne fias infamis.
+PRO 25:12	Aurea mala in caelaturis argenteis est oratio rotunde pronunciata.
+PRO 25:13	Inauris aurea, aut monile aureum est reprehendens sapiens aurem audientem.
+PRO 25:14	Quale nivis frigus hora messis, talis est fidus nuncius ei a quo missus est: adeo Domini sui animum reficit.
+PRO 25:15	Nubes et ventus est sine pluvia homo, qui se jactat de falsa donatione.
+PRO 25:16	Lentitudine demulcetur princeps, linguaque mollis frangit ossa.
+PRO 25:17	Mel nactus comede tibi quod sit satis, ne eo satiatus revomas.
+PRO 25:18	Rarius infer pedem in tui familiaris aedes, ne te satiatus invisum habeat.
+PRO 25:19	Malleus, gladius, acuta sagitta est homo, qui in alterum dicit falsum testimonium.
+PRO 25:20	Dens vitiatus, et pes luxatus est collocata in perfidioso fiducia in rebus adversis.
+PRO 25:21	Quod est detrahere vestem dum frigus est, et aceto nitrum perfundere, id est carmina canere moesto cordi.
+PRO 25:22	Si esurit inimicus tuus, praebe ei cibum: si sitit, praebe potionem.
+PRO 25:23	Nam carbonibus incendes ejus caput, et Jova te remunerabitur.
+PRO 25:24	Vt tinea pannum et teredo lignum, sic hominis tristitia mentem laedit.
+PRO 25:25	Vt aquilo pluviam, sic severus vultus clandestinam profligat linguam.
+PRO 25:26	Praestat in angulo tecti habitare, quam contentiosam habentem uxorem in domo communi.
+PRO 25:27	Quod est aqua gelida homini lasso, id est laetus nuncius ex longinqua terra.
+PRO 25:28	Turbatus fons et corrupta vena est vir bonus qui deliquit coram improbo.
+PRO 25:29	Neque multum comesse mellis expedit, neque suam affectare gloriam est gloriosum.
+PRO 25:30	Vrbs discincta sine muro est homo animi sui incontinens.
+PRO 26:1	VT aestatem nix et messem pluvia, sic insipientem gloria dedecet.
+PRO 26:2	Vt mobilitate passer, ut hirundo volatu valet, sic injustae dirae non eveniunt.
+PRO 26:3	Equo flagellum, asino camus, stultorum tergo virga.
+PRO 26:4	Ne responde stulto secundum ejus fatuitatem, ne tu quoque sis ejus similis.
+PRO 26:5	Responde stulto secundum ejus fatuitatem, ne sibi sapiens esse videatur.
+PRO 26:6	Truncat pedes imbutus inhumanitate, qui mittit mandata per stultum.
+PRO 26:7	Vt claudum crura tollere est absurdum, sic in stultorum ore sententia.
+PRO 26:8	Quale fundae lapidem alligare, tale est tribuere stulto honorem.
+PRO 26:9	Qualis spina venit in manum temulenti, talis est in ore stultorum sententia.
+PRO 26:10	Magister obit omnia: qui vero stultum conducit, infidum conducit.
+PRO 26:11	Vt canis ad vomitum suum redit, sic stultus vesaniam suam iterat.
+PRO 26:12	Si videas hominem, qui sibi sapiens esse videatur, major est de stulto spes, quam de illo.
+PRO 26:13	Dicit piger: Pardus in via, leo in vicis est.
+PRO 26:14	Vt foris in cardine, sic piger in lecto suo vertitur.
+PRO 26:15	Abdit piger manum suam in sinu, eam aegre ad os suum referens.
+PRO 26:16	Septies sapientior sibi videtur piger, quam qui scite respondent.
+PRO 26:17	Prehendit auribus praetereuntem canem, qui se in certamen interponit alienum.
+PRO 26:18	Qualis est qui insaniam simulans jaculatur ignes, sagittas, necem: talis est qui alterum fraudat, et se equidem ludere dicit.
+PRO 26:19	Vbi desunt ligna, extinguitur ignis: itidem ubi calumniator abest, cessant concertationes.
+PRO 26:20	Prunam carbo, ignem ligna, jurgiosus homo certamen accendit.
+PRO 26:21	Calumniatoris verba sunt quasi seipsum ferientis, et in viscera penitus descendunt.
+PRO 26:22	Argenti scoria inducta fictili, sunt infesta labra et mala mens.
+PRO 26:23	Ex labris suis agnoscitur inimicus, et in pectore fraudes reponit.
+PRO 26:24	Quamvis suppliciter verba faciat, ne crede ei: nam septem habet in mente scelera.
+PRO 26:25	Cujus odium in solitudine tegitur, ejus malitia detegetur in vulgus.
+PRO 26:26	Qui foveam cavat, in eam cadet, et qui saxum volvit, id in eum recidet.
+PRO 26:27	Lingua mendax quos premit odit, et os blandum efficit vexationem.
+PRO 27:1	NE glorieris in diem crastinum: nescis enim quid paritura sit dies.
+PRO 27:2	Laudet alius te, non tuum os: alter, non tua labia.
+PRO 27:3	Gravis lapis, arena ponderosa: sed utroque gravior stulti vesania.
+PRO 27:4	Crudelis bilis, impetuosa ira, sed invidia est intolerabilis.
+PRO 27:5	Melior est manifesta reprehensio, quam occultus amor.
+PRO 27:6	Amici plagae fideles, inimici oscula proterva sunt.
+PRO 27:7	Satur favum fastidit: esurienti quantumvis amarum dulce est.
+PRO 27:8	Qualis avicula quae ex nido, talis est homo qui ex loco suo migrat.
+PRO 27:9	Vt unguentum et suffitus animum exhilarant, sic dulcis est cujusque amicus ex animo consulens.
+PRO 27:10	Tuum aut tui patris amicum ne desere, et tui fratris domum ne adito tuo periculoso tempore.
+PRO 27:11	Potior est propinquus vicinus, quam remotus frater.
+PRO 27:12	Sapias mi fili, et mihi mentem exhilara, ut habeam quod conviciatoribus meis respondeam.
+PRO 27:13	Cautus animadversum malum evadit: incauti pergentes laeduntur.
+PRO 27:14	Cape vestem ejus qui pro alio spoponderit, eumque alterius causa pignerare.
+PRO 27:15	Qui alteri clara voce bene precatur, ubi primo mane surrexit, id ei imprecationis loco ducendum est.
+PRO 27:16	Stillicidium pluvio tempore perfluens, et uxor rixosa similia sunt.
+PRO 27:17	Eam qui recondit, ventum recondit, aut clamaturum in dextra sua ungentum.
+PRO 27:18	Vt ferrum ferro, sic homines alii aliis conjunguntur.
+PRO 27:19	Qui ficum custodit, vescitur ejus fructu: et qui dominum suum servat honoratur.
+PRO 27:20	Vt aqua vultum vultui, sic mens hominem homini.
+PRO 27:21	Vt Orcus et interitus, sic hominis oculi sunt insatiabiles.
+PRO 27:22	Argentum cote, aurum fornace, homo sui laudatoris ore.
+PRO 27:23	Improbi mens sceleribus, proba mens scientiae studet.
+PRO 27:24	Stultum etiam si in pila pistillo pinsas inter graneam, non recedet ab eo ejus stupiditas.
+PRO 27:25	Agnosce balantum tuarum faciem: applica ad greges animum.
+PRO 27:26	Non enim semper opes, non durat corona perpetuis seculis.
+PRO 27:27	Existunt gramina, apparent stirpes, montanaeque colliguntur herbae.
+PRO 27:28	Agni vestitum tibi praebebunt, rusticumque precium erunt capri.
+PRO 27:29	Sufficiet tuae familiaeque tuae alimoniae caprinum lac, et ancillarum tuarum victui.
+PRO 28:1	FVgiunt impii persequente nullo, quum justi leonis more tuti sint.
+PRO 28:2	Quemadmodum propter regionis peccatum frequentes sunt ejus principes, ita propter intelligentes et doctos homines, durant.
+PRO 28:3	Vir pauper, et idem tenuium oppressor, pluvia est quae panificium noxia perimit.
+PRO 28:4	Legis desertores laudant impios, at legis custodes in eosdem indignantur.
+PRO 28:5	Homines mali aequitatem non perpendunt, at Jovae studiosi omnia perpendunt.
+PRO 28:6	Praestantior est pauper sincere se gerens, quam perversis moribus dives.
+PRO 28:7	Qui legem tuetur, filius est prudens: qui vero alit heluones, patri suo pudori est.
+PRO 28:8	Qui suas opes foenore auget et usura, is eas congerit benefico in pauperes.
+PRO 28:9	Qui aurem suam ab audienda lege abducit, hujus etiam preces sunt nefariae.
+PRO 28:10	Qui probos in malam viam avocat, ipse in suam cadet foveam, quum interea integri potientur bonis.
+PRO 28:11	Dives suo judicio sapiens est: sed pauper prudens eum explorat.
+PRO 28:12	Exultare justos perhonestum est, sed evectis impiis requiruntur homines.
+PRO 28:13	Qui sua peccata tegit, non sospitabitur: sed qui fatetur et relinquit, huic venia dabitur.
+PRO 28:14	Beatus homo qui semper pavet: sed qui mentem suam obstinat, cadet in malum.
+PRO 28:15	Fremens leo, aut famelicus ursus, est dominator impius in tenuem plebem.
+PRO 28:16	Expers prudentiae rector multus est injuriis, inimicus avaritiae diu deget aetatem.
+PRO 28:17	Homo vitae et sanguinis oppressor vel ad barathrum fugiens non retinebitur.
+PRO 28:18	Qui se praebet integrum, servabitur: sed qui perversis est moribus, semel cadet.
+PRO 28:19	Qui suam colit humum, victu satiabitur: sed qui ignavos imitatur, egestate satiabitur.
+PRO 28:20	Fidelis homo multae est opulentiae: qui vero ditescere properat, non feret impune.
+PRO 28:21	Rationem habere personarum nefas, et ob frustum panis peccat homo.
+PRO 28:22	Festinat ad opes homo sordidus, et ignorat sibi venturam indigentiam.
+PRO 28:23	Qui hominem reprehendit, majorem tandem gratiam inibit, quam qui lingua blanditur.
+PRO 28:24	Qui patrem matremve diripit, et peccatum esse negat, is hominis perditi socius est.
+PRO 28:25	Qui animo insolens est, dissidium excitat: qui vero Jovae confidit, saginabitur.
+PRO 28:26	Qui animi fidens est, vesanus est: qui sapienter se gerit, evadet.
+PRO 28:27	Qui pauperi largitur, non egebit: qui oculos suos subtrahit, erit plane infortunatus.
+PRO 28:28	Quum evehuntur impii, latent homines: quum iidem perduntur, multi sunt justi.
+PRO 29:1	PErtinax et durae cervicis homo de improviso frangetur insanabiliter.
+PRO 29:2	Pollentibus justis gaudet populus: impio imperante congemiscit.
+PRO 29:3	Homo sapientiae amator patrem suum exhilarabit: qui vero meretrices alit, perdet opes.
+PRO 29:4	Rex aequitate regionem stabilit: sed homo tributis indulgens eam evertit.
+PRO 29:5	Homo qui alteri assentatur, ejus gressibus obtendit rete.
+PRO 29:6	Peccatum viro malo damnosum est: justus triumphat laetus.
+PRO 29:7	Curat justus tenuium causam: impius nihil habet pensi.
+PRO 29:8	Nugatores homines civitatem labefactant: sapientes iram reprimunt.
+PRO 29:9	Vir sapiens cum homine stulto litigans, stomachando, ridendo, nihil requietis habet.
+PRO 29:10	Integrum virum oderunt sanguinarii: probi vero ejus vitae student.
+PRO 29:11	Totum animum suum promit stultus: sapiens in posterum reprimit.
+PRO 29:12	Dominatoris falsa verba attendentis, ministri omnes sunt impii.
+PRO 29:13	Pauper et creditor contrarii sunt, quorum amborum oculos Jova perlustrat.
+PRO 29:14	Regis solium, qui tenuibus ex aequo jus reddit, fixum erit in perpetuum.
+PRO 29:15	Virga et castigatio sapientiam conciliat: laxatus puer pudore matrem suam afficit.
+PRO 29:16	Quo plures sunt impii, eo plura sunt scelera: sed justi videbunt eorum ruinam.
+PRO 29:17	Corrige filium tuum, et te recreabit, tibique conciliabit animi voluptates.
+PRO 29:18	Vbi absunt oracula, profligatur populus: et qui legem servat, felix est.
+PRO 29:19	Verbis non emendatur servus, qui tametsi percipiat, non obsequitur.
+PRO 29:20	Vides hominem oratione praecipitem: major est de stulto spes, quam de isto.
+PRO 29:21	Delicate nutritus a pueritia servus, ad extremum erit filius familias.
+PRO 29:22	Iracundus homo dissidium excitat, et biliosus multum peccat.
+PRO 29:23	Hominem sua deprimit superbia, et animi modestia gloriam consequitur.
+PRO 29:24	Qui cum fure participat, seipsum odit: perjurium audit, nec indicat.
+PRO 29:25	Homines formidare, detrimentosum est: qui vero Jovae confidit, protegetur.
+PRO 29:26	Dominantis conspectum requirunt multi: sed a Jova est hominum judicium.
+PRO 29:27	Et justis homines nequam, et impiis bene morati sunt invisi.
+PRO 30:1	Dicta Aguris Jacae filii, Oraculum.
+PRO 30:2	AIt vir Ithieli, Ithieli et Vchali: Equidem sum hominum stupidissimus, et humanae prudentiae expers,
+PRO 30:3	Neque sapientiam edoctus, aut scientiae sanctorum peritus.
+PRO 30:4	Quis in coelum ascendit, et descendit? quis ventum pugnis suis comprehendit? quis aquas veste constrinxit? quis constituit omnes fines terrae? quod est ejus nomen? aut quod ejus filii nomen est: si nosti.
+PRO 30:5	Omnis Dei sermo exploratus est, clypeus eo fretis.
+PRO 30:6	Noli ejus verbis addere, ne te redarguat, et falsitatis convincat.
+PRO 30:7	Duo a te postulo, quae mihi denegare noli, antequam morior.
+PRO 30:8	Vanitatem falsamque orationem a me remove, neque pauperiem mihi neque divitias dederis: pasce me meo stato victu,
+PRO 30:9	Ne aut satiatus ingratus sim, nec Jovam agnoscam: aut egens furer, Deique mei nomen pejerem.
+PRO 30:10	Noli servum apud dominum suum criminari, ne illo te detestante in crimen incurras.
+PRO 30:11	Sunt qui patres execrantur suos, neque matribus benedicunt.
+PRO 30:12	Sunt qui sibi videntur puri, quum non sint a suo stercore abluti.
+PRO 30:13	Sunt qui admodum arrogantes et elato sunt supercilio.
+PRO 30:14	Sunt quorum dentes gladii, quorum genuini sunt enses, ad inopes et pauperes comedendos, et ex terris et hominum genere tollendos.
+PRO 30:15	Sanguisuga duas habet filias, cedo, cedo.
+PRO 30:16	Tria quatuorve sunt insatiabilia, quae nunquam dicunt esse satis. Orcus, contracta vulva, terra aquis insatiabilis, et ignis qui nunquam dicit esse satis.
+PRO 30:17	Oculum qui patrem irridet, matrisque disciplinam spernit, effodient fluviales corvi, et aquilini pulli comedent.
+PRO 30:18	Tria quatuorve sunt supra captum meum, et ignota mihi: aquilae vestigium in aere: serpentis vestigium in saxo: navis vestigium in mari: et viri vestigium in puella.
+PRO 30:19	Talis adulterae foeminae mos est: comedit, et absterso ore suo negat se admisisse flagitium.
+PRO 30:20	Ob tria quatuorve horret terra, nec ea sustinere potest:
+PRO 30:21	Regnantem servum, fatuum cibo saturum, invisam nuptam, et ancillam herae suae haeredem.
+PRO 30:22	Quatuor sunt in terris minima, quae tamen sapientia praedita sunt:
+PRO 30:23	Formicae, populus imbellis, quae tamen aestate victum sibi comparant.
+PRO 30:24	Cuniculi, populus imbecillis, qui tamen in rupibus domum suam collocant.
+PRO 30:25	Locustae, quae rege carentes, omnes tamen gregatim proficiscuntur.
+PRO 30:26	Aranea, quae manibus carpit, et in regiis degit palatiis.
+PRO 30:27	Tria quatuorve sunt, quae magnifico incedunt gressu:
+PRO 30:28	Leo bestiarum fortissimus, qui nullius occursum vitat:
+PRO 30:29	Gallus non elumbis: hircus, et invictus rex.
+PRO 30:30	Si quid per arrogantiam stultius aut flagitiosius fecisti, os manu compesce.
+PRO 30:31	Qui lac premit, exprimit butyrum: qui nasum, sanguinem: qui iras, litem.
+PRO 31:1	Dicta Lamuelis regis, quo oraculo eum sua mater erudivit.
+PRO 31:2	QVid mi gnate? quid uteri mei gnate? quid exoptate mihi gnate?
+PRO 31:3	Noli tuas impendere facultates in mulieres, aut tuum vitae institutum in regum perniciem.
+PRO 31:4	Non est regis, Lamuel, non est regis vinum, non est principis temetum potare,
+PRO 31:5	Ne potus obliviscatur instituti, et alicujus inopis hominis causam evertat.
+PRO 31:6	Detur pereunti temetum, et vinum moerenti animo, ut potus egestatem suam obliviscatur, suumque laborem jam non recordetur.
+PRO 31:7	Aperi os tuum muto in causa omnium qui pertunduntur.
+PRO 31:8	Aperi os tuum, juste judica, et inopibus ac pauperibus patrocinare.
+PRO 31:9	Strenuam mulierem quis inveniat: cujus precium gemmas longe superat.
+PRO 31:10	Ei confidit ex animo maritus, nec cibariorum est indigus. Ipsa de eo bene non male meretur per omnem vitam suam.
+PRO 31:11	Lanam quaerit et lina, et manibus libenter operatur.
+PRO 31:12	Similis est mercatoriae navis, victum suum procul advehens.
+PRO 31:13	Surgitque de nocte, et familiae suae cibum, ancillisque pensum distribuit.
+PRO 31:14	Cogitat de fundo, eumque comparat, et suarum manuum quaestu pangit vineam;
+PRO 31:15	Sua latera fortiter succingit, suaque brachia confirmat.
+PRO 31:16	Sentit quam bonum sit suum negotium, inextincta noctu ejus lucerna.
+PRO 31:17	Admovet colo manus, fusumque manibus tenet.
+PRO 31:18	Manus inopi pauperique praebet ac porrigit.
+PRO 31:19	Non metuit suae familiae a nive, quippe quum sit omnis ejus familia vestita cocco.
+PRO 31:20	Stragulam vestem sibi facit: lineum purpureumque vestitum habet.
+PRO 31:21	Conspicuus est in curiis maritus ejus, dum sedet in civium senatu.
+PRO 31:22	Lintea facit ac vendit, et cingula mercatoribus suppeditat.
+PRO 31:23	Praeclare et honeste vestita futurum tempus eludit.
+PRO 31:24	Os suum sapienter aperit, pietatis disciplinam habens in lingua.
+PRO 31:25	Familiae suae statum considerat, nec pigritiae cibo vescitur.
+PRO 31:26	Assurgunt liberi qui eam beatam ferant: ejus quoque maritus eam laudat.
+PRO 31:27	Multae foeminae rem fecerunt: sed tu eas omnes transcendis.
+PRO 31:28	Fallax gratia, vana pulchritudo, mulier Jovae metuens laudabilis est.
+PRO 31:29	Huic detur manuum suarum fructus, eamque in curiis sua laudent opera.

@@ -1,0 +1,965 @@
+DEU 1:1	Oratio quam habuit Moses ad universos Israelitas cis Iordanem, in quadam solitudinis planitie, e regione maris Rubri, inter Pharanem et Thophel ac Labanem Haserothaque et Dizahabum.
+DEU 1:2	Est autem undecim dierum iter ab Horebo per Seirem montem ad Cadesbarneam.
+DEU 1:3	Igitur anno quadragesimo, die primo mensis undecimi, elocutus est Moses Israelitis omnia quae ei Iova ad eos mandaverat,
+DEU 1:4	post caesum ab eo Sehonem Amorraeorum regem, qui Hesebonem incolebat, et Ogum Basanae regem, qui Astarothis in Edrei habitabat.
+DEU 1:5	Cis Iordanem, inquam, in finibus Moabitarum ingressus est Moses legem hanc explanare huiusmodi verbis:
+DEU 1:6	“Iova Deus noster admonuit nos in Horebo iam satis nos in eo monte mansisse,
+DEU 1:7	iussitque ut reverteremur et contenderemus in montem Amorraeorum et omnia finitima loca tum campestria, tum montana, tum convallium, tum meridiana, tum maritima, videlicet in Chananaeam et Libanum, usque ad Euphratem magnum fluvium.
+DEU 1:8	Sese enim nobis illos fines concedere; itaque invaderemus possessionem terrae quam ipse maioribus nostris Abrahamo, Isaaco et Iacobo iurasset se et ipsis et ipsorum esse posteris daturum.
+DEU 1:9	“Per id tempus autem proposui vobis me solum non posse regere vos,
+DEU 1:10	qui ita essetis a Iova Deo vestro aucti ut iam caelestium stellarum multitudinem aequaretis.
+DEU 1:11	Optare quidem ut Iova Deus vester patrius vos etiam millecuplo augeret et suo favore prosequeretur, quemadmodum promisisset;
+DEU 1:12	me certe solum negotia, onera, lites vestras ferre qui posse?
+DEU 1:13	Itaque petere ut viros vestrarum tribuum sapientissimos, prudentissimos peritissimosque daretis, quos ego vobis praefectos constituerem.
+DEU 1:14	“Cumque vos respondissetis ita vobis fieri placere,
+DEU 1:15	delegi vestrarum tribuum principes, viros sapientes et peritos, quos vobis praefectos statui millenarios, centenarios, quinquagenarios et denarios, tum etiam tribuum vestrarum tribunos;
+DEU 1:16	praecepique eo tempore iudicibus vestris ut cognatorum suorum controversias audirent et iuste de causis vel civium inter ipsos vel cum peregrinis iudicarent,
+DEU 1:17	neve in iudiciis ullam personarum rationem haberent, sed tenues iuxta ac potentes audirent neque quemquam formidarent; nam iudicium Dei esse. Causas autem difficiliores quam pro se ad me referrent audiendas.
+DEU 1:18	Tum quoque vobis omnia praecepi quae essent vobis facienda.
+DEU 1:19	“Ab Horebo autem profecti peragravimus omnem vastam illam et horribilem, quam vidistis, solitudinem versus Amorraeum montem, sicut nobis Iova Deus noster praeceperat, et in Cadesbarneam pervenimus.
+DEU 1:20	Tum ego vobis demonstravi pervenisse vos ad montem Amorraeum, quem nobis Iova Deus noster daret,
+DEU 1:21	ostendique Iovam Deum vestrum vobis addicere terram illam; proinde ne dubitaretis neve formidaretis eius possessionem invadere, vobis a Iova Deo vestro patrio promissam.
+DEU 1:22	“At vos universi me convenistis mecumque egistis de praemittendis qui regionem vobis explorarent vosque certiores facerent de via quam essetis ingressuri et de oppidis quae essetis aggressuri.
+DEU 1:23	“Quae res cum mihi placuisset, delegi duodecim ex vobis, singulos ex singulis tribubus.
+DEU 1:24	Qui in montana ascendere contenderunt; qui usque ad fluvium Escolem profecti, regione explorata,
+DEU 1:25	secum sumpserunt de fructibus illius terrae et ad nos reversi nobis retulerunt bonam esse terram illam, quam nobis daret Iova Deus noster.
+DEU 1:26	“Sed vos nolentes ascendere, Iovam Deum vestrum irritastis.
+DEU 1:27	Et in tabernaculis vulgo obloquentes dictitabatis Iovam vestri odio vos eduxisse ex Aegypto, ut Amorraeis evertendos addiceret.
+DEU 1:28	Nunc nescire quo vos verteretis; ipsos consanguineos vestros vobis animos fregisse, qui retulissent gentem illam vobis esse et maiorem et potentiorem, urbes maximas et ad caelum munitas; sese etiam illic vidisse Enaquinos.
+DEU 1:29	“Ego vos cohortabar ne terreremini aut eos pertimesceretis:
+DEU 1:30	Iovam Deum vestrum, qui vos antecederet, pro vobis pugnaturum, quemadmodum vobis in Aegypto fecisset in oculis vestris,
+DEU 1:31	tum etiam in solitudine, ubi videretis vos ab eo sic portatos esse ut a patre filium, toto eo itinere quod fecissetis, donec ad locum illum ventum fuisset.
+DEU 1:32	“Sed vos ea in re fidem Iovae Deo vestro non habuistis,
+DEU 1:33	qui vobis viam (ut locum stationibus vestris exploraret) praeibat, noctu in igne, ut viam per quam graderemini videretis, interdiu autem in nube.
+DEU 1:34	“Itaque Iova, audita verborum istorum voce, iratus iuravit
+DEU 1:35	neminem ex tam pravo hominum genere visurum esse bonam illam terram quam maioribus vestris daturum se iuravisset, excepto Calebo Iephonis filio.
+DEU 1:36	Eum enim visurum, seque tum ei tum eius natis eam terram concessurum quam peragraverat, quoniam Iovae suum officium praestitisset.
+DEU 1:37	“Quin etiam contra me propter vos iratus Iova negavit me eo esse venturum:
+DEU 1:38	‘Iosua,’ inquit, ‘Nunis filius, qui tibi ministrat, illo veniet; hunc tu confirma, hic in illius terrae possessionem immittet Israelitas.
+DEU 1:39	Vestri quoque parvuli, quos vos dixistis praedae futuros, et liberi, qui nesciunt hodie quid bonum sit aut malum, ii eo pervenient; iis ego terram illam possidendam tradam.
+DEU 1:40	Vos autem revertimini in solitudinem, mare Rubrum versus.’
+DEU 1:41	“Tum vos vestrum contra Iovam peccatum confessi mihi respondistis: ascensuros esse vos et bellum gesturos, sicut vobis Iova Deus vester praecepisset.
+DEU 1:42	Itaque armis accincti contendistis in montem ascendere.
+DEU 1:43	“Monuerat autem me Iova ut vos ab ea expeditione dehortarer,
+DEU 1:44	ne, cum ipse vobis praesens non adesset, ab hostibus vinceremini.
+DEU 1:45	“Quod cum ego vobis retulissem, non obtemperastis, contemptisque Iovae monitis montem insolenter conscendistis.
+DEU 1:46	Ergo occurrit vobis illius montis incola Amorraeus vosque, ut solent apes, persecutus concidit usque a Seire ad Hormam.
+DEU 1:47	Itaque reversi flevistis apud Iovam, sed ille vos non exaudivit neque vobis aures praebuit.
+DEU 2:1	“Cumque multo maximam vestrae morae partem fuissetis apud Cadem, reversi contendimus in solitudinem mare Rubrum versus, sicut mihi Iova mandaverat, montemque Seirem multis diebus circumivimus.
+DEU 2:2	“Tum Iova me monuit ut, quoniam satis iam montem illum circumivissemus, converteremus nos ad aquilonem,
+DEU 2:3	mihique mandavit vobis praeciperem ut, cum iter haberetis per fines fratrum vestrorum Esao natorum, Seiris incolarum,
+DEU 2:4	et illi vos metuerent, diligenter caveretis ne eos infestaretis;
+DEU 2:5	sese enim vobis de illorum terra ne vestigium quidem esse pedis daturum, quippe cum Seirem montem possidendum Esao dedisset.
+DEU 2:6	Proinde cibaria ab eis argento emeretis ad victum etiamque aquam ad potum.
+DEU 2:7	Etenim Iovam Deum vestrum vobis in omnibus vestris factis favere, qui vestrum iter curavisset in vasta illa solitudine per illos quadraginta annos vobisque ita adfuisset ut nulla re indigueritis.
+DEU 2:8	“Itaque defleximus a fratribus nostris Esao prognatis, Seiris incolis, a via campestri, ab Elatho et ab Asiongabre, et iter convertimus ad solitudinem Moabitarum.
+DEU 2:9	“Tum mihi Iova vetuit ne Moabitas infestaremus aut oppugnaremus; sese enim nobis de eorum terra possessionem non esse daturum, ut qui Loti posteris Ar possidendum concessisset.
+DEU 2:10	“Emes antea illic habitasse, populum tum magnitudine, tum multitudine, tum potentia Enaquinis parem.
+DEU 2:11	Ipsos quoque haberi solitos inter gigantes, sicut Enaquinos, atque a Moabitis Emes vocari.
+DEU 2:12	In Seire autem habitasse olim Horios, sed Esainos, illis exactis atque deletis, eorum fines occupasse, sicut facturi essent Israelitae in terram suae possessionis sibi a Iova concessam.
+DEU 2:13	“Quapropter fluvium Zaredum traiceremus. Ergo traiecimus.
+DEU 2:14	“Tempus autem quo in itinere fuimus a Cadesbarnea, donec Zaredum traiecimus, fuit annorum octo et triginta, donec absumptum est totum genus eorum qui in castris erant ad bellum idonei, sicut eis iuraverat Iova;
+DEU 2:15	cuius etiam manu in castris ad internecionem oppressi fuerunt.
+DEU 2:16	“Igitur confectis et mortuis omnibus qui in populo erant ad bellum apti, allocutus est me Iova:
+DEU 2:17	‘Transiturus es,’ inquit, ‘hodie Moabitarum terminum, videlicet Ar, et propius ad Ammonitas accessurus.
+DEU 2:18	“‘Ne eos infestato aut lacessito;
+DEU 2:19	neque enim sum vobis daturus de terra Ammonitarum possessionem, quam Loti posteris dederim possidendam.
+DEU 2:20	“‘Ea quidem etiam gigantum terra habetur, in eaque habitarunt olim gigantes, ab Ammonitis Zamzumes appellati,
+DEU 2:21	populus magnitudine, multitudine potentiaque cum Enaquinis conferendus;
+DEU 2:22	sed eis Iovae praesidio deletis atque exactis, Ammonitae in eorum sedibus consederunt, quemadmodum idem Iova fecit Esainis, Seiris incolis, propter quos Horios evertit, quorum illi fines occupatos tenent ad hunc diem.
+DEU 2:23	“‘Avios quoque in Hazeris usque ad Gazam habitantes, Cappadoces ex Cappadocia profecti everterunt et in eorum finibus consederunt.
+DEU 2:24	“‘Agite, proficiscimini et Arnonem fluvium transite. En ego vobis in manum trado Sehonem regem Hesebonium Amorraeum eiusque terram.
+DEU 2:25	Incipe iam eius invadere possessionem et illi bellum inferre. Ego hodie incipiam tantum tui terrorem et metum omnibus, quae sub omni caelo sunt, gentibus incutere ut ad tui nominis auditum perhorrescant atque percellantur.’
+DEU 2:26	“Misi igitur legatos ex Cedemothis solitudine ad Sehonem regem Hesebonium de pace,
+DEU 2:27	qui peterent nobis ut liceret recta per illius fines iter facere, nusquam deflexuris;
+DEU 2:28	tantum nobis pro pecunia et cibaria ad victum et aquam ad potionem daret, ut ita pedibus iter faceremus,
+DEU 2:29	sicut fecissent nobis et Seiris Esaini et Aris Moabitae incolae, donec transmisso Iordane pervenissemus in terram nobis a Deo nostro Iova destinatam.
+DEU 2:30	Sed noluit Sehon rex Hesebonius nobis per suos fines iter dare, Iova scilicet Deo vestro illius animum atque cor durante atque obstinante, ut eum vobis in manum daret, quemadmodum evenit.
+DEU 2:31	“Tum mihi Iova ostendit se mihi iamiam superandum dare Sehonem regem una cum suis finibus; quocirca auderem iam illius terrae possessionem invadere.
+DEU 2:32	“Igitur cum Sehon una cum suis omnibus copiis egressus esset ad proelium nobiscum in Iasa committendum,
+DEU 2:33	eum nobis Iova Deus noster ita debellavit ut et ipsum et eius filios omnemque populum occiderimus
+DEU 2:34	et eius oppida omnia eodem tempore ceperimus omnesque oppidanos et mulieres et impuberes ad unum interfecerimus.
+DEU 2:35	Tantum pecora nobis et captorum oppidorum praedam diripuimus.
+DEU 2:36	Ab Aroere quidem, quod situm erat ad ripam fluvii Arnonis, et oppido quod erat in fluvio, ad Galaadum usque, nullum fuit oppidum quod nobis restiterit, omnia nobis superante Iova Deo nostro.
+DEU 2:37	Tantum ad Ammonitarum fines non accessistis, quantum est fluvii Iabboci et montanorum oppidorum omniumque quibus nobis Iova Deus noster interdixerat.
+DEU 3:1	“Inde cum iter in Basanam convertissemus, egressus ad proelium nobis occurrit Basanae rex Ogus cum suis omnibus copiis in Edrei.
+DEU 3:2	Tum me Iova admonuit ne illum timeremus; nam se nobis et eum et omnes eius homines atque terram dedere, nosque eo usuros esse, quomodo Amorraeo rege Sehone, Hesebonis incola, usi essemus.
+DEU 3:3	“Itaque subegit nobis Iova Deus noster etiam Basanae regem Ogum omnesque eius homines, quos nos ad unum occidimus.
+DEU 3:4	Eodemque tempore omnia eius oppida cepimus, neque ullum fuit ex sexaginta (tot enim erant oppida totius Argobiae tractus, quod regnum erat Ogi in Basana) quod non expugnaverimus.
+DEU 3:5	Et erant omnia illa oppida moenibus altissimis portisque et repagulis munita, praeter ingentem numerum pagorum non muratorum.
+DEU 3:6	Eos nos, sicut Sehonem regem Hesebonium, evertimus et oppida omnia, viros, mulieres, impuberes a stirpe excidimus.
+DEU 3:7	Pecora autem omnia praedamque oppidorum nobis diripuimus,
+DEU 3:8	et ita eo tempore a duobus Amorraeorum regibus terram abstulimus Cisiordaninam, a fluvio Arnone ad montem Hermonem,
+DEU 3:9	quem Sidonii Sarionem, Amorraei Sanir appellant.
+DEU 3:10	Atque omnia quidem campestria oppida totaque Galaaditis et Basana, ad Salecham et Edreim, oppida erant in Basana regnantis Ogi.
+DEU 3:11	“Solus enim supererat ex gigantum reliquiis; cuius etiam cubile, idque ferreum, adhuc est Rabbathae Ammonitarum, longitudine novem cubitorum, latitudine quattuor, et quidem virilium.
+DEU 3:12	“Illam nos terram eo tempore occupavimus usque ab Aroere, quod apud fluvium Arnonem situm est, dimidiumque montis Galaadi et eius oppida Rubenitis Gadinisque concessi.
+DEU 3:13	Reliquam autem Galaaditis partem totumque Basanense Ogi regnum dimidiae tribui Manassensi dedi,
+DEU 3:14	totam scilicet Argobiam cum omni Basana, quae Gigantum terra dicta est.
+DEU 3:15	Iair quidem Manassensis cepit omnem Argobiae tractum usque ad confinium Gessuris et Maachatis, quae a suo nomine Basanhavotha Iairi vocavit, quod nomen etiamnum manet.
+DEU 3:16	Machiri autem dedi Galaadum.
+DEU 3:17	Rubenitis vero et Gadinis a Galaado ad fluvium Arnonem, quod est inter fluvium et confinium, et ad Iabbocum fluvium, positum in Ammonitarum confinio,
+DEU 3:18	planitiem etiam Iordanemque et confinium a Ceneretho ad planum lacum, id est lacum salsum, subter qua se Phasga porrigit ad orientem.
+DEU 3:19	“Tum ego vobis demonstravi Iovam Deum vestrum vobis terrae eius possessionem dedisse, praecepique ut armati, quicumque ad arma essetis idonei, fratres vestros Israelitas praecederetis,
+DEU 3:20	tantum feminis vestris parvulisque et pecore (quod multum vos habere sciebam) remanentibus in oppidis vestris, quae ego vobis concesseram,
+DEU 3:21	donec vestri quoque fratres requietem a Iova, ut et vos, consecuti pervenissent ad illius terrae possessionem quam eis Iova Deus vester trans Iordanem daturus esset;
+DEU 3:22	tum demum vos suam quemque ad possessionem a me tributam esse reversuros.
+DEU 3:23	“Iosuae quoque eo tempore praecipiens ostendi, quae ipse suis oculis vidisset Iovam Deum vestrum fecisse in duos illos reges, eadem omnino facturum esse in omnia regna ad quae transituri essetis;
+DEU 3:24	proinde ne illos timeretis. Ipsum enim Deum vestrum Iovam pro vobis esse pugnaturum.
+DEU 3:25	“Tunc etiam Iovam Dominum oravi ut (postquam mihi tantae suae maiestatis tamque valentis manus specimen edidisset, ut nullus esset neque in caelo neque in terra deus qui tantae fortitudinis ederet facinora)
+DEU 3:26	hanc mihi suo veniam daret, ut traicerem videremque felicem illam terram Transiordaninam, felicem illum montem Libanum.
+DEU 3:27	“Sed succensens mihi Iova propter vos non modo me non exaudivit, sed etiam vetuit me sibi amplius de ea re verbum facere; satis enim mihi esse.
+DEU 3:28	Verum ascenderem in iugum Phasgae, conversisque oculis ad occidentem, ad septentriones, ad meridiem et ad orientem, meis specularer oculis; neque enim transiturum esse Iordanem illum.
+DEU 3:29	Ceterum Iosuam instruerem, stabilirem atque confirmarem; hunc enim ducem futurum esse huic populo eique divisurum terram illam quam ego spectaturus essem.
+DEU 3:30	Sumus autem commorati in valle e regione domus Phegoris.
+DEU 4:1	“Et nunc, Israelitae, audite instituta et iura quae ego vos ad ea obeunda doceo, ut vivatis et in possessionem veniatis illius terrae quam maiorum vestrorum Deus Iova vobis largitur.
+DEU 4:2	Ne quid additote ad id quod ego vobis praecipio neve quidquam de eo detrahitote, ut praecepta conservetis Iovae Dei vestri, de quibus ego vobis praecipio.
+DEU 4:3	“Vident oculi vestri quid fecerit Iova in Baalphegorem; nam quicumque Baalphegorem secuti sunt, eos de medio vestrum sustulit Iova Deus vester, cum vos qui Iovae Deo vestro adhaesistis omnes hodie vivatis.
+DEU 4:4	“Scitote me docere vos instituta et iura, quomodo mihi Iova Deus meus praecepit, ut his pareatis in terra in quam itis ad eam possidendam.
+DEU 4:5	Date operam ut haec faciatis.
+DEU 4:6	Nam in hoc sita est vestrae apud ceteras nationes sapientiae et prudentiae existimatio, ut auditis omnibus hisce institutis fateantur hanc tantam gentem sapientem profecto et prudentem esse.
+DEU 4:7	Nam quae tanta gens est ad quam dii accedant, ut Iova Deus noster, quoties eum invocamus?
+DEU 4:8	Aut quae tanta gens est quae tam iusta instituta et iura habeat quam est haec tota lex, quam ego vobis hodie propono?
+DEU 4:9	“Verumtamen cavete et animum etiam atque etiam advertite ne ea obliviscamini quae vestris ipsis oculis vidistis, neve ea de animis vestris per omnem vitam deponatis, sed de eis et filios et nepotes vestros doceatis,
+DEU 4:10	videlicet quo die ante Iovam Deum vestrum stetistis in Horebo, cum mihi mandasset Iova ut ad se populum convocarem, quo sua dicta apud eos pronuntiaret, quae discerent, ut et ipsi eum, quamdiu in terris viverent, metuerent et suos natos docerent.
+DEU 4:11	Accessistis igitur et sub monte stetistis, cum quidem mons tenebris, nube, caligine obductus, ad medium usque caelum igni arderet;
+DEU 4:12	vosque Iova de medio igne allocutus est, vobis verborum quidem vocem audientibus, sed nullius rei speciem videntibus praeter vocem.
+DEU 4:13	Ibi vobis declaravit foedus suum, idque ut servaretis praecepit, videlicet decem dicta, quae duabus lapideis tabulis inscripsit.
+DEU 4:14	Et mihi praecepit Iova eo tempore ut vos instituta iuraque docerem quae obiretis in terra cuius in possessionem essetis migraturi.
+DEU 4:15	“Cavendum autem vobis est diligenter, si vestram salutem amatis, ne, cum nullius rei speciem videritis quo die vos Iova Deus vester in Horebo allocutus est de medio igne,
+DEU 4:16	in tantam perversitatem veniatis ut ullius omnino figuratae rei simulacrum faciatis,
+DEU 4:17	sive maris similitudine sive feminae, sive ullius terrestris animantis, sive ullius alatae volucris quae per aerem volet,
+DEU 4:18	sive ullius quod in terra serpat, sive ullius piscis qui sit in aqua sub terra.
+DEU 4:19	Neve, cum sublatis in caelum oculis videbitis solem, lunam, stellas, omnes denique caeli copias, impellamini ad ea adoranda atque colenda, quae Iova Deus vester omnibus, qui sub omni caelo sunt, populis impertivit;
+DEU 4:20	qui idem vos ex ferrea Aegypti fornace eripuit, ut ei essetis peculiaris populus, sicuti res indicat.
+DEU 4:21	“Quin etiam mihi vestra causa iratus iuravit me non esse traiecturum Iordanem neque in bonam illam terram venturum quam ipse vobis in patrimonium tribuit.
+DEU 4:22	Ita ego in his finibus moriar neque Iordanem transibo; at vos transibitis et tam bonum solum possidebitis.
+DEU 4:23	“Cavetote ne, foederis obliti a Iova Deo vestro vobiscum percussi, ullius earum rerum quae ab eo vetitae sunt simulacrum faciatis.
+DEU 4:24	Est enim Iova Deus tuus ignis edax, est Deus aemulus.
+DEU 4:25	“Si, finibus illis occupatis filiisque et nepotibus progenitis, a bona fruge abducti, alicuius rei simulacro facto, Deum vestrum Iovam vestro crimine irritaveritis,
+DEU 4:26	caelos ego vobis hodie terrasque testor vos brevi sublatum iri de terra ad quam occupandam Iordanem traiecturi estis, vitaque non diu illic producta perditum iri.
+DEU 4:27	Dissipabit vos Iova per externas nationes, et pauci numero supereritis in gentibus quo vos abiget Iova,
+DEU 4:28	atque illic diis servietis humanis manibus factis, ligneis et lapideis, qui neque videbunt neque audient neque comedent neque odorabuntur.
+DEU 4:29	Quamquam et illic Iovam Deum vestrum quaerentes invenietis, si modo eum toto pectore totoque animo quaeretis,
+DEU 4:30	sique olim in harum tot rerum adversis deprehensi ad eum redibitis eique dicto audientes eritis.
+DEU 4:31	Etenim Deus est misericors, Iova Deus vester; non vos deseret, non abolebit, non obliviscetur foederis quod cum maioribus vestris iurando sanxit.
+DEU 4:32	“Quaerite enim de superioribus temporibus, quae fuerunt ante vos, ex quo creavit Deus hominem in terris; quaerite a caeli extremo ad eiusdem extremum an tanta res umquam fuerit aut fando audita sit talis.
+DEU 4:33	An audivit ullus populus Dei vocem de medio igni loquentis, ut vos audivistis, et tamen vixit?
+DEU 4:34	Aut temptavit ullus deus venire ad desumendam sibi gentem aliquam de medio gentis alterius, per illata pericula, per ostenta, per miracula, bello, valente manu, porrecto bracchio, ingentibus visis, quae omnia in oculis vestris Iova Deus vester causa vestra in Aegypto fecit?
+DEU 4:35	“Vos ipsi vidistis, ut intellegatis Iovam esse Deum nec ullum esse praeter eum.
+DEU 4:36	Is fecit ut vos suam de caelo vocem audiveritis, vestri erudiendi gratia; et vobis in terra magnum illum suum ignem ostendit, eiusque de medio igne verba audivistis.
+DEU 4:37	Qui, quoniam maiores vestros ita dilexit ut eorum quoque futuram progeniem elegerit, eduxit vos ante se suis praestantissimis viribus ex Aegypto,
+DEU 4:38	ut gentes et maiores et potentiores quam vos estis vobis exigeret vosque in illarum terram introductos, ea in hereditatem donaret, ut res ipsa perspicue ostendit.
+DEU 4:39	“Quare attendite hodie et in memoriam revocate Iovam Deum esse et supra in caelo et infra in terris nec esse alterum.
+DEU 4:40	Conservatote igitur eius instituta et praecepta, de quibus ego vobis hodie praecipio, ut et vobis et vestris in posterum natis bene sit utque perennem vitam degatis in terra quam vobis Iova Deus vester donat.”
+DEU 4:41	Tunc separavit Moses tria oppida cis Iordanem ad ortum solis, in quae confugeret, si quis alterum per imprudentiam occidisset, quem antea non odisset:
+DEU 4:42	is, inquam, in aliquod illorum oppidorum confugeret atque ita vitae suae consuleret:
+DEU 4:43	videlicet Beser in solitudine, in campestri regione Rubenitarum, et Ramotha in Galaado Gadinorum, et Gaulanitidem in Basana Manassensium.
+DEU 4:44	Haec ergo lex est quam proposuit Moses Israelitis.
+DEU 4:45	Haec sunt oracula institutaque et iura quae Moses Israelitis ex Aegypto egressis elocutus est cis Iordanem, in valle, e regione domus Phegoris,
+DEU 4:46	in finibus Sehonis regis Amorraei, qui Hesebonem incoluerat.
+DEU 4:47	Cuius terram Moses et Israelitae ex Aegypto egressi, eo occiso, occuparunt una cum terra Ogi Basanae regis,
+DEU 4:48	qui duo reges fuerunt Amorraei Cisiordanini ad ortum solis, ab Aroere, quod fuit ad ripam fluvii Arnonis,
+DEU 4:49	ad montem Seonem, qui idem Hermon dicitur, omnemque campum Cisiordaninum orientalem usque ad planum lacum, subter qua Phasga protenditur.
+DEU 5:1	Moses ergo convocatis omnibus Israelitis ad eos verba fecit ad hunc modum: “Audite, Israelitae, instituta et iura quae ego hodie in vestris auribus eloquor, discenda vobis et diligenter exsequenda.
+DEU 5:2	Iova Deus noster percussit nobiscum foedus in Horebo.
+DEU 5:3	Non cum maioribus nostris percussit Iova foedus hoc, sed cum ipsis nobis, qui hic omnes hodie vivi adsumus.
+DEU 5:4	Vobiscum Iova coram in monte de medio igne locutus est,
+DEU 5:5	cum quidem ego tunc inter Iovam et vos enuntiandorum illius dictorum sequester essem, quod vos igne perterriti in montem non ascendissetis.
+DEU 5:6	Locutus est autem in hunc modum:
+DEU 5:7	“‘Ego sum Iova Deus tuus, qui te eduxi ex Aegypto, domo servitutis.
+DEU 5:8	“‘Deos alios apud me ne habeto.
+DEU 5:9	“‘Ne facito simulacrum ullius rei quae exstet aut supra in caelo aut infra in terra aut in aqua sub terra.
+DEU 5:10	Ea ne adorato aut colito. Nam ego Iova Deus tuus, Deus aemulus, parentum culpam persequor in liberos usque ad tres aut quattuor stirpes osorum mei;
+DEU 5:11	benigne autem facio ad mille usque stirpes mei amantibus meaque praecepta conservantibus.
+DEU 5:12	“‘Iovae Dei tui nomen inaniter ne adhibeto; neque enim sinet impunitum Iova, qui nomen eius inaniter adhibuerit.
+DEU 5:13	“‘Diem sabbati sancte agere memento, quemadmodum tibi praecipit Iova Deus tuus.
+DEU 5:14	Sex diebus agito opusque omne tuum patrato;
+DEU 5:15	nam septimus quidem dies sabbatum est Iovae Dei tui. In eo nullum opus facito, neque tu, neque filius tuus aut filia, neque servus aut ancilla, neque bos aut asinus aut ullum tuum iumentum, neque apud te degens peregrinus, ut requiescat servus tuus et ancilla, sicut et tu.
+DEU 5:16	Et memineris te servum fuisse in Aegypto atque illinc a Iova Deo tuo valida manu porrectoque bracchio eductum esse, ideoque Iovam Deum tuum tibi praecepisse ut sabbati diem agas.
+DEU 5:17	“‘Patrem tuum matremque honorato, ut tibi praecipit Iova Deus tuus, ut et diu vivas et feliciter in terra quam tibi Deus tuus Iova dat.
+DEU 5:18	“‘Ne occidito.
+DEU 5:19	“‘Neve adulterato.
+DEU 5:20	“‘Neve furator.
+DEU 5:21	“‘Neve falsum testimonium contra alterum dicito.
+DEU 5:22	“‘Neve alterius uxorem concupiscito. Neve alterius domum expetito, agrumve aut servum, ancillamve aut bovem, asinumve aut quidlibet alterius.’
+DEU 5:23	“Haec verba effatus Iova ad universam contionem vestrum in monte, de medio igne, nube, caligine, magna voce, nihil addidit eaque in duabus lapideis tabulis inscripta mihi tradidit.
+DEU 5:24	“At vos audita voce de mediis tenebris, monte ardente igni, convenistis me, scilicet omnes tribuum principes et seniores, et mecum egistis huiusmodi verbis:
+DEU 5:25	‘En ostendit nobis Iova Deus noster suum splendorem et magnitudinem, eiusque de medio igne vocem audivimus; hodie videmus Deum cum hominibus colloqui et tamen eos vivere.
+DEU 5:26	Quare ne tanto illo igne consumpti moriamur: ne, inquam, si amplius Iovae Dei nostri vocem audiverimus, moriamur,
+DEU 5:27	(nam quis umquam mortalium Deum immortalem de medio igne loquentem, ut nos, salva vita audivit?)
+DEU 5:28	accede tu et audi omnia quae Deus noster Iova dicet, nobisque referto quaecumque tibi dixerit, et nos audita faciemus.’
+DEU 5:29	“Hac vestra ad me oratione audita, Iova mecum ita locutus est: ‘Audivi omnem istius ad te populi orationem; recte omnia dixerunt.
+DEU 5:30	Atque utinam ita semper sint animati ut me timeant meaque omnia praecepta conservent, ut et ipsis et ipsorum natis bene sit in aeternum!
+DEU 5:31	“‘I renuntiatum eis ut in sua tabernacula revertantur.
+DEU 5:32	Tu vero mecum hic astato, et eloquar tibi omnia praecepta, instituta, iura quae eos doceas exsequenda in terra cuius ego possessionem sum eis daturus.’
+DEU 5:33	“Curate igitur ut ita Iovae Dei vestri iussis obtemperetis ut nec ad dextram nec ad sinistram deflectatis,
+DEU 5:34	utque per omnem vobis ab illo praeceptam viam ingrediamini, ut non solum vivatis, sed et feliciter et diu vivatis in terra quam estis possessuri.
+DEU 6:1	“Haec sunt autem praecepta, instituta et iura quae praecepit Iova Deus vester vos doceri, obeunda in terra ad quam occupandam transituri estis,
+DEU 6:2	ut, Iovam Deum vestrum verentes, eius omnia instituta atque praecepta, quae ego vobis trado, conservetis tum vos tum vestri nati atque nepotes per omnem vitam vestram atque ita diutinam vitam consequamini.
+DEU 6:3	Audite igitur, Israelitae, et curate ut audita faciatis, ut vobiscum bene agatur utque plurimum augeamini, quemadmodum vobis maiorum vestrorum Deus Iova promisit lacte melleque scatentem terram.
+DEU 6:4	“Audite, Israelitae: Iova Deus noster Iova unus est.
+DEU 6:5	“Igitur Iovam Deum vestrum toto corde, toto animo summaque ope amatote.
+DEU 6:6	Atque haec verba, quae ego vobis hodie praecipio, in corde habetote
+DEU 6:7	et vestris natis inculcatote; de his domi militiaeque, de his cubantes surgentesque loquimini.
+DEU 6:8	Haec manibus vestris insignia alligatote, haec inter oculos frontalia habetote,
+DEU 6:9	haec domorum vestrarum postibus et portis vestris inscribitote.
+DEU 6:10	“Cumque vos introduxerit Iova Deus vester in terram quam maioribus vestris Abrahamo, Isaaco, Iacobo daturum se vobis iuravit, ingentia bonaque oppida quae vos non aedificastis,
+DEU 6:11	domos bonorum omnium plenas quas vos non replevistis, excisas cisternas quas non excidistis, vineas et oliveta quae non consevistis, cumque ad satietatem comederitis,
+DEU 6:12	cavetote ne Iovae obliviscamini, qui vos ex domo servitutis eduxit Aegyptiae.
+DEU 6:13	“Iovam Deum vestrum timetote, ei servitote perque eius nomen iuratote.
+DEU 6:14	Deos alienos ne sequimini ex diis finitimarum nationum,
+DEU 6:15	ne Iova Deus vester inter vos versans, Deus aemulus, vobis irascatur vosque de terra tollat.
+DEU 6:16	Iovam Deum vestrum ne temptatote, quemadmodum temptastis apud Massam.
+DEU 6:17	Iovae Dei vestri praecepta servatote, oraculaque et instituta quae vobis praecipit;
+DEU 6:18	quodque ei probatur et placet facitote, ut bene vobiscum agatur et in bonae illius terrae possessionem veniatis,
+DEU 6:19	quam maioribus vestris Iova iuravit, ad expellendos vobis omnes hostes vestros, ut promisit Iova.
+DEU 6:20	“Interrogantibus posthac filiis vestris quid sibi velint oracula illa institutaque et iura quae vobis Iova Deus vester praeceperit, sic respondetote:
+DEU 6:21	cum servi essetis Pharaonis in Aegypto, vos illinc a Iova eductos esse valida manu;
+DEU 6:22	qui Iova ingentibus dirisque portentis atque monstris Aegyptios Pharaonemque cum tota eius domo in oculis vestris persecutus,
+DEU 6:23	vos illinc eduxerit in eam terram quam maioribus vestris iuravisset introducturus eamque vobis daturus.
+DEU 6:24	Eum igitur Iovam haec omnia instituta vobis obeunda praecepisse ad metuendum Iovam Deum vestrum, ut vobis semper bene sit utque vivatis.
+DEU 6:25	Idque re ipsa indicari; ac vos iustitiam habituros, si curaveritis eam omnem disciplinam coram Iova Deo vestro sic obeundam ut ipse vobis praeceperit.
+DEU 7:1	“Cum vos introduxerit Iova Deus vester in terram ad quam occupandam proficiscimini, vobisque tot gentes pessundederit, Hettaeos, Gergesaeos, Amorraeos, Chananaeos, Pherezaeos, Hevaeos et Iebusaeos, septem gentes vobis et maiores et potentiores,
+DEU 7:2	easque vobis concidendas dederit, eas funditus evertitote.
+DEU 7:3	“Nec cum eis foedus initote; neve earum miserti fueritis; neve affinitatem cum eis contrahitote, aut filias vestras illorum filiis locando aut illorum filias vestris filiis coniungendo.
+DEU 7:4	Alioqui filios vestros a Iova ad peregrinorum deorum cultum abducent; ita fiet ut iratus Iova vos brevi perdat.
+DEU 7:5	Sed sic eis facitote: eorum altaria diruitote, statuas perfringitote, lucos succiditote, simulacra igni crematote.
+DEU 7:6	Estis enim sacer Iovae Deo vestro populus, qui vos elegit, ut sitis ei peculiaris populus prae omnibus ceteris orbis terrarum populis.
+DEU 7:7	“Nec vero, quia omnium populorum numerosissimi sitis, complexus est vos atque elegit Iova, cum sitis omnium populorum minimus.
+DEU 7:8	Sed tum quia vos amavit, tum ut iusiurandum maioribus vestris iuratum servaret, eduxit vos manu valida et ex domo servitutis, id est ex Pharaonis Aegypti regis manu, liberavit.
+DEU 7:9	Atque hoc scitote: Iovam Deum vestrum Deum esse, Deum fidelem, foederis et clementiae servantem erga sui amantes suaque praecepta servantes ad mille usque stirpes,
+DEU 7:10	rursumque sui osores aperta pernicie ulciscentem eisque sine dubio coram digna factis praemia rependentem.
+DEU 7:11	“Quamobrem servatote hanc disciplinam, instituta, iura quae ego vobis hodie tenenda praecipio.
+DEU 7:12	“Quod si haec iura audiveritis eaque servaveritis atque tenueritis, fiet ut vobis Iova vicissim pacta praestet et clementiam quam maioribus vestris iuravit,
+DEU 7:13	vosque amet, fortunet, augeat; vestrarum alvorum et terrae fructus, frumentumque et vinum et oleum, et armentorum et gregum balantum fetus fecundet in terra quam se vobis daturum esse maioribus vestris iuravit.
+DEU 7:14	Eritis omnium gentium fortunatissimi, neque ullus aut ulla vel in vobis vel in vestro pecore sterilis erit.
+DEU 7:15	Praeterea tot malos illos (ut scitis) Aegypti morbos et languores auferet a vobis Iova, neque iis vos afficiet, sed eos omnibus hostibus vestris immittet.
+DEU 7:16	Igitur conficitote gentes omnes quas vobis Iova Deus vester tradet. Ne eis parcitote neve earum deos colitote; nam id vobis detrimento foret.
+DEU 7:17	“Si vobis in mentem venerit populosiores esse gentes illas quam vos sitis nec a vobis posse debellari,
+DEU 7:18	ne timueritis eas; memineritis quae fecerit Iova Deus vester in Pharaonem atque in universos Aegyptios, tanta illa pericula quae vidistis oculis vestris,
+DEU 7:19	miracula et monstra et manum validam et bracchium extentum, quibus vos eduxit: haec eadem facturum esse in omnes nationes quas timetis.
+DEU 7:20	Quin etiam crabrones mittet in illos Iova Deus vester adusque perniciem reliquorum et eorum qui vos latuerint.
+DEU 7:21	Ne illos formidaveritis, nam inter vos versatur Iova Deus vester, Deus magnus et terribilis.
+DEU 7:22	Tollet autem vobis gentes istas paulatim, nec eas poteritis celeriter conficere, ne frequentes exsistant vestro periculo agrestes ferae.
+DEU 7:23	Eas ille vobis debellabit et magno cum tumultu ad internecionem perdet.
+DEU 7:24	Tum earum reges vobis in manum tradet, quorum vos nomen e rerum natura tolletis, nec quisquam vobis resistet quominus eos perdatis.
+DEU 7:25	Simulacra deorum illorum igni crematote, neve eorum simulacrorum argentum aut aurum prae cupiditate vobis sumitote, ne in eo offendatis; nam ab eo Iova Deus vester abhorret.
+DEU 7:26	Igitur ne in domos vestras nefas illud infertote, ne devotioni sitis, ut illud est, sed id ut devotum detestamini atque exsecramini.
+DEU 8:1	“Omnem doctrinam quam ego vobis hodie trado, curatote exsequendam, ut vivatis, ut crescatis, ut in terrae possessionem invadatis quam Iova maioribus vestris iuravit.
+DEU 8:2	Mementote autem totius itineris quo vos Iova Deus vester his quadraginta annis per solitudinem ductavit,
+DEU 8:3	ut vos affligeret, ut temptaret, ut disceret quid in animo haberetis, an eius praecepta servaturi essetis necne.
+DEU 8:4	“Igitur vos afflixit et fame affectos manna pavit, tum vobis tum maioribus vestris ignota, ut vobis ostenderet non solum pane vivere hominem, sed etiam eo omni quod ex ore Iovae proficiscitur.
+DEU 8:5	Non vestimenta vobis obsoleverunt, non pedes detriti sunt per hos quadraginta annos.
+DEU 8:6	Hoc autem sic vobis persuadetote: quemadmodum castigat quispiam suum filium, sic vos a Iova Deo vestro castigari. “Quare eius praecepta servatote eumque ad eius praescriptum viventes timetote.
+DEU 8:7	Vos quidem Iova Deus vester introducet in terram bonam, terram aquarum fluminibus, fontibus, lacubus tum per valles tum per montes manantibus scatentem;
+DEU 8:8	terram tritico, hordeo, vineis, ficubus, malis punicis; terram oleariis olivis et melle abundantem;
+DEU 8:9	terram in qua sine victus penuria vivetis neque ulla re indigebitis; terram cuius lapides ferrum est et ex cuius montibus metalla effodietis.
+DEU 8:10	“Cum autem sumpto cibo satiati fueritis, gratias agitote Iovae Deo vestro ob bonam illam terram vobis ab eo datam.
+DEU 8:11	Cavetote ne, Iovae Dei vestri obliti, non eius praecepta, iura, instituta servetis, de quibus ego vobis hodie praecipio;
+DEU 8:12	ne victum ad satietatem nacti et elegantes a vobis aedificatas domos habitantes,
+DEU 8:13	et maioribus minoribusque pecudibus, argentoque et auro, omnibus denique rebus aucti, animo insolescatis
+DEU 8:14	Iovamque Deum vestrum oblivioni tradatis, qui vos ex domo servitutis Aegyptiae eduxit,
+DEU 8:15	qui vos per vastam illam et presteribus serpentibus scorpionibusque et siccitate horribilem aestuosamque solitudinem perduxit, qui vobis aquam de rupe marmorea elicuit,
+DEU 8:16	qui vos manna maioribus vestris ignota in solitudine pavit, ut vos affligeret temptaretque, vobis postremo bene facturus.
+DEU 8:17	Neve cum animis vestris cogitetis vos vestro robore et manuum vi vobis istas copias peperisse.
+DEU 8:18	Sed memineritis Iovam Deum vestrum esse qui vobis vires suggesserit ad parandas opes, ut quod maioribus vestris cum iureiurando pactus erat praestaret, quemadmodum res indicat.
+DEU 8:19	“Quod si, Iovae Dei vestri obliti, deos alios sequemini eosque coletis atque adorabitis,
+DEU 8:20	hoc apud vos hodie testor: vos esse perituros, non minus quam gentes quas vobis Iova perdet, quoniam Deo vestro Iovae dicto audientes non fueritis.
+DEU 9:1	“Audite, Israelitae: vos iam traiecturi estis Iordanem ad invadendas gentes vobis et maiores et potentiores, oppida maxima et ad caelum munita,
+DEU 9:2	maximum et amplissimum Enaquinorum populum, de quibus scitis ita solere praedicari: ‘Quis Enaquinis resistat?’
+DEU 9:3	Atqui hoc hodie sic habetote: fore ut, Iova Deo vestro, eo qui vos anteit, igni vorace illos evertente vobisque subiciente, vos eos celeriter devictos perdatis, quemadmodum vobis ipse Iova promisit.
+DEU 9:4	“Nolitote cum animis vestris cogitare, cum vobis eos Iova Deus vester dissipaverit, vos ob iustitiam vestram introductos esse a Iova ad occupandam illam terram, illas autem gentes propter sua vitia ab eodem vobis esse eversas.
+DEU 9:5	Non propter iustitiam vestram animique probitatem vos illorum terrae possessionem invaditis, sed gentes illas Iova Deus vester cum propter ipsarum vitia vobis evertit, tum ut id praestet quod maioribus vestris Abrahamo, Isaaco et Iacobo iuravit.
+DEU 9:6	Scitote igitur non propter iustitiam vestram vobis bonae illius terrae possessionem a Iova Deo vestro dari; estis enim cervicosus populus.
+DEU 9:7	“Recordamini et memoria repetite quoties Iovam Deum vestrum in solitudine offenderitis: vos, ex quo die ex Aegypto emigrastis, donec in hunc locum venistis, in Iovam rebelles fuistis.
+DEU 9:8	In Horebo vero eum usque adeo offendistis ut prae iracundia paene vos deleverit.
+DEU 9:9	“Cum ego ascendissem in montem, ut acciperem tabulas lapideas, tabulas foederis quod percutiebat Iova vobiscum, et in eo monte mansissem quadraginta dies et quadraginta noctes neque cibum neque potionem sumpsissem,
+DEU 9:10	cumque mihi dedisset Iova duas tabulas lapideas, divino inscriptas digito, in quibus inerant eadem plane quae apud vos Iova ipse in monte de medio igne contionis die effatus erat:
+DEU 9:11	finitis, inquam, quadraginta diebus et noctibus, Iova, cum mihi lapideas illas duas foederis tabulas tradidisset,
+DEU 9:12	sic mecum loqui institit: ‘Age, descende hinc celeriter; nam depravatus est tuus iste populus, quem ex Aegypto eduxisti; deflexerunt cito de via quam ego eis praeceperam, sibique simulacrum conflaverunt.
+DEU 9:13	“‘Video sane,’ inquit, ‘populum esse cervicosum.
+DEU 9:14	Sine ut eos evertam eorumque nomen de rerum natura deleam et ex te gentem, quam ea est, potentiorem et copiosiorem deducam.’
+DEU 9:15	“Tum ego reverti et de monte, qui tum igni flagrabat, descendere, duas foederis tabulas ambabus manibus ferens.
+DEU 9:16	“Ecce autem animadverto vestrum in Iovam Deum vestrum scelus: conflaveratis vobis vitulum; tam cito de via, quam vobis Iova praescripserat, declinaveratis.
+DEU 9:17	Tum ego tabulas ambas comprehensas ambabus manibus abieci easque in oculis vestris confregi.
+DEU 9:18	“Deinde ante Iovam ut prius quadraginta dies totidemque noctes iacui, neque cibo interim neque potione usus, propter vestrum tam ingens scelus, quo commisso offensum Iovam ad iram provocaveratis.
+DEU 9:19	Etenim pertimescebam iram illam et ardorem quo Iova in vestram perniciem incitabatur. Ergo tum etiam me exaudivit Iova.
+DEU 9:20	“Pro Aharone quoque, cui etiam Iova capitaliter erat infensus, eodem tempore oravi.
+DEU 9:21	Scelus autem vestrum a vobis factum vitulum corripui ac igni cremavi; eoque in tenuissimum pulverem commolito atque contuso, eum pulverem in fluvium, qui de monte defluebat, proieci.
+DEU 9:22	“Neque non apud Taberam, apud Massam, apud Busta cupiditatis Iovam offendistis.
+DEU 9:23	“Itemque cum misit vos Iova a Cadesbarnea, ut proficisceremini ad occupandam terram vobis ab eo datam, vos Iovae Dei vestri mandato repugnastis neque ei credidistis neque eius dicto obtemperastis.
+DEU 9:24	Breviter, ex quo ego vos cognovi, semper in Iovam rebelles fuistis.
+DEU 9:25	“Eam ob causam ante Iovam per quadraginta dies et totidem noctes abiectus iacui (statuerat enim delere vos) eumque his verbis supplicavi: ‘Domine Iova, noli corrumpere tuum populum atque hereditatem, quam pro tua magnitudine redemisti, quam ex Aegypto valida manu eduxisti.
+DEU 9:26	Memento tuorum, Abrahami, Isaaci et Iacobi;
+DEU 9:27	noli spectare huius populi duritatem, impietatem atque scelus,
+DEU 9:28	ne dictitent illi, ex quorum finibus tu nos eduxisti, Iovam, quoniam non posset eos introducere in terram quam promisisset quoniamque eos odisset, ideo eos eduxisse, ut in desertis perimeret.
+DEU 9:29	Atqui tuus sunt populus et patrimonium, quod tu tua magna vi et extento bracchio eduxisti.’
+DEU 10:1	“Tum Iova mihi mandavit ut duas tabulas lapideas prioribus similes secarem, deinde, facta arca lignea, ad se in montem ascenderem.
+DEU 10:2	Se enim scripturum in tabulis eadem verba quae fuerant in prioribus a me fractis, ut eas in arca reponerem.
+DEU 10:3	“Itaque arcam cedrinam feci duasque tabulas lapideas superioribus similes incidi et eas mecum ferens in montem ascendi.
+DEU 10:4	Atque ille in tabulis eadem inscripsit quae in prioribus, scilicet decem dicta, quae vobis elocutus erat in monte de medio igne, die contionis, eaque mihi tradidit.
+DEU 10:5	Tum ego digressus, ubi de monte descendi, tabulas illas reposui in arca quam feceram; atque ibi sunt, sicut mihi praecepit Iova.
+DEU 10:6	“Tum Israelitae profecti sunt ex Berothis Iaquanensium in Moseram, ubi, mortuo Aharone et sepulto, sacerdotium inivit pro eo Eleazarus eius filius.
+DEU 10:7	Illinc profecti sunt in Gadgadam, inde in Iotabatham, terram fluviis abundantem.
+DEU 10:8	“Eo tempore secrevit Iova tribum Leviticam ad portandam foederis Iovae arcam, ad apparendum Iovae eique administrandum et eius nomen celebrandum, quemadmodum hodie fit.
+DEU 10:9	Atque eam ob rem non habent Levitae partem aut patrimonium cum suis cognatis, quod Iova Deus vester sit eis patrimonium, quemadmodum eis promisit.
+DEU 10:10	“Ego igitur moratus sum in monte quamdiu antea, videlicet quadraginta dies et totidem noctes; meque tum quoque in eo audivit Iova ut vos evertere velle desineret.
+DEU 10:11	Et mihi mandavit ut vobis in hac profectione anteirem, invadentibus in possessionem terrae quam ipse maioribus vestris iurasset sese vobis daturum esse.
+DEU 10:12	“Nunc, Israelitae, quid a vobis exigit Iova Deus vester nisi ut Iovam Deum vestrum vereamini, ut omnino eius viis gradiamini, ut eum ametis eique toto corde atque animo serviatis,
+DEU 10:13	ut eius praecepta et instituta, quae ego vobis hodie trado, conservetis, quo bene vobis sit?
+DEU 10:14	“Cum Iovae Dei vestri caeli sint et caelorum caeli terraque et quidquid est in ea,
+DEU 10:15	tamen maiores vestros amore complexus, eorum posteritatem, hoc est vos, ceteris omnibus anteposuit nationibus, ut apparet.
+DEU 10:16	“Quamobrem circumcidite vestri cordis praeputium et nolite deinceps cervicem vestram indurare.
+DEU 10:17	Nam Iova Deus vester deorum Deus est et dominorum Dominus, Deus magnus, fortis, terribilis, qui neque personarum rationem habet neque dona accipit,
+DEU 10:18	et ius pupillis viduisque reddit et peregrinos amans victu vestituque donat.
+DEU 10:19	Peregrinos igitur amatote, ut qui peregrini fueritis in Aegypto.
+DEU 10:20	Iovam Deum vestrum metuitote, hunc colitote, huic haeretote, per huius nomen iuratote.
+DEU 10:21	Hic vestra laus, hic vester Deus est, qui vestra causa magna illa et stupenda fecit quae vos vestris ipsis oculis spectavistis.
+DEU 10:22	Septuaginta numero maiores vestri descenderunt in Aegyptum, at nunc ille vos ad stellarum caelestium numerum adauxit.
+DEU 11:1	“Quamobrem Iovam Deum vestrum amatote eiusque mandata, decreta, iura, praecepta semper servatote.
+DEU 11:2	Atque hoc hodie cognoscite: non haec apud natos vestros, qui neque noverunt neque viderunt Iovae Dei vestri disciplinam aut eius magnitudinem, validam manum,
+DEU 11:3	extentum bracchium et portentosa facinora quae in media Aegypto tum in Pharaonem Aegypti regem tum in universam eius terram edidit;
+DEU 11:4	tum autem quae in Aegyptium equitum quadrigariorumque exercitum fecit, quos vobis a tergo imminentes, profusis in eos aquis Rubri maris, perdidit, ut perspicuum est;
+DEU 11:5	tum quae vobis fecit in solitudine, donec in hunc locum venistis;
+DEU 11:6	tum quae in Dathanem et Abiramum Eliabi Rubenitae filios fecit, quos terra hiatu aperta, una cum ipsorum domibus et tabernaculis cumque omnibus quae penes eos erant facultatibus, in medio Israelitarum devoravit.
+DEU 11:7	Sed vos vestris ipsis oculis tot tantaque a Deo edita facinora spectavistis.
+DEU 11:8	“Quocirca servatote omnem praeceptionem quam ego vobis hodie trado, ut confirmati perveniatis in possessionem terrae ad quam occupandam pergitis
+DEU 11:9	utque diu vivatis in terra quam Iova maioribus vestris iuravit se tum ipsis tum eorum semini daturum, terram lacte melleque abundantem.
+DEU 11:10	“Neque enim terra cuius vos in possessionem invaditis, similis est Aegyptiae terrae, ex qua emigrastis, quam et seminibus vestris conserebatis et pedibus vestris, perinde ac si olerum hortus esset, irrigabatis.
+DEU 11:11	Sed haec montes habet et valles et caelestem pluviae aquam potat.
+DEU 11:12	Cui terrae Deus vester Iova semper studet in eamque ab initio ad exitum anni oculos habet intentos.
+DEU 11:13	“Quod si meis praeceptis obtemperabitis, quibus ego vos hodie instruo, id est si Iovam Deum vestrum amabitis totoque pectore atque animo coletis,
+DEU 11:14	‘Ego,’ inquit, ‘vicissim pluvia tum primore tum serotina terram vobis suo tempore irrigabo, atque ita frumentum, mustum, oleum percipietis,
+DEU 11:15	vestrumque agrum gramine donabo ad pecus vestrum, ut ita vobis abunde victus suppetat.’
+DEU 11:16	“Cavete ne animo decepti ad alios deos deficiatis eosque colatis atque adoretis;
+DEU 11:17	nam iratus in vos Iova pluviam clauso caelo avertet; ita fiet ut, terra non dante fructum suum, brevi de terra illa bona quam vobis Iova dederit tollamini.
+DEU 11:18	“Ergo haec mea dicta animo ac memoriae mandate eaque manibus vestris significationis gratia alligatote et inter oculos pro frontalibus habetote.
+DEU 11:19	Haec natos vestros docetote, de his domi manendo, iter faciendo, cubando surgendoque loquentes.
+DEU 11:20	Haec domorum vestrarum postibus portisque inscribitote,
+DEU 11:21	ut tum vos tum vestri minores tamdiu aetatem producatis in terra, quam se eis daturum Iova maioribus vestris iuravit, quamdiu caeli terris imminebunt.
+DEU 11:22	“Si enim hanc omnem disciplinam conservabitis quam ego vobis tenendam praecipio, ut Deum vestrum Iovam amantes, eius vivendi vias omnes sequamini eique haereatis,
+DEU 11:23	fiet ut, eversis per Iovam omnibus illis gentibus quam vos estis amplioribus atque fortioribus, vos illarum fines occupetis.
+DEU 11:24	Eritque vester omnis locus in quo pedum vestigia ponetis; et a desertis et Libano et fluvio Euphrate usque ad ultimum mare vestri fines patebunt,
+DEU 11:25	neque vobis resistet quisquam; tantum vestri terrorem atque metum incutiet Iova Deus vester omni terrae per quam iter facietis, quemadmodum vobis promisit.
+DEU 11:26	“En ego vobis hodie felicitatem infelicitatemque propono:
+DEU 11:27	felicitatem, si Iovae Dei vestri praeceptis, quae ego vobis hodie trado, obtemperabitis;
+DEU 11:28	infelicitatem autem, si non obtemperabitis, sed deflectentes de via quam ego vobis hodie praecipio, deos alienos vobisque ignotos sequemini.
+DEU 11:29	“Cum autem vos Iova Deus vester intromiserit in terram ad quam occupandam vaditis, ponitote felicitatem in monte Garizimo, infelicitatem in monte Ebale.
+DEU 11:30	Sunt autem trans Iordanem post viam occidentalem, in finibus Chananaeorum qui planitiem incolunt, contra Galgala apud quercetum More.
+DEU 11:31	Estis enim Iordanem traiecturi et in eius terrae, quam Deus vester Iova vobis daturus est, possessionem invasuri in eaque consessuri.
+DEU 11:32	Quare date operam ut omnia instituta atque iura quae ego vobis hodie propono, obeatis.
+DEU 12:1	“Haec sunt decreta et iura quae ut exsequamini, vobis curandum est in terra quam Iova Deus vester patrius dat vobis possidendam, et exsequamini, quamdiu vivetis in terris.
+DEU 12:2	“Omnia loca deletote in quibus gentes quas vos expulsuri estis suos deos coluerint, sive in editis montibus sive in collibus sive sub quacumque arbore opaca.
+DEU 12:3	Eorum aras eruitote, statuas perfringitote, lucos igni crematote, simulacra deorum exscinditote, denique illorum nomen de loco illo tollitote.
+DEU 12:4	“Adversus Iovam Deum vestrum ne ita feceritis,
+DEU 12:5	sed locum quem ipse ex omnibus vestris tribubus elegerit et in eo sui nominis domicilium statuerit, petitote.
+DEU 12:6	Et eo profecti vestras hostias, sacrificia, decumas, quae secreveritis honoraria, vota, voluntaria munera et boum, ovium, caprarum primogenita affertote
+DEU 12:7	et illic apud Iovam Deum vestrum epulamini, laeti omnibus vestris operibus, una cum familiis vestris, quod vos Iova Deus vester felicitaverit.
+DEU 12:8	“Ne facitote, quemadmodum nos hic hodie facimus, quod cuique libet.
+DEU 12:9	Etenim nondum pervenistis in requietem atque hereditatem quam vobis Deus vester Iova daturus est.
+DEU 12:10	“Cum autem traiecto Iordane consederitis in terra cuius in hereditatem Iova Deus vester vos immittet, eiusque beneficio ab omnibus vestris finitimis hostibus quieti in tuto agetis,
+DEU 12:11	quem locum contigerit a Iova Deo vestro electum esse, ut ibi suum nomen constituat, eo fertote omnia quae ego vobis praecipio, videlicet vestras hostias, sacrificia, decumas, quae donaria secreveritis, et votorum vestrorum lecta omnia quae Iovae voveritis.
+DEU 12:12	Et gaudetote apud Iovam Deum vestrum una cum vestris filiis, filiabus, servis, ancillis et Levitis vestratibus, utpote qui vobiscum partem aut hereditatem non habeant.
+DEU 12:13	Cavetote ne victimas vestras ubivis immoletis,
+DEU 12:14	sed in eo dumtaxat loco quem Iova in aliqua vestrarum tribuum elegerit, victimas immolatote et illic omnia quae ego vobis praecipio facitote.
+DEU 12:15	“Et animalia quidem vestro arbitratu mactatote et carne vescimini pro copia quam cuique vestrum Iova Deus vester, ubicumque degetis, largitus fuerit; seu quis immundus erit seu mundus, vescitor, perinde ac caprea atque cervo.
+DEU 12:16	Verum sanguine ne vescimini, sed eum humi funditote ut aquam.
+DEU 12:17	“Decumas vestri frumenti, vini, olei aut maioris minorisve pecoris primogenita aut quodcumque a vobis votum aut voluntarium munus aut sepositum honorarium, vobis domi comedere non licebit,
+DEU 12:18	sed ea apud Iovam Deum vestrum pollucetote in loco ab eo delecto una cum vestris filiis et filiabus servisque et ancillis et Levitis apud vos degentibus, et apud eum de omnibus manuum vestrarum operibus gaudetote.
+DEU 12:19	Cavetote, quamdiu in finibus vestris degetis, ne Levitas deseratis.
+DEU 12:20	“Cum vobis fines Iova Deus vester, quemadmodum promisit, amplificaverit, si vobis carne vesci libuerit, arbitrio vestro vescamini licebit.
+DEU 12:21	Quod si longius aberit locus quem Iova Deus vester ad collocandum suum nomen elegerit, mactatote de vestris maioribus minoribusve pecoribus vobis a Iova datis, quemadmodum ego vobis praecepi, et domi vestro arbitratu comeditote,
+DEU 12:22	et quidem quomodo caprea aut cervus estur; idque immundo iuxta ac mundo fas esto.
+DEU 12:23	“Tantum a sanguine vescendo vos abstinetote, ne, cum sanguis sit anima, animam cum carne comedatis.
+DEU 12:24	Ne eo vescimini, sed eum ad terram quasi aquam effunditote.
+DEU 12:25	Ne vescimini, inquam, ut et vobiscum et cum vestra posteritate bene agatur, si Iovae fueritis obsecuti.
+DEU 12:26	“Ceterum quae per vos consecrata et vota habebitis, ea in locum a Iova electum affertote vestrarumque et carne et sanguine victimarum in ara Iovae Dei vestri facitote.
+DEU 12:27	Et sanguine vestrorum sacrificiorum in aram Iovae Dei vestri effuso, carnem comeditote.
+DEU 12:28	Curatote ut omnibus his verbis quibus ego vobis praecipio obtemperetis, ut et vobis et vestris bene sit posteris in sempiternum, si id quod Iovae Deo vestro probatur et placet feceritis.
+DEU 12:29	“Cum vobis exciderit Iova Deus vester gentes ad quas excidendas proficiscimini, eisque exactis in earum terra consederitis,
+DEU 12:30	cavetote ne, illis adventu vestro deletis, in eandem offensam incurratis, et ne earum diis studentes statuatis, quomodo illae suos deos coluerint, sic vos quoque facere.
+DEU 12:31	Ne sic in Iovam Deum vestrum facitote; nam quodcumque nefas Iova perosus est, illi diis suis fecerunt, eo usque ut etiam suos liberos diis suis igni cremaverint.
+DEU 12:32	“Quidquid ego vobis praecipio, curatote ut id faciatis neque quidquam huic vel addatis vel detrahatis.
+DEU 13:1	“Si quis apud vos aut vates aut somniator exstiterit qui vobis signum aliquod aut prodigium edat,
+DEU 13:2	idque signum aut prodigium vobis ab illo praedictum evenerit, et tamen idem vos cohortetur ad deos alienos vobisque ignotos sequendos colendosque,
+DEU 13:3	nolitote illius aut vatis orationi aut somniatoris obtemperare somnio. Temptat enim vos Iova Deus vester, ut discat an se toto corde atque animo ametis.
+DEU 13:4	Iovam Deum vestrum sequimini, hunc veremini, huius praecepta servatote, huius vocem auditote, huic servitote atque adhaeretote.
+DEU 13:5	Vates autem aut somnii auctor ille moriatur qui a Iova Deo vestro, a quo ex Aegypto educti et ex servitutis domicilio asserti estis, defectionem suaserit, quo vos a via abduceret per quam ingredi Iova Deus vester vobis praecepit. Aufertote igitur malum de medio vestri.
+DEU 13:6	“Si te etiam frater tuus eadem tecum matre natus aut filius aut filia aut tui sinus uxor aut amicus tibi aeque carus atque tua anima, te arcane cohortatus fuerit ad cultum deorum alienorum tibique et tuis maioribus ignotorum,
+DEU 13:7	cuiusmodi sunt dii nationum quae undique circum vos sunt, sive finitimarum sive quocumque terrarum fine remotarum,
+DEU 13:8	ne ei obsecundato, ne auscultato, ne parcito, ne eius miserescito, ne eum celato,
+DEU 13:9	sed interficitote, ita ut tua manus prima sit in eo necando, ceterorum autem omnium secunda.
+DEU 13:10	Eumque ad necem lapidibus obruitote, qui vos abducere conatus fuerit a Iova Deo vestro, a quo estis ex domo servitutis Aegyptiae educti.
+DEU 13:11	Quod ubi audiverint Israelitae omnes, metuant deinceps tale flagitium apud vos committere.
+DEU 13:12	“Si audiveritis in aliquo vestrorum oppidorum, quae vobis Iova Deus vester ad habitandum dederit, exstare aliquos ex vobis perditos homines
+DEU 13:13	qui suos incitent cives ad colendum deos alienos et vobis ignotos, inquiritote, perscrutamini, sciscitamini diligenter.
+DEU 13:14	Quod si rem veram atque certam et scelus apud vos commissum deprehenderitis,
+DEU 13:15	illius oppidi habitatores ferro trucidatote; et oppidum et oppidana omnia ipsaque adeo pecora ferro corrumpitote.
+DEU 13:16	Omnique praeda in medium eius forum congesta, oppidum una cum universa eius praeda Iovae Deo vestro prorsum comburitote; idque sempiternum, nec umquam instaurandum rudus esto.
+DEU 13:17	Neque quidquam de illa devotione manibus vestris inhaereto, ut Iova, irae suae fervore cohibito, misericordiam vobis tribuat et vos, quemadmodum maioribus vestris iuravit, augeat,
+DEU 13:18	si Iovae Dei vestri vocem audietis, omnia eius praecepta, quibus ego vos hodie instruo, conservantes et Iovae Dei vestri arbitrio oboedientes.
+DEU 14:1	“Filii estis Iovae Dei vestri. Nolitote in funere aut corpora vestra lacerare aut sinciput decalvare.
+DEU 14:2	Nam sacer Iovae Deo vestro populus estis et ab eo electi, ut ei essetis peculiaris populus prae ceteris omnibus totius orbis terrarum nationibus.
+DEU 14:3	“Nulla re abhorrenda vescimini.
+DEU 14:4	His animalibus vobis vesci fas erit: bove, pecore ovino caprinoque,
+DEU 14:5	cervo, caprea, rupicapra, damma, pygargo, oryge, camelopardali.
+DEU 14:6	Denique quodcumque animalium ungulam divisam habet et bisulcum est ruminatque, eo vescimini.
+DEU 14:7	Verumtamen ex ruminalium aut bisulcorum genere his ne vescimini: camelo, lepore et cuniculo; nam cum ruminent, bisulca non sunt; haec vobis immunda sunto.
+DEU 14:8	Sus quoque, quoniam, cum bisulcus sit, non ruminat, vobis immundus esto. Horum neque carne vescimini neque cadaver attingitote.
+DEU 14:9	“Aquatilium autem pinnatis et squamatis omnibus vescimini.
+DEU 14:10	At quae pinnas aut squamas non habent, ab eorum esu abstinetote eaque in immundis habetote.
+DEU 14:11	“Avibus omnibus mundis vescimini.
+DEU 14:12	At his ne vescimini: aquila, anataria, haliaeeto,
+DEU 14:13	milvo, pica et vulturum generibus,
+DEU 14:14	omnibusque corvorum generibus,
+DEU 14:15	struthione, harpa, laro et accipitrum generibus,
+DEU 14:16	cuculo, bubone, noctua, ibi, pelecano,
+DEU 14:17	mergo, ciconia, ardeolarum generibus, pico et vespertilione.
+DEU 14:18	“Tum autem omne humi serpens volucre immundum habetote, ne vescimini.
+DEU 14:19	Omni volucri munda vescemini.
+DEU 14:20	“Morticino nullo vescimini, sed aut peregrinis vestratibus comedendum datote aut extraneis venditote; estis enim sacer Iovae Deo vestro populus.
+DEU 14:21	“Haedum in lacte matris suae ne coquito.
+DEU 14:22	“Omnem tuae sementis proventum quem ager reddet, quotannis decumato.
+DEU 14:23	Et apud Iovam Deum tuum in loco quem elegerit ad constituendum in eo sui nominis domicilium, comedito tui frumenti, vini oleique decumas et primogenita boum, ovium, caprarum tuarum, ut discas Iovam Deum tuum semper vereri.
+DEU 14:24	Quod si longior erit via quam ut eam ferre possis, nempe loco illo, quem Iova Deus tuus ad sui nominis constitutionem elegerit, a te remotiore,
+DEU 14:25	cum te Iova Deus tuus ditaverit, decumas pecunia addicito eamque tecum in loculis ferens locum a Iova electum petito.
+DEU 14:26	Tum pecunia tuo arbitratu insumpta sive in boves sive in oves aut capras sive in vinum aut temetum, denique quidquid tuus animus appetet, illic epulator apud Iovam Deum tuum et laetator una cum familia tua.
+DEU 14:27	Levitas quoque vestrates, qui partem tecum et hereditatem sortiti non sunt, ne omittito.
+DEU 14:28	“Finitis tribus annis depromito omnes totius tui proventus eius anni decumas easque domi reponito.
+DEU 14:29	Tum Levitae, qui nullam tecum partem et hereditatem habent, peregrinique et pupilli et viduae vestrates veniunto et ad satietatem epulantor, ut tibi Iova Deus tuus omnia tua negotia bene fortunet.
+DEU 15:1	“Septimo quoque anno remissionem facitote, cuius remissionis haec erit ratio:
+DEU 15:2	omnibus debitoribus nomina remittuntor, neque creditori fas esto interpellare suum proximum aut consanguineum, indicta Iovana remissione.
+DEU 15:3	Ab alienis exigere vobis licebit, sed quod vobis debebunt vestri consanguinei, id remittitote.
+DEU 15:4	Ceterum inter vos nulli sunto pauperes; siquidem vos ditabit Iova Deus vester in terra cuius vobis occupandam possessionem dat,
+DEU 15:5	si modo ei dicto audientes, huic omni disciplinae, quam ego vobis hodie trado, parere curabitis.
+DEU 15:6	Ditabit, inquam, vos Iova Deus vester, quemadmodum vobis promisit, ut et multis nationibus mutuetis neque ipsi mutuemini, et multis imperetis neque vobis imperetur.
+DEU 15:7	“Sicubi apud vos vestrae consanguinitatis erit pauper in terra vestra vobis a Iova Deo vestro data, nolito in pauperem, cognatum tuum, aut animo durior aut manu esse contractior;
+DEU 15:8	quin aperta manu largitor et tantum ei mutuato quantum satis erit ad penuriam qua laborabit.
+DEU 15:9	Caveto ne ea sit animi tui malignitas ut septimo, id est remissionis anno propinquante, pauperi consanguineo tuo dare renuas, ne eo ad Iovam conquerente des poenas.
+DEU 15:10	Sed ei dato, idque non invito animo; nam eam ipsam ob causam omnia tibi opera et negotia Iova Deus tuus bene fortunabit.
+DEU 15:11	Neque vero deerunt in vestris finibus pauperes; hanc ob rem ego vobis praecipio ut consanguineis egenis et pauperibus in vestris finibus liberales vos praebeatis.
+DEU 15:12	“Si quis tibi consanguinitatis tuae Hebraeus aut Hebraea venierit, sex annos tibi servito, septimo autem anno eum manumittito.
+DEU 15:13	Cumque manumittes, ne vacuum mittito,
+DEU 15:14	sed ex tuis pecoribus exque horreo et torculari honeste muneratum et eis quibus te Iova Deus tuus ditaverit donatum.
+DEU 15:15	Ac memento te servum fuisse in Aegypto et inde a Iova Deo tuo redemptum; qua de causa haec ego vobis hodie praecipio.
+DEU 15:16	“Quod si negabit se a te esse discessurum, quod te tuamque domum amabit, quoniam apud te bona condicione sit,
+DEU 15:17	tum tu subula eius aurem ostio affigito, isque tibi in perpetuum servus esto, idemque ancillae facito.
+DEU 15:18	“Ne illum gravate manumittito, qui tibi bis tamdiu servierit quamdiu mercede conductus mercenarius, videlicet sex annis; et Iova Deus tuus omnia tibi quae facies fortunabit.
+DEU 15:19	“Omnia primogenita quae tibi tum ex maiori tum ex minori pecore maria nascentur, Iovae Deo tuo consecrato; neu bovis primogenito ad laborem utitor neu pecoris primogenitum tondeto.
+DEU 15:20	Apud Iovam Deum tuum ea quotannis polluceto in loco a Iova electo una cum tua familia.
+DEU 15:21	Quod si vitiosum erit, ut claudum, ut caecum aut quovis vitio praeditum, id Iovae Deo tuo ne immolato,
+DEU 15:22	sed domi comedito, sive immundus quis sive mundus sit, perinde ac si caprea sit aut cervus.
+DEU 15:23	Tantum eius sanguine ne vescitor, sed eum humi quasi aquam effundito.
+DEU 16:1	“Observato ut mense verno Pascha Iovae Deo tuo celebres; nam mense verno eduxit te Iova Deus tuus ex Aegypto noctu.
+DEU 16:2	Quamobrem immolato Pascha Iovae Deo tuo oves aut capras et boves in loco quem Iova suo nomini collocando destinarit.
+DEU 16:3	In eo fermentato ne vescitor; septem diebus, cum agetur Pascha, non fermentatis angustiae panibus vescitor, quoniam trepidanter ex Aegypto emigrasti, ut illius diei tuae ex Aegypto emigrationis recordere quamdiu vives.
+DEU 16:4	Neve tibi exstet fermentum in totis tuis finibus per septem dies neve quid ex carne hostiae, quam vespere primi diei immolaveritis, in posterum diem supersit.
+DEU 16:5	“Non licebit tibi immolare Pascha in unoquovis locorum tibi a Iova Deo tuo habitationis ergo concessorum,
+DEU 16:6	at in loco quem Iova Deus tuus delegerit ad collocandum in eo nomen suum, Pascha immolato vesperi, in occasu solis, quo tempore ex Aegypto emigrasti.
+DEU 16:7	Id coquito et comedito in loco a Deo tuo Iova electo, ac postridie revertitor et domum redito.
+DEU 16:8	Sex diebus non fermentatis vescitor; septimo die feriae sunt Iovae Dei tui; opus ne facito.
+DEU 16:9	“Septem septimanas numerato et eas incipito numerare, postquam primum immiseris falcem in segetem.
+DEU 16:10	Deinde Septimanalia agito Iovae Deo tuo, voluntario tuae manus donario, quod donabis, prout te locupletaverit Iova Deus tuus.
+DEU 16:11	Et apud Iovam Deum tuum una cum tuo filio et filia et servo et ancilla et Levita vestrate et peregrino et pupillo et vidua, qui apud vos degent, laetator in loco quem Iova Deus tuus suo nomini collocando destinaverit.
+DEU 16:12	Et memento te fuisse servum in Aegypto et curato ut his pareas institutis.
+DEU 16:13	“Festum umbraculorum agito septem dies, cum areae et torcularis tui fructum perceperis.
+DEU 16:14	Et in isto festo laetator una cum tuo filio, filia, servo, ancilla, Levita, peregrino, pupillo et vidua, vestratibus.
+DEU 16:15	Septem dies festum agito Iovae Deo tuo in loco ab eo electo; nam tibi fortunabit Iova Deus tuus omnes tuos proventus et opera, ut nihil nisi laetitiam agas.
+DEU 16:16	“Ter quotannis appareat omnis mas tuus apud Iovam Deum tuum in loco ab eo electo, festo azymorum et septimanarum et umbraculorum.
+DEU 16:17	Neque apud Iovam vacui comparento, pro suae quisque facultatis munere, pro ratione copiarum quas cuique largitus Iova Deus vester fuerit.
+DEU 16:18	“Iudices et magistratus tributim creatote in omnibus oppidis quae vobis Iova Deus vester dederit, qui populo iuste ius dicant.
+DEU 16:19	Iudicium ne corrumpito, personarum rationem ne habeto neve donum accipito; nam donum et sapientum oculos caecat et iustorum orationem pervertit.
+DEU 16:20	Iustitiam, iustitiam persequitor, ut et vivas et terram possideas tibi a Iova Deo tuo datam.
+DEU 16:21	“Lucum ullarum arborum ne conserito apud aram Iovae Dei tui a te factam neve statuam erigito; nam ea Iova Deus tuus odit.
+DEU 17:1	“Ne mactato Iovae Deo tuo bovem aut ovem capramve, ullo malo vitio praeditam; nam ab eo abhorret Iova Deus tuus.
+DEU 17:2	“Si quis inventus fuerit apud vos in aliquo oppidorum vobis a Iova Deo vestro datorum aut vir aut mulier qui tantum contra Iovam Deum vestrum scelus susceperit
+DEU 17:3	ut contra eius foedus eo venerit ut alienos deos coluerit atque adorarit, aut solem aut lunam aut omnino aliquid ex caelestibus copiis iniussu meo,
+DEU 17:4	idque vos auditione acceptum, diligenter inquirentes, verum certumque esse et id scelus in Israelitis commissum compereritis,
+DEU 17:5	educitote virum illum aut mulierem, qui vir aut quae mulier flagitium illud fecerit, ad portam eumque lapidibus obrutum necatote,
+DEU 17:6	ita ut ex duorum triumve testium ore moriatur reus; ex unius autem ore ne moriatur.
+DEU 17:7	Et testium quidem manus in eo interficiendo prior esto, reliquorum autem omnium posterior; ita malum de medio vestrum tolletis.
+DEU 17:8	“Si quae causa difficilior erit quam ut possitis de ea iudicare, ut de homicidio, de lite, de vulnere, cuiusmodi erunt vestrates controversiae, petitote locum a Deo vestro Iova delectum.
+DEU 17:9	Et sacerdotes Levitas praesidemque qui tum erit aditote et ab eis postulatote vobis ut causam explicent.
+DEU 17:10	Vos autem iis quae illi in loco a Iova Deo vestro electo decreverint, paretote et curatote ut omnia quibus vos instruxerint exsequamini
+DEU 17:11	utque ex praescripto legis qua vos instituerint exque sententia quam dixerint, ita faciatis ut ab eo quod vobis statuerint neque ad dextram neque ad sinistram deflectatis.
+DEU 17:12	“Quod si quis contumacius egerit, ut pontifici, qui illic ad Iovae Deo vestro administrandum adest, aut praesidi non pareat, moriatur; aufertote malum illud ex Israelitis.
+DEU 17:13	Quod cum omnis populus audiverit, metuat neque deinceps insolescat.
+DEU 17:14	“Cum in terram veneritis quam vobis Iova Deus vester dat, eamque occupaveritis et in ea consederitis, si statueritis vobis creare regem more omnium vobis finitimarum gentium,
+DEU 17:15	eum creatote quem Iova Deus vester elegerit, videlicet de vestra consanguinitate; neque vobis licebit hominem vobis praeficere extraneum et alienigenam.
+DEU 17:16	Porro is ne multos equos habeto, ne propter equorum multitudinem populum reducat in Aegyptum, cum vos Iova via illa amplius redire vetuerit.
+DEU 17:17	Neve multas uxores habeto, ne animo deflectat; neve argenti aurive multum habeto.
+DEU 17:18	“Cumque acciderit eum in regni sui solio sedere, hanc sibi legem a sacerdotibus Levitis in libro exscribito
+DEU 17:19	eamque apud se habeto et legito per omnem vitam suam, ut discat Iovam Deum suum vereri curetque ut omnibus verbis huius legis atque his institutis pareat,
+DEU 17:20	ne contra suos consanguineos animo insolescat neve de disciplina ad dextram aut sinistram deflectat, ut diu vivat in regno suo tum ipse tum eius nati inter Israelitas.
+DEU 18:1	“Sacerdotes Levitae, atque adeo universa tribus Levis, partem et patrimonium inter Israelitas ne habento. Sacrificiis et patrimonio Iovae vivunto.
+DEU 18:2	Patrimonium quidem in suis consanguineis ne habento; Iova eis patrimonium erit, ut promisit.
+DEU 18:3	“Hoc autem sacerdotum ius esto in populum: qui sacrificium faciet, sive bove sive ovino caprinove pecore, sacerdoti armum, maxillas, omasum dato.
+DEU 18:4	Primitias vestri frumenti, musti, olei, necnon primitias velleris ovium vestrarum illis datote.
+DEU 18:5	Nam eos elegit Iova Deus vester ex omnibus vestris tribubus, ut adessent ad administrandum Iovae nomine tum ipsi tum eorum nati perpetuo.
+DEU 18:6	“Si quis Levita ex quovis vestrorum, id est Israeliticorum oppidorum, in quo fuerit peregrinatus, venerit quocumque animi impulsu in locum a Iova electum,
+DEU 18:7	is Iovae Dei sui nomine ministrato, quomodo omnes eius consanguinei Levitae ibi Iovae apparentes;
+DEU 18:8	aequalibus portionibus vescuntor, praeter si quid ille hereditarium vendiderit.
+DEU 18:9	“Cum in terram perveneritis vobis a Iova Deo vestro datam, ne discitote illarum gentium scelera imitari.
+DEU 18:10	“Ne quis invenitor in vobis qui suum filium filiamve per ignem traiciat, neve haruspex, hariolus, augur, praestigiator, astrologus,
+DEU 18:11	Pythii consultor, magus aut necromantis;
+DEU 18:12	nam invisus Iovae est quisquis ista facit, et istorum scelerum causa Iova Deus vester vobis illos expellit.
+DEU 18:13	Integri estote erga Iovam Deum vestrum;
+DEU 18:14	nam illae quidem gentes, in quarum vos possessionem venitis, hariolis et haruspicibus obtemperant. At vobis non ita permittit Iova Deus vester.
+DEU 18:15	“Vatem de medio vestrum, de vestra consanguinitate, mei similem, vobis suscitabit Iova Deus vester, cui obtemperetis,
+DEU 18:16	quemadmodum ab eo postulastis in Horebo, die contionis, cum peteretis ne amplius Iovae Dei vestri vocem audiretis aut ingentem illum ignem videretis, ne moreremini.
+DEU 18:17	“Cum quidem Iova ita mihi respondit: ‘Bene dicunt.
+DEU 18:18	Vatem suscitabo eis de media eorum consanguinitate, tui similem, cuius ori mea verba suggeram; itaque eis eloquetur quaecumque ei praecepero.
+DEU 18:19	Quod si contigerit aliquem meis verbis quae ille meo nomine effatus fuerit non obtemperare, ego in eum animadvertam.
+DEU 18:20	Ceterum si quis vates hoc sibi arrogaverit, meo ut nomine aliquid dicat quod ego ei dicendum non mandaverim, aut ut alienorum deorum nomine loquatur, moritor vates ille.’
+DEU 18:21	“Quod si sic cum animis vestris cogitabitis: ‘Quo pacto intellegemus quaenam res sit quam Iova non dixerit?’
+DEU 18:22	Si quam rem dixerit vates Iovae nomine et ea non fuerit neque evenerit, ea res erit quam non Iova, sed vates dixerit arroganter; ab illo ne pavetote.
+DEU 19:1	“Cum profligatas a Iova Deo vestro gentes, quarum ipse vobis terram dat, exegeritis earumque in oppidis et domibus consederitis,
+DEU 19:2	tria oppida secernitote in media terra vestra, quam vobis occupandam Iova Deus vester dederit.
+DEU 19:3	Viamque ita componitote ut vestros fines, quorum vobis fuerit a Iova Deo vestro concessa possessio, in tres partes partiamini, ut eo confugiant omnes percussores.
+DEU 19:4	“Haec autem erit ratio percussorum qui illo perfugio vitae suae consulent: qui alterum per imprudentiam occiderit, quem antea non oderit,
+DEU 19:5	ut si quis in silvam lignandi gratia cum altero profectus manu securim ad secandam arborem moliatur, et ferrum de capulo elapsum in alterum inciderit eumque necaverit, is in aliquod oppidorum illorum confugito et saluti suae prospicito,
+DEU 19:6	ne sanguinis vindex homicidam calente animo persecutus, si via longior sit, assequatur eumque vita privet, cum eius crimen capitale non sit, quippe qui illum antea non odisset.
+DEU 19:7	Hac de causa ego vobis praecipio ut tria vobis oppida secernatis.
+DEU 19:8	“Quod si fines vestros amplificaverit Iova Deus vester, ut vestris maioribus iuravit, vobisque dederit omnem terram quam maioribus vestris daturum se promisit
+DEU 19:9	(si modo huic omni disciplinae parere curabitis, quam ego vobis hodie trado, ut Iovam Deum vestrum semper ametis eiusque via gradiamini), additote insuper totidem oppida ad ista tria,
+DEU 19:10	ne, si sanguis innocens fundatur in terra ista, cuius vobis possessionem Iova Deus vester dederit, sanguinis poenam committatis.
+DEU 19:11	“At si quis odio alterum prosequens, eum per insidias aggressus letaliter vulneraverit, isque mortuus fuerit, deinde ille in aliquod illorum oppidorum confugerit,
+DEU 19:12	tum senatores illius homicidae cives eum illinc arcessendum curanto et sanguinis vindici interficiendum dedunto.
+DEU 19:13	Eius ne miserescitote et a sanguinis innocentis culpa Israelitas vindicatote, et vobiscum bene agetur.
+DEU 19:14	“Ne moveto alterius terminum a maioribus definitum in possessione tua, quam possidebis in terra quam vobis Iova Deus vester occupandam concedit.
+DEU 19:15	“Ne quis unus testis in quemquam audiatur, quacumque de culpa aut crimine, cuiuscumque modi committi solent. Ex ore duorum aut ex ore trium testium res confirmetur.
+DEU 19:16	“Si quis in quemquam iniquus testis exstiterit et falsum contra eum protulerit,
+DEU 19:17	ambo homines, quos inter controversia est, apud Iovam stanto coram sacerdotibus et iudicibus qui tum temporis erunt. Iudices autem sedulo inquirunto.
+DEU 19:18	Quod si falsum illum testem esse deprehenderint et falsum contra alterum dixisse,
+DEU 19:19	facitote ei quod ipse in alterum commentus erat, malumque de medio vestrum tollitote.
+DEU 19:20	Quod cum reliqui audiverint, timeant deinceps eiusmodi facinus apud vos suscipere, neve miserescitote:
+DEU 19:21	vitam pro vita, oculum pro oculo, dentem pro dente, manum pro manu, pedem pro pede.
+DEU 20:1	“Cum ad pugnandum cum hostibus egressi videritis vos ab illis equorum, curruum, hominum multitudine superari, nolitote illos timere; nam Iova Deus vester vobis aderit, qui vos ex Aegypto eduxit.
+DEU 20:2	Cumque iam proelium commissuri eritis, tum pontifex accedito et in hunc modum verba ad exercitum facito:
+DEU 20:3	‘Audite, Israelitae: vos hodie proelio congressuri estis cum hostibus vestris; nolite animis remollescere aut illos prae metu et terrore expavescere;
+DEU 20:4	nam ipse Iova Deus vester vobiscum graditur, pro vobis cum vestris hostibus pugnaturus vosque defensurus.’
+DEU 20:5	“Tum magistratus ad populum ita loquuntor: ‘Si quis novam domum aedificavit neque dedicavit, is domum repedato, ne, si in proelio occubuerit, alius eam dedicet.
+DEU 20:6	Item si quis vineam consevit neque profanavit, domum repedato, ne, si occubuerit in proelio, alius eam profanet.
+DEU 20:7	Item si quis uxorem desponsavit neque duxit, domum repedato, ne, si in proelio occubuerit, alius eam ducat.’
+DEU 20:8	Tum hoc addunto: ‘Si quis timidus est et molli animo, domum repedato, ne animi sui mollitie aliorum animos effeminet.’
+DEU 20:9	Deinde cum magistratus ad populum loqui destiterint, tum copiis duces praeficiunto.
+DEU 20:10	“Cum oppidum aliquod bello adoriemini, ei pacem offertote.
+DEU 20:11	Quod si pacem acceperit vobisque portas aperuerit, omnis in eo repertus populus vobis tributarius esto atque servito.
+DEU 20:12	Sin pace repudiata armis vobiscum decertabit, obsidetote;
+DEU 20:13	cumque id vobis Iova Deus vester tradiderit, mares omnes ferro trucidatote.
+DEU 20:14	Mulieres autem et parvulos et pecus et quidquid erit in oppido, praedae habetote, hostiumque vestrorum spoliis, vobis a Deo vestro Iova concessis, vivitote.
+DEU 20:15	Atque haec quidem facitote omnibus oppidis quae a vobis longius aberunt neque istarum gentium erunt;
+DEU 20:16	nam de oppidis quidem istarum nationum, quarum possessionem vobis Deus vester Iova dat, neminem conservatote, sed illos pervertitote,
+DEU 20:17	Hettaeos, Amorraeos, Chananaeos, Pherezaeos, Hevaeos et Iebusaeos, sicut vobis Iova Deus vester praecipit,
+DEU 20:18	ne, si vos docuerint quae erga deos suos committunt nefanda imitari, culpam in Iovam Deum vestrum committatis.
+DEU 20:19	“Si quod oppidum diutina obsidione oppugnabitis, nolitote arbores admota securi corrumpere, sed earum fructibus vescimini neque eas succiditote, quasi homines sint ruris arbores, ut vos in obsidione devitent.
+DEU 20:20	Arbores autem quarum fructus scitis non esse edules corrumpitote atque succiditote, et ex eis machinas construitote adversus oppidum quod vobiscum armis decernet, donec id subegeritis.
+DEU 21:1	“Si quis occisus in terra, cuius vobis possessionem Deus vester Iova dat, inventus fuerit ruri iacens et nesciatur a quo sit occisus,
+DEU 21:2	vestri senatores et iudices prodeunto et oppidorum quae circum occisum erunt distantiam metiuntor.
+DEU 21:3	Ac quod oppidum occiso proximum esse contigerit,
+DEU 21:4	eius oppidi senatores iuvencam sumunto quae numquam agricolationi adhibita fuerit neque iugum vexerit, eamque agunto in vallem vastam incultam atque inconsitam et in ea valle eam decollanto.
+DEU 21:5	Tum sacerdotes Levitae accedunto, quos quidem elegit Iova Deus vester qui sibi ministrent et Iovae nomen concelebrent, quorumque arbitrii omnes controversiae sint et vulnerum causae.
+DEU 21:6	Deinde omnes illius oppidi senatores occiso proximi manus suas super iuvencam in valle decollatam lavanto et haec verba pronuntianto:
+DEU 21:7	‘Neque manus nostrae hunc sanguinem fuderunt neque oculi viderunt.
+DEU 21:8	Propitiare tuis Israelitis quos redemisti, Iova, noli iniustam caedem in tuos Israelitas vindicare, sed a caede expientur.’
+DEU 21:9	Vos igitur ab iniusta caede vos purgabitis, si quod Iovae acceptum est facietis.
+DEU 21:10	“Si in expeditionem profecti hostes vestros, Deo vestro Iova tradente, captivos abegeritis
+DEU 21:11	et inter captivos animadverteris mulierem formosam quam amore captus in matrimonium ducas,
+DEU 21:12	eam in domum tuam introducito; ipsa caput suum tondeto, ungues secato,
+DEU 21:13	vestem captivam exuito et domi tuae manens parentes suos menstrua die plorato. Ita demum cum ea congressus eam tibi maritato et coniugem habeto.
+DEU 21:14	Quod si acciderit eam tibi non placere, eam sui iuris dimittito, neve argento vendito aut in rem tuam vertito, quoniam eam subegisti.
+DEU 21:15	“Si quis duas uxores habebit, alteram amatam, alteram invisam, et utraque ei liberos pepererit, quorum invisae filius sit primogenitus,
+DEU 21:16	cum bona sua filiis suis testamento relinquet, ne ei ius esto amatae filium primogenitum facere, summoto invisae filio,
+DEU 21:17	sed primogenitum invisae filium agnoscito, ei duplicem facultatum suarum partem dando.
+DEU 21:18	Cum sit enim eius virium principium, ius habet primogeniti.
+DEU 21:19	“Si quis filium contumacem et rebellem parentibusque immorigerum habebit, qui ab eis castigatus non obtemperet,
+DEU 21:20	eum parentes ambo prehensum educunto ad illius civitatis senatores in eius loci curiam
+DEU 21:21	et cum senatoribus sic loquuntor: hunc filium suum contumacem esse et rebellem sibique dicto non audientem, helluonem et luxuriosum.
+DEU 21:22	Tum cives universi illum lapidatione necanto, malumque de medio vestrum tollitote; quod cum universi Israelitae audiverint, metuant.
+DEU 21:23	“Si quem ob capitale crimen supplicio affeceritis et in crucem egeritis, eius cadaver in cruce ne pernoctato, sed id eodem die sepelitote;
+DEU 21:24	nam crucifixum exsecratur Deus; neve terram polluitote, cuius vobis possessionem Deus vester Iova dedit.
+DEU 22:1	“Tui fratris bovem aut pecus errans si videris, ne dissimulato, sed ad illum reducito.
+DEU 22:2	Quod si ille tibi vel non vicinus vel non notus est, id in domum tuam agito et apud te habeto, donec quaerenti fratri tuo reddas.
+DEU 22:3	Idem in asino, idem in veste, idem in omni a fratre tuo amissa et a te reperta re facito, neve occultare audeto.
+DEU 22:4	“Tui fratris asinum bovemve in via lapsum si videris, ne dissimulanter praeterito, sed una cum eo allevato.
+DEU 22:5	“Viri ornatum mulier ne ferto, neve muliebrem vestem vir induito; nam Iovae Deo vestro invisus est quisquis istud facit.
+DEU 22:6	“Si in via incideris in avis nidum in quapiam arbore aut humi positum, in quo aut pulli sint aut ova, quibus pullis aut ovis mater incubet, matrem cum pullis ne capito,
+DEU 22:7	sed dimissa matre pullos capito, ut bene sit tibi diuque vivas.
+DEU 22:8	“Si domum novam aedificabis, tuum tectum lorica munito, ne sanguine domum tuam impies, si quis ex eo deciderit.
+DEU 22:9	“Vineam tuam miscellaneis ne conserito, ne simul et frugum quas severis redditum et vineae proventum consecres.
+DEU 22:10	“Bove simul et asino ne arato.
+DEU 22:11	“Vestem lana simul et lino textam ne induito.
+DEU 22:12	“Fimbrias facito in quattuor angulis tui indumenti quo te teges.
+DEU 22:13	“Si quis, ducta uxore et cum ea re habita, eam exosus calumniatus fuerit eiusque famam laeserit
+DEU 22:14	dixeritque se cum ea uxore ducta congressum virginalia in ea non invenisse,
+DEU 22:15	tum puellae parentes eius virginalia ad civium senatores in curiam deferunto, eisque puellae pater demonstrato
+DEU 22:16	sese filiam suam homini illi in matrimonium dedisse, quam ille exosus calumnietur,
+DEU 22:17	negans se in ea virginalia invenisse; simulque veste apud senatores expansa filiae suae virginalia ostendunto.
+DEU 22:18	Tum senatores hominem castiganto et centum argenteis multanto eosque patri puellae danto, quoniam Israeliticae virginis nomini detraxerit;
+DEU 22:19	eamque ille ita uxorem habeto ut numquam repudiare possit.
+DEU 22:20	“Sin autem vera res fuerit neque virginalia in puella exstiterint,
+DEU 22:21	puellam ad paternae domus fores ducunto, eamque eius cives lapidibus obrutam necanto, quoniam eo in Israelitis commisso flagitio patris sui domum constuprarit; et ita nefas de medio vestrum tollitote.
+DEU 22:22	“Si quis deprehensus fuerit concubuisse cum femina maritum habente, ambo iuxta moriuntor, tum vir qui feminam constuprarit, tum femina; idque nefas ex Israelitis tollitote.
+DEU 22:23	“Si quis puellam virginem viro pactam nactus in oppido compresserit,
+DEU 22:24	ambos ad illius oppidi portam eductos lapidatote et necatote: puellam, quia in oppido non clamaverit; virum, quia alterius uxorem subegerit. Idque nefas de medio vestrum tollitote.
+DEU 22:25	“Sin autem ruri puellam desponsatam nactus vir ei vim intulerit eamque compresserit, moritor vir ille tantum qui eam compresserit;
+DEU 22:26	puellae autem nihil nocetote; neque enim in capitali crimine est. Hoc enim perinde est ac si quis alterum aggressus vita privet;
+DEU 22:27	nam ruri eam reperit, neque clamanti puellae desponsae adfuit qui succurreret.
+DEU 22:28	“Si quis puellam virginem non desponsam nactus ei stuprum intulerit et deprehensi fuerint,
+DEU 22:29	vir ille patri puellae quinquaginta argenteos dato eamque uxorem habeto, quod eam subegerit, neque umquam repudiare liceto.
+DEU 22:30	“Nemo suam novercam ducito neve patris sui gremium aperito.
+DEU 23:1	“Testes comminutus aut exsectus Iovae civitatem ne adipiscatur.
+DEU 23:2	“Spurius in Iovae civitatem ne admittitor, sed nec decima eius progenies. “Ammonita aut Moabita in Iovae civitatem ne admittitor, sed nec decima eorum proles umquam Iovae civitate donator,
+DEU 23:3	quia non vobis cibum et potionem suppeditarunt in itinere, Aegypto egressis,
+DEU 23:4	et quia pretio conduxerunt contra vos Balaamum Phegoris filium, ex Pethore Mesopotamiae, qui vobis imprecaretur.
+DEU 23:5	Quamquam noluit Iova Deus vester obsequi Balaamo ac vobis imprecationem in faustam convertit precationem; tanto vos amore prosequebatur.
+DEU 23:6	Eorum saluti aut bono numquam per omnem vitam studetote.
+DEU 23:7	“Ab Idumaeo ne abhorretote, quia frater vester est. Ab Aegyptio ne abhorretote, quia fuistis in eorum terra peregrini.
+DEU 23:8	“Eorum tertiae propaginis nati in Iovae civitatem suscipiantur.
+DEU 23:9	“Cum expeditionem in hostes facietis, omnem rem malam vitatote.
+DEU 23:10	Si quis erit in vobis non mundus propter nocturnum casum, exito extra castra; ne in castra introito.
+DEU 23:11	Deinde sub vesperam aqua lavato et post occasum solis in castra introito.
+DEU 23:12	“Locum autem seorsum extra castra habetote quo ad requisita naturae exeatis.
+DEU 23:13	Ac cum excernendum erit, palo, quem inter instrumenta circumferetis, foditote et ibi egestum excrementum obruitote;
+DEU 23:14	nam Iova Deus vester in castris vestris versatur, ut vos defendat vobisque hostes subiciat. Quare castra vestra pura sunto, ne, si quid apud vos foedum videat, avertatur vos.
+DEU 23:15	“Servum qui ad te a domino suo evaserit domino ne dedideris;
+DEU 23:16	apud te in medio vestrum habitet, quo in loco maluerit, in quacumque vestrarum habitationum ei visum fuerit. Ei molesti ne estote.
+DEU 23:17	“Neque Israelitidum meretrix quaequam neque Israelitarum scortator esto.
+DEU 23:18	Meretricis mercedem aut admissurae canis pretium in Iovae Dei tui templum ullum ob votum ne inferto; nam utrumque iuxta abominatur Iova.
+DEU 23:19	“Fratri tuo ne faenerato pecuniam, ne victum, ne rem ullam quae faeneretur.
+DEU 23:20	Extraneo faenerato, at fratri tuo ne faenerato, ut tibi Iova omnia tua negotia bene fortunet in terra quam vadis occupatum.
+DEU 23:21	“Si votum Iovae Deo tuo nuncupaveris, nolito committere ut non reddas; id enim exiget a te Iova Deus tuus, itaque culpam commiseris.
+DEU 23:22	Cum, si a vovendo abstinuisses, non fueris futurus in vitio,
+DEU 23:23	promissum ut praestes curato, sicuti Iovae Deo tuo sponte tua voveris atque ore pronuntiaveris.
+DEU 23:24	“Si in alterius vineam intraveris, uvas tuo arbitratu ad satietatem comedito, sed ne convasato.
+DEU 23:25	Si in alterius segetem introieris, spicas manu carpas licebit, at falcem in alterius segetem ne immittito.
+DEU 24:1	“Si quis uxorem duxerit feminamque fecerit, si contigerit eam illi non placere, quod aliquid in ea offenderit inhonestum, scribito ei libellum divortii eumque illi in manum dato et eam e domo sua dimittito.
+DEU 24:2	Quod si ex illius domo egressam alteri nubere contigerit,
+DEU 24:3	si ille alter eam invisam habebit, scribito ei libellum divortii eumque illi in manum dato atque eam ex domo sua dimittito;
+DEU 24:4	aut si decesserit vir ille qui secundus eam duxerit, ne esto potestas marito priori, qui eam repudiaverit, eam iterato in matrimonium ducere, postquam illa polluta est (nam id quidem Iovae habetur nefarium), ne terram quam vobis possidendam vester Deus Iova dat polluatis.
+DEU 24:5	“Cum quis uxorem novam duxerit, ne militato, nullique muneri obnoxius, immunis domi esto unum annum et cum ducta uxore laetator.
+DEU 24:6	“Molam inferiorem superioremve ne pignerantor; ita enim animam pignerarentur.
+DEU 24:7	“Si quis compertus fuerit furatus hominem de suis consanguineis, id est de Israelitis, eumque in rem suam versum vendidisse, moritor fur ille, et nefas illud de medio vestrum tollitote.
+DEU 24:8	“Curatote in morbo lepra et diligentem operam datote ut eis quibus vos Levitae sacerdotes ex meo praecepto instruent pareatis, utque id exsequamini videtote.
+DEU 24:9	“Memento quomodo tractaverit Iova Deus vester Mariam in itinere, cum ex Aegypto emigrassetis.
+DEU 24:10	“Si quid alteri mutuabis, eius domum ad pignus auferendum ne intrato,
+DEU 24:11	sed foris maneto, eo cui tu mutuabis pignus tibi foras efferente.
+DEU 24:12	Quod si pauper est, ne cum eius pignore cubato,
+DEU 24:13	sed ei pignus sub solis occasum reddito, ut is in sua veste cubans tibi bene precetur eaque res tibi iustitiae ducatur apud Iovam Deum tuum.
+DEU 24:14	“Ne mercede fraudato mercenarium egenum aut pauperem, sive tuus sit popularis sive tibi conterraneus et vestras peregrinus.
+DEU 24:15	Suo quamque die mercedem ei dato, antequam sol interea occidat, ne, si (cum sit egenus et eo vitam sustentet) Iovam imploret, tu culpam contrahas.
+DEU 24:16	“Ne parentes pro liberis neve liberi pro parentibus moriuntor, sed suam quisque ob culpam moritor.
+DEU 24:17	“Peregrini aut pupillare iudicium ne corrumpito neve viduae vestem pignerato.
+DEU 24:18	Ac memento vos fuisse in Aegypto peregrinos atque inde a Iova Deo vestro vindicatos, quam ob causam ego vobis hoc faciendum praecipio.
+DEU 24:19	“Si in fundo tuo messem faciens mergitem omiseris in agro, ne eum repetito, sed is peregrini, pupilli, viduae esto, ut tibi Iova Deus tuus omnia tua opera bene fortunet.
+DEU 24:20	Oleam cum stringes, ne relegito; peregrinus, pupillus, vidua habento.
+DEU 24:21	Vineam cum vindemiabis, ne racemato; peregrini, pupilli, viduae esto.
+DEU 24:22	Ac memineris vos fuisse servos in Aegypto; quamobrem ego vobis hoc faciendum praecipio.
+DEU 25:1	“Si quos inter fuerit contentio, in iudicium eunto, et iudices iudicanto et innocentem absolvunto et nocentem condemnanto.
+DEU 25:2	“Quod si nocens fustuarium meruerit, eum iudex prostratum in suo conspectu pro criminis ratione ad numerum caedito.
+DEU 25:3	Quadragesies non amplius ferito, ne, si multum ad hanc verberationem addiderit, contumelia afficiatur frater vester in vestra praesentia.
+DEU 25:4	“Bovi trituranti os ne obturato.
+DEU 25:5	“Si fratrum contubernalium alter mortuus fuerit sine liberis, defuncti uxor alieno ne nubito. Levir cum ea convenito eamque in matrimonium leviri iure ducito;
+DEU 25:6	quemque illa primogenitum ediderit, is in defuncti fratris nomen concedito, ne illius nomen ex Israelitis deleatur.
+DEU 25:7	“Quod si nolit homo suam glossem ducere, glos in curiam ad senatores se recipito et demonstrato levirum suum nolle suo ipsius fratri nomen in Israelitis suscitare, id est nolle se leviri iure ducere.
+DEU 25:8	Tum cives illius senatores eum evocanto atque alloquuntor.
+DEU 25:9	Qui si praesens negaverit se velle eam ducere, tum glos ad eum accedito in praesentia senatorum eique calceum de pede detrahito et eius faciem conspuito, ita dicens: ‘Sic fit homini qui fratris sui domum sobole non instruit.’
+DEU 25:10	Atque illius apud Israelitas eiusmodi nomen esto ut eius domus dicatur Discalceati.
+DEU 25:11	“Si, orto inter aliquos certamine, alterius uxor accesserit, sui viri ab eo a quo pulsatur defendendi ergo, et iniecta manu illius virilia prehenderit,
+DEU 25:12	ei manum sine ulla misericordia abscinditote.
+DEU 25:13	“Diversa pondera, alia maiora, alia minora, in fisco tuo ne habeto.
+DEU 25:14	Diversas mensuras, alias maiores, alias minores, domi ne habeto.
+DEU 25:15	Et pondera et mensuras aequas iustasque habeto, ut diu vivas in terra quam vobis Iova Deus vester dederit.
+DEU 25:16	Etenim nefarius habetur Iovae Deo vestro quisquis ista facit, quisquis inique facit.
+DEU 25:17	“Mementote quid vobis fecerit Amalechita in itinere egressis ex Aegypto, ut vobis in itinere occurrerit nihilque Deum veritus extremos vestrum et infirmissimos quosque carpserit, vobis lassis atque defatigatis.
+DEU 25:18	Igitur cum iam vos quietos reddiderit Iova Deus vester ab omnibus vestris undique hostibus, in terra cuius vobis occupandam possessionem daturus est,
+DEU 25:19	Amalechitarum memoriam de rerum natura aboletote neve hoc oblivioni mandatote.
+DEU 26:1	“Cum autem in terram perveneritis, cuius vobis possessionem Deus vester Iova dat, eamque occupaveritis et in ea consederitis,
+DEU 26:2	sumito de primitiis omnium terrae frugum quas perceperis a terra vobis a Iova Deo vestro data; iisque in sportam inditis petito locum quem Iova Deus vester nomini suo collocando destinaverit,
+DEU 26:3	et pontificem qui illis temporibus erit adito eique ita dicito:
+DEU 26:4	‘Profiteor hodie Iovae Deo tuo me pervenisse in terram quam iuravit Iova maioribus nostris daturum se nobis.’
+DEU 26:5	Tum pontifex sportam de tua manu acceptam ante aram Iovae Dei vestri reponet, et tu coram Iova Deo vestro sic praefaberis:
+DEU 26:6	‘Maiores nostri, Syris eos opprimentibus, descenderunt in Aegyptum, quo cum pauci numero peregrini advenissent, ibi excreverunt in gentem magnam, potentem atque numerosam.
+DEU 26:7	Deinde cum nos malis modis premerent Aegyptii nobisque duram servitutem imponerent, Iovam Deum maiorum nostrorum invocavimus, qui, audita voce nostra
+DEU 26:8	animadversaque nostra miseria, labore et angustiis, eduxit nos ex Aegypto manu valida, bracchio extento, magno cum terrore, monstris atque portentis,
+DEU 26:9	nobisque in hunc locum perductis terram hanc dedit, terram lacte melleque scatentem.
+DEU 26:10	Quamobrem hic ego affero primitias frugum terrae quam mihi Iova dedit.’
+DEU 26:11	Tum illas apud Iovam Deum vestrum reponito et eum coram adorato ac laetator ex omnibus bonis quae tibi tuaeque familiae dederit, una cum vestrate Levita atque peregrino.
+DEU 26:12	“Cum omnes tui proventus decumas prorsus dederis, anno tertio, qui annus est decumanus, Levitae, peregrino, pupillo, viduae dato, iique apud te ad satietatem epulantor.
+DEU 26:13	Tum tu apud Iovam Deum vestrum sic dicito: ‘Sacrum domo abstuli idque Levitae, peregrino, pupillo, viduae dedi, prorsus ex praecepto quo tu me instruxisti.
+DEU 26:14	Non feci contra praecepta tua neque ea sum oblitus; nihil inde in maestitia comedi, nihil per immunditiam detraxi, nihil in funus impendi, Iovae Deo meo dicto audiens fui, feci prorsus ut tu mihi praecepisti.
+DEU 26:15	Aspice de sacra tua sede, id est de caelis, et fave tuo Israelitarum populo et terrae quam nobis dedisti, sicuti maioribus nostris iurasti, terrae lacte melleque abundanti.’
+DEU 26:16	“Hodierno die Iova Deus vester vobis praecipit ut haec instituta atque iura exsequamini; curatote ut toto corde atque animo exsequamini.
+DEU 26:17	“Vos hodie Iovam pronuntiatis vobis esse Deum vosque eius esse viis gressuros, decreta, praecepta, iura conservaturos et dicto obtemperaturos.
+DEU 26:18	Iova quoque hodie pronuntiat vos sibi peculiarem esse populum (ut vobis promisit) qui omnia eius praecepta conservetis,
+DEU 26:19	seque vobis maiestatem supra omnes a se conditas nationes conciliaturum, laudis, famae, decoris ergo, ut sitis sacer Iovae Deo vestro populus, quemadmodum promisit.”
+DEU 27:1	Tum Moses una cum Israelitico senatu populo praecepit in hunc modum: “Conservatote omnem doctrinam qua ego vos hodie instituo.
+DEU 27:2	“Ac quo die continget vos, traiecto Iordane, in terram venire vobis a Iova Deo vestro datam, erigitote saxa ingentia
+DEU 27:3	eisque gypso incrustatis inscribitote in ipso vestro transitu omnia verba legis huius, ut perveniatis in terram vobis a Iova Deo vestro datam, terram lacte melleque abundantem, quemadmodum vobis Iova Deus vester patrius promisit.
+DEU 27:4	Cum igitur contigerit vos traiecisse Iordanem, erigitote saxa haec, de quibus ego vobis hodie praecipio, in monte Ebale eaque gypso obducitote.
+DEU 27:5	Atque ibi aram Iovae Deo vestro exstruitote saxeam, nullo adhibito ferro.
+DEU 27:6	Ex impolitis lapidibus, inquam, aram Deo vestro Iovae exstruitote, in eaque illi solida sacrificia et pro salute facitote,
+DEU 27:7	et ibi epulantes apud Iovam Deum vestrum laetitiam agitote atque in saxis illis omnia legis huius verba expresse et bene scribitote.”
+DEU 27:8	Tum Moses una cum sacerdotibus Levitis ad universos Israelitas verba fecit in hunc modum: “Attende et audi, Israelita.
+DEU 27:9	Tu hodierno die populus sis Iovae Dei tui. Audi ergo Iovae Dei tui vocem eiusque praecepta decretaque, quibus ego te hodie instituo, exsequitor.”
+DEU 27:10	Tum Moses illo die populo praecepit in hunc modum:
+DEU 27:11	“Hi ad bene precandum populo in monte Garizimo stanto, ubi Iordanem traieceritis: Simeonii, Levitae, Iudaei, Issachariani, Iosephei et Beniamitae.
+DEU 27:12	Hi autem ad imprecationem in monte Ebale stanto: Rubenitae, Gadini, Aseriani, Zabulonii, Danii et Nephthalenses.
+DEU 27:13	“Tum Levitae clara voce ad universos Israelitas haec verba pronuntianto:
+DEU 27:14	“‘Exsecrabilis est homo qui simulacrum vel sculptile vel fusile, quod Iovae nefarium est, fabrili manu fecerit et in occulto posuerit.’
+DEU 27:15	“Et universus populus respondens dicito: ‘Amen.’
+DEU 27:16	“‘Exsecrabilis qui patri matrive maledixerit.’ “Et universus populus: ‘Amen.’
+DEU 27:17	“‘Exsecrabilis qui alterius terminum summoverit.’ “Et universus populus: ‘Amen.’
+DEU 27:18	“‘Exsecrabilis qui caecum a via averterit.’ “Et universus populus: ‘Amen.’
+DEU 27:19	“‘Exsecrabilis qui peregrini, pupilli, viduae causam perverterit.’ “Et universus populus: ‘Amen.’
+DEU 27:20	“‘Exsecrabilis qui suae novercae concubuerit,
+DEU 27:21	qui paternum gremium detexerit.’ “Et universus populus: ‘Amen.’
+DEU 27:22	“‘Exsecrabilis qui cum ulla bestia rem habuerit.’ “Et universus populus: ‘Amen.’
+DEU 27:23	“‘Exsecrabilis qui cum sua sive ex patre sive ex matre sorore rem habuerit.’ “Et universus populus: ‘Amen.’
+DEU 27:24	“‘Exsecrabilis qui cum socru sua rem habuerit.’ “Et universus populus: ‘Amen.’
+DEU 27:25	“‘Exsecrabilis qui alterum occulte ceciderit.’ “Et universus populus: ‘Amen.’
+DEU 27:26	“‘Exsecrabilis qui donum acceperit, ut homini per iniuriam vitam eripiat.’ “Et universus populus: ‘Amen.’
+DEU 27:27	“‘Exsecrabilis qui legis huius dicta non praestiterit atque fecerit.’ “Et universus populus: ‘Amen.’
+DEU 28:1	“Quod si Iovae Deo vestro dicto audientes fueritis eiusque praeceptis omnibus, quae ego vobis hodie trado, parere curaveritis, ipse vos vicissim supra omnes orbis terrarum nationes evehet.
+DEU 28:2	Vobisque accident et contingent omnes hae felicitates, modo Iovae Deo vestro dicto audientes sitis.
+DEU 28:3	“Felices eritis in urbe, felices ruri; felices erunt vestrorum uterorum, soli, pecoris fructus, tum armentorum tum gregum balantum fetura.
+DEU 28:4	“Felicia canistra et mactrae; felices eritis advenientes, felices proficiscentes.
+DEU 28:5	“Atque ita ante vos dissipabit Iova hostes vestros qui vos adorientur, ut una via vos aggressi septem viis ante vos fugiant.
+DEU 28:6	“Favore prosequetur Iova penum vestrum atque omnia negotia, vosque fortunabit in terra vobis a se donata.
+DEU 28:7	“Vos sacrum sibi populum constituet, quemadmodum vobis iuravit, si modo eius praecepta conservabitis
+DEU 28:8	eiusque viis gradiemini, ut videntes omnes orbis terrarum nationes vos Iovae nomine censeri, a vobis metuant.
+DEU 28:9	Vos bonis cumulabit in uterorum, in pecoris, in soli vestri fetu, in terra quam se vobis daturum esse maioribus vestris iuravit.
+DEU 28:10	“Aperiet vobis suum bonorum thesaurum caelum, in vestramque terram pluviam suo tempore immittet
+DEU 28:11	et omnia vestra opera prosperabit, et multis gentibus mutuabitis neque ipsi mutuabimini;
+DEU 28:12	efficietque vos caput, non caudam,
+DEU 28:13	superioresque, non inferiores eritis, si modo obtemperabitis Dei vestri Iovae praeceptioni, quam ut exsequi curetis, ego vobis hodie praecipio,
+DEU 28:14	neve ab ulla harum rerum, de quibus praecipio, ad dextram sinistramve declinantes deos alienos colendi ergo sequamini.
+DEU 28:15	“Quod nisi Iovae Deo vestro dicto audientes eritis eiusque omnibus praeceptis et institutis, quibus ego vos hodie instituo, parere curabitis, haec vobis omnia dira contingent atque evenient.
+DEU 28:16	“Infelices eritis in urbe, infelices ruri; infelicia vestra canistra et mactrae.
+DEU 28:17	“Infelices uterorum vestrorum, soli, pecoris fructus, tum armentorum tum gregum balantum fetura.
+DEU 28:18	“Infelices eritis advenientes, infelices proficiscentes.
+DEU 28:19	“Incesset vos Iova angore, tumultu, profligatione, in omnibus quaecumque facietis operibus, eo usque ut vos celeriter funditus evertat, propter vestrorum morum pravitatem, qui eum reliqueritis.
+DEU 28:20	Infestabit vos Iova tanta peste ut vos funditus de terra tollat ad quam occupandam vaditis.
+DEU 28:21	Incesset vos Iova tabe, febre, ardore, aestu, armis, uredine, robigine, vosque ad perniciem usque persequetur.
+DEU 28:22	Caelo, quod supra verticem habebitis, aereo; terra, quam subter, ferrea utemini.
+DEU 28:23	Efficiet Iova ut terrae vestrae pluvia harena sit et pulvis, qui de caelo ad vestrum usque exitium deferetur.
+DEU 28:24	“Efficiet ut ab hoste vertamini et in quem via una exieritis, eundem septem viis fugiatis, atque in omnia orbis terrarum regna dispergamini,
+DEU 28:25	vestraque cadavera omnibus alitibus aeriis terrestribusque feris ita praedae sint ut non sit qui eas abigat.
+DEU 28:26	Afficiet vos Iova ulceribus Aegyptiis, fico, scabie, prurigine insanabili.
+DEU 28:27	Afficiet amentia, caecitate, stupore cordis,
+DEU 28:28	ut in meridie palpantes, veluti caecus in tenebris, improsperas vias habeatis semperque nullo defensore opprimamini diripiaminique.
+DEU 28:29	“Uxores sponsabitis, et alii eis potientur; domos aedificabitis, et in eis non habitabitis; vineas conseretis, et eas non profanabitis.
+DEU 28:30	Vestri boves in oculis vestris mactabuntur, neque eis vescemini; asini vestri vobis coram abripientur, neque ad vos redibunt; oves et caprae vestrae tradentur hostibus, nec habebitis qui defendant.
+DEU 28:31	Vestri filii et filiae populo alteri addicentur, idque spectantibus oculis vestris et hinc tabescentibus cottidie, nec vobis erit subveniendi potestas.
+DEU 28:32	Fructibus agri vestri omnique vestro labore vescetur vobis incognita natio, et nihil aliud quam perpetuo opprimemini et lacerabimini,
+DEU 28:33	atque in his oculorum vestrorum spectaculis dementietis.
+DEU 28:34	Afficiet vos Iova diris et vobis insanabilibus ulceribus in genibus, in tibiis, a planta ad verticem.
+DEU 28:35	“Abducet vos Iova, necnon regem quem vobis creaveritis, in gentem et vobis et maioribus vestris ignotam, ubi deos alienos ligneos lapideosque colatis
+DEU 28:36	admirationique et dicteriis et fabulis locum detis apud omnes in quas vos Iova abegerit nationes.
+DEU 28:37	“Seminis multum in agrum efferetis, et parum percipietis ob locustarum calamitatem.
+DEU 28:38	Vineas conseretis coletisque, sed vinum neque bibetis neque condetis, utpote a vermibus consumptum.
+DEU 28:39	Oleam omnibus in vestris finibus habebitis, neque oleo ungemini, quoniam exstirpabitur olea.
+DEU 28:40	Liberos gignetis, neque eis fruemini, quoniam captivi abibunt.
+DEU 28:41	Omnes vestras arbores terraeque fruges corrumpet aerugo.
+DEU 28:42	“Vestrates peregrini maiore indies fastigio ascendent, vos maiore indies decremento descendetis;
+DEU 28:43	illi vos faenerabunt, vos illos non item; illi caput, vos eritis cauda.
+DEU 28:44	“Atque haec quidem tot dira vobis evenient vosque insectabuntur et ad internecionem infestabunt, quoniam Iovae Deo vestro dicto audientes non fueritis in eius praeceptorum decretorumque vobis ab eo traditorum conservatione;
+DEU 28:45	eruntque haec tum in vobis tum in vestra progenie signo et exemplo in aeternum,
+DEU 28:46	quoniam Iovae Deo vestro in rerum omnium copia laeto et hilari animo non serviveritis.
+DEU 28:47	Ergo hostibus, quos vobis Iova immittet, in fame, in siti, in nuditate, in rerum omnium penuria servietis, imponentque vestris cervicibus iugum ferreum usque ad vestrum exitium.
+DEU 28:48	“Excitabit in vos Iova remotam gentem usque ab extremis orbis terrarum finibus, aquila volucriorem, gentem ignotae vobis linguae, gentem ita crudelem ut neque senes revereatur neque puerorum miserescat,
+DEU 28:49	quae vestri pecoris fructus et terrae fruges consumens vos ita pervertat ut neque frumentum neque vinum neque oleum neque armentorum feturam neque ovium caprarumque greges vobis reliquos faciat.
+DEU 28:50	Usque adeo vos disperdet: vos, ubicumque degetis, eo usque obsidebit donec vestra altissima munitissimaque moenia et arces, quibus confidetis, in omnibus vestris finibus deiecerit.
+DEU 28:51	“Vos, inquam, ubicumque terrarum vobis a Iova Deo vestro datarum degetis, ita premet
+DEU 28:52	ut ipsum vestri fetum ventris, ipsam liberum vestrorum, vobis a Iova Deo vestro datorum, carnem comedatis; tanta vos obsidionis angustia premet hostis.
+DEU 28:53	Qui inter vos mollissimus et delicatissimus erit, is suo ipsius fratri et sui complexus uxori reliquisque natorum suorum quos reliquos fecerit,
+DEU 28:54	horum, inquam, ulli recusabit impertiri de filii sui carne quam comedet, quod nihil sibi reliquum fecerit in tam arta obsidione qua vos hostis in omnibus vestris sedibus urgebit.
+DEU 28:55	Quae apud vos ita mollis erit et delicata ut prae mollitie et deliciis pedis vestigium humi figere non sustineat, ea et sui complexus viro et filio et filiae, secundas ex interfeminio suo egressas
+DEU 28:56	et quos pepererit filios invidebit eosque clam in summa indigentia comedet, prae obsidione et angustia qua vos hostis in vestris moenibus premet.
+DEU 28:57	“Nisi curabitis ut pareatis omnibus verbis huius legis in hoc libro scriptis, ut gloriosum illud et terribile nomen, Iovam Deum vestrum, metuatis,
+DEU 28:58	praecipuis et vos et vestram prolem afficiet cladibus Iova, cladibus ingentibus et certis, morbisque diris et fixis,
+DEU 28:59	vobisque referet omnes Aegyptias aegritudines, ut quas exhorretis, hae in vobis inhaereant.
+DEU 28:60	Tum si quis morbus, si quae clades est in huius legis libro non scripta, ea vos ad vestrum usque exitium infestabit,
+DEU 28:61	ita ut qui caeli stellas numero aequaveritis, pauci numero supereritis, quoniam Iovae Deo vestro dicto audientes non fueritis.
+DEU 28:62	Ac quemadmodum laetatus fuerit Iova vobis et beneficiis et numero augendis, ita e diverso laetabitur perdendis atque evertendis.
+DEU 28:63	“Itaque exterminabimini ex terra quam occupatum itis; vosque disperget Iova in omnes nationes, quotquot utroque fine terrarum continentur; ibique diis alienis, et vobis et maioribus vestris ignotis, ligneis saxeisque servietis.
+DEU 28:64	Atque apud illas gentes neque conquiescetis neque ubi pedis vestigium requiescatis habebitis.
+DEU 28:65	Tantaque vos illic et cordis trepidatione et oculorum tabe et animi aestu afficiet ut vitam ante oculos quasi suspensam habeatis
+DEU 28:66	et noctem diemque paventes de vita vestra desperetis et mane vesperam et vespere mane optetis; tanto animi pavore talique oculorum spectaculo consternabimini.
+DEU 28:67	Vosque in Aegyptum (quam viam ne deinceps repeteretis, ego vobis mandavi) Iova classe reportabit,
+DEU 28:68	in servos et servas inimicis vestris sine ullo assertore vendendos.”
+DEU 29:1	Haec sunt verba foederis quod praecepit Iova Mosi feriendum cum Israelitis in finibus Moabitarum, praeter foedus quod cum eis in Horebo percusserat.
+DEU 29:2	Igitur Moses convocatis omnibus Israelitis ad eos verba fecit hoc modo: “Vos vidistis quam multa Iova spectantibus vobis in Aegypto fecerit in Pharaonem Pharaoniosque omnes atque eius terram,
+DEU 29:3	ingentes illas, monstrosas et portentosas infestationes dico, quas ipsi vestris oculis spectavistis.
+DEU 29:4	Et tamen hactenus vobis Iova neque cor ad intellegendum neque oculos ad videndum neque aures ad audiendum dedit.
+DEU 29:5	Ego vos quadraginta annos per solitudinem duxi, cum neque vestimenta vobis obsoleverunt neque pedum calceamenta inveterata sunt;
+DEU 29:6	neque panem comedistis neque vinum aut temetum bibistis, ut intellegatis eum esse Iovam Deum vestrum.
+DEU 29:7	“Atque ubi in hunc locum venistis, Sehonem Hesebonis et Ogum Basanae regem, qui nobis bello occurrerant, fudimus
+DEU 29:8	captumque eorum agrum Rubenitis, Gadinis et dimidiae Manassensium tribui possidendum dedimus.
+DEU 29:9	“Quapropter curatote ut omnibus huius foederis verbis stetis, ut quaecumque agetis prospere agatis.
+DEU 29:10	Vos hodie in Iovae Dei vestri conspectu statis universi: duces, tribus, senatores, magistratus, denique omnes Israelitae,
+DEU 29:11	parvuli, mulieres, peregrini qui in castris versantur, ipsique adeo lignatores et aquatores,
+DEU 29:12	ut in foedus veniatis, quod Iova Deus vester vobiscum hodie adhibito sacramento sancit,
+DEU 29:13	ut et vos sibi hodie populum statuat et ipse vobis sit Deus, quemadmodum vobis promisit et maioribus vestris Abrahamo, Isaaco et Iacobo iuravit.
+DEU 29:14	Neque vero vobiscum tantum ego foedus hoc et sacramentum ineo,
+DEU 29:15	sed tum cum eis qui hic hodie praesentes nobiscum coram Iova Deo nostro adsunt, tum cum eis qui hic hodie nobiscum non adsunt.
+DEU 29:16	“Scitis enim vos ut in Aegypto degerimus utque per gentes per quas iter fecistis transiverimus,
+DEU 29:17	earumque nefanda vidistis et signa lignea, lapidea, argentea atque aurea, cuiusmodi apud illas habentur.
+DEU 29:18	“Ne quis forte sit in vobis aut vir aut femina, aut familia aut tribus, cuius mens hodie a Iova Deo nostro aversa ad deorum gentium illarum cultum impellatur; ne quae sit in vobis stirps quae fel pariat et absinthium,
+DEU 29:19	qui huiusce sacramenti verbis auditis sibi cum animo suo blandiatur et impune fore putet, si ex animi sui perversitate vixerit, atque ita ebrietate sitim exuperet.
+DEU 29:20	Ei tantum aberit ut ignoscat Iova, ut in huiusmodi hominem ira atque impetu suo exardeat omniaque dira in hoc descripta libro ei incumbant et eius nomen Iova de rerum natura deleat
+DEU 29:21	eumque malis modis ab omnibus Israelitarum tribubus, ut ferunt omnia foederis dira in huius legis libro scripta, secernat.
+DEU 29:22	“Dicetque posterorum genus, id est vestri nati qui post vos exsistent, et extranei qui ex finibus longinquis venerint, cum videbunt eius terrae clades et quibus eam detrimentis affecerit Iova,
+DEU 29:23	sulfure et sale ita perustam ut neque conseratur neque germinet neque ullae in ea crescant herbae, qualis est ruina Sodomae, Gomorrae, Admae et Seboium, quas ira percitus Iova evertit,
+DEU 29:24	quaerent, inquam, omnes gentes cur haec fecerit Iova in hanc terram, quisnam sit iste tantae irae aestus.
+DEU 29:25	“Tum respondebitur: quoniam, relicto Iovae Dei maiorum suorum foedere, quod cum illis percussisset, cum eos ex Aegypto eduxisset,
+DEU 29:26	defecerint ad deos alienos eisque servierint et eos adorarint, deos quos neque novissent neque cum eis ullam rem habuissent,
+DEU 29:27	propterea Iovam huic terrae iratum, ei omnes scriptas in hoc libro diras importasse
+DEU 29:28	eosque ex ipsorum terra magno cum irae et indignationis fervore avulsos aliam in terram (ut tum apparebit) proiecisse.
+DEU 29:29	“Occulta Iovae Dei nostri sunt; aperta autem et nostra et nostrorum in perpetuum natorum, ad omnia legis huius dicta exsequenda.
+DEU 30:1	“Cum autem haec omnia tum fausta tum infausta a me proposita vobis evenerint et vos ubicumque gentium a Iova Deo vestro dispersi ad sanitatem redibitis
+DEU 30:2	ad eumque reversi, eius dictis, quemadmodum ego vobis hodie praecipio, una cum vestris natis toto corde atque animo parebitis,
+DEU 30:3	tum Iova Deus vester vicissim vos ex captivitate revocabit vestrique misertus ac vobis reconciliatus vos ex omnibus, in quas vos disperserit, nationibus colliget;
+DEU 30:4	et ita colliget ut, si ad extremos caeli fines fueritis dissipati, inde vos colligat atque arcessat;
+DEU 30:5	et in terrae a maioribus vestris possessae possessionem immittet pluribusque beneficiis et maiore incremento quam maiores vestros afficiet;
+DEU 30:6	et tum vestra tum vestrae sobolis corda circumcidet ad Iovam Deum vestrum toto corde totoque animo amandum, ut vivatis.
+DEU 30:7	Haec autem dira omnia immittet in perduelles et osores qui vos infestaverint.
+DEU 30:8	Tum vobis mutatis et Iovae oboedientibus omniaque eius praecepta, quae ego vobis hodie trado, exsequentibus,
+DEU 30:9	abundantiam benefice conferet in omnibus vestris quae tractabitis negotiis, in ventris, in pecoris, in terrae vestrae fetibus.
+DEU 30:10	Reconciliatus enim Iova tam vestro bono delectabitur quam maiorum vestrorum delectatus fuerit, si ei obtemperantes eius praecepta et instituta in hoc legis libro scripta conservabitis, si ad Iovam Deum vestrum toto corde totoque animo revertemini.
+DEU 30:11	“Nam haec, quam ego vobis hodie trado, doctrina neque difficilior est quam pro vobis neque longe posita:
+DEU 30:12	non est in caelo, ut dicatis: ‘Quis nobis in caelum ascendet eamque inde nobis petet, ut eam audiamus eique pareamus?’
+DEU 30:13	Neque est trans mare, ut dicatis: ‘Quis nobis traiecto mari eam petet, ut eam audiamus eique pareamus?’
+DEU 30:14	Sed est proxime vos oratio, in ore vestro atque corde, ut ei pareatis.
+DEU 30:15	“En propono vobis hodie tum vitam et bonum, tum mortem et malum.
+DEU 30:16	Me hodie praeceptore Iovam Deum vestrum amando eiusque viis gradiendo et praecepta, decreta, iura conservando vivetis, crescetis, Deoque vestro Iova secundo utemini in terra quam itis occupatum.
+DEU 30:17	“Sin autem mutato animo non obtemperabitis profligatique deos alienos adorabitis et coletis, hoc vobis hodie confirmo: vos perituros neque diu aetatem producturos in terra ad quam occupandam Iordanem estis traiecturi.
+DEU 30:18	“Caelos hodie vobis terrasque testor me vobis vitam mortemque proponere, felicitatem et infelicitatem.
+DEU 30:19	Eligite ergo vitam, ut et vos et vestra progenies Iovam Deum vestrum amando eique obtemperando atque adhaerendo vivatis
+DEU 30:20	(est enim is vita vestra et aevi longitudo), ut terram incolatis
+DEU 30:21	quam se maioribus vestris Abrahamo, Isaaco et Iacobo daturum pollicitus est.”
+DEU 31:1	Tum Moses universos Israelitas aggressus in haec verba affatus est:
+DEU 31:2	“Ego hodie natus annos centum et viginti non potero deinceps in negotiis gerendis versari; et Iova mihi praedixit me non esse istum Iordanem traiecturum.
+DEU 31:3	Iova ipse Deus vester vobis praeibit, ipse vobis gentes illas evertet, earumque possessionem Iosua duce occupabitis, quemadmodum promisit Iova.
+DEU 31:4	Qui quidem illis faciet, ut fecit Amorraeorum regibus, Sehoni et Ogo, eorumque terrae, quos quidem evertit;
+DEU 31:5	easque vobis superabit, quibus utemini omnino ut postulat mea ad vos praeceptio.
+DEU 31:6	Estote fortes et infracti, nolite eos pertimescere aut formidare; nam Iova Deus vester vobiscum ibit, vos non relicturus aut deserturus.”
+DEU 31:7	Deinde evocato Iosua eum in omnium Israelitarum praesentia sic affatus est: “Esto fortis et constans; tu enim cum hoc populo vades in terram quam Iova maioribus eorum sese ei daturum promisit, eiusque hereditatem eis assignabis.
+DEU 31:8	Iova autem ipse tibi praeibit tibique aderit, numquam te destituet aut deseret; noli timere aut pavescere.”
+DEU 31:9	Scripsit autem Moses hanc legem eamque sacerdotibus Levi prognatis, arcae foederis Iovae gestoribus, et omni Israelitarum senatui tradidit eisque ita praecepit:
+DEU 31:10	“Septimo quoque anno in sollemnitate anni remissionis, festo umbraculorum,
+DEU 31:11	cum universi convenient Israelitae ad comparendum in Iovae Dei vestri conspectu, in electo ab eo loco, recitatote hanc legem coram in auribus omnium Israelitarum,
+DEU 31:12	congregato populo, viris, feminis, parvulis et vestratibus peregrinis, ut audiant, ut discant, ut Iovam Deum vestrum vereantur omniaque legis huius dicta curent exsequenda,
+DEU 31:13	utque imperiti eorum nati audiendo discant Iovam Deum vestrum metuere, quamdiu vivetis in terra cuius occupandae gratia Iordanem traiecturi estis.”
+DEU 31:14	Tum Iova Mosi dixit: “Prope adest cum tibi est moriendum; voca Iosuam et adeste in oraculari tabernaculo, ut ego ei praecipiam.”
+DEU 31:15	Ergo Moses et Iosua iverunt et in oraculari tabernaculo adfuerunt, et Iova in tabernaculo apparuit in nubis columna supra tabernaculi ostium stante.
+DEU 31:16	Mosemque ita affatus est: “Te quidem mox cum maioribus tuis iacente hic populus eo veniet ut cum diis alienis eius terrae in quam intraturus est meretricetur, me relicto et foedere quod cum eo pepigi violato.
+DEU 31:17	Tunc ego iratus eos deseram ab eisque vultum meum abdam; quo fiet ut consumantur et in multa mala et angustias incurrant tandemque fateantur, quoniam eorum Deus inter eos non sit, ea omnia mala sibi evenisse,
+DEU 31:18	cum ego interea ab eis vultum meum abdam propter tantum ab eis commissum scelus, qui ad deos defecerint alienos.
+DEU 31:19	“Quamobrem scribite carmen hoc quod tu Israelitas doceas et eis in os inseras, ut mihi sit hoc carmen testis adversum Israelitas,
+DEU 31:20	cum in terram (quam eorum maioribus iuravi) lacte melleque scatentem a me introducti victusque satietate farcti, ad deos alienos se converterint eosque (me despectui habito meoque foedere temerato) coluerint,
+DEU 31:21	cumque eis mala multa et angustiae evenerint, ut hoc, inquam, carmen contra eos testimonium dicat, si ex eorum sobolis ore non exciderit, oblivioni mandatum. Novi enim eorum mores quibus hodie praediti sunt, nondum a me introducti in terram quam eis iuravi.”
+DEU 31:22	Scripsit ergo Moses carmen hoc eo die idque docuit Israelitas;
+DEU 31:23	et Iosuam Nunis filium hortatus est ut fortem se et constantem praeberet; ducturum enim Israelitas in terram quam Deus illis iureiurando promisisset, ipsumque Deum ei adfuturum.
+DEU 31:24	Ac postquam perscripsit Moses verba legis huius in libro atque absolvit,
+DEU 31:25	Levitas arcae foederis Iovae gestores sic alloquitur:
+DEU 31:26	“Accipite hunc legis librum et ad latus arcae foederis Iovae Dei vestri reponite, ibi testimonio contra vos futurum.
+DEU 31:27	Ego enim novi contumaciam vestram et cervicis duritiem; qui cum hodie me adhuc vobiscum vivente rebelles fueritis in Iovam, quid post meum interitum futurum est?
+DEU 31:28	Congregate ad me omnes vestrarum tribuum senatores vestrosque magistratus, quibus audientibus haec verba eloquar caelumque et terram tester in eos.
+DEU 31:29	Scio enim vos post meam mortem corruptum iri et a via quam vobis praecipio recessuros vobisque malum longo post tempore eventurum, quoniam scelere vestro Iovam offenderitis, eum vestrarum manuum opere irritando.”
+DEU 31:30	Ergo effatus est Moses in auribus totius Israelitarum conventus, carminis huius verba ad finem usque.
+DEU 32:1	“Attendite, caeli, dum loquor; audi, terra, verba oris mei.
+DEU 32:2	Destillabit in modum pluviae mea doctrina, fluet ut ros oratio mea, ut imber in stirpes, ut minuta pluvia in herbas.
+DEU 32:3	“Etenim Iovae nomen appellabo; tribuite Deo nostro magnitudinem,
+DEU 32:4	cuius numinis et integra opera et omnes rectae sunt rationes; qui fidelis, iniquitatis expers, iustus rectusque Deus est.
+DEU 32:5	“Ab hoc, suo vitio degenerant non dicam eius filii, sed perdita profligataque natio.
+DEU 32:6	Haeccine Iovae rependis, o populus stulte atque insipiens? Nonne is tuus pater est qui te comparavit? Nonne tuus conditor atque auctor?
+DEU 32:7	“Recordare prisca tempora, considera perpetuorum saeculorum annos; percontare patrem tuum, qui tibi referet, senes tuos, qui tibi narrabunt.
+DEU 32:8	Supremum, cum gentibus possessiones partiretur hominumque genus divideret, ceteris nationibus fines pro numero Israelitarum assignasse.
+DEU 32:9	Nam Iovae pars est eius populus, eius possessionis sors Iacobei sunt.
+DEU 32:10	“Quos in deserta, inaccessa, ferali vastaque terra nactus circumduxit, edocuit, tamquam sui pupillam oculi custodivit.
+DEU 32:11	Ut aquila nidum suum excitans sese supra pullos suos vibrat alisque passis exceptos pennis suis tollit,
+DEU 32:12	Iova solus, nullo cum peregrino deo, illos deduxit
+DEU 32:13	et in fastigia terrarum subvexit, ubi agrorum proventibus vescerentur, et melle de rupe et oleo de rigida caute lactavit,
+DEU 32:14	butyro bubulo, lacte balantum, necnon adipe agnorum opimorumque arietum et hircorum, una cum pingui flore tritici et meri uvarum sanguinis potione.
+DEU 32:15	“At probi pinguefacti recalcitrarunt; pinguefacti, obesi, farcti Deum conditorem suum reliquerunt, numen salutis suae despicati sunt.
+DEU 32:16	Eum per alienos irritarunt, per scelera incenderunt,
+DEU 32:17	daemonibus, non Deo, sacrificantes, diis sibi ignotis, qui novi recens venerunt, maioribus vestris non formidati,
+DEU 32:18	numinis genitoris vestri immemores, Dei vestri creatoris obliti.
+DEU 32:19	“Haec videns Iova hanc liberum suorum improbitatem indigne fert et ita fatur:
+DEU 32:20	‘Abscondam ab eis vultum meum, videbo quem habituri sint exitum.
+DEU 32:21	Sunt enim perversa natio, filii perfidi, qui me per non deum irritarunt, per sua illa inania incenderunt; quos ego vicissim per non populum irritabo, per gentem dementem incendam.
+DEU 32:22	Nam incensus iracundia mea ignis ad ima usque tartara exardescet cumque suis terram frugibus consumet et montes adusque fundamenta inflammabit.
+DEU 32:23	“‘In illos mala congeram, in illos missilia mea consumam.
+DEU 32:24	Nec solum fame adedentur lueque et acerbissimo absumentur exitio, verum etiam in eos et quadrupedum dentes et humi serpentium virus immittam.
+DEU 32:25	Foris grassabuntur arma, intra penetralia consternatio, in iuvenes iuxta ac virgines, in lactentes atque canos.
+DEU 32:26	Et quidem statueram eos ita profligare eorum ut memoriam ex hominibus tollerem,
+DEU 32:27	nisi vererer ne hostes eorum adversarii (qua sunt improbitate) se ipsos ignorantes, hoc totum factum suis praeclaris viribus, non Iovae tribuerent;
+DEU 32:28	quippe natio rationis expers atque prudentiae.
+DEU 32:29	“‘Qui utinam tantum saperent ut hoc intellegerent et eorum exitum sic considerarent:
+DEU 32:30	fierine posset ut persequeretur unus mille et duo fugarent decem milia, nisi illos ipsorum numen dederet, nisi Iova addiceret?
+DEU 32:31	Neque enim numini nostro par est illorum numen, vel hostium nostrorum iudicio.
+DEU 32:32	Nam de vitibus Sodomitanis illorum vites sunt deque Gomorranis agris,
+DEU 32:33	quibus uvae felleae, quibus acerbi sunt racemi, quarum vinum virus est draconum dirumque fel aspidum.
+DEU 32:34	“‘Hoc est sane apud me conditum, meis in capsis obsignatum.
+DEU 32:35	Mea est ultio et remuneratio, tum cum titubabit eorum pes; nam propinquat eorum dies interitus, properant eorum fata.’
+DEU 32:36	“Patrocinabitur enim Iova suo populo; super suis flectet animum, cum videbit eos languente manu plane oppressos atque destitutos.
+DEU 32:37	‘Et ubinam sunt eorum dii,’ inquiet, ‘quorum numine freti fuerunt,
+DEU 32:38	quorum et adipe sacrifico vescebantur et libatorium vinum bibebant? Surgant et vobis opitulentur praesidioque sint.
+DEU 32:39	“‘Cognoscite iam me, me, neque quemquam deum esse praeter me, qui interficiam et in vitam revocem, qui vulnerem et sanem, nullo mihi de manu eripiente,
+DEU 32:40	qui elata in caelum manu sic loquor:
+DEU 32:41	ita semper vivam ut, si mei ensis aciem acuero causamque in manum sumpsero, ita ab infestis meis poenas repetam, ita in osores meos animadvertam
+DEU 32:42	ut et tela mea sanguine inebriem et gladium carne pascam: illa occisorum captivorumque sanguine, hunc hostis capitali supplicio.’
+DEU 32:43	“Decantate, o gentes, eius populum, quoniam et suorum sanguinem ulciscetur et sumpto de suis adversariis supplicio suorum terrae placabitur.”
+DEU 32:44	Igitur Moses una cum Iosua Nunis filio populum adiit et omnibus Israelitis audientibus omnia carminis huius verba elocutus est.
+DEU 32:45	Quibus finitis eos ita cohortatur:
+DEU 32:46	“Attendite animis vestris omnia verba quibus ego vos hodie commonefacio, quae vestris liberis praecipiatis, ut omnia legis huius verba curent exsequenda.
+DEU 32:47	Neque enim haec res nihil ad vos pertinet; nam in ea sita vobis vita est, et per hanc rem diu aetatem producetis in terra ad quam occupandam Iordanem transituri estis.”
+DEU 32:48	Eodem die Iova Mosem affatus est in hunc modum:
+DEU 32:49	“Ascende in istum montem Abarium, montem Nabonem, qui est in Moabitarum finibus e regione Hierichuntis, et aspicito Chananaeam (quam ego terram Israelitis possidendam trado),
+DEU 32:50	in eo monte, in quem ascenderis, moriturus et ad populares tuos aggregandus, ut mortuus est Aharon frater tuus in monte Hore et ad populares suos allectus,
+DEU 32:51	quoniam culpam in me commisistis in medio Israelitarum, ad aquam iurgii, in Cade Sinis solitudine, quatenus non me sanctum habuistis apud Israelitas.
+DEU 32:52	Nam terram quidem, quam ego sum daturus Israelitis, ex adverso videbis, sed in eam non pervenies.”
+DEU 33:1	Haec est autem fausta precatio qua Moses, divinus homo, Israelitis ante suam mortem bene precatus est.
+DEU 33:2	“Iova de Sina venit,” inquit, “ex Seire exortus est eis, patuit ex monte Pharane venitque ob sacras legiones, ignem disciplinae eis habens ad dextram suam, hominum sane amator,
+DEU 33:3	cuius sancti omnes sunt in manu tua, et quidem ad pedes tuos prosternuntur, eo de tuis dictis sumente.
+DEU 33:4	Legem tulit nobis Moses, rei publicae Iacobeorum possidendam,
+DEU 33:5	et fuit inter probos rex, coeuntibus populi capitibus una cum tribubus Israelitarum.
+DEU 33:6	“Vivat Ruben, non moriatur, sed sit numero paucus.”
+DEU 33:7	Hoc autem de Iuda inquit: “Exaudi, Iova, vocem Iudae eumque ad suos deduc; suae ei manus satis sunt, te ei contra eius perduelles auxiliante.”
+DEU 33:8	Ad Levim autem inquit: “Tua integritas et claritas est tui viri clementis, quem lacessivisti apud Massam, cum quo iurgasti ad aquam iurgii,
+DEU 33:9	qui negat se patrem aut matrem scire neque fratres agnoscit neque filios novit, sed qui tua dicta conservant tuumque foedus tuentur.
+DEU 33:10	Sententias tuas Iacobeos, legem tuam Israelitas docebunt; suffitum naribus tuis admovebunt et totas victimas arae tuae imponent.
+DEU 33:11	Prospera, Iova, vires eius et eius manuum operi fave; sic elumba eius infestos atque osores ut resurgere nequeant.”
+DEU 33:12	Super Beniamine dixit: “Iovae dilectus tuto apud eum habitabit, ipso semper eum protegente et inter eius umeros habitante.”
+DEU 33:13	Super Iosepho vero dixit: “Felix Iovae dono terra eius, a proventu caelesti, a rore et a profundo subiacente,
+DEU 33:14	a proventu reddituum solarium, a proventu maturitatis lunaris,
+DEU 33:15	a capite montium perennium, a proventu collium aeternorum,
+DEU 33:16	a proventu et copia terrae, et favore habitatoris rubi, quae capiti Iosephi, quae vertici praestantissimi fratrum ventura sunt.
+DEU 33:17	Primogenitus bos eius maiestate praeditus est et cornibus monocerotiis, quibus populos protinus ad extremum terrarum arietabit. Atque huiusmodi sunt Ephraimi legiones, huiusmodi Manassis cohortes.”
+DEU 33:18	Tum super Zabulone dixit: “Laetare, Zabulon, in egressu tuo, et Issachar in tabernaculis tuis.
+DEU 33:19	Populos in montem invitabunt, tibi iustitiae sacrificia facturos; nam affluentiam marinam sugent et obrutos harenae thesauros.”
+DEU 33:20	Item super Gado: “Grates Gadum explicanti, leonis ritu consistentem et bracchium cum vertice rapientem.
+DEU 33:21	Hic, ut sibi primum animadvertit tractum operti rectoris, populi principes adivit, iustitiae et iuris Iovae munere functus est erga Israelitas.”
+DEU 33:22	Item super Dane: “Dan catulus leonis, ex Basana exsiliens.”
+DEU 33:23	Item super Nephthali: “Nephthalis, favore satur et plenus munificentia Iovae, occidentalia et meridiana occupabit.”
+DEU 33:24	Item super Asere: “Fortunatus filiis Aser, erit fratribus suis favorabilis et pedem suum oleo intinget.
+DEU 33:25	Ferrea aereaque claustra tua, et robur aetati tuae consentaneum.
+DEU 33:26	“Nullus est Deo proborum par, qui caelis inequitat in tuum auxilium et est in suo aetherio fastigio.
+DEU 33:27	Dei domicilium perenne est, et subter sunt bracchia sempiterna, expelletque ante te hostem et eum iubebit evertere.
+DEU 33:28	Itaque habitabit Israel tuto separatim, adiciet oculum Iacobus ad terram frumenti vinique feracem, illius caelis rore destillantibus.
+DEU 33:29	Beatus es, o Israel; quis tibi par est, o popule conservate per Iovam, auxilii tui clipeum, quique est tui fastigii gladius?
+DEU 33:30	Tibi subicientur hostes tui, eorumque cacumina proculcabis.”
+DEU 34:1	Tum Moses ex campis Moabiticis ascendit in Nabonem montem, in iugum Phasgae, e regione Hierichuntis positi, eique ostendit Iova totam Galaaditidem usque ad Danem,
+DEU 34:2	omnemque Nephthalensem et Ephraiminam et Manassensem regionem Iudaeamque usque ad ultimum mare,
+DEU 34:3	tum australem et campum Hierichuntis, urbis palmiferae, usque ad Sigorim.
+DEU 34:4	“Et haec,” inquit, “terra est quam Abrahamo, Isaaco et Iacobo iuravi me eorum semini daturum esse; eam tibi tuis oculis videndam subicio, sed eo non transibis.”
+DEU 34:5	Atque hic mortuus est Moses, Iovae servus, in terra Moabitarum ante os Iovae.
+DEU 34:6	Qui eum sepelivit in valle quadam in terra Moabitica, secundum Bethphegor, neque quisquam hominum hactenus eius sepulcrum scivit.
+DEU 34:7	Mortuus est annos natus centum et viginti, cum neque oculis caligaret neque viriditatem amisisset.
+DEU 34:8	Eum luxerunt Israelitae in campo Moabitico triginta dies; quo lugendi Mosis spatio finito,
+DEU 34:9	Iosuae Nunis filio plena afflato sapientia (nam Moses ei manus imposuerat) paruerunt Israelitae feceruntque ut Mosi Iova praeceperat.
+DEU 34:10	Neque exstitit adhuc ullus in Israelitis par Mosi vates, Iovae tam familiariter noto,
+DEU 34:11	tot ostentis et miraculis quae in Pharaonem Pharaoniosque et eius terram designaturus missus est a Iova in Aegyptum,
+DEU 34:12	tum tanta illa potestate, tot tantisque prodigiis quae cunctis spectantibus edidit Israelitis.

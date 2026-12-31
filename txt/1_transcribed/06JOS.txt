@@ -1,0 +1,656 @@
+JOS 1:1	POSTQVAM Jovae servus Moses mortuus est, Jova Mosis administrum Josuam Nunis filium alloquutus est in hunc modum:
+JOS 1:2	Quandoquidem meus servus Moses mortuus est, age tu, trajice Jordanem istum, una cum omni isto populo Israelitico, in terram, quam ego eis dono.
+JOS 1:3	Quocunque vos in loco pedum vestigia urgebitis, eum vobis ego do, sicut Mosi sum pollicitus.
+JOS 1:4	A solitudine et Libano illo ad fluvium magnum Euphratem, quae omnis Hettaeorum terra est, et ad mare, qui solis est occasus, vestri fines patebunt.
+JOS 1:5	Nemo ante te consistet, quamdiu vives: ac quemadmodum Mosi adfui, ita tibi adero, nec unquam te destitutum relinquam.
+JOS 1:6	Collige te et confirma: nam tu isti populo terrae, quam ego me eis daturum esse majoribus eorum juravi, haereditatem hercisceris.
+JOS 1:7	Tantum fortis infractusque esto, et da operam, ut omni legi, quam tibi Moses meus tulit, ita obedias, ut neque ad dextram neque ad sinistram deflectas, quo prudenter, quocunque ibis, te geras,
+JOS 1:8	Legis ejus librum nunquam non in ore habendo, deque eo dies noctesque cogitando, ut omnia in eo scripta cures exequenda. Nam ita tibi res et prospere cadent et prudenter gerentur.
+JOS 1:9	Ego te jubeo firmo et constanti esse animo, ab omnique terrore et formidine vacuo, quoniam tibi Jova Deus tuus ubique est adfuturus.
+JOS 1:10	Tum Josua populi magistratibus mandavit, ut castra obirent, populoque praeciperent, ut sibi commeatum praepararent.
+JOS 1:11	Nam post triduum trajecturos esse Jordanem illum, et terrae possessionem invasuros; eis a Jova Deo suo datam.
+JOS 1:12	Deinde cum Rubenitis et Gadinis et dimidia tribu Manassis ita loquutus est.
+JOS 1:13	Recordamini quid vobis Jovae servus Moses praeceperit, scilicet, ut quoniam vobis Jova quietem et terram istam dedisset,
+JOS 1:14	Ipsi (depositis in terra vobis ab ipso Mose cis Jordanem data, vestris mulieribus et parvulis) expediti ante vestros consanguineos trajiceretis, eisque auxilium ferretis, quicunque ad militiam essetis idonei,
+JOS 1:15	Donec ipsi quoque, ut et vos, a Jova quietem essent adepti, et terrae sibi a Jova Deo vestro datae possessionem consequuti, ut deinde in vestrae possessionis terram rediretis, eamque possideretis vobis a Jovae servo Mose tributam cis Jordanem ad orientem.
+JOS 1:16	Tum illi Josuae respondent, quicquid ipse jussisset, esse facturos: et quocunque misisset, ituros:
+JOS 1:17	Eique plane, ut Mosi obtemperassent, esse obtemperaturos: adesset modo ei Jova Deus ejus, sicut adfuerat Mosi:
+JOS 1:18	Quisquis ejus imperium detrectasset, et praecepta omnia non exequutus esset, moriturum: tantum fortis esset atque strenuus.
+JOS 2:1	DEinde misit Josua Nunis filius ex Setimo homines duos, exploratores occultos, quibus mandavit, ut exploratum irent quum caeteram regionem, tum Hierichuntem. Qui quum eo venissent, diverterunt in domum meretricis cujusdam mulieris, Rachabae nomine, ut ibi cubarent.
+JOS 2:2	Quum autem esset Hierichuntis regi nunciatum, homines illo in eam noctem ex Israelitis venisse ad explorandam regionem,
+JOS 2:3	Misit qui Rachabae juberent, ut homines, qui domum ad eam venissent, produceret, qui quidem ad explorationem totius regionis venissent.
+JOS 2:4	Mulier quum ambos occuluisset, respondet, ad se quidem venisse homines, qui cujates essent, nesciret:
+JOS 2:5	Sed eos quum contenebraret, et esset claudenda porta, egressos esse: quo iverint, se nescire: si celeriter persequantur, assequuturos esse.
+JOS 2:6	Subduxerat autem eos in tectum, et lini fasciculis occultarat, quos in tecto repositos habebat.
+JOS 2:7	Igitur illi eos versum vada Jordanis insequuti sunt, eisque ad persequendum egressis clausa porta est.
+JOS 2:8	At ipsa ad eos nondum cubantes in tectum ascendit, et cum eis loquitur in hunc modum:
+JOS 2:9	Scio ego Jovam hanc vobis dedisse terram, nosque tanto vestri terrore perculsos esse, ut omnes incolae animos abjecerint.
+JOS 2:10	Audivimus enim; ut vobis ex Aegypto migrantibus, Jova rubri maris aquas siccaverit, utque vos duos Amorraeorum reges transjordaninos, Sehonem et Ogum tractaveritis; quos quidem funditus delevistis.
+JOS 2:11	Quae res audita tanto nostros animos terrore labefactavit; ut nemo jam contra vos animo consistat, quorum Deus Jova et supra in coelo; et infra in terris Deus sit.
+JOS 2:12	Quocirca jurate mihi per Jovam, si ego vos beneficio meo demerita fuero; vos quoque meae domui paternae parem esse gratiam relaturos:
+JOS 2:13	Et mihi certum signum date; quo meos parentes, fratres, sorores, quaeque habent omnia conservetis; animasque nostras a morte defendatis.
+JOS 2:14	Cui illi sic respondent: Vitam nostram pro vobis ad mortem offerimus (si modo vos hoc nostrum negocium non indicabitis) ni tibi istam gratiam, quum nobis terram Jova dederit, fideliter referemus.
+JOS 2:15	Tum illa eos per funem demisit per fenestram (erat enim domus ejus conjuncta moenibus, utpote quae esset summoenia)
+JOS 2:16	Monuitque ut in montem contenderent, ne qui eos persequebantur, in eos incurrerent: ibique triduum laterent; donec reversis qui persequebantur, postea pergerent.
+JOS 2:17	Illi autem cum ea ita loquuti sunt: Nos istius, quo tu nos obstrinxisti, jurisjurandi religione liberabimur hac ratione.
+JOS 2:18	Quum nos terram hanc invaserimus, tu laqueum istum coccineum fenestrae, per quam nos demisisti, alligabis, tuis parentibus fratribusque; et universa paterna familia domum ad te congregata.
+JOS 2:19	Quisquis autem extra domus tuae fores exierit, suo periculo fecerit, et nos aberimus a culpa. Quicquid vero domi apud te erit, id si quis attigerit, nos luemus.
+JOS 2:20	Quod si hanc rem palam feceris, nos erimus ab hoc, quo tu nos obstrinxisti, sacramento liberi.
+JOS 2:21	Tum illa conditionem accepit, illosque dimisit: et eis digressis, laqueum coccineum fenestrae alligavit:
+JOS 2:22	Illi in montem ire contenderunt, illicque triduum commorati,
+JOS 2:23	Quum jam qui persequuti fuerant, tota via pervestigata, iisque non inventis, revertissent, ambo converso itinere de monte descendunt, et flumine trajecto, ad Josuam Nunis filium perveniunt,
+JOS 2:24	Eique omnia quae sibi accidissent, exponunt, et totam regionem ostendunt a Jova ipsorum subjici potestati, omnibus incolis eorum metu labefactatis.
+JOS 3:1	IGitur postridie Josua, ubi surrexit, a Setimo castra movit, et ad Jordanem cum omnibus Israelitis pervenit, ibique antequam trajicerent, pernoctarunt.
+JOS 3:2	Praeteritis tribus diebus magistratus per castra eunt,
+JOS 3:3	Populoque praecipiunt, ut quum arcam foederis Jovae Dei sui a sacerdotibus Levitis portari viderint, loco se moveant, eamque sequantur:
+JOS 3:4	Sed interposito inter ipsos et arcam tanto spatio, ut ad eam non accedant propius, quam ad circiter bis mille cubitos, quo viam, per quam sint ituri; videant. neque enim ea via ingredi solitos esse antea.
+JOS 3:5	Tum Josua populo ut lustraretur indixit; quoniam postridie apud eos mira facturus esset Jova.
+JOS 3:6	Deinde sacerdotibus mandavit; ut foederis arcam tollerent; populoque anteirent. Itaque illi arcam portantes populum antecesserunt.
+JOS 3:7	Josuae autem sic Jova dixerat: Ego te hodierno die in oculis Israelitarum magnum facere incipiam, ut intelligant, me, quemadmodum Mosi adfui, sic tibi adfuturum esse.
+JOS 3:8	Tu praecipe sacerdotibus foederis arcam gestantibus, ut quum ad aquae Jordanis extremum venerint, in ipso Jordane consistant.
+JOS 3:9	Et Josua Israelitis ita loquutus est: Adeste, et Dei vestri Jovae dicta audite.
+JOS 3:10	Hinc scietis, Deum immortalem inter vos versari; et vobis Chananaeos, Hettaeos, Hevaeos, Pherezaeos, Gergesaeos, Amorraeos et Jebusaeos exacturum esse.
+JOS 3:11	Jam arca foederis Domini totius orbis ante vos per Jordanem transitura est.
+JOS 3:12	Quare adhibete viros duodecim ex tribubus Israelitarum, singulos ex singulis.
+JOS 3:13	Nam simul atque sacerdotes arcam foederis Jovae totius orbis Domini portantes pedum vestigia in Jordanis aqua posuerint: fiet, ut diviso Jordanis amne; aqua superne defluens restet in unum cumulum.
+JOS 3:14	Igitur populo de suis tabernaculis ad Jordanem trajiciendum proficiscente, sacerdotibus foederis arcam populo praeferentibus,
+JOS 3:15	Simul ac foederis arcam gestantes sacerdotes ad Jordanem pervenerunt, et eorum pedes extrema aqua tincti sunt (solet autem Jordanis toto messis tempore ad summas abundare ripas)
+JOS 3:16	Restitit superne defluens aqua; et in cumulum assurrexit longissime, ab Adama oppido ad latus Sarthanis posito; et ab ea divulsa inferior in salsum planiciei lacum dilapsa exhaustaque est.
+JOS 3:17	Populus autem contra Hierichuntem trajecit, sacerdotibus; qui Jovae foederis arcam portabant, in sicco, medio in Jordane fixis astantibus; omnibus Israelitis per siccum transeuntibus, donec gens tota Jordanem pertransiit.
+JOS 4:1	Traductis omnibus, Jova Josuae mandavit, ut homines duodecim de singulis tribubus singulos deligerent,
+JOS 4:2	Quibus praeciperent, ut inde ex medio Jordanis ex eo ipso vestigio, in quo sacerdotum fixi pedes steterant,
+JOS 4:3	Lapides duodecim caperent, quos secum ferrent, et in proximae noctis statione ponerent.
+JOS 4:4	Et Josua convocatis illis duodecim viris, quos ex singulis Israelitarum tribubus destinarat,
+JOS 4:5	Negocium dedit, ut ante Jovae Dei sui arcam in medium Jordanem procederent, et singulos lapides in humeros suos tollerent, pro numero tribuum Israelitarum:
+JOS 4:6	Vt hoc apud vos manente, inquit, indicio, si quando vestri nati ex suis patribus quaesiverint, quorsum vobis pertineant isti lapides:
+JOS 4:7	Respondeatis, arca Jovae foederis Jordanem transeunte, dispertitas fuisse Jordanis aquas ejus adventu, cujus rei monimentum lapides istos Israelitis esse sempiternum.
+JOS 4:8	Igitur Israelitae Josuae mandato paruerunt, lapidesque duodecim ex medio Jordane sustulerunt, ut Jova Josuae mandaverat, ad Israeliticarum tribuum numerum, quos secum in stationem deportarunt, et illic posuerunt.
+JOS 4:9	Josua quoque duodecim lapides erexit in medio Jordane, quo loco steterant pedes sacerdotum foederis arcam portantium, qui lapides illic adhuc manent.
+JOS 4:10	Sacerdotes autem arcam portantes in medio Jordane steterunt, donec omnia quae Jova Josuae populo dicenda, et eidem Josuae Moses praeceperat, ad illius praescriptum peracta sunt.
+JOS 4:11	Deinde traducto celeriter omni populo, antecessit arca Jovae et sacerdotes populum.
+JOS 4:12	Rubenitae quoque Gadinique et dimidia tribus Manassis, expediti ante Israelitas, sicut eos Moses fuerat hortatus, in Hierichuntium campum transmiserunt coram Jova,
+JOS 4:13	Hominum circiter quadraginta millia, ad bellum procincti.
+JOS 4:14	Illo die Jova Josuam ita magnum apud omnes Israelitas reddidit, ut eum quamdiu vixit, timuerint, sicut antea Mosem fecerant.
+JOS 4:15	Igitur Josua ex Jovae mandato sacerdotibus oraculari arcam ferentibus jussit, ut ex Jordane exirent:
+JOS 4:16	Qui simul ac Jovae foederis arcam portantes egressi, pedum vestigia in sicco presserunt, rediit aqua Jordanis in suum statum, et omnibus ripis abundans, sicut antea solebat, defluxit.
+JOS 4:17	Discessit autem populus a Jordane decimo die mensis primi, et in Galgalis in extremo orientis Hierichuntis castra posuerunt.
+JOS 4:18	Illos vero duodecim lapides, quos ex Jordane sustulerunt, erexit Josua in Galgalis,
+JOS 4:19	Et Israelitas admonuit, ut si quando parentes a natis interrogarentur, quid sibi vellent illi lapides,
+JOS 4:20	Demonstrarent eis, Israelitas Jordanem illum per siccum trajecisse,
+JOS 4:21	Quum quidem Jova Deus ipsorum Jordanis aquas exiccavisset, ad eorum trajectionem,
+JOS 4:22	Quemadmodum idem mari rubro fecerat, quod ad eos traducendos siccaverat:
+JOS 4:23	Vt et omnes terrarum nationes, quam esset Jovae manus potens, intelligerent,
+JOS 4:24	Et illi Jovam Deum suum semper metuerent.
+JOS 5:1	POstquam intellexerunt reges omnes Amorraei cisjordanini occidentales, et omnes Chananaei reges maritimi, ut Jova Jordanis aquam ad Israelitarum transmissionem siccavisset, incredibili Israelitarum terrore exanimati sunt.
+JOS 5:2	Eo tempore Josua, ex Jovae mandato, factis cultris lapideis, Israelitas iterato circumcidit in colle praeputiorum:
+JOS 5:3	Cujus circumcisionis ratio fuit,
+JOS 5:4	Quod omnibus maribus, qui ex Aegypto exierant, qui modo arma ferre possent (qui quidem fuerant omnes circumcisi) mortuis in itinere per deserta, quotquot in eo itinere per deserta post emigrationem ex Aegypto nati fuerant, non erant circumcisi.
+JOS 5:5	Nam quadraginta annis iter fecerunt Israelitae per deserta, usque ad internecionem universi generis eorum, qui ad militiam idonei ex Aegypto migraverant.
+JOS 5:6	Quos Jova, quoniam sibi dicto audientes non fuissent, juraverat, non esse terra potituros, quam lacte melleque scatentem majoribus nostris sese nobis daturum esse juraverat,
+JOS 5:7	Quorum in locum substitutos ab eo filios eorum Josua circumcidit. Erant enim praeputiati, utpote in itinere non circumcisi.
+JOS 5:8	Igitur peracta totius gentis circumcisione, commorati sunt ibidem in castris, donec revalescerent.
+JOS 5:9	Dixit autem Jova Josuae, sese eos eo die exuisse probro Aegyptio: unde locus ille Galgala ad hunc diem vocatur.
+JOS 5:10	Igitur in Galgalis castra habentes Israelitae Pascha egerunt decimo quarto die mensis, vespere, in campo Hierichuntio,
+JOS 5:11	Deque illius terrae frugibus postridie Paschae: hoc, inquam, die comederunt sine fermento panes, et tostas fruges.
+JOS 5:12	Ac postridie ejus diei, quo terrae fruges gustaverunt, desiit Manna, neque eam deinceps habuerunt Israelitae: eoque anno Chananaeae proventu usi sunt:
+JOS 5:13	Interea quum esset apud Hierichuntem Josua, animadvertit hominem sibi ex adverso stantem, strictumque ensem manu tenentem, ad quem accessit, et ei ita dixit: Nosterne es, an hostium? Cui ille:
+JOS 5:14	Imo ego dux exercitus Jovae nunc venio, inquit. Tum Josua ad terram pronus accidere, honoremque ei praebere, et ita dicere: Quid tu mecum Domine loqueris?
+JOS 5:15	Cui ille dux exercitus Jovae ita dicit: Detrahe tibi calceos de pedibus, inquit: nam locus iste sacer est; et Josua ita fecit.
+JOS 6:1	ERat autem Hiericho propter Israelitas ita clausa et praesidiis munita, ut nemo vel exiret vel intraret.
+JOS 6:2	Ergo Jova cum Josua loquutus est ita: Scito me Hierichuntem et ejus regem et milites in tuam manum tradere.
+JOS 6:3	Caeterum vos omnes milites urbem semel in ambitum circuite, idemque sex diebus facite.
+JOS 6:4	Septem sacerdotibus septem tubas buccinas arcae praeferentibus. At die septimo urbem septies circuite, sacerdotibus tubis sonantibus.
+JOS 6:5	Quumque cornu buccino prolixe clangente, tubae sonitum audietis, universus populus ingenti clamore ovet, et concident urbis moenia eodem vestigio: invadetque populus qua quisque erit.
+JOS 6:6	Tum Josua Nunis filius, evocatis sacerdotibus, mandat ut arcam tollant, et eorum septem totidem buccinas tubas Jovae arcae praeferant.
+JOS 6:7	Deinde populo praecipit, ut ad circumeundam urbem procedant, armatis Jovae arcam praecedentibus.
+JOS 6:8	Igitur Josua populum alloquuto, septem sacerdotes totidem tubas buccinas ferentes arcam Jovae foederis antecedebant, tubisque clangebant, arca eos canentes subsequente:
+JOS 6:9	Armatis autem praecedentibus, et promiscuo vulgo arcam sequente, quum inter eundum tubis sonaretur,
+JOS 6:10	Praeceperat autem Josua populo ne ovarent, aut vocem emitterent, aut verbum ullum ore proferrent, usque ad diem quo ipse eis ovare imperaret: tunc enim ovarent.
+JOS 6:11	Postquam Jovae arca urbem uno ambitu circuivit, in castra reditum est, et in eis pernoctatum.
+JOS 6:12	Postridie quoque ubi Josua surrexit, sustulerunt sacerdotes arcam Jovae,
+JOS 6:13	Et septem sacerdotes totidem tubas ante arcam ferentes arcam praecedebant, et clangendo tubis incedebant, armatis eos antecedentibus, vulgo autem arcam subsequente, clangentibus inter eundum tubis.
+JOS 6:14	Ad hunc modum semel die secundo circuita urbe castra repetiverunt, idemque sex diebus fecerunt.
+JOS 6:15	Septimo die ad ortum aurorae surrexerunt, urbemque eodem modo septies circuiverunt, id quod solo septimo die fecerunt.
+JOS 6:16	Septimo autem circuitu sonuere tubis sacerdotes, et Josua populo dixit: Ovate, nam urbem vobis addicit Jova,
+JOS 6:17	Ita ut et ipsa, et quaecunque sunt in ea, Jovae devota sint, Rachaba duntaxat meretrice, et omnibus, quae domi apud eam sunt, conservatis, quoniam missos a nobis nuncios occultavit,
+JOS 6:18	Vos vero a devotis abstinete, ne si quid inde ceperitis, magnas isto sacrilegio turbas et exitium castris Israelitarum confletis.
+JOS 6:19	Omne argentum, aurum, aenea, ferreaque vasa Jovae sacra sunt, in ejus fiscum referenda.
+JOS 6:20	Tum illi quum sacerdotes tubis clangerent, audito tubae sonitu, ingenti cum clamore ovare, collapsisque eodem vestigio moenibus, in urbem, qua quisque in parte erat, ascendere, eamque capere,
+JOS 6:21	Et omnia quae in urbe erant, viros, mulieres, juvenes, senes, boves, oves, asinos, ferro perimere.
+JOS 6:22	Mandaverat autem Josua duobus illis, qui regionem exploraverant, ut meretricis illius domum adirent, eamque illinc cum suis omnibus educerent, sicut ei juraverant,
+JOS 6:23	Itaque adiverunt illi juvenes exploratores Rachabam, eamque cum suis parentibus, fratribus, et omnibus suis, cumque omni sua propinquitate foras in castra Israelitarum eduxerunt et ibi reliquerunt.
+JOS 6:24	Vrbem autem, et quae in ea erant, omnia igni cremaverunt, duntaxat argento et auro aereisque et ferreis vasis in Jovanae aedis fiscum relatis.
+JOS 6:25	Rachabam autem meretricem, ejusque paternam familiam, et facultates omnes Josua conservavit, eaque inter Israelitas ad hunc usque diem mansit, ob occultatos ab ea nuncios, quos Josua Hierichuntem exploratum miserat.
+JOS 6:26	Eo tempore Josua diram deprecationem pronunciavit his verbis: Infelix sit apud Jovam homo, qui hanc urbem Hierichuntem instaurare aggressus fuerit:
+JOS 6:27	Is ejus fundamenta in sui primogeniti interitum jaciat, et portas in suorum filiorum natu minimi perniciem collocet.
+JOS 6:28	Et Josuae quidem aderat Jova, ejusque fama toto orbe ferebatur.
+JOS 7:1	SEd contraxerunt Israelitae culpam sacrilegio. Cepit enim Achan Charmis filius, Zabdis nepos, Zarae pronepos, ex tribu Judae, de rebus devotis: unde succensuit Israelitis Jova, sicuti jam narrabo.
+JOS 7:2	Misit Josua homines ab Hierichunte ad Haim, sitam apud Bethaven, ab oriente Bethelis: eisque mandavit, ut regionem illam irent exploratum. Illi profecti sunt, explorataque Hai, ad Josuam redeunt, eique referunt nihil opus esse, ut omnes illo proficiscantur:
+JOS 7:3	Sed circiter tantum duo aut tria hominum millia, qui Haim expugnent, neve omnes eo ductos fatiget: esse enim paucos Haienses.
+JOS 7:4	Ita eo profecti sunt ex populo circiter tria hominum millia, iique fusi sunt ab Haiensibus,
+JOS 7:5	Caesis suorum ad triginta sex in descensu, Haiensibus eos a porta ad Sabarim usque persequutis. Haec res hominum animos non mediocri terrore labefactavit.
+JOS 7:6	Tum Josua, scissis vestimentis, humi pronus jacuit ante arcam Jovae ad vesperum, una cum Israelitarum senatoribus, pulvere conspersis eorum capitibus, atque ita questus est:
+JOS 7:7	Eheu Domine Jova, cur hunc populum Jordanem traduxisti, ut nos Amorraeis perdendos addiceres? qui utinam potius trans Jordanem remansissemus.
+JOS 7:8	O Domine quid dicam, postquam Israelitae terga verterunt hostibus?
+JOS 7:9	Quod quum audiverint Chananaei et omnes incolae, circumsidebunt nos: nostrumque nomen de orbe terrarum auferent: ecquid tu isto magno nomine facies?
+JOS 7:10	Cui ita Jova respondit: Surge, cur tu ita pronus jaces?
+JOS 7:11	Peccaverunt Israelitae, contraque foedus eis a me praeceptum fecerunt, et ex devotis ceperunt: furati sunt, mentiti sunt, convasarunt:
+JOS 7:12	Ideoque hostium suorum vim non sustinentes terga vertunt, utpote sacrati: neque ego deinceps vobis affuturus sum, nisi de medio vestri sacrilegum sustuleritis.
+JOS 7:13	Surge lustra populum, et jube ut in crastinum lustrati sint. Sic enim Jovam Israelitarum Deum dicere, sacrilegum esse inter Israelitas, ante quem de suorum numero sublatum non poterunt hostium impetum sustinere.
+JOS 7:14	Quamobrem crastino mane sortimini in tribus: ac quam tribum a Jova designari contigerit, sortimini in ejus cognationes, et porro de cognatione in domum, indeque in viros:
+JOS 7:15	Quique sacrilegii compertus fuerit, is cum suis omnibus igni cremetur, qui Jovanum foedus violaverit, et in Israelitis scelus commiserit.
+JOS 7:16	Igitur mane Josua ubi surrexit, in Israelitarum tribus sortes jecit:
+JOS 7:17	Captaque Judae tribu, sortitus est in ejus cognationes: et comperta Zarana cognatione, sortitus est in viros:
+JOS 7:18	Designatoque Zabdi, sortitus est in ejus domum viritim: compertusque est Achan Charmis filius, Zabdis nepos; Zarae pronepos, tribus Judae.
+JOS 7:19	Et Josua Achanem sic alloquitur: Fili tribue hanc Jovae Israelitarum Deo gloriam, ut apud eum confiteare verum: et mihi quid feceris sine ulla simulatione declares.
+JOS 7:20	Achan vero apud Josuam, sese in Israelitarum Deum Jovam peccasse, confitetur, et quemadmodum fecerit, demonstrat.
+JOS 7:21	Sese enim, quum in praeda animadvertisset egregiam chlamydem Babylonicam, et ducentos argenti siclos aureamque linguam quinquaginta siclos pendentem,
+JOS 7:22	Inductum cupiditate, ea cepisse: et nunc obruta esse terra in medio suo tabernaculo, argentumque subter esse.
+JOS 7:23	Tum missi a Josua nuncii in tabernaculum currunt, illisque inventis in tabernaculo abditis, argento subter posito, ea inde capiunt, et ad Josuam adque omnes Israelitas relata coram Jova effundunt.
+JOS 7:24	Et Josua Achanem Zarae filium, argentumque et chlamydem, et auream linguam, et ejus filios, et filias, et boves, et asinos, et pecus, et tabernaculum, et quicquid habebat ille, comitantibus omnibus Israelitis, in vallem Achoris subducit.
+JOS 7:25	Quumque haec verba pronunciasset: Quoniam tu nos perturbasti, Jova te hodierno die perturbabit: illum omnes Israelitae lapidarunt, eaque igni combusta lapidibus obruerunt,
+JOS 7:26	Et super eum magnum tumulum lapidum aggesserunt, qui etiamnum manet. Ita sedata Jovae ira est, indeque locus ille vallis Achoris ad hunc usque diem nominatur.
+JOS 8:1	DEinde Jova Josuae mandat, ut omisso timore atque formidine, Haim omnibus copiis adoriatur: sese enim ei in manum traditurum esse Hais regem, ejusque homines et oppidum atque terram,
+JOS 8:2	Ita ut Hai ejusque rege utatur, quomodo Hierichunte et ejus rege usus esset, sic tamen ut ejus praedam et pecudes ipsi sibi diriperent: jubetque ut adversus Haim insidias post eam collocet.
+JOS 8:3	Igitur Josua cum omnibus militibus Haim parat aggredi: delectisque triginta hominum fortissimorum millibus, eos noctu dimittit, eisque ita imperat.
+JOS 8:4	Attendite, vos post oppidum in insidiis eritis omnes parati, neque ab oppido longius discedetis:
+JOS 8:5	Ego cum omnibus copiis ad oppidum accedam: illisque in nos, ut ante fecerunt, erumpentibus, fugiemus.
+JOS 8:6	Tum illis in nos egressis, et extra oppidum pellectis (nobis enim fugam simulantibus, arbitrabuntur nos fugere sicut ante)
+JOS 8:7	Vos ex insidiis insurgetis, et oppidum occupabitis, Jova id vobis in potestatem tradente.
+JOS 8:8	Eo autem potiti, id incendite, Jovaeque mandato obtemperate. Hoc ego vobis mando.
+JOS 8:9	Illi a Josua dimissi, ad insidias pergunt, et inter Bethel et Haim ab occidente Hais sese collocant.
+JOS 8:10	Josua autem, illa nocte traducta in exercitu, mane surgit, recensitisque militibus, sub oppidum una cum senatoribus Israelitis accedit ante exercitum:
+JOS 8:11	Qui universus eum subsequutus, processit in oppidi conspectum, et a septentrione castra fecit, valle inter eum et Haim sita.
+JOS 8:12	Igitur Josua quum circiter quinque hominum millia inter Bethel et Haim ab occidente oppidi in insidiis disposuisset,
+JOS 8:13	Et milites ita universum agmen posuissent, ut a septentrionibus essent, insidiis ad occasum oppidi collocatis, ea nocte in mediam vallem processit:
+JOS 8:14	Quod quum esset ab Hais rege animadversum, continuo in Israelitas uno tempore cum omnibus oppidanis mane excitatis eruptionem facit in apertum campum, nescius insidias contra se post urbem esse positas.
+JOS 8:15	Ita quum Josua et omnes Israelitae ab eis fusi in sylvam fugerent, evocati sunt omnes oppidani,
+JOS 8:16	Et ex oppido ad eos persequendos pellecti, ita ut nemine Hai aut Bethele relicto,
+JOS 8:17	Omnes ad Israelitas persequendos egrederentur, oppidumque apertum relinquerent.
+JOS 8:18	Et Josua, mandante Jova, et oppidum ei in potestatem tradente, hastam, quam manu gerebat, extulit versus Haim,
+JOS 8:19	Et insidiae eo manum extendente, relicta protinus statione, in oppidum cursu contendunt, captumque confestim incendunt.
+JOS 8:20	At Haienses quum respexissent, animadverso oppidi fumo in altum evecto, omnem huc aut illuc fugiendi potestatem amiserunt.
+JOS 8:21	Tum qui in sylvam refugerant, conversi sunt in persequentes: et Josua omnesque Israelitae ex fumo excitato intelligentes captum esse ab insidiis oppidum, conversi in Haienses impetum faciunt, quibus illi rursum ex oppido egressi occurrunt.
+JOS 8:22	Ita deprehensos hinc inde Israelitae sic concidunt, ut illorum nullus superfuerit aut evaserit:
+JOS 8:23	Regem autem Hais vivum captum ad Josuam adducunt.
+JOS 8:24	Postquam Israelitae Haienses omnes in agris et sylvis, quo illi eos persequuti fuerant, funditus interemerunt, omnibus ad internecionem ferro trucidatis, universi in Haim conversi, eam ferro excidunt.
+JOS 8:25	Fuit autem omnium Haiensium numerus, qui eo die ceciderunt, duodecim millia, tum virorum tum foeminarum:
+JOS 8:26	Nec ante Josua de manu hastam deposuit, quam omnes Haienses funditus evertit.
+JOS 8:27	Caeterum pecudes et illius oppidi praedam sibi diripuerunt Israelitae quemadmodum Josuae in mandatis dederat Jova.
+JOS 8:28	Ita Josua Haim cremavit, et in rudus sempiternae solitudinis redegit, quod ad hunc diem manet:
+JOS 8:29	Regem autem Hajensem in crucem egit, usque ad tempus vespertinum: deinde sub occasum solis, ejus corpus de cruce dimitti jussit, eoque ad oppidi portam abjecto, ingentem lapidum cumulum super id excitari, qui etiamnum extat.
+JOS 8:30	Deinde Jovae Israelitarum Deo aram construxit in Ebale monte, quemadmodum Jovae servus Moses Israelitis praeceperat,
+JOS 8:31	Vt scriptum est in libro legis Mosaicae, aram ex rudibus saxis, nullo adhibito ferramento, in qua Jovae solida sacrificia et pro salute fecerunt.
+JOS 8:32	Illic in his saxis inscripsit exemplar legis a Mose conscriptae, praesentibus Israelitis.
+JOS 8:33	Deinde universis Israelitis, et senatoribus, et magistratibus, et judicibus arcam hinc atque hinc circumstantibus apud sacerdotes Jovae foederis arcam gestantes, tum peregrinis, tum indigenis, ita ut eorum dimidia pars esset obversa monti Garizimo, altera autem monti Ebali:
+JOS 8:34	Sicut Jovae servus Moses antea praeceperat ad bene precandum Israelitico populo, omnia legis verba, faustam precationem dirasque perlegit, prorsus ut erat in libro legis descriptum:
+JOS 8:35	Nec omissum est ullum verbum ex omnibus a Mose praeceptis, quod non Josua apud universam Israelitarum civitatem perlegerit, praesentibus feminis, parvulis, et qui inter eos versabantur peregrinis.
+JOS 9:1	HIs auditis, omnes cis Jordanem reges montani et campestres, et qui totam maris oram Libano objacentem tenebant, Hettaei, Amorraei, Chananaei, Pherezaei, Hevaei et Jebusaei,
+JOS 9:2	Societatem coiverunt, et conspirarunt ad bellum gerendum cum Josua et Israelitis.
+JOS 9:3	At Gabaonitae, postquam audiverunt quid Josua Hierichunti fecisset et Hai, fecerunt callide sane:
+JOS 9:4	Simulata enim legatione, exoletos saccos asinis imponunt, utresque vinarios obsoletos, laceros et resartos:
+JOS 9:5	Tum calciamenta vetera et maculata pedibus induunt, penulis vetustis se tegunt, omnique in commeatum pane sicco et mucido sumpto,
+JOS 9:6	Ita ad Josuam in castra Galgalensia se conferunt: eique et Israelitis nunciant, sese ex longinqua terra profectos, velle cum eis foedus percutere.
+JOS 9:7	Quumque Israelitae Hevaeis illis dicerent, eos fortassis in suis finibus habitare: quod si ita sit, sese cum eis non posse foedus percutere:
+JOS 9:8	Dixerunt Josuae, sese in ejus fore potestate: ab eoque interrogati cujates et unde adessent, responderunt in hunc modum:
+JOS 9:9	Nos ex finibus hinc remotissimis ad Jovae Dei tui nomen venimus: nam ejus famam audivimus, et quanta in Aeygpto fecerit,
+JOS 9:10	Vtque duos Amorraeorum reges transjordaninos tractaverit, Sehonem Hesebonis et Ogum Basanae regem apud Astarotha.
+JOS 9:11	Hanc ob rem mandavere nobis senatores nostri et omnes nostrates, ut sumpto viatico vobis obviam procederemus, nostrumque servitium vobis offerentes, rogaremus, ut nobiscum foedus iniretis.
+JOS 9:12	Hunc panem domi adhuc calentem sumpsimus in commeatum, quo die ad vos profecti sumus, quem nunc aruisse videtis, atque mucuisse.
+JOS 9:13	Hi quoque vini utres, quos novos implevimus, jam laceri sunt: et hae nostrae penulae calceique obsoluerunt, tanta est itineris longitudo.
+JOS 9:14	Tum homines de eorum commeatu accipiunt, Jova non consulto,
+JOS 9:15	Eisque Josua, pace cum eis facta et icto foedere, vitam concedit, iisdemque reipublicae principes jurant.
+JOS 9:16	Deinde triduo post initum cum illis foedus, intellectum est vicinos esse, et easdem sedes incolere.
+JOS 9:17	Quumque profecti Israelitae ad eorum oppida tertio die pervenissent (erant autem haec: Gabaon, Caphira, Berotha et Cariathjarimum)
+JOS 9:18	Illos non occiderunt, quod eis civitatis primores per Jovam Deum Israelitarum jurassent.
+JOS 9:19	Qua ex re quum universa multitudo contra primores murmuraret, responderunt omnes primores, sese, quum Jovam Deum Israelitarum illis juravissent, non posse eos violare.
+JOS 9:20	Sed ita cum eis agemus, inquiunt, ut eis, quemadmodum promisimus, conservatis, in nos non saeviatur propter datum eis a nobis jusjurandum.
+JOS 9:21	Vivant, sed sint lignatores et lixae publici. Igitur hoc civitas primoribus concessit.
+JOS 9:22	Et Josua vocatis illis ita loquutus est: Cur nos decepistis, dicendo vos a nobis abesse longissime, quum apud nos habitetis?
+JOS 9:23	Itaque infelices eritis, nec unquam deerunt ex vobis qui serviant, et lignatores ac lixas agant fani.
+JOS 9:24	Illi vero Josuae in hunc modum respondent: Quum relatum nobis esset, quid Jova Deus tuus Mosi suo in praeceptis tradidisset, sese vobis hanc esse terram daturum, et incolas omnes adventu vestro perditurum, nos vitae nostrae a vobis praemetuentes, hanc rem fecimus.
+JOS 9:25	Et nunc ecce nos in tua potestate: utere nobis tuo arbitratu.
+JOS 9:26	Tum Josua ita eis fecit, eosque ab Israelitarum injuria et nece defensos,
+JOS 9:27	Eo die lignatores et lixas publicos et altaris Jovae destinavit in locum quem ille delegisset: quae res manet ad hunc diem.
+JOS 10:1	POstquam intellexit Hierosolymae rex Adonisedecus, Josuam cepisse Haim, et funditus evertisse, eaque et ejus rege usum esse, quomodo Hierichunte et ejus rege fuerat usus: tum autem Gaboanitas cum Israelitis pace facta, inter eos agere, magno metu perculsus est.
+JOS 10:2	Erat enim Gabaon oppidum magnitudine regalibus par, Hai majus, hominum omnium bellicosorum.
+JOS 10:3	Ergo ad Hoamum Hebronis, Pharamum Jerimothi, Japhiam Lachis, et Dabirem Eglonis reges mittit,
+JOS 10:4	Qui petant, ut sibi auxiliatum veniant, ut Gabaonem excidant, quae cum Josua et Israelitis pacem fecerit,
+JOS 10:5	Igitur hi quinque Amorraei reges, videlicet Hierosolymae, Hebronis, Jerimothi, Lachis et Eglonis, collatis copiis omnibus, expeditionem faciunt: et Gabaonem, positis apud eam castris, oppugnant.
+JOS 10:6	Tum Gabaonitae ad Josuam in castra ad Galgala mittunt, oratum, ne in suorum Gabaonitarum causa manum remissam habeat: quin celeriter accedat, seque auxilio suo defendat, adversum quos omnes Amorraei reges montani convenerint.
+JOS 10:7	Ita Josua a Galgalis cum omnibus militum copiis proficiscitur, et a Jova admonitus ne illos metueret (neminem enim eorum ante eum staturum esse, ipso Jova illos ei in potestatem tradente)
+JOS 10:8	Illos de improviso adoritur, et a Galgalis tota nocte itinere continuato, illis a Jova in adventum Israelitarum conturbatis, magnam eis cladem apud Gabaonem infert:
+JOS 10:9	Eosque versus clivum Bethoronis persequutus, usque ad Azecam et Macedam concidit.
+JOS 10:10	Quumque illi Israelitas fugiendo, in descensu Bethoronis essent, Jova in eos ingentes de coelo lapides ad Azecam dejecit,
+JOS 10:11	Quibus grandinis lapidibus plures perierunt, quam ab Israelitis ferro interfecti sunt.
+JOS 10:12	Et Josua Jovam alloquutus, quo die Jova Amorraeos Israelitis subdidit, praesentibus Israelitis ita pronunciavit: Sol apud Gabaonem resta, et luna ad vallem Ajalonem.
+JOS 10:13	Tum sol restitit, lunaque stetit, dum illi suos hostes ulciscuntur. Atque ita scriptum extat in libro Recti: stetitque sol in medio coelo, nec maturavit occumbere, spacio circiter unius integrae diei,
+JOS 10:14	Qualis sane dies neque ante neque postea fuit, ut ita hominis vocem exaudiret Jova: nimirum Jova pro Israelitis pugnabat.
+JOS 10:15	Caeterum Josuae cum omnibus Israelitis in castra ad Galgala reverso,
+JOS 10:16	Quum quinque reges illi fuga dilapsi, in speluncam apud Macedam sese abdidissent,
+JOS 10:17	Nunciatur inventos esse quinque reges in spelunca apud Macedam latentes.
+JOS 10:18	Et Josua jubet ingentia saxa ad speluncae os advolvi, hominesque ad eam statui, qui eos custodiant.
+JOS 10:19	Ipsis autem imperat, ut hostes persequi, et extremos carpere non desinant, neque eis receptum in oppida permittant, Jova ipsorum Deo illos eorum potestati subjiciente.
+JOS 10:20	Deinde post hostes a Josua et Israelitis tanta strage ad internecionem concisos, eis qui evaserant, in oppida munita dilapsis,
+JOS 10:21	Omnes ad Josuam in castra ad Macedam incolumes revertuntur, nemine prorsus contra Israelitas vel mutiente.
+JOS 10:22	Tum Josua jubet patefacto speluncae ostio, quinque reges illos ad se ex spelunca extrahi.
+JOS 10:23	Quod quum factum esset, protractis ad eum quinque regibus illis, scilicet Hierosolymae, Hebronis, Jerimothi, Lachis et Eglonis regibus, convocat omnes Israelitas:
+JOS 10:24	Et belli proceribus, qui se fuerant comitati, jubet ut accedant, et pedes suos regum illorum cervicibus imponant.
+JOS 10:25	Quod quum illi fecissent, Nolite, inquit Josua, metu perterrefieri: este fortes et infracti: nam sic faciet Jova omnibus hostibus vestris, cum quibus vos bellum geritis.
+JOS 10:26	Deinde illos neci dedit Josua, et in cruces quinque sustulit.
+JOS 10:27	Quumque suspensi ad vesperum fuissent, occidente sole jussit eos de patibulis demissos, in speluncam in qua latuerant abjici, et speluncae fauces ingentibus saxis oppilari, quae etiamnum manent.
+JOS 10:28	Macedam quoque cepit eo die Josua, eamque et ejus regem et omnes in ea homines ferro corrupit, et stirpitus evertit, ne uno quidem relicto: regique fecit, quemadmodum Hierichuntio regi fecerat.
+JOS 10:29	A Maceda comitantibus omnibus Israelitis digressus Lebnae bellum intulit:
+JOS 10:30	Eaque a Jova quoque Israelitis cum suo rege tradita, omnes in ea mortales ferro trucidavit, ne uno quidem relicto: ejusque regem eodem, quo Hierichuntium, modo tractavit.
+JOS 10:31	A Lebna cum omnibus Israelitis ad Lachim progressus eam positis castris oppugnavit:
+JOS 10:32	Et Jova eam Israelitis tradente, altero die captam, una cum omnibus oppidanis ferro concidit, quomodo Lebnae fecerat.
+JOS 10:33	Tum Horamum Gazeris regem (qui Lachi suppetias venerat) ejusque copias occidione occidit.
+JOS 10:34	Deinde a Lachi ad Eglonem profecti, eam castris positis oppugnant: eodemque die expugnata, omnes oppidanos ferro a stirpe delent, ut Lachi fecerant:
+JOS 10:35	Ab Eglone ad Hebronem profecti, eam oppugnant, captamque ferro pervertunt:
+JOS 10:36	Ejusque regem et municipia omnia, et omnes oppidanos, nullo omisso, quemadmodum Egloni fecerant,
+JOS 10:37	Eamque et omnes qui in ea erant, funditus evertunt.
+JOS 10:38	Inde ad Dabir reversi, eam ex oppugnatione captam, ejusque regem, et omnia municipia ferro delent,
+JOS 10:39	Et omnes oppidanos prorsus interimunt ad internecionem:
+JOS 10:40	Idemque Dabiri et ejus regi faciunt, quod Hebroni et Lebnae, earumque regibus fecerant.
+JOS 10:41	Ita depopulatus est Josua omnem montanum et meridianum tractum, planaque et clivosa: eorumque reges omnes ad internecionem, omnesque mortales ibi delevit, sicut Israelitarum Deus imperaverat.
+JOS 10:42	Superatisque, qui erant a Cadesbarnea ad Gazam, omnique terra Gosene, et usque ad Gabaonem, captis eodem impetu omnibus illis regibus, eorumque terris,
+JOS 10:43	Quippe Jova Israelitarum Deo pro Israelitis propugnante, comitantibus omnibus Israelitis ad castra in Galgala reversus est.
+JOS 11:1	HIs auditis, Jabin Hasoris rex accersit Jobabum Madonis regem, et regem Someronis, et regem Axaphi,
+JOS 11:2	Regesque septentrionales, tum montanos, tum qui erant in planis ab austro Cenerethi, et qui in depressioribus locis, inque Dorio tractu ab occidente:
+JOS 11:3	Chananaeos ab oriente et occidente, et Amorraeos, et Hettaeos, et Pherezaeos, et Jebusaeos montanos, et Hevaeos sub Hermone in regione Masphae.
+JOS 11:4	Hi cum omnibus suis copiis arena littorea numerosioribus, cumque equorum curruumque multitudine non mediocri, domo egressi sunt:
+JOS 11:5	Collatisque viribus omnes illi reges, castra simul fecerunt apud aquas Meromias, ut cum Israelitis praelio decertarent.
+JOS 11:6	Tum Josuam Jova monuit, ne illos formidaret: sese enim postridie ea hora effecturum esse, ut omnes ab Israelitis interficerentur, utque Josua confossis equis illorum, currus igni cremaret:
+JOS 11:7	Itaque Josua illos cum omnibus copiis ad aquas Meromias imparatos aggreditur, et Jova eos Israelitis vincendos tradente fundit:
+JOS 11:8	Et ad Sidonem majorem, et ad aquarum incendia, et ad convallem Masphae ad orientem persequutus, ad internecionem concidit, eisque fecit sicut ei Jova praedixerat:
+JOS 11:9	Nam eorum et equos confodit, et currus igni cremavit.
+JOS 11:10	Eodemque tempore reversus, Hasor cepit, ejusque regem ferro interemit, quod quidem Hasor fuerat antea omnium regnorum illorum caput.
+JOS 11:11	Hoc, omnibus incolis ferro trucidatis, et ad internecionem perversis, igni cremavit:
+JOS 11:12	Omniaque regum illorum oppida, ipsosque reges omnes cepit et ferro a stirpe delevit, sicuti Jovae servus Moses praeceperat.
+JOS 11:13	Caeterum oppidorum, quae in integro manserunt, nullum combusserunt Israelitae, praeter unum Hasor a Josua combustum.
+JOS 11:14	Omnem autem oppidorum illorum praedam et pecudes diripuerunt, omnibus tamen hominibus ferro stirpitus et ad internecionem peremptis.
+JOS 11:15	Atque ita quae et Jova Mosi suo, et porro Moses Josuae praeceperat, ea omnia Josua, nulla omnino re omissa, exequutus est:
+JOS 11:16	Cepitque totam illam regionem montanam, et meridianam, et Gosenem, et campestria, et plana, Israelisque montem, et ejus campestria,
+JOS 11:17	A monte glabro, qua in Seir ascenditur, ad Baalgadum in Libani valle sub Hermone monte positum: et eorum reges omnes captos, bello cum eis diu gesto necavit.
+JOS 11:18	Neque fuit ulla civitas quae pacem cum Israelitis faceret, praeter Hevaeos Gabaonitas.
+JOS 11:19	Itaque omnia armis expugnarunt, ita nimirum volente Jova, ut obstinatis animis bello Israelitis occurrerent,
+JOS 11:20	Quo everterentur, et citra ullam misericordiam perderentur, quemadmodum Mosi Jova praeceperat.
+JOS 11:21	Per ea tempora aggressus Josua Enaquinos, eos ex montanis, ex Hebrone, ex Dabire, ex Anabo, et ex omnibus Judaeorum et Israelitarum montanis excidit,
+JOS 11:22	Et cum suis oppidis ita evertit, ut in Israelitarum terra nulli superessent Enaquini, praeterquam Gaze, Gethae et Azoti:
+JOS 11:23	Captamque omnem terram (quemadmodum Mosi Jova praeceperat) Israelitis in classes tribuum divisis, terra a bello quieta, distribuit possidendam.
+JOS 12:1	REges autem, quorum fines Israelitae, eis superatis, trans Jordanem occuparunt ad ortum solis, ab Arnone fluvio, ad montem Hermonem, omnemque orientalem planiciem, fuerunt hi:
+JOS 12:2	Seon Amorraeorum rex, Hesebonis incola, qui imperio tenebat ab Aroere ad ripam Arnonis fluvii posito, ea quae medio fluvio continebantur, dimidiamque Galaaditidem, usque ad Jabbocum fluvium, Ammonitarum terminum:
+JOS 12:3	Tum planiciem ad lacum Cenerethum ad orientem et ad planum lacum, hoc est, lacum salsum, ad orientem versus Bethiesimotha, et a meridie qua se Phasga protendit.
+JOS 12:4	Tum fines Ogi Basanae regis de gigantum reliquiis, qui Astarotha et Edreim incolebat,
+JOS 12:5	Imperium habens in montem Hermonem in Salecham, in totam Basanam, ad fines Gessuraeos et Maachathaeos, inque dimidiam Galaaditidem, qua terminus erat Sehonis Hesebonii regis.
+JOS 12:6	Illos Dei servus Moses et Israelitae debellarant: eamque terram Rubenitis, Gadinis et dimidiae tribui Manassis possidendam Moses tribuerat.
+JOS 12:7	Sequuntur reges, quorum terram Josua cum Israelitis debellavit, cis Jordanem ad occidentem, a Baalgado per Libani vallem ad montem glabrum, qua Seir ascenditur, ejusque possessionem Israelitarum tribubus in classes divisis dedit,
+JOS 12:8	Quae terra est partim montana, partim demissa, partim plana, partim clivosa, partim sylvestris, partim meridiana, Hettaeorum, Amorraeorum, Chananaeorum, Pherezaeorum, Hevaeorum et Jebusaeorum.
+JOS 12:9	Sunt igitur hi reges: rex Hierichuntis, rex Hais, quae est ad latus Bethelis,
+JOS 12:10	Rex Hierosolymae, rex Hebronis,
+JOS 12:11	Rex Jerimothius, rex Lachis,
+JOS 12:12	Rex Eglonis, rex Gazeris,
+JOS 12:13	Rex Dabiris, rex Gaderis,
+JOS 12:14	Rex Hormae, rex Aradi,
+JOS 12:15	Rex Lebnae, rex Adullami,
+JOS 12:16	Rex Macedae, rex Bethelis,
+JOS 12:17	Rex Taphuae, rex Hephris,
+JOS 12:18	Rex Apheci, rex Lasaronis,
+JOS 12:19	Rex Madonis, rex Hasoris,
+JOS 12:20	Rex Semeromeronis, rex Axaphi,
+JOS 12:21	Rex Thenaci, rex Mageddonis,
+JOS 12:22	Rex Cadis, rex Jachanamae in Carmelo,
+JOS 12:23	Rex Doris in tractu Dorio, rex Gojorum in Galgalis,
+JOS 12:24	Et rex Thersae, quorum regum summa est unus et triginta.
+JOS 13:1	QVum autem Josua jam aetate provecta consenuisset, Jova cum eo ita loquutus est: Tu quidem jam aetate progressa et senex es, et tamen permulta terra superest adhuc occupanda,
+JOS 13:2	Nempe omnes Palaestinorum provinciae, omnisque Gessuraea a Sihore contra Aegyptum posito,
+JOS 13:3	Vsque ad fines Acharonis in septentriones, quae in Chananaea habentur, quinque Palaestinorum praefecturae, Gazea, Azotensis, Ascalonensis, Gethensis, Accaronensis et Hevaeensis:
+JOS 13:4	A meridie omnis terra Chananaea, et Sidonius recessus ab Aphece ad fines Amorraeorum:
+JOS 13:5	Tum terra Giblaea, totusque Libanus ad orientem, a Baalgado, sub monte Hermone, ad usque Hematham,
+JOS 13:6	Omnes montani a Libano ad aquarum incendia, omnes Sidonii, quos ego Israelitis exterminabo.
+JOS 13:7	Tu modo ejus terrae haereditatem sortire Israelitis, ut ego tibi praecepi, eamque divide novem tribubus, et dimidiae tribui Manassis,
+JOS 13:8	Cum cujus altera dimidia Rubenitae et Gadini haereditatem creverunt, ut est eis a Jovae servo Mose tributa, trans Jordanem ad orientem,
+JOS 13:9	Videlicet ab Aroere ad Arnonis fluvii ripam posito, oppidum ipsum in medio fluvio situm, totumque campum Medabae ad Dibonem,
+JOS 13:10	Et omnia oppida Sehonis Amorraeorum regis, qui Hesebone regnaverat, ad confinia Ammonitarum.
+JOS 13:11	Tum Galaaditidem et Gessuraeos Maachathaeosque fines, totumque montem Hermonem, et universam Basanam, usque ad Salecham,
+JOS 13:12	Vniversum regnum Ogi in Basana, qui Astarothis et Edrei regnaverat, ex gigantum reliquiis superstes.
+JOS 13:13	Has nationes devictas Moses exterminavit, Gessuraeis Maachathaeisque ab Israelitis non exterminatis, quippe quos inter adhuc incolunt.
+JOS 13:14	Caeterum Leviticae tribui haereditatem non dedit, quod ei Jovae Dei Israelitarum res divina haereditas est, quemadmodum ei promisit.
+JOS 13:15	At Rubenitarum tribui dedit pro sua cuique gentilitate,
+JOS 13:16	Quorum fines sunt ab Aroere ad ripam Arnonis fluvii posito, oppidum ipsum in medio situm fluvio, totusque campus Medabanus,
+JOS 13:17	Hesebon, ejusque municipia omnia in campo sita, Dibon et Bamothbaal, Bethbaal, Meon,
+JOS 13:18	Jassa, Cedemothia, Mephaatha,
+JOS 13:19	Cariathaimum, Sabama, Sarathasar in monte vallis,
+JOS 13:20	Bethphogor, Phasgae clivus, et Bethjesimotha,
+JOS 13:21	Omniaque oppida campestria, et totum regnum Sehonis Amorraei regis, qui Hesebone regnavit, quem Moses occidit: principesque Madianitarum Evim, Recemum, Surem, Hurem et Rebam, Sehonis satrapas incolas.
+JOS 13:22	Balaamum quoque Beoris filium, divinum, Israelitae in caeterorum strage ferro trucidarunt.
+JOS 13:23	Igitur Rubenitarum terminus fuit Jordanis. Atque hi quidem fines sunt Rubenitarum haereditas, pro ratione gentilitatum divisis oppidis eorumque pagis.
+JOS 13:24	Gadinorum quoque tribui distribuit Moses haereditatem in gentilitates,
+JOS 13:25	Eorumque fines sunt Jazer, omniaque oppida Galaaditica, et dimidia terra Ammonitarum, ad Aroer positum contra Rabbam:
+JOS 13:26	Tum ab Hesebone ad Ramotha, Maspham et Betonim, tum a Mahanaimo ad fines Dabiris,
+JOS 13:27	Tum in valle Betharama, et Bethnemra, Sochotha et Saphon, reliquum regni Sehonis regis Hesebonii, et Jordanis finitima ad extremum Cenerethi lacus trans Jordanem ad orientem.
+JOS 13:28	Haec est Gadinorum haereditas, pro ratione gentilitatum oppidis, eorumque municipiis distributis.
+JOS 13:29	Dimidiae autem tribui Manassis haereditatem ita dedit Moses, ut eorum fines sint in gentilitates distributi,
+JOS 13:30	A Mahanaimo quicquid regni Ogi Basanae regis est, Basana, omnesque vici Jairis in Basana siti, oppida sexaginta.
+JOS 13:31	Dimidium autem Galaaditidis, et Astarotha, et Edreim, oppida regni Ogi in Basana, tribuit dimidiae parti posterorum Machiris Manassis filii, pro ratione cognationum eorum.
+JOS 13:32	Haec sunt quae Moses in haereditatem divisit in campo Moabitico, trans Jordanem Hierichuntium ad orientem.
+JOS 13:33	Nam Leviticae quidem tribui non dedit haereditatem, quum sit eis Israelitarum Deus haereditas, sicut eis promisit.
+JOS 14:1	SEquitur de eis quae Israelitae haereditate sorte tenuerunt in Chananaea, divisoribus Eleazaro pontifice, et Josua Nunis filio, et principibus familiarum Israeliticarum tribuum,
+JOS 14:2	Quemadmodum Jova per Mosem dari praeceperat novem tribubus et dimidiae tribui.
+JOS 14:3	Reliquis enim duabus tribubus et dimidiae haereditatem dederat Moses trans Jordanem, Levitis nulla inter illos haereditate data.
+JOS 14:4	Nam Josephei, quae duae tribus erant, Manassensis et Ephraimina, nullam partem Levitis in sua regione dederunt, praeterquam oppida ad habitandum cum suis pomoeriis, ad eorum pecora atque facultates.
+JOS 14:5	Igitur quemadmodum Mosi Jova praeceperat, ita Israelitae fecerunt in dividenda terra.
+JOS 14:6	Et Juda quidem prognati Josuam in Galgalis convenerunt, cumque eo Calebus Jephonis filius Cenezaeus ita loquutus est; Tu scis quid Jova Mosi divino de me et de te mandaverit in Cadesbarnea.
+JOS 14:7	Ego natus annos quadraginta, a Jovae servo Mose missus sum a Cadesbarnea exploratum regionem, eique negocium retuli ut sentiebam,
+JOS 14:8	Meisque agnatis, qui mecum profecti fuerant, populi animos mollientibus, meum tamen officium Jovae Deo meo praestiti.
+JOS 14:9	Eamque ob rem Moses eo die juravit, eam terram, per quam ego meis pedibus ingressus fueram, meam fore haereditatem, meorumque natorum in perpetuum, quod officio meo erga Jovam Deum suum functus essem.
+JOS 14:10	Itaque Jova me, sicuti promiserat, conservavit, ut vides, per hosce quadraginta quinque annos, ex quo Jova Mosi hanc rem demonstravit, quibus annis in desertis versati sunt Israelitae.
+JOS 14:11	Et nunc scito me hodie annos natum octoginta quinque, tam fortem esse tamen, quam tum eram, quum me misit Moses: nec alias tum fuisse meas vires, quam nunc sunt, seu pugnandum, seu quo eundum sit.
+JOS 14:12	Quamobrem da mihi montem illum, de quo tum Jova loquutus est, in quo tu ipse tum Enaquinos esse audivisti, magnaque et munita oppida, si forte eos secundo Jova possum exterminare, ut ipse Jova pollicitus est.
+JOS 14:13	Tum Josua Calebum Jephonis filium faustis ominibus prosequutus, Hebronem ei dedit in haereditatem.
+JOS 14:14	Ita cessit Hebron Calebo Jephonis filio Cenezaeo in haereditatem, ad hunc usque diem: quoniam suum Jovae Israelitarum Deo praestiterat officium.
+JOS 14:15	Fuerat autem antea nomen Hebronis Cariatharba, ab Arba homine Enaquinorum maximo sic dicta. Ita a bello requievit ea regio.
+JOS 15:1	TRibus autem Judaicae sors, ducta per gentilitates, pertinet ad confinia Idumaeorum in Sinem solitudinem, in meridiem, ab extremo australi,
+JOS 15:2	Patetque terminus ejus meridianus ab extremo salsi lacus, a sinu in meridiem verso, porrigiturque in meridiem ad clivum scorpionum, et pertingit ad Sinem.
+JOS 15:3	A meridie autem ascendit ad Cadesbarneam: hinc ad Hesronem progressus, et evectus in Adar, Carcaam circuit:
+JOS 15:4	Et ad Asemonem perductus, exit in flumen Aegyptium, atque ita in mare desinit. Et hic quidem est eorum terminus meridianus.
+JOS 15:5	Orientalis autem terminus est, salsus lacus ad extremum Jordanem.
+JOS 15:6	Septentrionalis vero a sinu, ab extremo Jordane evehitur in Bethaglam: inde a septentrione productus ad Betharabam, ascendit ad saxum Bohenis, Rubenis filii.
+JOS 15:7	Inde in Dabir elatus a valle Achoris, in septentriones spectat ad Galgala, posita contra clivum Adummim a meridie fluvii: inde ad aquam Ensemis protentus, desinit in Enrogel.
+JOS 15:8	Deinde per vallem filii Hennomi evectus a meridie ad latus Jebusis (quae eadem Hierosolyma est) effertur in jugum montis positi e regione vallis Hennomi, ad occidentem, qui est ad extremum vallis gigantum ad septentriones.
+JOS 15:9	Ab illius montis vertice circumflectitur ad fontem aquae Nephtoae, exitque in oppida montis Ephronis: inde flectitur ad Baalam, quae eadem est Cariathjarimum.
+JOS 15:10	A Baala curvatur in occidentem ad montem Seir, porrectusque ad latus montis Jarimi a septentrione, qui idem Cesalon, et inde delatus in Bethsemem, protenditur ad Thamnam.
+JOS 15:11	Inde progressus ad latus Accaronis in septentriones, flectitur ad Sechronem: productusque ad montem Baalae, exit in Jabneel, atque ita desinit in mare.
+JOS 15:12	Ab occidente terminatur ipso mari. Atque his undique finibus continentur Judae posteri, in gentilitates divisi.
+JOS 15:13	Calebo autem Jephonis filio pars assignata est inter Judaeos ex Jovae ad Josuam mandato, scilicet Cariatharba, quae ab Arba Enaqui patre sic est appellata: eademque est Hebron.
+JOS 15:14	Inde expulit Calebus tres Enaqui filios, Sesaim, Achimanem et Tholmaim, Enaquo prognatos.
+JOS 15:15	Hinc adortus incolas Dabiris, cujus antea nomen fuerat Cariathsepher,
+JOS 15:16	Axam filiam suam promisit in matrimonium ei, qui Cariathsepher superasset cepissetque.
+JOS 15:17	Id cepit Othoniel Cenezi fratris Calebi filius, atque ita illius filiam Axam in matrimonium duxit.
+JOS 15:18	Haec inter eundum) quum a marito impetrasset, ut a patre suo agrum peteret) gemebat ex asino, et a Calebo interrogata quid haberet? ita respondit:
+JOS 15:19	Hoc mihi concede beneficium, ut qui mihi aestuosam terram dedisti, etiam aquationem des. Itaque ille ei et superiorem et inferiorem aquationem dedit.
+JOS 15:20	Et haec quidem est haereditas tribus Judaeorum in gentilitates distributa,
+JOS 15:21	Quorum extrema oppida sunt meridiana, Idumaeis finitima, Cabseel, Eder, Jagur,
+JOS 15:22	Cina, Dimona, Adada,
+JOS 15:23	Cedes, Hasor, Jethnan,
+JOS 15:24	Ziph, Telem, Baloth,
+JOS 15:25	Hasorhadata, Cariothesron, quae alias Hasor,
+JOS 15:26	Aman, Sama, Molada,
+JOS 15:27	Hasergadda, Hassemon, Bethphelet,
+JOS 15:28	Hazersual, Bersaba, Baziothia,
+JOS 15:29	Baala, Ijim, Ezem,
+JOS 15:30	Eltolad, Chesil, Harma,
+JOS 15:31	Siceleg, Medemena, Sesenna,
+JOS 15:32	Lebaoth, Selin, Aen et Remmon: quorum omnium oppidorum summa est undetriginta, cum eorum pagis.
+JOS 15:33	In depressis autem locis Estaol, Sarea, Asena,
+JOS 15:34	Zanoa, Engannin, Taphna, Ename,
+JOS 15:35	Jerimoth, Adullam, Socho, Azeca,
+JOS 15:36	Saraim, Adithaim, Gedera et Gederothaim, oppida quatuordecim cum suis pagis.
+JOS 15:37	Sanam, Hadassa, Magdalgad,
+JOS 15:38	Delean, Maspha, Jecthel,
+JOS 15:39	Lachis, Baschat, Eglon,
+JOS 15:40	Chabbon, Leheman, Cethlis,
+JOS 15:41	Gederoth, Bethdagon, Naama et Macceda, oppida sexdecim cum suis pagis.
+JOS 15:42	Lebna, Ether, Assan,
+JOS 15:43	Jephta, Esna, Nezib,
+JOS 15:44	Ceila, Axib et Maresa, quae sunt oppida novem cum suis pagis.
+JOS 15:45	Accaron cum suis municipiis et pagis.
+JOS 15:46	Ab Accarone in mare omnia quae vergunt ad Azotum, et eorum pagi.
+JOS 15:47	Azotus cum suis municipiis atque pagis. Gaza cum suis vicis atque pagis, ad fluvium Aegypti et mare qua patent fines.
+JOS 15:48	In montanis autem Samir, Jatthir, Socho,
+JOS 15:49	Danna, Cariathsenna, sive Dabir,
+JOS 15:50	Anab, Estemo, Anim,
+JOS 15:51	Gosen, Holon et Gilo, quae sunt oppida undecim, praeter eorum pagos.
+JOS 15:52	Arab, Duma, Esaan,
+JOS 15:53	Janum, Bethtaphua, Apheca,
+JOS 15:54	Humta, Cariatharba, quae est Hebron et Sior, oppida novem cum suis pagis.
+JOS 15:55	Maon, Carmel, Ziph, Jotha,
+JOS 15:56	Jezrael, Jucadam, Zanoa,
+JOS 15:57	Cain, Gabaa et Thamna, oppida decem et eorum pagi.
+JOS 15:58	Halhul, Bethsur, Gedor,
+JOS 15:59	Mareth, Bethanol et Eltecon, oppida sex cum suis pagis.
+JOS 15:60	Cariahbaal, quae eadem est Cariathiarim, et Rabba, oppida duo cum suis pagis.
+JOS 15:61	In sylvis Betharaba, Meddin, Sachacha,
+JOS 15:62	Nebsan, oppidum salis, et Engaddi, oppida sex cum suis pagis.
+JOS 15:63	Sed Jebusaeos Hierosolymae incolas non potuerunt Judaei expellere, itaque habitant Jebusaei Hierosolymis inter Judaeos ad hunc usque diem.
+JOS 16:1	JOsephidis autem sors obtigit a Jordane Hierichuntio, apud aquas Hierichuntias, ab oriente solitudo, quae ab Hierichunte per montem effertur ad Bethel:
+JOS 16:2	Inde ad Luzam evadit sors, progressaque ad confinia Arciatarothorum,
+JOS 16:3	Devergit in occidentem ad confinia Jephleti, usque ad confinia Bethoronis inferioris, et ad Gazer, atque ita mari terminatur.
+JOS 16:4	Creverunt autem haereditatem Josepho prognati Manassenses et Ephraimitae.
+JOS 16:5	Ac Ephraimitarum quidem haereditatis per gentilitates ductae fines sunt ab oriente, Atarothaddar, ad Bethoronem superiorem,
+JOS 16:6	Patentque in occidentem ad Machmetam a septentrione, circumductique orientem versus ad Tanathsiluntem: inde ab oriente, protenduntur ad Janoam.
+JOS 16:7	A Janoa ad Atharotha et Naaratham devexi, pertinent ad Hierichuntem, et in Jordanem desinunt.
+JOS 16:8	A Taphua in occidentem perveniunt ad flumen Canam, desinunt in mare. Atque haec quidem est haereditas tribus Ephraimitarum, ducta per gentilitates.
+JOS 16:9	Habent praeterea Ephraimitae oppida separatim inter Manassensium patrimonium, eaque omnia cum suis pagis.
+JOS 16:10	Quanquam Gazerenses Chananaeos non ejecerunt, habitantque adhuc Chananaei inter Ephraimitas, sed tributarii.
+JOS 17:1	POrro ex sorte tribus Manassis, qui primogenitus fuit Josephi, Machiris posteri Manassis primogeniti, Galaadi patris, qui Machir vir fuit bellicosus, Galaaditidem Basanamque tenuerunt.
+JOS 17:2	Caeteri Manasse prognati generatim tenuerunt, Abiezere, Heleco, Esriele, Sechemo, Hephre, Semida nati, qui fuerunt filii Manassis Josephi filii, mares, totidem gentilitatum conditores.
+JOS 17:3	Nam Salphadus quidem Hephris filius, Galaadi nepos, Machiris pronepos, Manassis trinepos, filios non habuit, sed filias, quarum nomina sunt: Maala, Noa, Hegla, Melcha et Thersa.
+JOS 17:4	Hae Eleazarum pontificem Josuamque Nunis filium, et magistratus convenerunt, eisque demonstrarunt, Jovam Mosi mandasse, ut sibi haereditas inter suos agnatos daretur. Itaque eis haereditas inter agnatos paternos ex Jovae mandato data est:
+JOS 17:5	Acciditque Manassensium partes esse decem praeter Galaaditidem et Basanam, trans Jordanem sitas.
+JOS 17:6	Nam Manassis natae haereditatem inter ejus natos creverunt, reliquis Manasse prognatis Galaaditidem sortitis.
+JOS 17:7	Igitur Manassensium fines ab Asere ad Machmatham positam ante Sichemam, patent ad dextram ad Entaphuae incolas,
+JOS 17:8	Cujus Taphuae terra est Manassensium, Ephraimitis finitima.
+JOS 17:9	Hinc ad Canam fluvium declives in austrum patent ad fluvium illorum oppidorum Ephraimitarum, Manassensibus oppidis interjectorum: patentque Manassensium fines a septentrionibus ad fluvium, et desinunt in mare,
+JOS 17:10	Suntque Ephraimitae meridiani, Manassenses autem septentrionales, et mari finiuntur, Aserianis a septentrione, Issacharianis ab oriente conjuncti:
+JOS 17:11	Et habent Manassenses in Issacharianis et Aserianis Bethsanem et Jeblaamam cum earum municipiis, necnon Dorios, Endorios, Tanacenses, et Magedonenses: tres tractus cum suis quemque municipiis.
+JOS 17:12	Quanquam haec oppida depopulari non potuere Manassenses, ausique sunt Chananaei eam terram incolere,
+JOS 17:13	Tametsi victores Israelitae Chananaeos tributarios redegerunt, sed eos non exterminarunt.
+JOS 17:14	Josephidae autem cum Josua expostularunt, quod eis unius sortis haereditatem et partem dedisset, quum tam multi essent, et a Jova tantopere foecundati.
+JOS 17:15	Quibus Josua respondit, ut si tam multi erant, ascenderent in sylvam, et illic sedem sibi quaererent in terra Pherezaeorum et Gigantum, siquidem angustior eis esset mons Ephraimiticus.
+JOS 17:16	Tum illi: Non satis erit nobis mons, inquiunt, et omnes Chananaei, qui vallem incolunt, quique sunt Bethsane et in ejus municipiis, inque valle Jezraelis currus habent ferreos.
+JOS 17:17	Et Josua: Si tot tantaque potentia estis (inquit Josephi posteros, id est Ephraimitas et Manassenses alloquens) non unam sortem habebitis:
+JOS 17:18	Quin montem adepti, succisaque sylva, quae in eo est, fines vestros propagabitis eo acquisito, si modo Chananaeos istos exterminaveritis, qui et currus ferreos et tantum robur habent.
+JOS 18:1	QVum autem universa Israelitarum multitudo Siluntem convenisset, et ibi subacta ab eis terra, oraculi tabernaculum constituisset,
+JOS 18:2	Quum superessent Israelitarum tribus septem, quae haereditatem sortitae non erant, Josua cum Israelitis ita loquutus est:
+JOS 18:3	Quousque negligetis invadere in possessionem terrae, vobis a Jova majorum vestrorum Deo datae?
+JOS 18:4	Deligite tres homines ex singulis tribubus, quos ego mittam ad obeundam terram: qui quum eam ad rationem haereditatum descripserint, ad me redeant,
+JOS 18:5	Ea in septem partes divisa, Judaeis interea suos ad meridiem fines tenentibus, itemque Josephi posteris ad septentriones.
+JOS 18:6	Vos igitur describite terram in septem partes, et mihi huc referte: ego vobis hic coram Jova Deo nostro sortes ducam.
+JOS 18:7	Nam Levitae quidem inter vos partem non habent: quoniam Jovae sacerdotium, eorum est patrimonium. Gadini autem et Rubenenses, dimidiaque tribus Manassis, haereditatem creverunt trans Jordanem ad orientem, eis a Jovae servo Mose datam.
+JOS 18:8	Tum homines profecti sunt, quum quidem Josua eis in mandatis dedisset, ut perlustrata terra, descriptaque, ad se reverterentur: sese eis ibi sortes coram Jova apud Siluntem jacturum.
+JOS 18:9	Igitur profecti homines terram peragraverunt: eaque oppidatim in scheda in septem partes descripta, ad Josuam in castra ad Siluntem reversi sunt.
+JOS 18:10	Ibi Josua jactis apud Jovam sortibus, terram Israelitis pro sua cuique classe divisit.
+JOS 18:11	Et Benjamitarum quidem tribui, ducta per gentilitates sorte, fines obtigerunt inter Judaeos et Josepheos,
+JOS 18:12	Qui fines a latere septentrionali a Jordane evehuntur ad Hierichuntis latus septentrionale, et inde in montem ad occidentem evecti, in deserta Bethavenis desinunt.
+JOS 18:13	Illinc profecti ad Lusae sive Bethelis latus meridianum, deferuntur in Atarothadar, ad montem qui inferiori Bethoroni est a meridie.
+JOS 18:14	Hinc curvati et circumflexi ad maris latus meridianum, a monte qui Bethoroni a meridie objacet, desinunt in Cariathbaal, id est Cariathjarimum, quod oppidum est Judaicum: atque hoc est latus occidentale.
+JOS 18:15	Meridianum autem ab extremo Cariathjarimi, patet ad mare, et ad fontem aquarum, Nephtoae pertinet.
+JOS 18:16	Illinc delatum ad montis extremum qui objacet valli filii Hennomi, in valle gigantum positus ad septentriones, devergit in vallem Hennomi ad meridianum latus Jebusis, declinatque ad Enrogel.
+JOS 18:17	A septentrione porrigitur ad Ensemen, exitque ad Gelilotha secundum clivum Adommim posita, et ad saxum Bohenis Rubenis filii defertur:
+JOS 18:18	Hinc progressum ad latus positum in fronte septentrionalis campi, devehitur in campum: progressumque ad septentrionale Bethaglae latus,
+JOS 18:19	Terminatur sinu lacus salsi ad septentriones, ad meridianum Jordanis caput. Atque hic est terminus meridianus.
+JOS 18:20	Ab oriente autem Jordane continentur. Haec est Benjamitarum ducta per gentilitates haereditas, suis undique terminis circumscripta.
+JOS 18:21	Sunt autem Benjamiticae tribus in gentilitates distributae oppida, Hiericho, Bethagla, vallis Casis,
+JOS 18:22	Betharaba, Samaraim, Bethel,
+JOS 18:23	Avim, Para, Ophra,
+JOS 18:24	Cepharammonai, Ophni et Gaba, quae sunt oppida duodecim, praeter eorum pagos.
+JOS 18:25	Gabaon, Rama, Beerota,
+JOS 18:26	Maspha, Caphara, Mosa,
+JOS 18:27	Recem, Jarephel, Tharela,
+JOS 18:28	Sela, Eleph, Jebusi, alias Hierosolyma, Gabaatha et Cariathaim, quae sunt quatuordecim cum suis pagis. Haec est Benjamitarum ducta per gentilitates haereditas.
+JOS 19:1	SEcunda sors obtigit Simeoniorum tribui, ducta per cognationes, quibus haereditas accidit inter Judaeorum haereditatem, in qua haec insunt:
+JOS 19:2	Bersaba, Saba, Molada,
+JOS 19:3	Hasersual, Bala, Asem,
+JOS 19:4	Eltolad, Bethul, Horma,
+JOS 19:5	Siceleg, Bethmarcaboth, Hasersusa,
+JOS 19:6	Bethlebaoth et Sarohen, oppida tredecim cum suis pagis.
+JOS 19:7	Ain, Remmon, Athar et Asan, oppida quatuor cum suis pagis:
+JOS 19:8	Omnesque pagi his oppidis undique finitimi, usque ad Baalath Beerramath in meridiem.
+JOS 19:9	Atque haec est tribus Simeoniorum ductae per gentilitates haereditas, eaque in finibus Judaeorum comprehensa.
+JOS 19:10	Nam Simeonii inter Judaeorum possessionem (quam illi ampliorem quam pro suo captu sortiti erant) possessionem tenuerunt.
+JOS 19:11	Tertia sors obtigit Zabuloniis in cognationes, quorum possessionis fines patent ad Sarid. Inde ad mare et ad Marealam evecti, pertinent ad Debaseth, et ad fluvium qui Jeconam praeterfluit.
+JOS 19:12	A Saride in ortum solis reflexi, in confinia Cheselethaboris, exeunt ad Dabereth, et in Japhiam elati:
+JOS 19:13	Indeque orientem versus ad Gethepher, Ittam et Casin producti, pertingunt ad Remmonem, Methoar et Neam:
+JOS 19:14	Atque a septentrionibus ad Nathonem circumducti, Jephthahelis valle finiuntur,
+JOS 19:15	In quibus sunt et Cateth, Nahalol, Semeron, Idala et Bethlehema, oppida duodecim cum suis pagis.
+JOS 19:16	Haec est Zabuloniorum generatim distributa possessio: haec oppida eorumque pagi.
+JOS 19:17	Issacharianis quarta sors accidit, ducta per cognationes,
+JOS 19:18	Quorum fines sunt Jezrael, Casaloth, Sunem,
+JOS 19:19	Hapharaim, Seon, Anaharath,
+JOS 19:20	Rabbith, Cesion, Abes,
+JOS 19:21	Rameth, Engannim, Enhadda et Bethpheses.
+JOS 19:22	Pertingunt autem ad Tabor, Sehesimam et Bethsemen, et in Jordanem desinunt, oppida sexdecim cum suis pagis.
+JOS 19:23	Haec est tribus Issacharianorum per cognationes distributa haereditas, oppida eorumque pagi.
+JOS 19:24	Quinta sors obvenit tribui Aserianorum in cognationes divisae,
+JOS 19:25	Quorum fines sunt Halcath, Chali, Beten, Axaph,
+JOS 19:26	Elmelech, Amaad, Messal: pertingunt ad Carmelum in occidentem, et ad Sihor Labanath.
+JOS 19:27	Inde versus ortum solis ad Bethdagonem reversi, pertinent ad Zabulonios, et ad vallem Jephthaelis in septentriones, in Bethemec, et Nehiel, et in Cabul exeunt ad sinistram,
+JOS 19:28	Et Ebron, Rohob, Hammon et Cana, ad Sidonem majorem:
+JOS 19:29	Reductique in Ramam usque ad Tyrum munitam urbem, reflectuntur, in Hosam, desinuntque fines in mare a sorte Axibae,
+JOS 19:30	Ammam, Aphec et Rohob complexi: oppida sunt viginti duo, praeter eorum pagos.
+JOS 19:31	Haec est Aserianorum tribus generatim ducta haereditas, oppida cum suis pagis.
+JOS 19:32	Nephthalensibus sexta sors evenit, ducta per cognationes,
+JOS 19:33	Quorum fines patent ab Heleph, ab Allone per Saanannim, Adami, Neceb et Jabnel ad Lecum: desinuntque in Jordanem.
+JOS 19:34	Tum in occidentem reversi ad Azanothabor, et inde perducti ad Hucuca, conjunguntur cum Zabuloniis a meridie, et Aserianis ab occidente, et Judaeis Jordane orientali.
+JOS 19:35	Oppida sunt munita Sedim, Ser, Hemath, Reccath, Cenereth,
+JOS 19:36	Adama, Harama, Hasor,
+JOS 19:37	Cedes, Hedrei, Enhasor,
+JOS 19:38	Jereon, Magdael, Horem, Bethanath et Bethsemes, oppida undeviginti cum suis pagis.
+JOS 19:39	Haec est tribus Nephthalensium generatim ducta possessio, oppida eorumque pagi.
+JOS 19:40	Daniae tribui septima sors contigit per cognationes,
+JOS 19:41	Quorum possessionis fines sunt Saraa, Estaol, Irsemes,
+JOS 19:42	Selebim, Ajalon, Jethalo,
+JOS 19:43	Elon, Thamnata, Accaron,
+JOS 19:44	Eltece, Gebbethon, Balaath,
+JOS 19:45	Jehud, Banebarac, Gethremmon,
+JOS 19:46	Mejercon, Raccon cum tractu in Joppae fronte posito,
+JOS 19:47	Egressi autem suis finibus Danii, Lesemam bello adorti sunt, captamque et ferro vastatam occupaverunt, atque incoluerunt, et Lesemam, Danem, a Danis sui conditoris nomine vocarunt.
+JOS 19:48	Haec est tribus Daniorum in cognationes distributa haereditas, oppida illa eorumque pagi.
+JOS 19:49	Quum autem jam terram in suos fines partiti essent Israelitae, Josuae Nunis filio possessionem in medio suarum ex Jovae praecepto dederunt,
+JOS 19:50	Scilicet Thamnathsaram, quod oppidum in monte Ephraimitico positum poposcit, idque aedificavit ac incoluit.
+JOS 19:51	Hae sunt possessiones, quas Eleazarus pontifex et Josua Nunis filius et familiarum principes Israelitarum tribubus sorte diviserunt apud Siluntem, coram Jova, pro oraculi tabernaculo.
+JOS 20:1	POst divisam terram Jova cum Josua ita loquutus est:
+JOS 20:2	Admone Israelitas, ut deligant oppida perfugii, de quibus vobiscum per Mosem loquutus sum,
+JOS 20:3	Vt eo perfugiant percussores, si quis hominem errore et imprudenter occiderit, quibus oppidis ad sanguinis vindices effugiendos utamini.
+JOS 20:4	Fugiet percussor in aliquod istorum oppidorum, et ad oppidi portam astans, apud ejus oppidi senatores causam suam dicet, et illi ei ad se in oppidum recepto locum dabunt, ubi apud ipsos habitet.
+JOS 20:5	Quod si sanguinis vindex eum persequetur, ne dedant ei, quoniam inscienter alterum occiderit, quem nullo antea prosequebatur odio.
+JOS 20:6	Maneat autem in eo oppido, donec causam in concilio dixerit, usque ad mortem pontificis, qui erit temporibus illis. Tunc reveniat domum in oppidum suum, ex quo aufugerat,
+JOS 20:7	Igitur ad eam rem consecrarunt Cedesam in Galilaea, in monte Nephthalensi, et Sichemam in monte Ephraimitico, et Cariatharbam, id est Hebronem in monte Judaeae.
+JOS 20:8	Trans Jordanem autem Hierichuntium ad orientem assignarunt Bosor in solitudine in plano ex tribu Rubenensi, et Ramotha in Galaaditide ex tribu Gadina, et Gaulonem in Basana ex tribu Manassensi.
+JOS 20:9	Haec sunt oppida omnibus et Israelitis et apud eos peregrinantibus destinata ad perfugium, si quis hominem per errorem occiderit, ne a vindice sanguinis indicta causa perimatur.
+JOS 21:1	PRincipes autem Leviticarum familiarum Eleazarum sacerdotem et Josuam Nunis filium et principes familiarum Israeliticarum tribuum convenerunt,
+JOS 21:2	Eisque apud Silontem in Chananaea demonstrarunt, Jovam per Mosem praecepisse, ut sibi darentur oppida ad habitandum cum suis pomoeriis, propter pecudes.
+JOS 21:3	Itaque Levitis dederunt Israelitae de suo patrimonio, ex Jovae mandato oppida quae jam dicentur, cum suis pomoeriis.
+JOS 21:4	Quumque sors Cahathinorum cognationibus contigisset, sortiti sunt Aharonis pontificis filii Levitae ex Judae, Simeonis et Benjaminis tribubus oppida tredecim.
+JOS 21:5	Reliqui Cahathini ex cognationibus tribuum Ephraimi, Danis et dimidiae Manassis oppida decem.
+JOS 21:6	Gersonii ex cognationibus tribuum Issacharis, Aseris, Nephthalis et dimidiae Manassis in Basana tredecim.
+JOS 21:7	Merarensium cognationes ex Rubenis, Gadi et Zabulonis tribubus duodecim.
+JOS 21:8	Haec igitur oppida cum suis pomoeriis sorte dederunt Israelitae Levitis, sicuti Jova per Mosem praeceperat.
+JOS 21:9	Et ex Judae quidem et Simeonis tribubus dederunt haec oppida, quae jam suis nominibus appellabuntur:
+JOS 21:10	Aharonis filiis, Cahathinorum gentilibus Levitis (his enim primo sors accidit)
+JOS 21:11	Dederunt Cariatharbam, ab Arba Enaqui patre denominatam, id est Hebronem, in monte Judaeae, et ejus circumquaque pomoeria.
+JOS 21:12	Agrum autem oppidanum et pagos, Calebo Jephonis filio dederunt in possessionem.
+JOS 21:13	Igitur Aharonis sacerdotis filiis oppidum dederunt ad percussorum perfugium, Hebronem cum suis pomoeriis,
+JOS 21:14	Lebnan, Jattir, Estemoan,
+JOS 21:15	Holonem, Dabir,
+JOS 21:16	Ain, Jotam et Bethsemen, cum suis quodque pomoeriis, oppida novem, ex his duabus tribubus.
+JOS 21:17	Ex Benjaminis autem tribu Gabaonem, Gabam,
+JOS 21:18	Anathotha et Almonem, oppida quatuor cum suis quodque pomoeriis.
+JOS 21:19	Summa oppidorum Aharonis filiorum sacerdotum efficitur tredecim una cum eorum pomoeriis.
+JOS 21:20	Reliquis Cahathinorum Levitarum cognationibus, qui ex Ephraimi tribu sunt oppida sortiti,
+JOS 21:21	Dederunt oppidum percussorum asylum, Sichemam in monte Ephraimitico,
+JOS 21:22	Gazer, Cibsaim et Bethoronem, oppida quatuor cum suis quodque pomoeriis.
+JOS 21:23	Ex Danis autem tribu Eltece, Gabathonem, Ajalonem et Gethremmonem, oppida quatuor cum suis quodque pomoeriis.
+JOS 21:24	Ex dimidia tribu Manassis, duo:
+JOS 21:25	Thanach et Gethremmonem cum suis pomoeriis,
+JOS 21:26	Summa oppidorum, quae reliquorum Cahathinorum cognationibus data sunt, est decem.
+JOS 21:27	Gersoniis autem Levitarum gentilibus ex dimidia tribu Manassis datum est oppidum perfugii Gaulon in Basana et Beestera, oppida duo cum suis pomoeriis.
+JOS 21:28	Ex Issachariana tribu Cesion, Dabereth, Jerimoth et Engannim: oppida quatuor cum suis quodque pomoeriis.
+JOS 21:29	Ex tribu Aseris, Messal, Abdon, Helcath et Rohob, oppida quatuor cum suis pomoeriis.
+JOS 21:30	Ex tribu Nephthalis oppidum perfugii Cedes in Galilaea,
+JOS 21:31	Hammothor et Carthan, oppida tria cum suis pomoeriis.
+JOS 21:32	Oppidorum Gersoniis cognationibus datorum summa est tredecim cum eorum pomoeriis.
+JOS 21:33	Reliquorum Levitarum, scilicet Merarensium cognationibus ex tribu Zabulonis,
+JOS 21:34	Jecanam, Chartha, Damna et Nahalol, oppida quatuor cum suis pomoeriis.
+JOS 21:35	Ex tribu Rubenis Bosor, Jasa, Cedemotha et Mephaat, oppida quatuor cum suis pomoeriis.
+JOS 21:36	Ex tribu Gadi oppidum perfugii Ramotha in Galaaditide, Mahanaim, Hesebon et Jaser, oppida omnino quatuor cum suis pomoeriis.
+JOS 21:37	Oppidorum quae Merarensium cognationibus (quae reliquae erant ex Levitarum familiis) sorte obtigerunt,
+JOS 21:38	Summa est duodecim. Levitarum oppida inter Israelitarum possessiones sita,
+JOS 21:39	Sunt omnino duodequinquaginta, eaque omnia suis undique circumdata pomoeriis.
+JOS 21:40	Atque ita Jova Israelitis omnem terram, quam se daturum esse majoribus eorum juraverat, occupandam dedit, atque incolendam,
+JOS 21:41	Eosque ita quietos undique reddidit, sicut eorum majoribus juraverat,
+JOS 21:42	Vt hostium nemo eos sustinuerit, quin omnes eis dederet, nulla prorsus omissa re eorum bonorum, quae Israelis domui promiserat, quin evenirent omnia.
+JOS 22:1	TVm Josua vocatis Rubenitis, Gadinis et dimidia tribu Manassis, cum eis ita loquutus est:
+JOS 22:2	Vos quidem omnia vobis a Jovae servo Mose praecepta exequuti, mihi per omnia dicto audientes fuistis,
+JOS 22:3	Neque ad hunc diem fratres vestros hoc tanto tempore deseruistis, Jovaeque Dei vestri mandatum curastis exequendum.
+JOS 22:4	Nunc postquam Jova Deus vester fratres vestros, quemadmodum eis promiserat, in requietem vindicavit, redite jam domum in terram vestrae possessionis, vobis a Jovae servo Mose trans Jordanem tributam.
+JOS 22:5	Caeterum etiam atque etiam curate, ut disciplinae legique vobis a Mose Jovae servo traditae pareatis, ut Jovam Deum vestrum amantes, hujus viis omnibus gradiamini, hujus praecepta conservetis, huic haereatis, hunc toto corde totoque animo colatis.
+JOS 22:6	Tum eos faustis ominibus prosequutus dimisit. Illi domum discesserunt.
+JOS 22:7	Dimidiam quoque tribum Manassis, cui Moses possessionem in Basana dederat (nam alteri dimidiae Josua cis Jordanem ad occidentem cum eorum fratribus dedit) domum dimisit Josua,
+JOS 22:8	Eisque bene precatus monuit, ut domum cum multis opibus, cum maximo pecorum argenti, auri, aeris, ferri, vestis numero reversi, hostium spolia cum suis fratribus partirentur.
+JOS 22:9	Igitur Rubenitae, Gadini, et dimidia tribus Manassis ab Israelitis Silunte, quae in Chananaea sita est, digressi, in Galaaditidem suae possessionis terram, quam a Mose possidendam ex Jovae mandato acceperant, reverti contenderunt.
+JOS 22:10	Atque ubi ad ripam Jordanis, quae est in Chananaea, pervenerunt, illic ingenti mole aram ad Jordanem construxerunt.
+JOS 22:11	Quod ut intellexerunt Israelitae, Rubenitas, Gadinos et Manassis tribum dimidiam construxisse aram in fronte Chananaeae, in ripa Jordanis exadversum Israelitis,
+JOS 22:12	Omni multitudine ad Siluntem convenerunt, ut adversus illos expeditionem facerent,
+JOS 22:13	Et ad eos in Galaaditidem Phineem Eleazari filium sacerdotem miserunt,
+JOS 22:14	Et cum eo decem principes suae quemque familiae: miliae, ex singulis Israeliticarum copiarum tribubus primarios:
+JOS 22:15	Qui ad eos in Galaaditidem profecti, cum eis loquuti sunt in hunc modum:
+JOS 22:16	Haec vobis dicit universa Jovana respublica. Quid tantum scelus contra Israelitarum Deum Jovam suscepistis, ut hodie ab eo deficientes, aram ad rebellionem contra eum excitaveritis?
+JOS 22:17	Parumne nobis erat Phegorium illud crimen, a quo nondum purificati sumus (tantum Jovana respublica vulnus accepit)
+JOS 22:18	Nisi vos hodie a Jova deficientes, eum vestra rebellione irritaretis ad saeviendum paulo post in universam Israelitarum rempublicam?
+JOS 22:19	Quod si vestrae possessionis immunda terra est, migrate in terram possessionis Jovae, in qua Jovae tabernaculum habetur, eamque inter nos possidete: neve Jovam neve nos irritate, dum vobis aram praeter aram Jovae Dei nostri extruitis.
+JOS 22:20	An non, quum Zarae filius Achan sacrilegio deliquisset, saevitum est in universam Israelitarum civitatem: neque solus ille sua culpa periit.
+JOS 22:21	At Rubenitae et Gadini et Manassis tribus dimidia copiarum Israeliticarum principibus responderunt in haec verba:
+JOS 22:22	Deum deorum Jovam, Deum deorum Jovam contestamur (et hoc sciant Israelitae) ut si per rebellionem et per scelus contra Jovam fecimus, ut aram nobis extrueremus ad deficiendum a Jova, et ad solida sacrificia, aut ad fertum, aut ad rem divinam in ea pro salute faciendam:
+JOS 22:23	Tum Jova ipse nobis non modo non subveniat, verum etiam poenas irroget,
+JOS 22:24	Quin hoc eo consilio atque ratione fecimus, ne quando posteri vestri negent posteris nostris quicquam esse rei cum Jova Israelitarum Deo,
+JOS 22:25	Qui quidem Rubenitas et Gadinos ab Israelitis interposito Jordane disterminaverit: itaque nihil eos habere juris cum Jova: atque ita eos a Jovae metu abstrahant.
+JOS 22:26	Hanc ob rem statuimus, aram nobis aedificandam esse, non ad solidum sacrificium, non ad sacrificium,
+JOS 22:27	Sed ut testis sit inter nos et vos, interque posteros nostros, ad Jovae cultum coram ipso procurandum, sive solida sacrificia, sive sacrificia, sive pro salute faciemus, ne quando nati vestri nostris objiciant, nihil eos habere commercii cum Jova.
+JOS 22:28	Id si nobis, aut aliquando posteris nostris objecerint, ut opponamus eis exemplar altaris Jovae a majoribus nostris non ad solidum sacrificium facti, non ad sacrificium, sed quo inter nos et vos testis esset.
+JOS 22:29	Absit a nobis ut hodie rebelles, a Jova deficientes, aram construamus ad solidum sacrificium, aut ad fertum, aut ad sacrificium, praeter aram Jovae Dei nostri, quae ante ejus tabernaculum sita est.
+JOS 22:30	His Rubenitarum, Gadinorum et Manassensium verbis auditis, delectati sunt Phinees sacerdos, et reipublicae primores, copiarumque Israeliticarum principes, qui una erant:
+JOS 22:31	Eisque Phinees ita respondit: Hodie videmus Jovam inter nos versari: postquam vos istud scelus in eum non commisistis, in quo Israelitas ab ejus manu liberastis.
+JOS 22:32	Tum redierunt Phinees Eleazari filius sacerdos et primates illi a Rubenitis et Gadinis, ex Galaaditide in Chananaeam ad Israelitas; eisque negotium renunciarunt.
+JOS 22:33	Qua re delectati Israelitae, Deo gratias egerunt, neque statuerunt expeditionem in illos facere ad vastandam terram, quam Rubenitae et Gadini incolebant.
+JOS 22:34	Vocarunt autem Rubenitae et Gadini aram Ed, quod ea testis esset inter eos, Jovam esse Deum.
+JOS 23:1	LOngo tempore postquam Jova Israelitas ab omnibus undique hostibus quietos reddidit, Josua jam aetate ad senectutem provecta,
+JOS 23:2	Omnes Israelitas senatores, et principes, et judices, et magistratus convocavit, et apud eos ita verba fecit: Ego quidem consenui, et aetate processi,
+JOS 23:3	Et vos videtis quae facinora Jova Deus vester adversus has nationes vestra causa fecerit. Nam Jova Deus vester is est, qui pro vobis pugnavit.
+JOS 23:4	Attendite: Ego vobis per tribus sortitus sum haereditatem tam reliquarum adhuc harum nationum, quam omnium a me eversarum, a Jordane ad mare occiduum.
+JOS 23:5	Caeterum ipse Jova Deus vester eas vobis fugavit exterminavitque, et vos earum terram occupastis, sicut ipse vobis promiserat.
+JOS 23:6	Igitur pro viribus etiam atque etiam curate, ut omnia in legis Mosaicae libro descripta sic exequamini, ut ab eis nec ad dextram nec ad sinistram deflectatis:
+JOS 23:7	Nec cum istis reliquis apud vos nationibus versantes, deorum earum nomen usurpetis, eosve juretis, colatis, adoretis,
+JOS 23:8	Sed Jovae Deo vestro adhaereatis:
+JOS 23:9	Quod quum hactenus feceritis, ipse vobis magnas potentesque nationes sic expulit, ut hactenus nemo contra vos stare potuerit,
+JOS 23:10	Singulis vestrum millenos persequentibus: utpote Jova Deo vestro pro vobis, ut promiserat, pugnante,
+JOS 23:11	Quamobrem curate diligenter, si salvi esse vultis, ut Jovam Deum vestrum ametis.
+JOS 23:12	Nam si mutati cum reliquis his nationibus apud vos relictis cohaeseritis, cumque eis connubia miscueritis, et mutuam necessitudinem habueritis,
+JOS 23:13	Scitote Jovam Deum vestrum non jam vobis istas omnes nationes expulsurum esse, sed eas vobis fore tanquam decipulam quandam, et obicem, et laterum stimulum, et ad oculos spinas, eousque, ut auferamini ex hac tam bona terra, vobis a Jova Deo vestro data.
+JOS 23:14	Equidem jamjam eo discedo, quo solet omne genus humanum: vos haec toto animo attendite, et memoriae penitus infigite:
+JOS 23:15	Videlicet quemadmodum omnia bona, quae Jova Deus vester sese in vos collaturum esse promiserat, ita vobis evenerunt, ut nullum prorsus omissum sit: sic futurum esse ut idem vobis tot res adversas importet, ut vos ex hac tam bona terra, vobis a se data, perditos auferat,
+JOS 23:16	Si violato Jovae Dei vestri vobis mandato foedere, deos alienos sequuti adoraveritis: utque vobis irascente Jova, celeriter ex tam bona terra, vobis ab eo data, pereatis.
+JOS 24:1	IGitur omnibus Israelitarum tribubus Sichemam congregatis, evocavit Josua Israelitas senatores, et principes, et judices, et magistratus, iisque coram Deo astantibus, ad universum populum hanc orationem habuit:
+JOS 24:2	Sic dicit Jova Deus Israelitarum: Trans flumen olim incoluerunt majores vestri, Thara, Abrahami Nachorisque pater, colueruntque deos alienos.
+JOS 24:3	Sed ego illinc patrem vestrum Abrahamum flumen traduxi, et per omnem Chananaeorum terram duxi, eumque numerosa progenie donavi, et ei Isaacum dedi.
+JOS 24:4	Isaaco autem Jacobum et Esaum. Esao Seir montem occupandum assignavi. Jacobus ejusque filii descenderunt in Aegyptum.
+JOS 24:5	Inde ego vos postea, misso Mose et Aharone, quum insignes illas Aegyptiis clades intulissem, eduxi.
+JOS 24:6	Quumque a me educti ex Aegypto, ad mare venissent majores vestri, et Aegyptiorum quadrigariis equitibusque eos ad mare rubrum persequentibus, Jovam invocarent,
+JOS 24:7	Ego inter vos et Aegyptios interjecta caligine, illos immisso mari obrui, spectantibus oculis vestris mea in Aegyptios facinora.
+JOS 24:8	Deinde quum diu in solitudine fuissetis, adduxi vos in terram Amorraeorum transjordaninorum, eosque vobiscum armis dimicantes, vobis dedidi: eisque vestra causa deletis, eorum terram vobis tenendam dedi.
+JOS 24:9	Extitit etiam Balacus Sephoris filius, Moabitarum rex, qui Israelitas bello lacesseret: qui quum Balaamum Beoris filium ad vos devovendos accersivisset,
+JOS 24:10	Ego non solum Balaamum audire nolui, sed vos ab eo ita liberavi, ut etiam vos faustis ominibus prosequeretur.
+JOS 24:11	Deinde quum trajecto Jordane pervenissetis ad Hierichuntem, ego vobis bello repugnantes Hierichuntios, Amorraeos, Pherezaeos, Chananaeos, Hettaeos, Gergesaeos et Jebusaeos dedidi,
+JOS 24:12	Praemissisque crabronibus, duos Amorraeos reges vobis, nullo vestro nec ense nec arcu fugavi:
+JOS 24:13	Vobisque et terram non vestro labore cultam, et oppida non a vobis extructa, habitanda dedi, effecique ut vineis et olivetis, quae non consevistis, vescamini.
+JOS 24:14	Quamobrem Jovam metuite, eique sincere et vere servientes, cultos a majoribus vestris trans flumen et in Aegypto deos tollite, Jovamque colite.
+JOS 24:15	Quod si vobis Jovam colere non placet, deligite vobis hodie quos sitis culturi deos: eosne quos majores vestri trans flumen coluerunt, an deos Amorraeorum, quorum vos terram incolitis. Nam ego quidem domusque mea Jovae serviemus.
+JOS 24:16	Tum populus in hanc sententiam respondit: Absit ut nos Jova relicto diis serviamus alienis.
+JOS 24:17	Nam Jova Deus noster is est, qui nos majoresque nostros ex domicilio servitutis Aegyptiae eripuit: idem fecit in oculis nostris ingentia illa miracula, nosque in omni nostro itinere, et inter omnes, per quas iter fecimus, nationes conservavit.
+JOS 24:18	Jova nobis omnes populos, Amorraeosque montanos exterminavit: et nos Jovam, quippe Deum nostrum, colemus.
+JOS 24:19	At Josua: Non poteritis servire Jovae. Etenim est Deus sanctus, Deus obtrectator: non feret vestra peccata et delicta.
+JOS 24:20	Quod si Jova relicto deos peregrinos coletis, alienabitur a vobis: et quibus benefecit, eosdem vos malis conficiet.
+JOS 24:21	At populus: Imo Jovae serviemus, inquiunt.
+JOS 24:22	Et Josua: Ergo hodie testamini, vos Jovam vobis deligere ad colendum? et illi: Testamur.
+JOS 24:23	Ergo sublatis istis, qui sunt apud vos, diis externis, animos vestros ad Israelitarum Deum Jovam appellite.
+JOS 24:24	Atque illi: Jovae Deo nostro serviemus, et dicto audientes erimus.
+JOS 24:25	Igitur Josua foedus eo die cum populo feriit, eisque instituta atque jura Sichemae imposuit:
+JOS 24:26	Quumque ea verba libro divinae legis inscripsisset, saxum ingens ibidem sub quercu, apud Jovae sacrarium sita, erexit:
+JOS 24:27	Et ecce saxum hoc (inquit ad universum populum) nobis testis erit (etenim audivit omnia quae Jova nobiscum loquutus est) testis erit, inquam, adversum vos, ne datam Deo vestro fidem fallatis.
+JOS 24:28	Deinde eos ad suum quemque patrimonium dimisit.
+JOS 24:29	His ita gestis mortuus est Josua Nunis filius, Jovae servus, annos natus decem supra centum,
+JOS 24:30	Et sepultus in finibus sui patrimonii, Thannathserae, in monte Ephraimitico sitae ad septentrionem Gaassi montis.
+JOS 24:31	Coluerunt autem Jovam Israelitae toto tempore Josuae, et senum qui post Josuam produxere vitam, quique tot illa Jovae erga Israelitas facinora viderant.
+JOS 24:32	Josephi autem ossa ab Israelitis ex Aegypto deportata sepelierunt Sichemae, in agri fundo, quem Jacobus a filiis Hemoris patris Sichemi centum quessitis emerat, quique Josephaeis hereditate cesserat.
+JOS 24:33	Eleazarus quoque Aharonis filius mortuus est, et sepultus in colle Phineis filii sui, qui fuerat ei datus in monte Ephraimitico.

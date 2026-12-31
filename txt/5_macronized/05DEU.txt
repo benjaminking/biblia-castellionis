@@ -1,0 +1,965 @@
+DEU 1:1	Ōrātiō quam habuit Mōsēs ad ūniversōs Isrāēlītās cis Iordānem, in quādam sōlitūdinis plānitiē, ē regiōne maris Rubrī, inter Pharanem et Thophel ac Labanem Hasērōthaque et Dizahabum.
+DEU 1:2	Est autem ūndecim diērum iter ab Hōrēbō per Sēirem montem ad Cadēsbarnēam.
+DEU 1:3	Igitur annō quadrāgēsimō, diē prīmō mēnsis ūndecimī, ēlocūtus est Mōsēs Isrāēlītīs omnia quae eī Iova ad eōs mandāverat,
+DEU 1:4	post caesum ab eō Sēhōnem Amorraeōrum rēgem, quī Hesebōnem incolēbat, et Ōgum Basanae rēgem, quī Astarōthīs in Edrei habitābat.
+DEU 1:5	Cis Iordānem, inquam, in fīnibus Mōabītārum ingressus est Mōsēs lēgem hanc explānāre huiusmodī verbīs:
+DEU 1:6	“Iova Deus noster admonuit nōs in Hōrēbō iam satis nōs in eō monte mānsisse,
+DEU 1:7	iussitque ut reverterēmur et contenderēmus in montem Amorraeōrum et omnia fīnitima loca tum campestria, tum montāna, tum convallium, tum merīdiāna, tum maritima, vidēlicet in Chananaeam et Libanum, usque ad Euphrātem magnum fluvium.
+DEU 1:8	Sēsē enim nōbīs illōs fīnēs concēdere; itaque invāderēmus possessiōnem terrae quam ipse maiōribus nostrīs Ābrahamō, Isaacō et Iacōbō iūrāsset sē et ipsīs et ipsōrum esse posterīs datūrum.
+DEU 1:9	“Per id tempus autem prōposuī vōbīs mē sōlum nōn posse regere vōs,
+DEU 1:10	quī ita essētis ā Iovā Deō vestrō auctī ut iam caelestium stēllārum multitūdinem aequārētis.
+DEU 1:11	Optāre quidem ut Iova Deus vester patrius vōs etiam mīllecuplō augēret et suō favōre prōsequerētur, quemadmodum prōmīsisset;
+DEU 1:12	mē certē sōlum negōtia, onera, lītēs vestrās ferre quī posse?
+DEU 1:13	Itaque petere ut virōs vestrārum tribuum sapientissimōs, prūdentissimōs perītissimōsque darētis, quōs ego vōbīs praefectōs cōnstituerem.
+DEU 1:14	“Cumque vōs respondissētis ita vōbīs fierī placēre,
+DEU 1:15	dēlēgī vestrārum tribuum prīncipēs, virōs sapientēs et perītōs, quōs vōbīs praefectōs statuī mīllēnāriōs, centēnāriōs, quīnquāgēnāriōs et dēnāriōs, tum etiam tribuum vestrārum tribūnōs;
+DEU 1:16	praecēpīque eō tempore iūdicibus vestrīs ut cognātōrum suōrum contrōversiās audīrent et iūstē dē causīs vel cīvium inter ipsōs vel cum peregrīnīs iūdicārent,
+DEU 1:17	nēve in iūdiciīs ūllam persōnārum ratiōnem habērent, sed tenuēs iuxtā ac potentēs audīrent neque quemquam formīdārent; nam iūdicium Deī esse. Causās autem difficiliōrēs quam prō sē ad mē referrent audiendās.
+DEU 1:18	Tum quoque vōbīs omnia praecēpī quae essent vōbīs facienda.
+DEU 1:19	“Ab Hōrēbō autem profectī peragrāvimus omnem vāstam illam et horribilem, quam vīdistis, sōlitūdinem versus Amorraeum montem, sīcut nōbīs Iova Deus noster praecēperat, et in Cadēsbarnēam pervēnimus.
+DEU 1:20	Tum ego vōbīs dēmōnstrāvī pervēnisse vōs ad montem Amorraeum, quem nōbīs Iova Deus noster daret,
+DEU 1:21	ostendīque Iovam Deum vestrum vōbīs addīcere terram illam; proinde nē dubitārētis nēve formīdārētis eius possessiōnem invādere, vōbīs ā Iovā Deō vestrō patriō prōmissam.
+DEU 1:22	“At vōs ūniversī mē convēnistis mēcumque ēgistis dē praemittendīs quī regiōnem vōbīs explōrārent vōsque certiōrēs facerent dē viā quam essētis ingressūrī et dē oppidīs quae essētis aggressūrī.
+DEU 1:23	“Quae rēs cum mihi placuisset, dēlēgī duodecim ex vōbīs, singulōs ex singulīs tribubus.
+DEU 1:24	Quī in montāna ascendere contendērunt; quī usque ad fluvium Escōlem profectī, regiōne explōrātā,
+DEU 1:25	sēcum sūmpsērunt dē frūctibus illīus terrae et ad nōs reversī nōbīs retulērunt bonam esse terram illam, quam nōbīs daret Iova Deus noster.
+DEU 1:26	“Sed vōs nōlentēs ascendere, Iovam Deum vestrum irrītāstis.
+DEU 1:27	Et in tabernāculīs vulgō obloquentēs dictitābātis Iovam vestrī odiō vōs ēdūxisse ex Aegyptō, ut Amorraeīs ēvertendōs addīceret.
+DEU 1:28	Nunc nescīre quō vōs verterētis; ipsōs cōnsanguineōs vestrōs vōbīs animōs frēgisse, quī retulissent gentem illam vōbīs esse et maiōrem et potentiōrem, urbēs maximās et ad caelum mūnītās; sēsē etiam illīc vīdisse Enaquīnōs.
+DEU 1:29	“Ego vōs cohortābar nē terrērēminī aut eōs pertimēscerētis:
+DEU 1:30	Iovam Deum vestrum, quī vōs antecēderet, prō vōbīs pugnātūrum, quemadmodum vōbīs in Aegyptō fēcisset in oculīs vestrīs,
+DEU 1:31	tum etiam in sōlitūdine, ubi vidērētis vōs ab eō sīc portātōs esse ut ā patre fīlium, tōtō eō itinere quod fēcissētis, dōnec ad locum illum ventum fuisset.
+DEU 1:32	“Sed vōs eā in rē fidem Iovae Deō vestrō nōn habuistis,
+DEU 1:33	quī vōbīs viam (ut locum statiōnibus vestrīs explōrāret) praeībat, noctū in igne, ut viam per quam graderēminī vidērētis, interdiū autem in nūbe.
+DEU 1:34	“Itaque Iova, audītā verbōrum istōrum vōce, īrātus iūrāvit
+DEU 1:35	nēminem ex tam prāvō hominum genere vīsūrum esse bonam illam terram quam maiōribus vestrīs datūrum sē iūrāvisset, exceptō Calebō Iephonis fīliō.
+DEU 1:36	Eum enim vīsūrum, sēque tum eī tum eius nātīs eam terram concessūrum quam peragrāverat, quoniam Iovae suum officium praestitisset.
+DEU 1:37	“Quīn etiam contrā mē propter vōs īrātus Iova negāvit mē eō esse ventūrum:
+DEU 1:38	‘Iosua,’ inquit, ‘Nunis fīlius, quī tibi ministrat, illō veniet; hunc tū cōnfirmā, hic in illīus terrae possessiōnem immittet Isrāēlītās.
+DEU 1:39	Vestrī quoque parvulī, quōs vōs dīxistis praedae futūrōs, et līberī, quī nesciunt hodiē quid bonum sit aut malum, iī eō pervenient; iīs ego terram illam possidendam trādam.
+DEU 1:40	Vōs autem revertiminī in sōlitūdinem, mare Rubrum versus.’
+DEU 1:41	“Tum vōs vestrum contrā Iovam peccātum cōnfessī mihi respondistis: ascēnsūrōs esse vōs et bellum gestūrōs, sīcut vōbīs Iova Deus vester praecēpisset.
+DEU 1:42	Itaque armīs accīnctī contendistis in montem ascendere.
+DEU 1:43	“Monuerat autem mē Iova ut vōs ab eā expedītiōne dehortārer,
+DEU 1:44	nē, cum ipse vōbīs praesēns nōn adesset, ab hostibus vincerēminī.
+DEU 1:45	“Quod cum ego vōbīs retulissem, nōn obtemperāstis, contemptīsque Iovae monitīs montem īnsolenter cōnscendistis.
+DEU 1:46	Ergō occurrit vōbīs illīus montis incola Amorraeus vōsque, ut solent apēs, persecūtus concīdit usque ā Sēire ad Hormam.
+DEU 1:47	Itaque reversī flēvistis apud Iovam, sed ille vōs nōn exaudīvit neque vōbīs aurēs praebuit.
+DEU 2:1	“Cumque multō maximam vestrae morae partem fuissētis apud Cadem, reversī contendimus in sōlitūdinem mare Rubrum versus, sīcut mihi Iova mandāverat, montemque Sēirem multīs diēbus circumīvimus.
+DEU 2:2	“Tum Iova mē monuit ut, quoniam satis iam montem illum circumīvissēmus, converterēmus nōs ad aquilōnem,
+DEU 2:3	mihique mandāvit vōbīs praeciperem ut, cum iter habērētis per fīnēs frātrum vestrōrum Ēsaō nātōrum, Sēiris incolārum,
+DEU 2:4	et illī vōs metuerent, dīligenter cavērētis nē eōs īnfestārētis;
+DEU 2:5	sēsē enim vōbīs dē illōrum terrā nē vestīgium quidem esse pedis datūrum, quippe cum Sēirem montem possidendum Ēsaō dedisset.
+DEU 2:6	Proinde cibāria ab eīs argentō emerētis ad vīctum etiamque aquam ad pōtum.
+DEU 2:7	Etenim Iovam Deum vestrum vōbīs in omnibus vestrīs factīs favēre, quī vestrum iter cūrāvisset in vāstā illā sōlitūdine per illōs quadrāgintā annōs vōbīsque ita adfuisset ut nūllā rē indiguerītis.
+DEU 2:8	“Itaque dēfleximus ā frātribus nostrīs Ēsaō prōgnātīs, Sēiris incolīs, ā viā campestrī, ab Elathō et ab Asiōngabre, et iter convertimus ad sōlitūdinem Mōabītārum.
+DEU 2:9	“Tum mihi Iova vetuit nē Mōabītās īnfestārēmus aut oppugnārēmus; sēsē enim nōbīs dē eōrum terrā possessiōnem nōn esse datūrum, ut quī Lōtī posterīs Ar possidendum concessisset.
+DEU 2:10	“Emēs anteā illīc habitāsse, populum tum magnitūdine, tum multitūdine, tum potentiā Enaquīnīs parem.
+DEU 2:11	Ipsōs quoque habērī solitōs inter gigantēs, sīcut Enaquīnōs, atque ā Mōabītīs Emēs vocārī.
+DEU 2:12	In Sēire autem habitāsse ōlim Horiōs, sed Ēsaīnōs, illīs exāctīs atque dēlētīs, eōrum fīnēs occupāsse, sīcut factūrī essent Isrāēlītae in terram suae possessiōnis sibi ā Iovā concessam.
+DEU 2:13	“Quāpropter fluvium Zaredum trāicerēmus. Ergō trāiēcimus.
+DEU 2:14	“Tempus autem quō in itinere fuimus ā Cadēsbarnēā, dōnec Zaredum trāiēcimus, fuit annōrum octō et trīgintā, dōnec absūmptum est tōtum genus eōrum quī in castrīs erant ad bellum idōneī, sīcut eīs iūrāverat Iova;
+DEU 2:15	cuius etiam manū in castrīs ad interneciōnem oppressī fuērunt.
+DEU 2:16	“Igitur cōnfectīs et mortuīs omnibus quī in populō erant ad bellum aptī, allocūtus est mē Iova:
+DEU 2:17	‘Trānsitūrus es,’ inquit, ‘hodiē Mōabītārum terminum, vidēlicet Ar, et propius ad Ammōnītās accessūrus.
+DEU 2:18	“‘Nē eōs īnfestātō aut lacessitō;
+DEU 2:19	neque enim sum vōbīs datūrus dē terrā Ammōnītārum possessiōnem, quam Lōtī posterīs dederim possidendam.
+DEU 2:20	“‘Ea quidem etiam gigantum terra habētur, in eāque habitārunt ōlim gigantēs, ab Ammōnītīs Zamzumēs appellātī,
+DEU 2:21	populus magnitūdine, multitūdine potentiāque cum Enaquīnīs cōnferendus;
+DEU 2:22	sed eīs Iovae praesidiō dēlētīs atque exāctīs, Ammōnītae in eōrum sēdibus cōnsēdērunt, quemadmodum īdem Iova fēcit Ēsaīnīs, Sēiris incolīs, propter quōs Horiōs ēvertit, quōrum illī fīnēs occupātōs tenent ad hunc diem.
+DEU 2:23	“‘Aviōs quoque in Hazērīs usque ad Gāzam habitantēs, Cappadocēs ex Cappadociā profectī ēvertērunt et in eōrum fīnibus cōnsēdērunt.
+DEU 2:24	“‘Agite, proficīsciminī et Arnōnem fluvium trānsīte. Ēn ego vōbīs in manum trādō Sēhōnem rēgem Hesebōnium Amorraeum eiusque terram.
+DEU 2:25	Incipe iam eius invādere possessiōnem et illī bellum īnferre. Ego hodiē incipiam tantum tuī terrōrem et metum omnibus, quae sub omnī caelō sunt, gentibus incutere ut ad tuī nōminis audītum perhorrēscant atque percellantur.’
+DEU 2:26	“Mīsī igitur lēgātōs ex Cedēmōthīs sōlitūdine ad Sēhōnem rēgem Hesebōnium dē pāce,
+DEU 2:27	quī peterent nōbīs ut licēret rēctā per illīus fīnēs iter facere, nusquam dēflexūrīs;
+DEU 2:28	tantum nōbīs prō pecūniā et cibāria ad vīctum et aquam ad pōtiōnem daret, ut ita pedibus iter facerēmus,
+DEU 2:29	sīcut fēcissent nōbīs et Sēiris Ēsaīnī et Aris Mōabītae incolae, dōnec trānsmissō Iordāne pervēnissēmus in terram nōbīs ā Deō nostrō Iovā dēstinātam.
+DEU 2:30	Sed nōluit Sēhōn rēx Hesebōnius nōbīs per suōs fīnēs iter dare, Iovā scīlicet Deō vestrō illīus animum atque cor dūrante atque obstinante, ut eum vōbīs in manum daret, quemadmodum ēvēnit.
+DEU 2:31	“Tum mihi Iova ostendit sē mihi iamiam superandum dare Sēhōnem rēgem ūnā cum suīs fīnibus; quōcircā audērem iam illīus terrae possessiōnem invādere.
+DEU 2:32	“Igitur cum Sēhōn ūnā cum suīs omnibus cōpiīs ēgressus esset ad proelium nōbīscum in Iasā committendum,
+DEU 2:33	eum nōbīs Iova Deus noster ita dēbellāvit ut et ipsum et eius fīliōs omnemque populum occīderīmus
+DEU 2:34	et eius oppida omnia eōdem tempore cēperīmus omnēsque oppidānōs et mulierēs et impūberēs ad ūnum interfēcerīmus.
+DEU 2:35	Tantum pecora nōbīs et captōrum oppidōrum praedam dīripuimus.
+DEU 2:36	Ab Aroēre quidem, quod situm erat ad rīpam fluviī Arnōnis, et oppidō quod erat in fluviō, ad Galaadum usque, nūllum fuit oppidum quod nōbīs restiterit, omnia nōbīs superante Iovā Deō nostrō.
+DEU 2:37	Tantum ad Ammōnītārum fīnēs nōn accessistis, quantum est fluviī Iabbocī et montānōrum oppidōrum omniumque quibus nōbīs Iova Deus noster interdīxerat.
+DEU 3:1	“Inde cum iter in Basanam convertissēmus, ēgressus ad proelium nōbīs occurrit Basanae rēx Ōgus cum suīs omnibus cōpiīs in Edrei.
+DEU 3:2	Tum mē Iova admonuit nē illum timērēmus; nam sē nōbīs et eum et omnēs eius hominēs atque terram dēdere, nōsque eō ūsūrōs esse, quōmodo Amorraeō rēge Sēhōne, Hesebōnis incolā, ūsī essēmus.
+DEU 3:3	“Itaque subēgit nōbīs Iova Deus noster etiam Basanae rēgem Ōgum omnēsque eius hominēs, quōs nōs ad ūnum occīdimus.
+DEU 3:4	Eōdemque tempore omnia eius oppida cēpimus, neque ūllum fuit ex sexāgintā (tot enim erant oppida tōtīus Argobiae tractūs, quod rēgnum erat Ōgī in Basanā) quod nōn expugnāverīmus.
+DEU 3:5	Et erant omnia illa oppida moenibus altissimīs portīsque et repāgulīs mūnīta, praeter ingentem numerum pāgōrum nōn mūrātōrum.
+DEU 3:6	Eōs nōs, sīcut Sēhōnem rēgem Hesebōnium, ēvertimus et oppida omnia, virōs, mulierēs, impūberēs ā stirpe excīdimus.
+DEU 3:7	Pecora autem omnia praedamque oppidōrum nōbīs dīripuimus,
+DEU 3:8	et ita eō tempore ā duōbus Amorraeōrum rēgibus terram abstulimus Cisiordānīnam, ā fluviō Arnōne ad montem Hermōnem,
+DEU 3:9	quem Sīdōniī Sariōnem, Amorraeī Sanir appellant.
+DEU 3:10	Atque omnia quidem campestria oppida tōtaque Galaadītis et Basana, ad Salecham et Edreim, oppida erant in Basanā rēgnantis Ōgī.
+DEU 3:11	“Sōlus enim supererat ex gigantum reliquiīs; cuius etiam cubīle, idque ferreum, adhūc est Rabbathae Ammōnītārum, longitūdine novem cubitōrum, lātitūdine quattuor, et quidem virīlium.
+DEU 3:12	“Illam nōs terram eō tempore occupāvimus usque ab Aroēre, quod apud fluvium Arnōnem situm est, dīmidiumque montis Galaadī et eius oppida Rūbēnītīs Gadīnīsque concessī.
+DEU 3:13	Reliquam autem Galaadītis partem tōtumque Basanēnse Ōgī rēgnum dīmidiae tribuī Manassēnsī dedī,
+DEU 3:14	tōtam scīlicet Argobiam cum omnī Basanā, quae Gigantum terra dicta est.
+DEU 3:15	Iair quidem Manassēnsis cēpit omnem Argobiae tractum usque ad cōnfīnium Gessūris et Maachatis, quae ā suō nōmine Basanhavōtha Iairī vocāvit, quod nōmen etiamnum manet.
+DEU 3:16	Machirī autem dedī Galaadum.
+DEU 3:17	Rūbēnītīs vērō et Gadīnīs ā Galaadō ad fluvium Arnōnem, quod est inter fluvium et cōnfīnium, et ad Iabbocum fluvium, positum in Ammōnītārum cōnfīniō,
+DEU 3:18	plānitiem etiam Iordānemque et cōnfīnium ā Cenerethō ad plānum lacum, id est lacum salsum, subter quā sē Phasga porrigit ad orientem.
+DEU 3:19	“Tum ego vōbīs dēmōnstrāvī Iovam Deum vestrum vōbīs terrae eius possessiōnem dedisse, praecēpīque ut armātī, quīcumque ad arma essētis idōneī, frātrēs vestrōs Isrāēlītās praecēderētis,
+DEU 3:20	tantum fēminīs vestrīs parvulīsque et pecore (quod multum vōs habēre sciēbam) remanentibus in oppidīs vestrīs, quae ego vōbīs concesseram,
+DEU 3:21	dōnec vestrī quoque frātrēs requiētem ā Iovā, ut et vōs, cōnsecūtī pervēnissent ad illīus terrae possessiōnem quam eīs Iova Deus vester trāns Iordānem datūrus esset;
+DEU 3:22	tum dēmum vōs suam quemque ad possessiōnem ā mē tribūtam esse reversūrōs.
+DEU 3:23	“Iosuae quoque eō tempore praecipiēns ostendī, quae ipse suīs oculīs vīdisset Iovam Deum vestrum fēcisse in duōs illōs rēgēs, eadem omnīnō factūrum esse in omnia rēgna ad quae trānsitūrī essētis;
+DEU 3:24	proinde nē illōs timērētis. Ipsum enim Deum vestrum Iovam prō vōbīs esse pugnātūrum.
+DEU 3:25	“Tunc etiam Iovam Dominum ōrāvī ut (postquam mihi tantae suae maiestātis tamque valentis manūs specimen ēdidisset, ut nūllus esset neque in caelō neque in terrā deus quī tantae fortitūdinis ēderet facinora)
+DEU 3:26	hanc mihi suō veniam daret, ut trāicerem vidēremque fēlīcem illam terram Trānsiordānīnam, fēlīcem illum montem Libanum.
+DEU 3:27	“Sed succēnsēns mihi Iova propter vōs nōn modo mē nōn exaudīvit, sed etiam vetuit mē sibi amplius dē eā rē verbum facere; satis enim mihi esse.
+DEU 3:28	Vērum ascenderem in iugum Phasgae, conversīsque oculīs ad occidentem, ad septentriōnēs, ad merīdiem et ad orientem, meīs speculārer oculīs; neque enim trānsitūrum esse Iordānem illum.
+DEU 3:29	Cēterum Iosuam īnstruerem, stabilīrem atque cōnfirmārem; hunc enim ducem futūrum esse huic populō eīque dīvīsūrum terram illam quam ego spectātūrus essem.
+DEU 3:30	Sumus autem commorātī in valle ē regiōne domūs Phegōris.
+DEU 4:1	“Et nunc, Isrāēlītae, audīte īnstitūta et iūra quae ego vōs ad ea obeunda doceō, ut vīvātis et in possessiōnem veniātis illīus terrae quam maiōrum vestrōrum Deus Iova vōbīs largītur.
+DEU 4:2	Nē quid additōte ad id quod ego vōbīs praecipiō nēve quidquam dē eō dētrahitōte, ut praecepta cōnservētis Iovae Deī vestrī, dē quibus ego vōbīs praecipiō.
+DEU 4:3	“Vident oculī vestrī quid fēcerit Iova in Baalphegōrem; nam quīcumque Baalphegōrem secūtī sunt, eōs dē mediō vestrum sustulit Iova Deus vester, cum vōs quī Iovae Deō vestrō adhaesistis omnēs hodiē vīvātis.
+DEU 4:4	“Scītōte mē docēre vōs īnstitūta et iūra, quōmodo mihi Iova Deus meus praecēpit, ut hīs pāreātis in terrā in quam ītis ad eam possidendam.
+DEU 4:5	Date operam ut haec faciātis.
+DEU 4:6	Nam in hōc sita est vestrae apud cēterās nātiōnēs sapientiae et prūdentiae exīstimātiō, ut audītīs omnibus hīsce īnstitūtīs fateantur hanc tantam gentem sapientem profectō et prūdentem esse.
+DEU 4:7	Nam quae tanta gēns est ad quam diī accēdant, ut Iova Deus noster, quotiēs eum invocāmus?
+DEU 4:8	Aut quae tanta gēns est quae tam iūsta īnstitūta et iūra habeat quam est haec tōta lēx, quam ego vōbīs hodiē prōpōnō?
+DEU 4:9	“Vērumtamen cavēte et animum etiam atque etiam advertite nē ea oblīvīscāminī quae vestrīs ipsīs oculīs vīdistis, nēve ea dē animīs vestrīs per omnem vītam dēpōnātis, sed dē eīs et fīliōs et nepōtēs vestrōs doceātis,
+DEU 4:10	vidēlicet quō diē ante Iovam Deum vestrum stetistis in Hōrēbō, cum mihi mandāsset Iova ut ad sē populum convocārem, quō sua dicta apud eōs prōnūntiāret, quae discerent, ut et ipsī eum, quamdiū in terrīs vīverent, metuerent et suōs nātōs docērent.
+DEU 4:11	Accessistis igitur et sub monte stetistis, cum quidem mōns tenebrīs, nūbe, cālīgine obductus, ad medium usque caelum ignī ārdēret;
+DEU 4:12	vōsque Iova dē mediō igne allocūtus est, vōbīs verbōrum quidem vōcem audientibus, sed nūllīus reī speciem videntibus praeter vōcem.
+DEU 4:13	Ibi vōbīs dēclārāvit foedus suum, idque ut servārētis praecēpit, vidēlicet decem dicta, quae duābus lapideīs tabulīs īnscrīpsit.
+DEU 4:14	Et mihi praecēpit Iova eō tempore ut vōs īnstitūta iūraque docērem quae obīrētis in terrā cuius in possessiōnem essētis migrātūrī.
+DEU 4:15	“Cavendum autem vōbīs est dīligenter, sī vestram salūtem amātis, nē, cum nūllīus reī speciem vīderītis quō diē vōs Iova Deus vester in Hōrēbō allocūtus est dē mediō igne,
+DEU 4:16	in tantam perversitātem veniātis ut ūllīus omnīnō figūrātae reī simulācrum faciātis,
+DEU 4:17	sīve maris similitūdine sīve fēminae, sīve ūllīus terrestris animantis, sīve ūllīus ālātae volucris quae per āerem volet,
+DEU 4:18	sīve ūllīus quod in terrā serpat, sīve ūllīus piscis quī sit in aquā sub terrā.
+DEU 4:19	Nēve, cum sublātīs in caelum oculīs vidēbitis sōlem, lūnam, stēllās, omnēs dēnique caelī cōpiās, impellāminī ad ea adōranda atque colenda, quae Iova Deus vester omnibus, quī sub omnī caelō sunt, populīs impertīvit;
+DEU 4:20	quī īdem vōs ex ferreā Aegyptī fornāce ēripuit, ut eī essētis pecūliāris populus, sīcutī rēs indicat.
+DEU 4:21	“Quīn etiam mihi vestrā causā īrātus iūrāvit mē nōn esse trāiectūrum Iordānem neque in bonam illam terram ventūrum quam ipse vōbīs in patrimōnium tribuit.
+DEU 4:22	Ita ego in hīs fīnibus moriar neque Iordānem trānsībō; at vōs trānsībitis et tam bonum solum possidēbitis.
+DEU 4:23	“Cavētōte nē, foederis oblītī ā Iovā Deō vestrō vōbīscum percussī, ūllīus eārum rērum quae ab eō vetitae sunt simulācrum faciātis.
+DEU 4:24	Est enim Iova Deus tuus ignis edāx, est Deus aemulus.
+DEU 4:25	“Sī, fīnibus illīs occupātīs fīliīsque et nepōtibus prōgenitīs, ā bonā frūge abductī, alicuius reī simulācrō factō, Deum vestrum Iovam vestrō crīmine irrītāveritis,
+DEU 4:26	caelōs ego vōbīs hodiē terrāsque testor vōs brevī sublātum īrī dē terrā ad quam occupandam Iordānem trāiectūrī estis, vītāque nōn diū illīc prōductā perditum īrī.
+DEU 4:27	Dissipābit vōs Iova per externās nātiōnēs, et paucī numerō supereritis in gentibus quō vōs abiget Iova,
+DEU 4:28	atque illīc diīs serviētis hūmānīs manibus factīs, ligneīs et lapideīs, quī neque vidēbunt neque audient neque comedent neque odōrābuntur.
+DEU 4:29	Quamquam et illīc Iovam Deum vestrum quaerentēs inveniētis, sī modo eum tōtō pectore tōtōque animō quaerētis,
+DEU 4:30	sīque ōlim in hārum tot rērum adversīs dēprehēnsī ad eum redībitis eīque dictō audientēs eritis.
+DEU 4:31	Etenim Deus est misericors, Iova Deus vester; nōn vōs dēseret, nōn abolēbit, nōn oblīvīscētur foederis quod cum maiōribus vestrīs iūrandō sānxit.
+DEU 4:32	“Quaerite enim dē superiōribus temporibus, quae fuērunt ante vōs, ex quō creāvit Deus hominem in terrīs; quaerite ā caelī extrēmō ad eiusdem extrēmum an tanta rēs umquam fuerit aut fandō audīta sit tālis.
+DEU 4:33	An audīvit ūllus populus Deī vōcem dē mediō ignī loquentis, ut vōs audīvistis, et tamen vīxit?
+DEU 4:34	Aut temptāvit ūllus deus venīre ad dēsūmendam sibi gentem aliquam dē mediō gentis alterīus, per illāta perīcula, per ostenta, per mīrācula, bellō, valente manū, porrēctō bracchiō, ingentibus vīsīs, quae omnia in oculīs vestrīs Iova Deus vester causā vestrā in Aegyptō fēcit?
+DEU 4:35	“Vōs ipsī vīdistis, ut intellegātis Iovam esse Deum nec ūllum esse praeter eum.
+DEU 4:36	Is fēcit ut vōs suam dē caelō vōcem audīverītis, vestrī ērudiendī grātiā; et vōbīs in terrā magnum illum suum ignem ostendit, eiusque dē mediō igne verba audīvistis.
+DEU 4:37	Quī, quoniam maiōrēs vestrōs ita dīlēxit ut eōrum quoque futūram prōgeniem ēlēgerit, ēdūxit vōs ante sē suīs praestantissimīs vīribus ex Aegyptō,
+DEU 4:38	ut gentēs et maiōrēs et potentiōrēs quam vōs estis vōbīs exigeret vōsque in illārum terram intrōductōs, eā in hērēditātem dōnāret, ut rēs ipsa perspicuē ostendit.
+DEU 4:39	“Quārē attendite hodiē et in memoriam revocāte Iovam Deum esse et suprā in caelō et īnfrā in terrīs nec esse alterum.
+DEU 4:40	Cōnservātōte igitur eius īnstitūta et praecepta, dē quibus ego vōbīs hodiē praecipiō, ut et vōbīs et vestrīs in posterum nātīs bene sit utque perennem vītam dēgātis in terrā quam vōbīs Iova Deus vester dōnat.”
+DEU 4:41	Tunc sēparāvit Mōsēs tria oppida cis Iordānem ad ortum sōlis, in quae cōnfugeret, sī quis alterum per imprūdentiam occīdisset, quem anteā nōn ōdisset:
+DEU 4:42	is, inquam, in aliquod illōrum oppidōrum cōnfugeret atque ita vītae suae cōnsuleret:
+DEU 4:43	vidēlicet Beser in sōlitūdine, in campestrī regiōne Rūbēnītārum, et Ramōtha in Galaadō Gadīnōrum, et Gaulanītidem in Basanā Manassēnsium.
+DEU 4:44	Haec ergō lēx est quam prōposuit Mōsēs Isrāēlītīs.
+DEU 4:45	Haec sunt ōrācula īnstitūtaque et iūra quae Mōsēs Isrāēlītīs ex Aegyptō ēgressīs ēlocūtus est cis Iordānem, in valle, ē regiōne domūs Phegōris,
+DEU 4:46	in fīnibus Sēhōnis rēgis Amorraeī, quī Hesebōnem incoluerat.
+DEU 4:47	Cuius terram Mōsēs et Isrāēlītae ex Aegyptō ēgressī, eō occīsō, occupārunt ūnā cum terrā Ōgī Basanae rēgis,
+DEU 4:48	quī duo rēgēs fuērunt Amorraeī Cisiordānīnī ad ortum sōlis, ab Aroēre, quod fuit ad rīpam fluviī Arnōnis,
+DEU 4:49	ad montem Sēōnem, quī īdem Hermōn dīcitur, omnemque campum Cisiordānīnum orientālem usque ad plānum lacum, subter quā Phasga prōtenditur.
+DEU 5:1	Mōsēs ergō convocātīs omnibus Isrāēlītīs ad eōs verba fēcit ad hunc modum: “Audīte, Isrāēlītae, īnstitūta et iūra quae ego hodiē in vestrīs auribus ēloquor, discenda vōbīs et dīligenter exsequenda.
+DEU 5:2	Iova Deus noster percussit nōbīscum foedus in Hōrēbō.
+DEU 5:3	Nōn cum maiōribus nostrīs percussit Iova foedus hoc, sed cum ipsīs nōbīs, quī hīc omnēs hodiē vīvī adsumus.
+DEU 5:4	Vōbīscum Iova cōram in monte dē mediō igne locūtus est,
+DEU 5:5	cum quidem ego tunc inter Iovam et vōs ēnūntiandōrum illīus dictōrum sequester essem, quod vōs igne perterritī in montem nōn ascendissētis.
+DEU 5:6	Locūtus est autem in hunc modum:
+DEU 5:7	“‘Ego sum Iova Deus tuus, quī tē ēdūxī ex Aegyptō, domō servitūtis.
+DEU 5:8	“‘Deōs aliōs apud mē nē habētō.
+DEU 5:9	“‘Nē facitō simulācrum ūllīus reī quae exstet aut suprā in caelō aut īnfrā in terrā aut in aquā sub terrā.
+DEU 5:10	Ea nē adōrātō aut colitō. Nam ego Iova Deus tuus, Deus aemulus, parentum culpam persequor in līberōs usque ad trēs aut quattuor stirpēs ōsōrum meī;
+DEU 5:11	benignē autem faciō ad mīlle usque stirpēs meī amantibus meaque praecepta cōnservantibus.
+DEU 5:12	“‘Iovae Deī tuī nōmen ināniter nē adhibētō; neque enim sinet impūnītum Iova, quī nōmen eius ināniter adhibuerit.
+DEU 5:13	“‘Diem sabbatī sānctē agere mementō, quemadmodum tibi praecipit Iova Deus tuus.
+DEU 5:14	Sex diēbus agitō opusque omne tuum patrātō;
+DEU 5:15	nam septimus quidem diēs sabbatum est Iovae Deī tuī. In eō nūllum opus facitō, neque tū, neque fīlius tuus aut fīlia, neque servus aut ancilla, neque bōs aut asinus aut ūllum tuum iūmentum, neque apud tē dēgēns peregrīnus, ut requiēscat servus tuus et ancilla, sīcut et tū.
+DEU 5:16	Et meminerīs tē servum fuisse in Aegyptō atque illinc ā Iovā Deō tuō validā manū porrēctōque bracchiō ēductum esse, ideōque Iovam Deum tuum tibi praecēpisse ut sabbatī diem agās.
+DEU 5:17	“‘Patrem tuum mātremque honōrātō, ut tibi praecipit Iova Deus tuus, ut et diū vīvās et fēlīciter in terrā quam tibi Deus tuus Iova dat.
+DEU 5:18	“‘Nē occīditō.
+DEU 5:19	“‘Nēve adulterātō.
+DEU 5:20	“‘Nēve fūrātor.
+DEU 5:21	“‘Nēve falsum testimōnium contrā alterum dīcitō.
+DEU 5:22	“‘Nēve alterīus uxōrem concupīscitō. Nēve alterīus domum expetitō, agrumve aut servum, ancillamve aut bovem, asinumve aut quidlibet alterīus.’
+DEU 5:23	“Haec verba effātus Iova ad ūniversam cōntiōnem vestrum in monte, dē mediō igne, nūbe, cālīgine, magnā vōce, nihil addidit eaque in duābus lapideīs tabulīs īnscrīpta mihi trādidit.
+DEU 5:24	“At vōs audītā vōce dē mediīs tenebrīs, monte ārdente ignī, convēnistis mē, scīlicet omnēs tribuum prīncipēs et seniōrēs, et mēcum ēgistis huiusmodī verbīs:
+DEU 5:25	‘Ēn ostendit nōbīs Iova Deus noster suum splendōrem et magnitūdinem, eiusque dē mediō igne vōcem audīvimus; hodiē vidēmus Deum cum hominibus colloquī et tamen eōs vīvere.
+DEU 5:26	Quārē nē tantō illō igne cōnsūmptī moriāmur: nē, inquam, sī amplius Iovae Deī nostrī vōcem audīverīmus, moriāmur,
+DEU 5:27	(nam quis umquam mortālium Deum immortālem dē mediō igne loquentem, ut nōs, salvā vītā audīvit?)
+DEU 5:28	accēde tū et audī omnia quae Deus noster Iova dīcet, nōbīsque refertō quaecumque tibi dīxerit, et nōs audīta faciēmus.’
+DEU 5:29	“Hāc vestrā ad mē ōrātiōne audītā, Iova mēcum ita locūtus est: ‘Audīvī omnem istīus ad tē populī ōrātiōnem; rēctē omnia dīxērunt.
+DEU 5:30	Atque utinam ita semper sint animātī ut mē timeant meaque omnia praecepta cōnservent, ut et ipsīs et ipsōrum nātīs bene sit in aeternum!
+DEU 5:31	“‘Ī renūntiātum eīs ut in sua tabernācula revertantur.
+DEU 5:32	Tū vērō mēcum hīc astātō, et ēloquar tibi omnia praecepta, īnstitūta, iūra quae eōs doceās exsequenda in terrā cuius ego possessiōnem sum eīs datūrus.’
+DEU 5:33	“Cūrāte igitur ut ita Iovae Deī vestrī iussīs obtemperētis ut nec ad dextram nec ad sinistram dēflectātis,
+DEU 5:34	utque per omnem vōbīs ab illō praeceptam viam ingrediāminī, ut nōn sōlum vīvātis, sed et fēlīciter et diū vīvātis in terrā quam estis possessūrī.
+DEU 6:1	“Haec sunt autem praecepta, īnstitūta et iūra quae praecēpit Iova Deus vester vōs docērī, obeunda in terrā ad quam occupandam trānsitūrī estis,
+DEU 6:2	ut, Iovam Deum vestrum verentēs, eius omnia īnstitūta atque praecepta, quae ego vōbīs trādō, cōnservētis tum vōs tum vestrī nātī atque nepōtēs per omnem vītam vestram atque ita diūtinam vītam cōnsequāminī.
+DEU 6:3	Audīte igitur, Isrāēlītae, et cūrāte ut audīta faciātis, ut vōbīscum bene agātur utque plūrimum augeāminī, quemadmodum vōbīs maiōrum vestrōrum Deus Iova prōmīsit lacte melleque scatentem terram.
+DEU 6:4	“Audīte, Isrāēlītae: Iova Deus noster Iova ūnus est.
+DEU 6:5	“Igitur Iovam Deum vestrum tōtō corde, tōtō animō summāque ope amātōte.
+DEU 6:6	Atque haec verba, quae ego vōbīs hodiē praecipiō, in corde habētōte
+DEU 6:7	et vestrīs nātīs inculcātōte; dē hīs domī mīlitiaeque, dē hīs cubantēs surgentēsque loquiminī.
+DEU 6:8	Haec manibus vestrīs īnsignia alligātōte, haec inter oculōs frontālia habētōte,
+DEU 6:9	haec domōrum vestrārum postibus et portīs vestrīs īnscrībitōte.
+DEU 6:10	“Cumque vōs intrōdūxerit Iova Deus vester in terram quam maiōribus vestrīs Ābrahamō, Isaacō, Iacōbō datūrum sē vōbīs iūrāvit, ingentia bonaque oppida quae vōs nōn aedificāstis,
+DEU 6:11	domōs bonōrum omnium plēnās quās vōs nōn replēvistis, excīsās cisternās quās nōn excīdistis, vīneās et olīvēta quae nōn cōnsēvistis, cumque ad satietātem comēderitis,
+DEU 6:12	cavētōte nē Iovae oblīvīscāminī, quī vōs ex domō servitūtis ēdūxit Aegyptiae.
+DEU 6:13	“Iovam Deum vestrum timētōte, eī servītōte perque eius nōmen iūrātōte.
+DEU 6:14	Deōs aliēnōs nē sequiminī ex diīs fīnitimārum nātiōnum,
+DEU 6:15	nē Iova Deus vester inter vōs versāns, Deus aemulus, vōbīs īrāscātur vōsque dē terrā tollat.
+DEU 6:16	Iovam Deum vestrum nē temptātōte, quemadmodum temptāstis apud Massam.
+DEU 6:17	Iovae Deī vestrī praecepta servātōte, ōrāculaque et īnstitūta quae vōbīs praecipit;
+DEU 6:18	quodque eī probātur et placet facitōte, ut bene vōbīscum agātur et in bonae illīus terrae possessiōnem veniātis,
+DEU 6:19	quam maiōribus vestrīs Iova iūrāvit, ad expellendōs vōbīs omnēs hostēs vestrōs, ut prōmīsit Iova.
+DEU 6:20	“Interrogantibus posthāc fīliīs vestrīs quid sibi velint ōrācula illa īnstitūtaque et iūra quae vōbīs Iova Deus vester praecēperit, sīc respondētōte:
+DEU 6:21	cum servī essētis Pharaōnis in Aegyptō, vōs illinc ā Iovā ēductōs esse validā manū;
+DEU 6:22	quī Iova ingentibus dīrīsque portentīs atque mōnstrīs Aegyptiōs Pharaōnemque cum tōtā eius domō in oculīs vestrīs persecūtus,
+DEU 6:23	vōs illinc ēdūxerit in eam terram quam maiōribus vestrīs iūrāvisset intrōductūrus eamque vōbīs datūrus.
+DEU 6:24	Eum igitur Iovam haec omnia īnstitūta vōbīs obeunda praecēpisse ad metuendum Iovam Deum vestrum, ut vōbīs semper bene sit utque vīvātis.
+DEU 6:25	Idque rē ipsā indicārī; ac vōs iūstitiam habitūrōs, sī cūrāverītis eam omnem disciplīnam cōram Iovā Deō vestrō sīc obeundam ut ipse vōbīs praecēperit.
+DEU 7:1	“Cum vōs intrōdūxerit Iova Deus vester in terram ad quam occupandam proficīsciminī, vōbīsque tot gentēs pessundederit, Hettaeōs, Gergesaeōs, Amorraeōs, Chananaeōs, Pherezaeōs, Hevaeōs et Iebūsaeōs, septem gentēs vōbīs et maiōrēs et potentiōrēs,
+DEU 7:2	eāsque vōbīs concīdendās dederit, eās funditus ēvertitōte.
+DEU 7:3	“Nec cum eīs foedus inītōte; nēve eārum misertī fuerītis; nēve affīnitātem cum eīs contrahitōte, aut fīliās vestrās illōrum fīliīs locandō aut illōrum fīliās vestrīs fīliīs coniungendō.
+DEU 7:4	Aliōquī fīliōs vestrōs ā Iovā ad peregrīnōrum deōrum cultum abdūcent; ita fīet ut īrātus Iova vōs brevī perdat.
+DEU 7:5	Sed sīc eīs facitōte: eōrum altāria dīruitōte, statuās perfringitōte, lūcōs succīditōte, simulācra ignī cremātōte.
+DEU 7:6	Estis enim sacer Iovae Deō vestrō populus, quī vōs ēlēgit, ut sītis eī pecūliāris populus prae omnibus cēterīs orbis terrārum populīs.
+DEU 7:7	“Nec vērō, quia omnium populōrum numerōsissimī sītis, complexus est vōs atque ēlēgit Iova, cum sītis omnium populōrum minimus.
+DEU 7:8	Sed tum quia vōs amāvit, tum ut iūsiūrandum maiōribus vestrīs iūrātum servāret, ēdūxit vōs manū validā et ex domō servitūtis, id est ex Pharaōnis Aegyptī rēgis manū, līberāvit.
+DEU 7:9	Atque hoc scītōte: Iovam Deum vestrum Deum esse, Deum fidēlem, foederis et clēmentiae servantem ergā suī amantēs suaque praecepta servantēs ad mīlle usque stirpēs,
+DEU 7:10	rūrsumque suī ōsōrēs apertā perniciē ulcīscentem eīsque sine dubiō cōram digna factīs praemia rependentem.
+DEU 7:11	“Quamobrem servātōte hanc disciplīnam, īnstitūta, iūra quae ego vōbīs hodiē tenenda praecipiō.
+DEU 7:12	“Quod sī haec iūra audīveritis eaque servāveritis atque tenueritis, fīet ut vōbīs Iova vicissim pacta praestet et clēmentiam quam maiōribus vestrīs iūrāvit,
+DEU 7:13	vōsque amet, fortūnet, augeat; vestrārum alvōrum et terrae frūctūs, frūmentumque et vīnum et oleum, et armentōrum et gregum bālantum fētūs fēcundet in terrā quam sē vōbīs datūrum esse maiōribus vestrīs iūrāvit.
+DEU 7:14	Eritis omnium gentium fortūnātissimī, neque ūllus aut ūlla vel in vōbīs vel in vestrō pecore sterilis erit.
+DEU 7:15	Praetereā tot malōs illōs (ut scītis) Aegyptī morbōs et languōrēs auferet ā vōbīs Iova, neque iīs vōs afficiet, sed eōs omnibus hostibus vestrīs immittet.
+DEU 7:16	Igitur cōnficitōte gentēs omnēs quās vōbīs Iova Deus vester trādet. Nē eīs parcitōte nēve eārum deōs colitōte; nam id vōbīs dētrīmentō foret.
+DEU 7:17	“Sī vōbīs in mentem vēnerit populōsiōrēs esse gentēs illās quam vōs sītis nec ā vōbīs posse dēbellārī,
+DEU 7:18	nē timuerītis eās; meminerītis quae fēcerit Iova Deus vester in Pharaōnem atque in ūniversōs Aegyptiōs, tanta illa perīcula quae vīdistis oculīs vestrīs,
+DEU 7:19	mīrācula et mōnstra et manum validam et bracchium extentum, quibus vōs ēdūxit: haec eadem factūrum esse in omnēs nātiōnēs quās timētis.
+DEU 7:20	Quīn etiam crābrōnēs mittet in illōs Iova Deus vester adusque perniciem reliquōrum et eōrum quī vōs latuerint.
+DEU 7:21	Nē illōs formīdāverītis, nam inter vōs versātur Iova Deus vester, Deus magnus et terribilis.
+DEU 7:22	Tollet autem vōbīs gentēs istās paulātim, nec eās poteritis celeriter cōnficere, nē frequentēs exsistant vestrō perīculō agrestēs ferae.
+DEU 7:23	Eās ille vōbīs dēbellābit et magnō cum tumultū ad interneciōnem perdet.
+DEU 7:24	Tum eārum rēgēs vōbīs in manum trādet, quōrum vōs nōmen ē rērum nātūrā tollētis, nec quisquam vōbīs resistet quōminus eōs perdātis.
+DEU 7:25	Simulācra deōrum illōrum ignī cremātōte, nēve eōrum simulācrōrum argentum aut aurum prae cupiditāte vōbīs sūmitōte, nē in eō offendātis; nam ab eō Iova Deus vester abhorret.
+DEU 7:26	Igitur nē in domōs vestrās nefās illud īnfertōte, nē dēvōtiōnī sītis, ut illud est, sed id ut dēvōtum dētestāminī atque exsecrāminī.
+DEU 8:1	“Omnem doctrīnam quam ego vōbīs hodiē trādō, cūrātōte exsequendam, ut vīvātis, ut crēscātis, ut in terrae possessiōnem invādātis quam Iova maiōribus vestrīs iūrāvit.
+DEU 8:2	Mementōte autem tōtīus itineris quō vōs Iova Deus vester hīs quadrāgintā annīs per sōlitūdinem ductāvit,
+DEU 8:3	ut vōs afflīgeret, ut temptāret, ut disceret quid in animō habērētis, an eius praecepta servātūrī essētis necne.
+DEU 8:4	“Igitur vōs afflīxit et famē affectōs mannā pāvit, tum vōbīs tum maiōribus vestrīs ignōtā, ut vōbīs ostenderet nōn sōlum pāne vīvere hominem, sed etiam eō omnī quod ex ōre Iovae proficīscitur.
+DEU 8:5	Nōn vestīmenta vōbīs obsolēvērunt, nōn pedēs dētrītī sunt per hōs quadrāgintā annōs.
+DEU 8:6	Hoc autem sīc vōbīs persuādētōte: quemadmodum castīgat quispiam suum fīlium, sīc vōs ā Iovā Deō vestrō castīgārī. “Quārē eius praecepta servātōte eumque ad eius praescrīptum vīventēs timētōte.
+DEU 8:7	Vōs quidem Iova Deus vester intrōdūcet in terram bonam, terram aquārum flūminibus, fontibus, lacubus tum per vallēs tum per montēs mānantibus scatentem;
+DEU 8:8	terram trīticō, hordeō, vīneīs, fīcubus, mālīs pūnicīs; terram oleāriīs olīvīs et melle abundantem;
+DEU 8:9	terram in quā sine vīctūs pēnūriā vīvētis neque ūllā rē indigēbitis; terram cuius lapidēs ferrum est et ex cuius montibus metalla effodiētis.
+DEU 8:10	“Cum autem sūmptō cibō satiātī fueritis, grātiās agitōte Iovae Deō vestrō ob bonam illam terram vōbīs ab eō datam.
+DEU 8:11	Cavētōte nē, Iovae Deī vestrī oblītī, nōn eius praecepta, iūra, īnstitūta servētis, dē quibus ego vōbīs hodiē praecipiō;
+DEU 8:12	nē vīctum ad satietātem nactī et ēlegantēs ā vōbīs aedificātās domōs habitantēs,
+DEU 8:13	et maiōribus minōribusque pecudibus, argentōque et aurō, omnibus dēnique rēbus auctī, animō īnsolēscātis
+DEU 8:14	Iovamque Deum vestrum oblīviōnī trādātis, quī vōs ex domō servitūtis Aegyptiae ēdūxit,
+DEU 8:15	quī vōs per vāstam illam et prēstēribus serpentibus scorpiōnibusque et siccitāte horribilem aestuōsamque sōlitūdinem perdūxit, quī vōbīs aquam dē rūpe marmoreā ēlicuit,
+DEU 8:16	quī vōs mannā maiōribus vestrīs ignōtā in sōlitūdine pāvit, ut vōs afflīgeret temptāretque, vōbīs postrēmō bene factūrus.
+DEU 8:17	Nēve cum animīs vestrīs cōgitētis vōs vestrō rōbore et manuum vī vōbīs istās cōpiās peperisse.
+DEU 8:18	Sed meminerītis Iovam Deum vestrum esse quī vōbīs vīrēs suggesserit ad parandās opēs, ut quod maiōribus vestrīs cum iūreiūrandō pactus erat praestāret, quemadmodum rēs indicat.
+DEU 8:19	“Quod sī, Iovae Deī vestrī oblītī, deōs aliōs sequēminī eōsque colētis atque adōrābitis,
+DEU 8:20	hoc apud vōs hodiē testor: vōs esse peritūrōs, nōn minus quam gentēs quās vōbīs Iova perdet, quoniam Deō vestrō Iovae dictō audientēs nōn fuerītis.
+DEU 9:1	“Audīte, Isrāēlītae: vōs iam trāiectūrī estis Iordānem ad invādendās gentēs vōbīs et maiōrēs et potentiōrēs, oppida maxima et ad caelum mūnīta,
+DEU 9:2	maximum et amplissimum Enaquīnōrum populum, dē quibus scītis ita solēre praedicārī: ‘Quis Enaquīnīs resistat?’
+DEU 9:3	Atquī hoc hodiē sīc habētōte: fore ut, Iovā Deō vestrō, eō quī vōs anteit, ignī vorāce illōs ēvertente vōbīsque subiciente, vōs eōs celeriter dēvictōs perdātis, quemadmodum vōbīs ipse Iova prōmīsit.
+DEU 9:4	“Nōlītōte cum animīs vestrīs cōgitāre, cum vōbīs eōs Iova Deus vester dissipāverit, vōs ob iūstitiam vestram intrōductōs esse ā Iovā ad occupandam illam terram, illās autem gentēs propter sua vitia ab eōdem vōbīs esse ēversās.
+DEU 9:5	Nōn propter iūstitiam vestram animīque probitātem vōs illōrum terrae possessiōnem invāditis, sed gentēs illās Iova Deus vester cum propter ipsārum vitia vōbīs ēvertit, tum ut id praestet quod maiōribus vestrīs Ābrahamō, Isaacō et Iacōbō iūrāvit.
+DEU 9:6	Scītōte igitur nōn propter iūstitiam vestram vōbīs bonae illīus terrae possessiōnem ā Iovā Deō vestrō darī; estis enim cervīcōsus populus.
+DEU 9:7	“Recordāminī et memoriā repetite quotiēs Iovam Deum vestrum in sōlitūdine offenderītis: vōs, ex quō diē ex Aegyptō ēmigrāstis, dōnec in hunc locum vēnistis, in Iovam rebellēs fuistis.
+DEU 9:8	In Hōrēbō vērō eum usque adeō offendistis ut prae īrācundiā paene vōs dēlēverit.
+DEU 9:9	“Cum ego ascendissem in montem, ut acciperem tabulās lapideās, tabulās foederis quod percutiēbat Iova vōbīscum, et in eō monte mānsissem quadrāgintā diēs et quadrāgintā noctēs neque cibum neque pōtiōnem sūmpsissem,
+DEU 9:10	cumque mihi dedisset Iova duās tabulās lapideās, dīvīnō īnscrīptās digitō, in quibus inerant eadem plānē quae apud vōs Iova ipse in monte dē mediō igne cōntiōnis diē effātus erat:
+DEU 9:11	fīnītīs, inquam, quadrāgintā diēbus et noctibus, Iova, cum mihi lapideās illās duās foederis tabulās trādidisset,
+DEU 9:12	sīc mēcum loquī īnstitit: ‘Age, dēscende hinc celeriter; nam dēprāvātus est tuus iste populus, quem ex Aegyptō ēdūxistī; dēflexērunt cito dē viā quam ego eīs praecēperam, sibique simulācrum cōnflāvērunt.
+DEU 9:13	“‘Videō sānē,’ inquit, ‘populum esse cervīcōsum.
+DEU 9:14	Sine ut eōs ēvertam eōrumque nōmen dē rērum nātūrā dēleam et ex tē gentem, quam ea est, potentiōrem et cōpiōsiōrem dēdūcam.’
+DEU 9:15	“Tum ego revertī et dē monte, quī tum ignī flagrābat, dēscendere, duās foederis tabulās ambābus manibus ferēns.
+DEU 9:16	“Ecce autem animadvertō vestrum in Iovam Deum vestrum scelus: cōnflāverātis vōbīs vitulum; tam cito dē viā, quam vōbīs Iova praescrīpserat, dēclīnāverātis.
+DEU 9:17	Tum ego tabulās ambās comprehēnsās ambābus manibus abiēcī eāsque in oculīs vestrīs cōnfrēgī.
+DEU 9:18	“Deinde ante Iovam ut prius quadrāgintā diēs totidemque noctēs iacuī, neque cibō interim neque pōtiōne ūsus, propter vestrum tam ingēns scelus, quō commissō offēnsum Iovam ad īram prōvocāverātis.
+DEU 9:19	Etenim pertimēscēbam īram illam et ārdōrem quō Iova in vestram perniciem incitābātur. Ergō tum etiam mē exaudīvit Iova.
+DEU 9:20	“Prō Aharōne quoque, cui etiam Iova capitāliter erat īnfēnsus, eōdem tempore ōrāvī.
+DEU 9:21	Scelus autem vestrum ā vōbīs factum vitulum corripuī ac ignī cremāvī; eōque in tenuissimum pulverem commolitō atque contūsō, eum pulverem in fluvium, quī dē monte dēfluēbat, prōiēcī.
+DEU 9:22	“Neque nōn apud Taberam, apud Massam, apud Busta cupiditātis Iovam offendistis.
+DEU 9:23	“Itemque cum mīsit vōs Iova ā Cadēsbarnēā, ut proficīscerēminī ad occupandam terram vōbīs ab eō datam, vōs Iovae Deī vestrī mandātō repugnāstis neque eī crēdidistis neque eius dictō obtemperāstis.
+DEU 9:24	Breviter, ex quō ego vōs cognōvī, semper in Iovam rebellēs fuistis.
+DEU 9:25	“Eam ob causam ante Iovam per quadrāgintā diēs et totidem noctēs abiectus iacuī (statuerat enim dēlēre vōs) eumque hīs verbīs supplicāvī: ‘Domine Iova, nōlī corrumpere tuum populum atque hērēditātem, quam prō tuā magnitūdine redēmistī, quam ex Aegyptō validā manū ēdūxistī.
+DEU 9:26	Mementō tuōrum, Ābrahamī, Isaacī et Iacōbī;
+DEU 9:27	nōlī spectāre huius populī dūritātem, impietātem atque scelus,
+DEU 9:28	nē dictitent illī, ex quōrum fīnibus tū nōs ēdūxistī, Iovam, quoniam nōn posset eōs intrōdūcere in terram quam prōmīsisset quoniamque eōs ōdisset, ideō eōs ēdūxisse, ut in dēsertīs perimeret.
+DEU 9:29	Atquī tuus sunt populus et patrimōnium, quod tū tuā magnā vī et extentō bracchiō ēdūxistī.’
+DEU 10:1	“Tum Iova mihi mandāvit ut duās tabulās lapideās priōribus similēs secārem, deinde, factā arcā ligneā, ad sē in montem ascenderem.
+DEU 10:2	Sē enim scrīptūrum in tabulīs eadem verba quae fuerant in priōribus ā mē frāctīs, ut eās in arcā repōnerem.
+DEU 10:3	“Itaque arcam cedrinam fēcī duāsque tabulās lapideās superiōribus similēs incīdī et eās mēcum ferēns in montem ascendī.
+DEU 10:4	Atque ille in tabulīs eadem īnscrīpsit quae in priōribus, scīlicet decem dicta, quae vōbīs ēlocūtus erat in monte dē mediō igne, diē cōntiōnis, eaque mihi trādidit.
+DEU 10:5	Tum ego dīgressus, ubi dē monte dēscendī, tabulās illās reposuī in arcā quam fēceram; atque ibi sunt, sīcut mihi praecēpit Iova.
+DEU 10:6	“Tum Isrāēlītae profectī sunt ex Bērōthīs Iaquanēnsium in Moseram, ubi, mortuō Aharōne et sepultō, sacerdōtium inīvit prō eō Eleazarus eius fīlius.
+DEU 10:7	Illinc profectī sunt in Gadgadam, inde in Iotabatham, terram fluviīs abundantem.
+DEU 10:8	“Eō tempore sēcrēvit Iova tribum Lēvīticam ad portandam foederis Iovae arcam, ad appārendum Iovae eīque administrandum et eius nōmen celebrandum, quemadmodum hodiē fit.
+DEU 10:9	Atque eam ob rem nōn habent Lēvītae partem aut patrimōnium cum suīs cognātīs, quod Iova Deus vester sit eīs patrimōnium, quemadmodum eīs prōmīsit.
+DEU 10:10	“Ego igitur morātus sum in monte quamdiū anteā, vidēlicet quadrāgintā diēs et totidem noctēs; mēque tum quoque in eō audīvit Iova ut vōs ēvertere velle dēsineret.
+DEU 10:11	Et mihi mandāvit ut vōbīs in hāc profectiōne anteīrem, invādentibus in possessiōnem terrae quam ipse maiōribus vestrīs iūrāsset sēsē vōbīs datūrum esse.
+DEU 10:12	“Nunc, Isrāēlītae, quid ā vōbīs exigit Iova Deus vester nisi ut Iovam Deum vestrum vereāminī, ut omnīnō eius viīs gradiāminī, ut eum amētis eīque tōtō corde atque animō serviātis,
+DEU 10:13	ut eius praecepta et īnstitūta, quae ego vōbīs hodiē trādō, cōnservētis, quō bene vōbīs sit?
+DEU 10:14	“Cum Iovae Deī vestrī caelī sint et caelōrum caelī terraque et quidquid est in eā,
+DEU 10:15	tamen maiōrēs vestrōs amōre complexus, eōrum posteritātem, hoc est vōs, cēterīs omnibus anteposuit nātiōnibus, ut appāret.
+DEU 10:16	“Quamobrem circumcīdite vestrī cordis praepūtium et nōlīte deinceps cervīcem vestram indūrāre.
+DEU 10:17	Nam Iova Deus vester deōrum Deus est et dominōrum Dominus, Deus magnus, fortis, terribilis, quī neque persōnārum ratiōnem habet neque dōna accipit,
+DEU 10:18	et iūs pūpillīs viduīsque reddit et peregrīnōs amāns vīctū vestītūque dōnat.
+DEU 10:19	Peregrīnōs igitur amātōte, ut quī peregrīnī fuerītis in Aegyptō.
+DEU 10:20	Iovam Deum vestrum metuitōte, hunc colitōte, huic haerētōte, per huius nōmen iūrātōte.
+DEU 10:21	Hic vestra laus, hic vester Deus est, quī vestrā causā magna illa et stupenda fēcit quae vōs vestrīs ipsīs oculīs spectāvistis.
+DEU 10:22	Septuāgintā numerō maiōrēs vestrī dēscendērunt in Aegyptum, at nunc ille vōs ad stēllārum caelestium numerum adauxit.
+DEU 11:1	“Quamobrem Iovam Deum vestrum amātōte eiusque mandāta, dēcrēta, iūra, praecepta semper servātōte.
+DEU 11:2	Atque hoc hodiē cognōscite: nōn haec apud nātōs vestrōs, quī neque nōvērunt neque vīdērunt Iovae Deī vestrī disciplīnam aut eius magnitūdinem, validam manum,
+DEU 11:3	extentum bracchium et portentōsa facinora quae in mediā Aegyptō tum in Pharaōnem Aegyptī rēgem tum in ūniversam eius terram ēdidit;
+DEU 11:4	tum autem quae in Aegyptium equitum quadrīgāriōrumque exercitum fēcit, quōs vōbīs ā tergō imminentēs, profūsīs in eōs aquīs Rubrī maris, perdidit, ut perspicuum est;
+DEU 11:5	tum quae vōbīs fēcit in sōlitūdine, dōnec in hunc locum vēnistis;
+DEU 11:6	tum quae in Dathanem et Abiramum Eliabī Rūbēnītae fīliōs fēcit, quōs terra hiātū aperta, ūnā cum ipsōrum domibus et tabernāculīs cumque omnibus quae penes eōs erant facultātibus, in mediō Isrāēlītārum dēvorāvit.
+DEU 11:7	Sed vōs vestrīs ipsīs oculīs tot tantaque ā Deō ēdita facinora spectāvistis.
+DEU 11:8	“Quōcircā servātōte omnem praeceptiōnem quam ego vōbīs hodiē trādō, ut cōnfirmātī perveniātis in possessiōnem terrae ad quam occupandam pergitis
+DEU 11:9	utque diū vīvātis in terrā quam Iova maiōribus vestrīs iūrāvit sē tum ipsīs tum eōrum sēminī datūrum, terram lacte melleque abundantem.
+DEU 11:10	“Neque enim terra cuius vōs in possessiōnem invāditis, similis est Aegyptiae terrae, ex quā ēmigrāstis, quam et sēminibus vestrīs cōnserēbātis et pedibus vestrīs, perinde ac sī olerum hortus esset, irrigābātis.
+DEU 11:11	Sed haec montēs habet et vallēs et caelestem pluviae aquam pōtat.
+DEU 11:12	Cui terrae Deus vester Iova semper studet in eamque ab initiō ad exitum annī oculōs habet intentōs.
+DEU 11:13	“Quod sī meīs praeceptīs obtemperābitis, quibus ego vōs hodiē īnstruō, id est sī Iovam Deum vestrum amābitis tōtōque pectore atque animō colētis,
+DEU 11:14	‘Ego,’ inquit, ‘vicissim pluviā tum prīmōre tum sērōtinā terram vōbīs suō tempore irrigābō, atque ita frūmentum, mustum, oleum percipiētis,
+DEU 11:15	vestrumque agrum grāmine dōnābō ad pecus vestrum, ut ita vōbīs abundē vīctus suppetat.’
+DEU 11:16	“Cavēte nē animō dēceptī ad aliōs deōs dēficiātis eōsque colātis atque adōrētis;
+DEU 11:17	nam īrātus in vōs Iova pluviam clausō caelō āvertet; ita fīet ut, terrā nōn dante frūctum suum, brevī dē terrā illā bonā quam vōbīs Iova dederit tollāminī.
+DEU 11:18	“Ergō haec mea dicta animō ac memoriae mandāte eaque manibus vestrīs significātiōnis grātiā alligātōte et inter oculōs prō frontālibus habētōte.
+DEU 11:19	Haec nātōs vestrōs docētōte, dē hīs domī manendō, iter faciendō, cubandō surgendōque loquentēs.
+DEU 11:20	Haec domōrum vestrārum postibus portīsque īnscrībitōte,
+DEU 11:21	ut tum vōs tum vestrī minōrēs tamdiū aetātem prōdūcātis in terrā, quam sē eīs datūrum Iova maiōribus vestrīs iūrāvit, quamdiū caelī terrīs imminēbunt.
+DEU 11:22	“Sī enim hanc omnem disciplīnam cōnservābitis quam ego vōbīs tenendam praecipiō, ut Deum vestrum Iovam amantēs, eius vīvendī viās omnēs sequāminī eīque haereātis,
+DEU 11:23	fīet ut, ēversīs per Iovam omnibus illīs gentibus quam vōs estis ampliōribus atque fortiōribus, vōs illārum fīnēs occupētis.
+DEU 11:24	Eritque vester omnis locus in quō pedum vestīgia pōnētis; et ā dēsertīs et Libanō et fluviō Euphrāte usque ad ultimum mare vestrī fīnēs patēbunt,
+DEU 11:25	neque vōbīs resistet quisquam; tantum vestrī terrōrem atque metum incutiet Iova Deus vester omnī terrae per quam iter faciētis, quemadmodum vōbīs prōmīsit.
+DEU 11:26	“Ēn ego vōbīs hodiē fēlīcitātem īnfēlīcitātemque prōpōnō:
+DEU 11:27	fēlīcitātem, sī Iovae Deī vestrī praeceptīs, quae ego vōbīs hodiē trādō, obtemperābitis;
+DEU 11:28	īnfēlīcitātem autem, sī nōn obtemperābitis, sed dēflectentēs dē viā quam ego vōbīs hodiē praecipiō, deōs aliēnōs vōbīsque ignōtōs sequēminī.
+DEU 11:29	“Cum autem vōs Iova Deus vester intrōmīserit in terram ad quam occupandam vāditis, pōnitōte fēlīcitātem in monte Garizimō, īnfēlīcitātem in monte Ebale.
+DEU 11:30	Sunt autem trāns Iordānem post viam occidentālem, in fīnibus Chananaeōrum quī plānitiem incolunt, contrā Galgala apud quercētum Mōre.
+DEU 11:31	Estis enim Iordānem trāiectūrī et in eius terrae, quam Deus vester Iova vōbīs datūrus est, possessiōnem invāsūrī in eāque cōnsessūrī.
+DEU 11:32	Quārē date operam ut omnia īnstitūta atque iūra quae ego vōbīs hodiē prōpōnō, obeātis.
+DEU 12:1	“Haec sunt dēcrēta et iūra quae ut exsequāminī, vōbīs cūrandum est in terrā quam Iova Deus vester patrius dat vōbīs possidendam, et exsequāminī, quamdiū vīvētis in terrīs.
+DEU 12:2	“Omnia loca dēlētōte in quibus gentēs quās vōs expulsūrī estis suōs deōs coluerint, sīve in ēditīs montibus sīve in collibus sīve sub quācumque arbore opācā.
+DEU 12:3	Eōrum ārās ēruitōte, statuās perfringitōte, lūcōs ignī cremātōte, simulācra deōrum exscinditōte, dēnique illōrum nōmen dē locō illō tollitōte.
+DEU 12:4	“Adversus Iovam Deum vestrum nē ita fēcerītis,
+DEU 12:5	sed locum quem ipse ex omnibus vestrīs tribubus ēlēgerit et in eō suī nōminis domicilium statuerit, petitōte.
+DEU 12:6	Et eō profectī vestrās hostiās, sacrificia, decumās, quae sēcrēveritis honōrāria, vōta, voluntāria mūnera et boum, ovium, caprārum prīmōgenita affertōte
+DEU 12:7	et illīc apud Iovam Deum vestrum epulāminī, laetī omnibus vestrīs operibus, ūnā cum familiīs vestrīs, quod vōs Iova Deus vester fēlīcitāverit.
+DEU 12:8	“Nē facitōte, quemadmodum nōs hīc hodiē facimus, quod cuique libet.
+DEU 12:9	Etenim nōndum pervēnistis in requiētem atque hērēditātem quam vōbīs Deus vester Iova datūrus est.
+DEU 12:10	“Cum autem trāiectō Iordāne cōnsēderitis in terrā cuius in hērēditātem Iova Deus vester vōs immittet, eiusque beneficiō ab omnibus vestrīs fīnitimīs hostibus quiētī in tūtō agētis,
+DEU 12:11	quem locum contigerit ā Iovā Deō vestrō ēlēctum esse, ut ibi suum nōmen cōnstituat, eō fertōte omnia quae ego vōbīs praecipiō, vidēlicet vestrās hostiās, sacrificia, decumās, quae dōnāria sēcrēveritis, et vōtōrum vestrōrum lēcta omnia quae Iovae vōveritis.
+DEU 12:12	Et gaudētōte apud Iovam Deum vestrum ūnā cum vestrīs fīliīs, fīliābus, servīs, ancillīs et Lēvītīs vestrātibus, utpote quī vōbīscum partem aut hērēditātem nōn habeant.
+DEU 12:13	Cavētōte nē victimās vestrās ubivīs immolētis,
+DEU 12:14	sed in eō dumtaxat locō quem Iova in aliquā vestrārum tribuum ēlēgerit, victimās immolātōte et illīc omnia quae ego vōbīs praecipiō facitōte.
+DEU 12:15	“Et animālia quidem vestrō arbitrātū mactātōte et carne vēsciminī prō cōpiā quam cuique vestrum Iova Deus vester, ubicumque dēgētis, largītus fuerit; seu quis immundus erit seu mundus, vēscitor, perinde ac capreā atque cervō.
+DEU 12:16	Vērum sanguine nē vēsciminī, sed eum humī funditōte ut aquam.
+DEU 12:17	“Decumās vestrī frūmentī, vīnī, oleī aut maiōris minōrisve pecoris prīmōgenita aut quodcumque ā vōbīs vōtum aut voluntārium mūnus aut sēpositum honōrārium, vōbīs domī comedere nōn licēbit,
+DEU 12:18	sed ea apud Iovam Deum vestrum pollūcētōte in locō ab eō dēlēctō ūnā cum vestrīs fīliīs et fīliābus servīsque et ancillīs et Lēvītīs apud vōs dēgentibus, et apud eum dē omnibus manuum vestrārum operibus gaudētōte.
+DEU 12:19	Cavētōte, quamdiū in fīnibus vestrīs dēgētis, nē Lēvītās dēserātis.
+DEU 12:20	“Cum vōbīs fīnēs Iova Deus vester, quemadmodum prōmīsit, amplificāverit, sī vōbīs carne vēscī libuerit, arbitriō vestrō vēscāminī licēbit.
+DEU 12:21	Quod sī longius aberit locus quem Iova Deus vester ad collocandum suum nōmen ēlēgerit, mactātōte dē vestrīs maiōribus minōribusve pecoribus vōbīs ā Iovā datīs, quemadmodum ego vōbīs praecēpī, et domī vestrō arbitrātū comeditōte,
+DEU 12:22	et quidem quōmodo caprea aut cervus ēstur; idque immundō iuxtā ac mundō fās estō.
+DEU 12:23	“Tantum ā sanguine vēscendō vōs abstinētōte, nē, cum sanguis sit anima, animam cum carne comedātis.
+DEU 12:24	Nē eō vēsciminī, sed eum ad terram quasi aquam effunditōte.
+DEU 12:25	Nē vēsciminī, inquam, ut et vōbīscum et cum vestrā posteritāte bene agātur, sī Iovae fuerītis obsecūtī.
+DEU 12:26	“Cēterum quae per vōs cōnsecrāta et vōta habēbitis, ea in locum ā Iovā ēlēctum affertōte vestrārumque et carne et sanguine victimārum in ārā Iovae Deī vestrī facitōte.
+DEU 12:27	Et sanguine vestrōrum sacrificiōrum in āram Iovae Deī vestrī effūsō, carnem comeditōte.
+DEU 12:28	Cūrātōte ut omnibus hīs verbīs quibus ego vōbīs praecipiō obtemperētis, ut et vōbīs et vestrīs bene sit posterīs in sempiternum, sī id quod Iovae Deō vestrō probātur et placet fēcerītis.
+DEU 12:29	“Cum vōbīs excīderit Iova Deus vester gentēs ad quās excīdendās proficīsciminī, eīsque exāctīs in eārum terrā cōnsēderitis,
+DEU 12:30	cavētōte nē, illīs adventū vestrō dēlētīs, in eandem offēnsam incurrātis, et nē eārum diīs studentēs statuātis, quōmodo illae suōs deōs coluerint, sīc vōs quoque facere.
+DEU 12:31	Nē sīc in Iovam Deum vestrum facitōte; nam quodcumque nefās Iova perōsus est, illī diīs suīs fēcērunt, eō usque ut etiam suōs līberōs diīs suīs ignī cremāverint.
+DEU 12:32	“Quidquid ego vōbīs praecipiō, cūrātōte ut id faciātis neque quidquam huic vel addātis vel dētrahātis.
+DEU 13:1	“Sī quis apud vōs aut vātēs aut somniātor exstiterit quī vōbīs signum aliquod aut prōdigium ēdat,
+DEU 13:2	idque signum aut prōdigium vōbīs ab illō praedictum ēvēnerit, et tamen īdem vōs cohortētur ad deōs aliēnōs vōbīsque ignōtōs sequendōs colendōsque,
+DEU 13:3	nōlītōte illīus aut vātis ōrātiōnī aut somniātōris obtemperāre somniō. Temptat enim vōs Iova Deus vester, ut discat an sē tōtō corde atque animō amētis.
+DEU 13:4	Iovam Deum vestrum sequiminī, hunc verēminī, huius praecepta servātōte, huius vōcem audītōte, huic servītōte atque adhaerētōte.
+DEU 13:5	Vātēs autem aut somniī auctor ille moriātur quī ā Iovā Deō vestrō, ā quō ex Aegyptō ēductī et ex servitūtis domiciliō assertī estis, dēfectiōnem suāserit, quō vōs ā viā abdūceret per quam ingredī Iova Deus vester vōbīs praecēpit. Aufertōte igitur malum dē mediō vestrī.
+DEU 13:6	“Sī tē etiam frāter tuus eādem tēcum mātre nātus aut fīlius aut fīlia aut tuī sinūs uxor aut amīcus tibi aequē cārus atque tua anima, tē arcānē cohortātus fuerit ad cultum deōrum aliēnōrum tibique et tuīs maiōribus ignōtōrum,
+DEU 13:7	cuiusmodī sunt diī nātiōnum quae undique circum vōs sunt, sīve fīnitimārum sīve quōcumque terrārum fīne remōtārum,
+DEU 13:8	nē eī obsecundātō, nē auscultātō, nē parcitō, nē eius miserēscitō, nē eum cēlātō,
+DEU 13:9	sed interficitōte, ita ut tua manus prīma sit in eō necandō, cēterōrum autem omnium secunda.
+DEU 13:10	Eumque ad necem lapidibus obruitōte, quī vōs abdūcere cōnātus fuerit ā Iovā Deō vestrō, ā quō estis ex domō servitūtis Aegyptiae ēductī.
+DEU 13:11	Quod ubi audīverint Isrāēlītae omnēs, metuant deinceps tāle flāgitium apud vōs committere.
+DEU 13:12	“Sī audīveritis in aliquō vestrōrum oppidōrum, quae vōbīs Iova Deus vester ad habitandum dederit, exstāre aliquōs ex vōbīs perditōs hominēs
+DEU 13:13	quī suōs incitent cīvēs ad colendum deōs aliēnōs et vōbīs ignōtōs, inquīritōte, perscrūtāminī, scīscitāminī dīligenter.
+DEU 13:14	Quod sī rem vēram atque certam et scelus apud vōs commissum dēprehenderitis,
+DEU 13:15	illīus oppidī habitātōrēs ferrō trucīdātōte; et oppidum et oppidāna omnia ipsaque adeō pecora ferrō corrumpitōte.
+DEU 13:16	Omnīque praedā in medium eius forum congestā, oppidum ūnā cum ūniversā eius praedā Iovae Deō vestrō prōrsum combūritōte; idque sempiternum, nec umquam īnstaurandum rūdus estō.
+DEU 13:17	Neque quidquam dē illā dēvōtiōne manibus vestrīs inhaerētō, ut Iova, īrae suae fervōre cohibitō, misericordiam vōbīs tribuat et vōs, quemadmodum maiōribus vestrīs iūrāvit, augeat,
+DEU 13:18	sī Iovae Deī vestrī vōcem audiētis, omnia eius praecepta, quibus ego vōs hodiē īnstruō, cōnservantēs et Iovae Deī vestrī arbitriō oboedientēs.
+DEU 14:1	“Fīliī estis Iovae Deī vestrī. Nōlītōte in fūnere aut corpora vestra lacerāre aut sinciput dēcalvāre.
+DEU 14:2	Nam sacer Iovae Deō vestrō populus estis et ab eō ēlēctī, ut eī essētis pecūliāris populus prae cēterīs omnibus tōtīus orbis terrārum nātiōnibus.
+DEU 14:3	“Nūllā rē abhorrendā vēsciminī.
+DEU 14:4	Hīs animālibus vōbīs vēscī fās erit: bove, pecore ovīnō caprīnōque,
+DEU 14:5	cervō, capreā, rūpicaprā, dammā, pȳgargō, oryge, camēlopardalī.
+DEU 14:6	Dēnique quodcumque animālium ungulam dīvīsam habet et bisulcum est rūminatque, eō vēsciminī.
+DEU 14:7	Vērumtamen ex rūminālium aut bisulcōrum genere hīs nē vēsciminī: camēlō, lepore et cunīculō; nam cum rūminent, bisulca nōn sunt; haec vōbīs immunda suntō.
+DEU 14:8	Sūs quoque, quoniam, cum bisulcus sit, nōn rūminat, vōbīs immundus estō. Hōrum neque carne vēsciminī neque cadāver attingitōte.
+DEU 14:9	“Aquātilium autem pinnātīs et squāmātīs omnibus vēsciminī.
+DEU 14:10	At quae pinnās aut squāmās nōn habent, ab eōrum ēsū abstinētōte eaque in immundīs habētōte.
+DEU 14:11	“Avibus omnibus mundīs vēsciminī.
+DEU 14:12	At hīs nē vēsciminī: aquilā, anatāriā, haliaeetō,
+DEU 14:13	mīlvō, pīcā et vulturum generibus,
+DEU 14:14	omnibusque corvōrum generibus,
+DEU 14:15	strūthiōne, harpā, larō et accipitrum generibus,
+DEU 14:16	cucūlō, būbōne, noctuā, ībī, pelecānō,
+DEU 14:17	mergō, cicōniā, ardeolārum generibus, pīcō et vespertīliōne.
+DEU 14:18	“Tum autem omne humī serpēns volucre immundum habētōte, nē vēsciminī.
+DEU 14:19	Omnī volucrī mundā vēscēminī.
+DEU 14:20	“Morticīnō nūllō vēsciminī, sed aut peregrīnīs vestrātibus comedendum datōte aut extrāneīs vēnditōte; estis enim sacer Iovae Deō vestrō populus.
+DEU 14:21	“Haedum in lacte mātris suae nē coquitō.
+DEU 14:22	“Omnem tuae sēmentis prōventum quem ager reddet, quotannīs decumātō.
+DEU 14:23	Et apud Iovam Deum tuum in locō quem ēlēgerit ad cōnstituendum in eō suī nōminis domicilium, comeditō tuī frūmentī, vīnī oleīque decumās et prīmōgenita boum, ovium, caprārum tuārum, ut discās Iovam Deum tuum semper verērī.
+DEU 14:24	Quod sī longior erit via quam ut eam ferre possīs, nempe locō illō, quem Iova Deus tuus ad suī nōminis cōnstitūtiōnem ēlēgerit, ā tē remōtiōre,
+DEU 14:25	cum tē Iova Deus tuus dītāverit, decumās pecūniā addīcitō eamque tēcum in loculīs ferēns locum ā Iovā ēlēctum petitō.
+DEU 14:26	Tum pecūniā tuō arbitrātū īnsūmptā sīve in bovēs sīve in ovēs aut caprās sīve in vīnum aut tēmētum, dēnique quidquid tuus animus appetet, illīc epulātor apud Iovam Deum tuum et laetātor ūnā cum familiā tuā.
+DEU 14:27	Lēvītās quoque vestrātēs, quī partem tēcum et hērēditātem sortītī nōn sunt, nē omittitō.
+DEU 14:28	“Fīnītīs tribus annīs dēprōmitō omnēs tōtīus tuī prōventūs eius annī decumās eāsque domī repōnitō.
+DEU 14:29	Tum Lēvītae, quī nūllam tēcum partem et hērēditātem habent, peregrīnīque et pūpillī et viduae vestrātēs veniuntō et ad satietātem epulantor, ut tibi Iova Deus tuus omnia tua negōtia bene fortūnet.
+DEU 15:1	“Septimō quoque annō remissiōnem facitōte, cuius remissiōnis haec erit ratiō:
+DEU 15:2	omnibus dēbitōribus nōmina remittuntor, neque crēditōrī fās estō interpellāre suum proximum aut cōnsanguineum, indictā Iovānā remissiōne.
+DEU 15:3	Ab aliēnīs exigere vōbīs licēbit, sed quod vōbīs dēbēbunt vestrī cōnsanguineī, id remittitōte.
+DEU 15:4	Cēterum inter vōs nūllī suntō pauperēs; sīquidem vōs dītābit Iova Deus vester in terrā cuius vōbīs occupandam possessiōnem dat,
+DEU 15:5	sī modo eī dictō audientēs, huic omnī disciplīnae, quam ego vōbīs hodiē trādō, pārēre cūrābitis.
+DEU 15:6	Dītābit, inquam, vōs Iova Deus vester, quemadmodum vōbīs prōmīsit, ut et multīs nātiōnibus mūtuētis neque ipsī mūtuēminī, et multīs imperētis neque vōbīs imperētur.
+DEU 15:7	“Sīcubī apud vōs vestrae cōnsanguinitātis erit pauper in terrā vestrā vōbīs ā Iovā Deō vestrō datā, nōlītō in pauperem, cognātum tuum, aut animō dūrior aut manū esse contractior;
+DEU 15:8	quīn apertā manū largītor et tantum eī mūtuātō quantum satis erit ad pēnūriam quā labōrābit.
+DEU 15:9	Cavētō nē ea sit animī tuī malignitās ut septimō, id est remissiōnis annō propinquante, pauperī cōnsanguineō tuō dare renuās, nē eō ad Iovam conquerente dēs poenās.
+DEU 15:10	Sed eī datō, idque nōn invītō animō; nam eam ipsam ob causam omnia tibi opera et negōtia Iova Deus tuus bene fortūnābit.
+DEU 15:11	Neque vērō dēerunt in vestrīs fīnibus pauperēs; hanc ob rem ego vōbīs praecipiō ut cōnsanguineīs egēnīs et pauperibus in vestrīs fīnibus līberālēs vōs praebeātis.
+DEU 15:12	“Sī quis tibi cōnsanguinitātis tuae Hebraeus aut Hebraea vēnierit, sex annōs tibi servītō, septimō autem annō eum manūmittitō.
+DEU 15:13	Cumque manūmittēs, nē vacuum mittitō,
+DEU 15:14	sed ex tuīs pecoribus exque horreō et torculārī honestē mūnerātum et eīs quibus tē Iova Deus tuus dītāverit dōnātum.
+DEU 15:15	Ac mementō tē servum fuisse in Aegyptō et inde ā Iovā Deō tuō redēmptum; quā dē causā haec ego vōbīs hodiē praecipiō.
+DEU 15:16	“Quod sī negābit sē ā tē esse discessūrum, quod tē tuamque domum amābit, quoniam apud tē bonā condiciōne sit,
+DEU 15:17	tum tū sūbulā eius aurem ōstiō affīgitō, isque tibi in perpetuum servus estō, idemque ancillae facitō.
+DEU 15:18	“Nē illum gravātē manūmittitō, quī tibi bis tamdiū servierit quamdiū mercēde conductus mercēnārius, vidēlicet sex annīs; et Iova Deus tuus omnia tibi quae faciēs fortūnābit.
+DEU 15:19	“Omnia prīmōgenita quae tibi tum ex maiōrī tum ex minōrī pecore maria nāscentur, Iovae Deō tuō cōnsecrātō; neu bovis prīmōgenitō ad labōrem ūtitor neu pecoris prīmōgenitum tondētō.
+DEU 15:20	Apud Iovam Deum tuum ea quotannīs pollūcētō in locō ā Iovā ēlēctō ūnā cum tuā familiā.
+DEU 15:21	Quod sī vitiōsum erit, ut claudum, ut caecum aut quōvīs vitiō praeditum, id Iovae Deō tuō nē immolātō,
+DEU 15:22	sed domī comeditō, sīve immundus quis sīve mundus sit, perinde ac sī caprea sit aut cervus.
+DEU 15:23	Tantum eius sanguine nē vēscitor, sed eum humī quasi aquam effunditō.
+DEU 16:1	“Observātō ut mēnse vernō Pascha Iovae Deō tuō celebrēs; nam mēnse vernō ēdūxit tē Iova Deus tuus ex Aegyptō noctū.
+DEU 16:2	Quamobrem immolātō Pascha Iovae Deō tuō ovēs aut caprās et bovēs in locō quem Iova suō nōminī collocandō dēstinārit.
+DEU 16:3	In eō fermentātō nē vēscitor; septem diēbus, cum agētur Pascha, nōn fermentātīs angustiae pānibus vēscitor, quoniam trepidanter ex Aegyptō ēmigrāstī, ut illīus diēī tuae ex Aegyptō ēmigrātiōnis recordēre quamdiū vīvēs.
+DEU 16:4	Nēve tibi exstet fermentum in tōtīs tuīs fīnibus per septem diēs nēve quid ex carne hostiae, quam vespere prīmī diēī immolāveritis, in posterum diem supersit.
+DEU 16:5	“Nōn licēbit tibi immolāre Pascha in ūnōquōvīs locōrum tibi ā Iovā Deō tuō habitātiōnis ergō concessōrum,
+DEU 16:6	at in locō quem Iova Deus tuus dēlēgerit ad collocandum in eō nōmen suum, Pascha immolātō vesperī, in occāsū sōlis, quō tempore ex Aegyptō ēmigrāstī.
+DEU 16:7	Id coquitō et comeditō in locō ā Deō tuō Iovā ēlēctō, ac postrīdiē revertitor et domum redītō.
+DEU 16:8	Sex diēbus nōn fermentātīs vēscitor; septimō diē fēriae sunt Iovae Deī tuī; opus nē facitō.
+DEU 16:9	“Septem septimānās numerātō et eās incipitō numerāre, postquam prīmum immīseris falcem in segetem.
+DEU 16:10	Deinde Septimānālia agitō Iovae Deō tuō, voluntāriō tuae manūs dōnāriō, quod dōnābis, prout tē locuplētāverit Iova Deus tuus.
+DEU 16:11	Et apud Iovam Deum tuum ūnā cum tuō fīliō et fīliā et servō et ancillā et Lēvītā vestrāte et peregrīnō et pūpillō et viduā, quī apud vōs dēgent, laetātor in locō quem Iova Deus tuus suō nōminī collocandō dēstināverit.
+DEU 16:12	Et mementō tē fuisse servum in Aegyptō et cūrātō ut hīs pāreās īnstitūtīs.
+DEU 16:13	“Fēstum umbrāculōrum agitō septem diēs, cum āreae et torculāris tuī frūctum percēperis.
+DEU 16:14	Et in istō fēstō laetātor ūnā cum tuō fīliō, fīliā, servō, ancillā, Lēvītā, peregrīnō, pūpillō et viduā, vestrātibus.
+DEU 16:15	Septem diēs fēstum agitō Iovae Deō tuō in locō ab eō ēlēctō; nam tibi fortūnābit Iova Deus tuus omnēs tuōs prōventūs et opera, ut nihil nisi laetitiam agās.
+DEU 16:16	“Ter quotannīs appāreat omnis mās tuus apud Iovam Deum tuum in locō ab eō ēlēctō, fēstō azȳmōrum et septimānārum et umbrāculōrum.
+DEU 16:17	Neque apud Iovam vacuī compārentō, prō suae quisque facultātis mūnere, prō ratiōne cōpiārum quās cuique largītus Iova Deus vester fuerit.
+DEU 16:18	“Iūdicēs et magistrātūs tribūtim creātōte in omnibus oppidīs quae vōbīs Iova Deus vester dederit, quī populō iūstē iūs dīcant.
+DEU 16:19	Iūdicium nē corrumpitō, persōnārum ratiōnem nē habētō nēve dōnum accipitō; nam dōnum et sapientum oculōs caecat et iūstōrum ōrātiōnem pervertit.
+DEU 16:20	Iūstitiam, iūstitiam persequitor, ut et vīvās et terram possideās tibi ā Iovā Deō tuō datam.
+DEU 16:21	“Lūcum ūllārum arborum nē cōnseritō apud āram Iovae Deī tuī ā tē factam nēve statuam ērigitō; nam ea Iova Deus tuus ōdit.
+DEU 17:1	“Nē mactātō Iovae Deō tuō bovem aut ovem capramve, ūllō malō vitiō praeditam; nam ab eō abhorret Iova Deus tuus.
+DEU 17:2	“Sī quis inventus fuerit apud vōs in aliquō oppidōrum vōbīs ā Iovā Deō vestrō datōrum aut vir aut mulier quī tantum contrā Iovam Deum vestrum scelus suscēperit
+DEU 17:3	ut contrā eius foedus eō vēnerit ut aliēnōs deōs coluerit atque adōrārit, aut sōlem aut lūnam aut omnīnō aliquid ex caelestibus cōpiīs iniussū meō,
+DEU 17:4	idque vōs audītiōne acceptum, dīligenter inquīrentēs, vērum certumque esse et id scelus in Isrāēlītīs commissum compereritis,
+DEU 17:5	ēdūcitōte virum illum aut mulierem, quī vir aut quae mulier flāgitium illud fēcerit, ad portam eumque lapidibus obrutum necātōte,
+DEU 17:6	ita ut ex duōrum triumve testium ōre moriātur reus; ex ūnīus autem ōre nē moriātur.
+DEU 17:7	Et testium quidem manus in eō interficiendō prior estō, reliquōrum autem omnium posterior; ita malum dē mediō vestrum tollētis.
+DEU 17:8	“Sī quae causa difficilior erit quam ut possītis dē eā iūdicāre, ut dē homicīdiō, dē līte, dē vulnere, cuiusmodī erunt vestrātēs contrōversiae, petitōte locum ā Deō vestrō Iovā dēlēctum.
+DEU 17:9	Et sacerdōtēs Lēvītās praesidemque quī tum erit adītōte et ab eīs postulātōte vōbīs ut causam explicent.
+DEU 17:10	Vōs autem iīs quae illī in locō ā Iovā Deō vestrō ēlēctō dēcrēverint, pārētōte et cūrātōte ut omnia quibus vōs īnstrūxerint exsequāminī
+DEU 17:11	utque ex praescrīptō lēgis quā vōs īnstituerint exque sententiā quam dīxerint, ita faciātis ut ab eō quod vōbīs statuerint neque ad dextram neque ad sinistram dēflectātis.
+DEU 17:12	“Quod sī quis contumācius ēgerit, ut pontificī, quī illīc ad Iovae Deō vestrō administrandum adest, aut praesidī nōn pāreat, moriātur; aufertōte malum illud ex Isrāēlītīs.
+DEU 17:13	Quod cum omnis populus audīverit, metuat neque deinceps īnsolēscat.
+DEU 17:14	“Cum in terram vēneritis quam vōbīs Iova Deus vester dat, eamque occupāveritis et in eā cōnsēderitis, sī statueritis vōbīs creāre rēgem mōre omnium vōbīs fīnitimārum gentium,
+DEU 17:15	eum creātōte quem Iova Deus vester ēlēgerit, vidēlicet dē vestrā cōnsanguinitāte; neque vōbīs licēbit hominem vōbīs praeficere extrāneum et aliēnigenam.
+DEU 17:16	Porrō is nē multōs equōs habētō, nē propter equōrum multitūdinem populum redūcat in Aegyptum, cum vōs Iova viā illā amplius redīre vetuerit.
+DEU 17:17	Nēve multās uxōrēs habētō, nē animō dēflectat; nēve argentī aurīve multum habētō.
+DEU 17:18	“Cumque acciderit eum in rēgnī suī soliō sedēre, hanc sibi lēgem ā sacerdōtibus Lēvītīs in librō exscrībitō
+DEU 17:19	eamque apud sē habētō et legitō per omnem vītam suam, ut discat Iovam Deum suum verērī cūretque ut omnibus verbīs huius lēgis atque hīs īnstitūtīs pāreat,
+DEU 17:20	nē contrā suōs cōnsanguineōs animō īnsolēscat nēve dē disciplīnā ad dextram aut sinistram dēflectat, ut diū vīvat in rēgnō suō tum ipse tum eius nātī inter Isrāēlītās.
+DEU 18:1	“Sacerdōtēs Lēvītae, atque adeō ūniversa tribus Lēvis, partem et patrimōnium inter Isrāēlītās nē habentō. Sacrificiīs et patrimōniō Iovae vīvuntō.
+DEU 18:2	Patrimōnium quidem in suīs cōnsanguineīs nē habentō; Iova eīs patrimōnium erit, ut prōmīsit.
+DEU 18:3	“Hoc autem sacerdōtum iūs estō in populum: quī sacrificium faciet, sīve bove sīve ovīnō caprīnōve pecore, sacerdōtī armum, māxillās, omāsum datō.
+DEU 18:4	Prīmitiās vestrī frūmentī, mustī, oleī, necnōn prīmitiās velleris ovium vestrārum illīs datōte.
+DEU 18:5	Nam eōs ēlēgit Iova Deus vester ex omnibus vestrīs tribubus, ut adessent ad administrandum Iovae nōmine tum ipsī tum eōrum nātī perpetuō.
+DEU 18:6	“Sī quis Lēvīta ex quōvīs vestrōrum, id est Isrāēlīticōrum oppidōrum, in quō fuerit peregrīnātus, vēnerit quōcumque animī impulsū in locum ā Iovā ēlēctum,
+DEU 18:7	is Iovae Deī suī nōmine ministrātō, quōmodo omnēs eius cōnsanguineī Lēvītae ibi Iovae appārentēs;
+DEU 18:8	aequālibus portiōnibus vēscuntor, praeter sī quid ille hērēditārium vēndiderit.
+DEU 18:9	“Cum in terram pervēneritis vōbīs ā Iovā Deō vestrō datam, nē discitōte illārum gentium scelera imitārī.
+DEU 18:10	“Nē quis invenītor in vōbīs quī suum fīlium fīliamve per ignem trāiciat, nēve haruspex, hariolus, augur, praestīgiātor, astrologus,
+DEU 18:11	Pȳthiī cōnsultor, magus aut necromantis;
+DEU 18:12	nam invīsus Iovae est quisquis ista facit, et istōrum scelerum causā Iova Deus vester vōbīs illōs expellit.
+DEU 18:13	Integrī estōte ergā Iovam Deum vestrum;
+DEU 18:14	nam illae quidem gentēs, in quārum vōs possessiōnem venītis, hariolīs et haruspicibus obtemperant. At vōbīs nōn ita permittit Iova Deus vester.
+DEU 18:15	“Vātem dē mediō vestrum, dē vestrā cōnsanguinitāte, meī similem, vōbīs suscitābit Iova Deus vester, cui obtemperētis,
+DEU 18:16	quemadmodum ab eō postulāstis in Hōrēbō, diē cōntiōnis, cum peterētis nē amplius Iovae Deī vestrī vōcem audīrētis aut ingentem illum ignem vidērētis, nē morerēminī.
+DEU 18:17	“Cum quidem Iova ita mihi respondit: ‘Bene dīcunt.
+DEU 18:18	Vātem suscitābō eīs dē mediā eōrum cōnsanguinitāte, tuī similem, cuius ōrī mea verba suggeram; itaque eīs ēloquētur quaecumque eī praecēperō.
+DEU 18:19	Quod sī contigerit aliquem meīs verbīs quae ille meō nōmine effātus fuerit nōn obtemperāre, ego in eum animadvertam.
+DEU 18:20	Cēterum sī quis vātēs hoc sibi arrogāverit, meō ut nōmine aliquid dīcat quod ego eī dīcendum nōn mandāverim, aut ut aliēnōrum deōrum nōmine loquātur, moritor vātēs ille.’
+DEU 18:21	“Quod sī sīc cum animīs vestrīs cōgitābitis: ‘Quō pactō intellegēmus quaenam rēs sit quam Iova nōn dīxerit?’
+DEU 18:22	Sī quam rem dīxerit vātēs Iovae nōmine et ea nōn fuerit neque ēvēnerit, ea rēs erit quam nōn Iova, sed vātēs dīxerit arroganter; ab illō nē pavētōte.
+DEU 19:1	“Cum prōflīgātās ā Iovā Deō vestrō gentēs, quārum ipse vōbīs terram dat, exēgeritis eārumque in oppidīs et domibus cōnsēderitis,
+DEU 19:2	tria oppida sēcernitōte in mediā terrā vestrā, quam vōbīs occupandam Iova Deus vester dederit.
+DEU 19:3	Viamque ita compōnitōte ut vestrōs fīnēs, quōrum vōbīs fuerit ā Iovā Deō vestrō concessa possessiō, in trēs partēs partiāminī, ut eō cōnfugiant omnēs percussōrēs.
+DEU 19:4	“Haec autem erit ratiō percussōrum quī illō perfugiō vītae suae cōnsulent: quī alterum per imprūdentiam occīderit, quem anteā nōn ōderit,
+DEU 19:5	ut sī quis in silvam lignandī grātiā cum alterō profectus manū secūrim ad secandam arborem mōliātur, et ferrum dē capulō ēlāpsum in alterum inciderit eumque necāverit, is in aliquod oppidōrum illōrum cōnfugitō et salūtī suae prōspicitō,
+DEU 19:6	nē sanguinis vindex homicīdam calente animō persecūtus, sī via longior sit, assequātur eumque vītā prīvet, cum eius crīmen capitāle nōn sit, quippe quī illum anteā nōn ōdisset.
+DEU 19:7	Hāc dē causā ego vōbīs praecipiō ut tria vōbīs oppida sēcernātis.
+DEU 19:8	“Quod sī fīnēs vestrōs amplificāverit Iova Deus vester, ut vestrīs maiōribus iūrāvit, vōbīsque dederit omnem terram quam maiōribus vestrīs datūrum sē prōmīsit
+DEU 19:9	(sī modo huic omnī disciplīnae pārēre cūrābitis, quam ego vōbīs hodiē trādō, ut Iovam Deum vestrum semper amētis eiusque viā gradiāminī), additōte īnsuper totidem oppida ad ista tria,
+DEU 19:10	nē, sī sanguis innocēns fundātur in terrā istā, cuius vōbīs possessiōnem Iova Deus vester dederit, sanguinis poenam committātis.
+DEU 19:11	“At sī quis odiō alterum prōsequēns, eum per īnsidiās aggressus lētāliter vulnerāverit, isque mortuus fuerit, deinde ille in aliquod illōrum oppidōrum cōnfūgerit,
+DEU 19:12	tum senātōrēs illīus homicīdae cīvēs eum illinc arcessendum cūrantō et sanguinis vindicī interficiendum dēduntō.
+DEU 19:13	Eius nē miserēscitōte et ā sanguinis innocentis culpā Isrāēlītās vindicātōte, et vōbīscum bene agētur.
+DEU 19:14	“Nē movētō alterīus terminum ā maiōribus dēfīnītum in possessiōne tuā, quam possidēbis in terrā quam vōbīs Iova Deus vester occupandam concēdit.
+DEU 19:15	“Nē quis ūnus testis in quemquam audiātur, quācumque dē culpā aut crīmine, cuiuscumque modī committī solent. Ex ōre duōrum aut ex ōre trium testium rēs cōnfirmētur.
+DEU 19:16	“Sī quis in quemquam inīquus testis exstiterit et falsum contrā eum prōtulerit,
+DEU 19:17	ambō hominēs, quōs inter contrōversia est, apud Iovam stantō cōram sacerdōtibus et iūdicibus quī tum temporis erunt. Iūdicēs autem sēdulō inquīruntō.
+DEU 19:18	Quod sī falsum illum testem esse dēprehenderint et falsum contrā alterum dīxisse,
+DEU 19:19	facitōte eī quod ipse in alterum commentus erat, malumque dē mediō vestrum tollitōte.
+DEU 19:20	Quod cum reliquī audīverint, timeant deinceps eiusmodī facinus apud vōs suscipere, nēve miserēscitōte:
+DEU 19:21	vītam prō vītā, oculum prō oculō, dentem prō dente, manum prō manū, pedem prō pede.
+DEU 20:1	“Cum ad pugnandum cum hostibus ēgressī vīderitis vōs ab illīs equōrum, curruum, hominum multitūdine superārī, nōlītōte illōs timēre; nam Iova Deus vester vōbīs aderit, quī vōs ex Aegyptō ēdūxit.
+DEU 20:2	Cumque iam proelium commissūrī eritis, tum pontifex accēditō et in hunc modum verba ad exercitum facitō:
+DEU 20:3	‘Audīte, Isrāēlītae: vōs hodiē proeliō congressūrī estis cum hostibus vestrīs; nōlīte animīs remollēscere aut illōs prae metū et terrōre expavēscere;
+DEU 20:4	nam ipse Iova Deus vester vōbīscum graditur, prō vōbīs cum vestrīs hostibus pugnātūrus vōsque dēfēnsūrus.’
+DEU 20:5	“Tum magistrātūs ad populum ita loquuntor: ‘Sī quis novam domum aedificāvit neque dēdicāvit, is domum repedātō, nē, sī in proeliō occubuerit, alius eam dēdicet.
+DEU 20:6	Item sī quis vīneam cōnsēvit neque profānāvit, domum repedātō, nē, sī occubuerit in proeliō, alius eam profānet.
+DEU 20:7	Item sī quis uxōrem dēspōnsāvit neque dūxit, domum repedātō, nē, sī in proeliō occubuerit, alius eam dūcat.’
+DEU 20:8	Tum hoc adduntō: ‘Sī quis timidus est et mollī animō, domum repedātō, nē animī suī mollitiē aliōrum animōs effēminet.’
+DEU 20:9	Deinde cum magistrātūs ad populum loquī dēstiterint, tum cōpiīs ducēs praeficiuntō.
+DEU 20:10	“Cum oppidum aliquod bellō adoriēminī, eī pācem offertōte.
+DEU 20:11	Quod sī pācem accēperit vōbīsque portās aperuerit, omnis in eō repertus populus vōbīs tribūtārius estō atque servītō.
+DEU 20:12	Sīn pāce repudiātā armīs vōbīscum dēcertābit, obsidētōte;
+DEU 20:13	cumque id vōbīs Iova Deus vester trādiderit, marēs omnēs ferrō trucīdātōte.
+DEU 20:14	Mulierēs autem et parvulōs et pecus et quidquid erit in oppidō, praedae habētōte, hostiumque vestrōrum spoliīs, vōbīs ā Deō vestrō Iovā concessīs, vīvitōte.
+DEU 20:15	Atque haec quidem facitōte omnibus oppidīs quae ā vōbīs longius aberunt neque istārum gentium erunt;
+DEU 20:16	nam dē oppidīs quidem istārum nātiōnum, quārum possessiōnem vōbīs Deus vester Iova dat, nēminem cōnservātōte, sed illōs pervertitōte,
+DEU 20:17	Hettaeōs, Amorraeōs, Chananaeōs, Pherezaeōs, Hevaeōs et Iebūsaeōs, sīcut vōbīs Iova Deus vester praecipit,
+DEU 20:18	nē, sī vōs docuerint quae ergā deōs suōs committunt nefanda imitārī, culpam in Iovam Deum vestrum committātis.
+DEU 20:19	“Sī quod oppidum diūtinā obsidiōne oppugnābitis, nōlītōte arborēs admōtā secūrī corrumpere, sed eārum frūctibus vēsciminī neque eās succīditōte, quasi hominēs sint rūris arborēs, ut vōs in obsidiōne dēvītent.
+DEU 20:20	Arborēs autem quārum frūctūs scītis nōn esse edūlēs corrumpitōte atque succīditōte, et ex eīs māchinās cōnstruitōte adversus oppidum quod vōbīscum armīs dēcernet, dōnec id subēgeritis.
+DEU 21:1	“Sī quis occīsus in terrā, cuius vōbīs possessiōnem Deus vester Iova dat, inventus fuerit rūrī iacēns et nesciātur ā quō sit occīsus,
+DEU 21:2	vestrī senātōrēs et iūdicēs prōdeuntō et oppidōrum quae circum occīsum erunt distantiam mētiuntor.
+DEU 21:3	Ac quod oppidum occīsō proximum esse contigerit,
+DEU 21:4	eius oppidī senātōrēs iuvencam sūmuntō quae numquam agricolātiōnī adhibita fuerit neque iugum vēxerit, eamque aguntō in vallem vāstam incultam atque incōnsitam et in eā valle eam dēcollantō.
+DEU 21:5	Tum sacerdōtēs Lēvītae accēduntō, quōs quidem ēlēgit Iova Deus vester quī sibi ministrent et Iovae nōmen concelebrent, quōrumque arbitriī omnēs contrōversiae sint et vulnerum causae.
+DEU 21:6	Deinde omnēs illīus oppidī senātōrēs occīsō proximī manūs suās super iuvencam in valle dēcollātam lavantō et haec verba prōnūntiantō:
+DEU 21:7	‘Neque manūs nostrae hunc sanguinem fūdērunt neque oculī vīdērunt.
+DEU 21:8	Propitiāre tuīs Isrāēlītīs quōs redēmistī, Iova, nōlī iniūstam caedem in tuōs Isrāēlītās vindicāre, sed ā caede expientur.’
+DEU 21:9	Vōs igitur ab iniūstā caede vōs pūrgābitis, sī quod Iovae acceptum est faciētis.
+DEU 21:10	“Sī in expedītiōnem profectī hostēs vestrōs, Deō vestrō Iovā trādente, captīvōs abēgeritis
+DEU 21:11	et inter captīvōs animadverteris mulierem fōrmōsam quam amōre captus in mātrimōnium dūcās,
+DEU 21:12	eam in domum tuam intrōdūcitō; ipsa caput suum tondētō, unguēs secātō,
+DEU 21:13	vestem captīvam exuitō et domī tuae manēns parentēs suōs mēnstruā diē plōrātō. Ita dēmum cum eā congressus eam tibi marītātō et coniugem habētō.
+DEU 21:14	Quod sī acciderit eam tibi nōn placēre, eam suī iūris dīmittitō, nēve argentō vēnditō aut in rem tuam vertitō, quoniam eam subēgistī.
+DEU 21:15	“Sī quis duās uxōrēs habēbit, alteram amātam, alteram invīsam, et utraque eī līberōs pepererit, quōrum invīsae fīlius sit prīmōgenitus,
+DEU 21:16	cum bona sua fīliīs suīs testāmentō relinquet, nē eī iūs estō amātae fīlium prīmōgenitum facere, summōtō invīsae fīliō,
+DEU 21:17	sed prīmōgenitum invīsae fīlium agnōscitō, eī duplicem facultātum suārum partem dandō.
+DEU 21:18	Cum sit enim eius vīrium prīncipium, iūs habet prīmōgenitī.
+DEU 21:19	“Sī quis fīlium contumācem et rebellem parentibusque immōrigerum habēbit, quī ab eīs castīgātus nōn obtemperet,
+DEU 21:20	eum parentēs ambō prehēnsum ēdūcuntō ad illīus cīvitātis senātōrēs in eius locī cūriam
+DEU 21:21	et cum senātōribus sīc loquuntor: hunc fīlium suum contumācem esse et rebellem sibique dictō nōn audientem, helluōnem et luxuriōsum.
+DEU 21:22	Tum cīvēs ūniversī illum lapidātiōne necantō, malumque dē mediō vestrum tollitōte; quod cum ūniversī Isrāēlītae audīverint, metuant.
+DEU 21:23	“Sī quem ob capitāle crīmen suppliciō affēceritis et in crucem ēgeritis, eius cadāver in cruce nē pernoctātō, sed id eōdem diē sepelītōte;
+DEU 21:24	nam crucifīxum exsecrātur Deus; nēve terram polluitōte, cuius vōbīs possessiōnem Deus vester Iova dedit.
+DEU 22:1	“Tuī frātris bovem aut pecus errāns sī vīderis, nē dissimulātō, sed ad illum redūcitō.
+DEU 22:2	Quod sī ille tibi vel nōn vīcīnus vel nōn nōtus est, id in domum tuam agitō et apud tē habētō, dōnec quaerentī frātrī tuō reddās.
+DEU 22:3	Idem in asinō, idem in veste, idem in omnī ā frātre tuō āmissā et ā tē repertā rē facitō, nēve occultāre audētō.
+DEU 22:4	“Tuī frātris asinum bovemve in viā lāpsum sī vīderis, nē dissimulanter praeteritō, sed ūnā cum eō allevātō.
+DEU 22:5	“Virī ōrnātum mulier nē fertō, nēve muliebrem vestem vir induitō; nam Iovae Deō vestrō invīsus est quisquis istud facit.
+DEU 22:6	“Sī in viā incideris in avis nīdum in quāpiam arbore aut humī positum, in quō aut pullī sint aut ōva, quibus pullīs aut ōvīs māter incubet, mātrem cum pullīs nē capitō,
+DEU 22:7	sed dīmissā mātre pullōs capitō, ut bene sit tibi diūque vīvās.
+DEU 22:8	“Sī domum novam aedificābis, tuum tēctum lōrīcā mūnītō, nē sanguine domum tuam impiēs, sī quis ex eō dēciderit.
+DEU 22:9	“Vīneam tuam miscellāneīs nē cōnseritō, nē simul et frūgum quās sēverīs redditum et vīneae prōventum cōnsecrēs.
+DEU 22:10	“Bove simul et asinō nē arātō.
+DEU 22:11	“Vestem lānā simul et līnō textam nē induitō.
+DEU 22:12	“Fimbriās facitō in quattuor angulīs tuī indūmentī quō tē tegēs.
+DEU 22:13	“Sī quis, ductā uxōre et cum eā rē habitā, eam exōsus calumniātus fuerit eiusque fāmam laeserit
+DEU 22:14	dīxeritque sē cum eā uxōre ductā congressum virginālia in eā nōn invēnisse,
+DEU 22:15	tum puellae parentēs eius virginālia ad cīvium senātōrēs in cūriam dēferuntō, eīsque puellae pater dēmōnstrātō
+DEU 22:16	sēsē fīliam suam hominī illī in mātrimōnium dedisse, quam ille exōsus calumniētur,
+DEU 22:17	negāns sē in eā virginālia invēnisse; simulque veste apud senātōrēs expānsā fīliae suae virginālia ostenduntō.
+DEU 22:18	Tum senātōrēs hominem castīgantō et centum argenteīs multantō eōsque patrī puellae dantō, quoniam Isrāēlīticae virginis nōminī dētrāxerit;
+DEU 22:19	eamque ille ita uxōrem habētō ut numquam repudiāre possit.
+DEU 22:20	“Sīn autem vēra rēs fuerit neque virginālia in puellā exstiterint,
+DEU 22:21	puellam ad paternae domūs forēs dūcuntō, eamque eius cīvēs lapidibus obrutam necantō, quoniam eō in Isrāēlītīs commissō flāgitiō patris suī domum cōnstuprārit; et ita nefās dē mediō vestrum tollitōte.
+DEU 22:22	“Sī quis dēprehēnsus fuerit concubuisse cum fēminā marītum habente, ambō iuxtā moriuntor, tum vir quī fēminam cōnstuprārit, tum fēmina; idque nefās ex Isrāēlītīs tollitōte.
+DEU 22:23	“Sī quis puellam virginem virō pactam nactus in oppidō compresserit,
+DEU 22:24	ambōs ad illīus oppidī portam ēductōs lapidātōte et necātōte: puellam, quia in oppidō nōn clāmāverit; virum, quia alterīus uxōrem subēgerit. Idque nefās dē mediō vestrum tollitōte.
+DEU 22:25	“Sīn autem rūrī puellam dēspōnsātam nactus vir eī vim intulerit eamque compresserit, moritor vir ille tantum quī eam compresserit;
+DEU 22:26	puellae autem nihil nocētōte; neque enim in capitālī crīmine est. Hoc enim perinde est ac sī quis alterum aggressus vītā prīvet;
+DEU 22:27	nam rūrī eam reperit, neque clāmantī puellae dēspōnsae adfuit quī succurreret.
+DEU 22:28	“Sī quis puellam virginem nōn dēspōnsam nactus eī stuprum intulerit et dēprehēnsī fuerint,
+DEU 22:29	vir ille patrī puellae quīnquāgintā argenteōs datō eamque uxōrem habētō, quod eam subēgerit, neque umquam repudiāre licētō.
+DEU 22:30	“Nēmō suam novercam dūcitō nēve patris suī gremium aperītō.
+DEU 23:1	“Testēs comminūtus aut exsectus Iovae cīvitātem nē adipīscātur.
+DEU 23:2	“Spurius in Iovae cīvitātem nē admittitor, sed nec decima eius prōgeniēs. “Ammōnīta aut Mōabīta in Iovae cīvitātem nē admittitor, sed nec decima eōrum prōlēs umquam Iovae cīvitāte dōnātor,
+DEU 23:3	quia nōn vōbīs cibum et pōtiōnem suppeditārunt in itinere, Aegyptō ēgressīs,
+DEU 23:4	et quia pretiō condūxērunt contrā vōs Balaamum Phegōris fīlium, ex Pethore Mesopotamiae, quī vōbīs imprecārētur.
+DEU 23:5	Quamquam nōluit Iova Deus vester obsequī Balaamō ac vōbīs imprecātiōnem in faustam convertit precātiōnem; tantō vōs amōre prōsequēbātur.
+DEU 23:6	Eōrum salūtī aut bonō numquam per omnem vītam studētōte.
+DEU 23:7	“Ab Idūmaeō nē abhorrētōte, quia frāter vester est. Ab Aegyptiō nē abhorrētōte, quia fuistis in eōrum terrā peregrīnī.
+DEU 23:8	“Eōrum tertiae prōpāginis nātī in Iovae cīvitātem suscipiantur.
+DEU 23:9	“Cum expedītiōnem in hostēs faciētis, omnem rem malam vītātōte.
+DEU 23:10	Sī quis erit in vōbīs nōn mundus propter nocturnum cāsum, exītō extrā castra; nē in castra introītō.
+DEU 23:11	Deinde sub vesperam aquā lavātō et post occāsum sōlis in castra introītō.
+DEU 23:12	“Locum autem seorsum extrā castra habētōte quō ad requīsīta nātūrae exeātis.
+DEU 23:13	Ac cum excernendum erit, pālō, quem inter īnstrūmenta circumferētis, foditōte et ibi ēgestum excrēmentum obruitōte;
+DEU 23:14	nam Iova Deus vester in castrīs vestrīs versātur, ut vōs dēfendat vōbīsque hostēs subiciat. Quārē castra vestra pūra suntō, nē, sī quid apud vōs foedum videat, āvertātur vōs.
+DEU 23:15	“Servum quī ad tē ā dominō suō ēvāserit dominō nē dēdiderīs;
+DEU 23:16	apud tē in mediō vestrum habitet, quō in locō māluerit, in quācumque vestrārum habitātiōnum eī vīsum fuerit. Eī molestī nē estōte.
+DEU 23:17	“Neque Isrāēlītidum meretrīx quaequam neque Isrāēlītārum scortātor estō.
+DEU 23:18	Meretrīcis mercēdem aut admissūrae canis pretium in Iovae Deī tuī templum ūllum ob vōtum nē īnfertō; nam utrumque iuxtā abōminātur Iova.
+DEU 23:19	“Frātrī tuō nē faenerātō pecūniam, nē vīctum, nē rem ūllam quae faenerētur.
+DEU 23:20	Extrāneō faenerātō, at frātrī tuō nē faenerātō, ut tibi Iova omnia tua negōtia bene fortūnet in terrā quam vādis occupātum.
+DEU 23:21	“Sī vōtum Iovae Deō tuō nuncupāveris, nōlītō committere ut nōn reddās; id enim exiget ā tē Iova Deus tuus, itaque culpam commīseris.
+DEU 23:22	Cum, sī ā vovendō abstinuissēs, nōn fuerīs futūrus in vitiō,
+DEU 23:23	prōmissum ut praestēs cūrātō, sīcutī Iovae Deō tuō sponte tuā vōverīs atque ōre prōnūntiāverīs.
+DEU 23:24	“Sī in alterīus vīneam intrāveris, ūvās tuō arbitrātū ad satietātem comeditō, sed nē convāsātō.
+DEU 23:25	Sī in alterīus segetem introieris, spīcās manū carpās licēbit, at falcem in alterīus segetem nē immittitō.
+DEU 24:1	“Sī quis uxōrem dūxerit fēminamque fēcerit, sī contigerit eam illī nōn placēre, quod aliquid in eā offenderit inhonestum, scrībitō eī libellum dīvortiī eumque illī in manum datō et eam ē domō suā dīmittitō.
+DEU 24:2	Quod sī ex illīus domō ēgressam alterī nūbere contigerit,
+DEU 24:3	sī ille alter eam invīsam habēbit, scrībitō eī libellum dīvortiī eumque illī in manum datō atque eam ex domō suā dīmittitō;
+DEU 24:4	aut sī dēcesserit vir ille quī secundus eam dūxerit, nē estō potestās marītō priōrī, quī eam repudiāverit, eam iterātō in mātrimōnium dūcere, postquam illa pollūta est (nam id quidem Iovae habētur nefārium), nē terram quam vōbīs possidendam vester Deus Iova dat polluātis.
+DEU 24:5	“Cum quis uxōrem novam dūxerit, nē mīlitātō, nūllīque mūnerī obnoxius, immūnis domī estō ūnum annum et cum ductā uxōre laetātor.
+DEU 24:6	“Molam īnferiōrem superiōremve nē pignerantor; ita enim animam pignerārentur.
+DEU 24:7	“Sī quis compertus fuerit fūrātus hominem dē suīs cōnsanguineīs, id est dē Isrāēlītīs, eumque in rem suam versum vēndidisse, moritor fūr ille, et nefās illud dē mediō vestrum tollitōte.
+DEU 24:8	“Cūrātōte in morbō leprā et dīligentem operam datōte ut eīs quibus vōs Lēvītae sacerdōtēs ex meō praeceptō īnstruent pāreātis, utque id exsequāminī vidētōte.
+DEU 24:9	“Mementō quōmodo tractāverit Iova Deus vester Mariam in itinere, cum ex Aegyptō ēmigrāssētis.
+DEU 24:10	“Sī quid alterī mūtuābis, eius domum ad pignus auferendum nē intrātō,
+DEU 24:11	sed forīs manētō, eō cui tū mūtuābis pignus tibi forās efferente.
+DEU 24:12	Quod sī pauper est, nē cum eius pignore cubātō,
+DEU 24:13	sed eī pignus sub sōlis occāsum redditō, ut is in suā veste cubāns tibi bene precētur eaque rēs tibi iūstitiae dūcātur apud Iovam Deum tuum.
+DEU 24:14	“Nē mercēde fraudātō mercēnārium egēnum aut pauperem, sīve tuus sit populāris sīve tibi conterrāneus et vestrās peregrīnus.
+DEU 24:15	Suō quamque diē mercēdem eī datō, antequam sōl intereā occidat, nē, sī (cum sit egēnus et eō vītam sustentet) Iovam implōret, tū culpam contrahās.
+DEU 24:16	“Nē parentēs prō līberīs nēve līberī prō parentibus moriuntor, sed suam quisque ob culpam moritor.
+DEU 24:17	“Peregrīnī aut pūpillāre iūdicium nē corrumpitō nēve viduae vestem pignerātō.
+DEU 24:18	Ac mementō vōs fuisse in Aegyptō peregrīnōs atque inde ā Iovā Deō vestrō vindicātōs, quam ob causam ego vōbīs hoc faciendum praecipiō.
+DEU 24:19	“Sī in fundō tuō messem faciēns mergitem omīseris in agrō, nē eum repetitō, sed is peregrīnī, pūpillī, viduae estō, ut tibi Iova Deus tuus omnia tua opera bene fortūnet.
+DEU 24:20	Oleam cum stringēs, nē relegitō; peregrīnus, pūpillus, vidua habentō.
+DEU 24:21	Vīneam cum vīndēmiābis, nē racēmātō; peregrīnī, pūpillī, viduae estō.
+DEU 24:22	Ac meminerīs vōs fuisse servōs in Aegyptō; quamobrem ego vōbīs hoc faciendum praecipiō.
+DEU 25:1	“Sī quōs inter fuerit contentiō, in iūdicium euntō, et iūdicēs iūdicantō et innocentem absolvuntō et nocentem condemnantō.
+DEU 25:2	“Quod sī nocēns fūstuārium meruerit, eum iūdex prōstrātum in suō cōnspectū prō crīminis ratiōne ad numerum caeditō.
+DEU 25:3	Quadrāgēsiēs nōn amplius ferītō, nē, sī multum ad hanc verberātiōnem addiderit, contumēliā afficiātur frāter vester in vestrā praesentiā.
+DEU 25:4	“Bovī trītūrantī ōs nē obtūrātō.
+DEU 25:5	“Sī frātrum contubernālium alter mortuus fuerit sine līberīs, dēfūnctī uxor aliēnō nē nūbitō. Lēvir cum eā convenītō eamque in mātrimōnium lēvirī iūre dūcitō;
+DEU 25:6	quemque illa prīmōgenitum ēdiderit, is in dēfūnctī frātris nōmen concēditō, nē illīus nōmen ex Isrāēlītīs dēleātur.
+DEU 25:7	“Quod sī nōlit homō suam glossem dūcere, glōs in cūriam ad senātōrēs sē recipitō et dēmōnstrātō lēvirum suum nōlle suō ipsīus frātrī nōmen in Isrāēlītīs suscitāre, id est nōlle sē lēvirī iūre dūcere.
+DEU 25:8	Tum cīvēs illīus senātōrēs eum ēvocantō atque alloquuntor.
+DEU 25:9	Quī sī praesēns negāverit sē velle eam dūcere, tum glōs ad eum accēditō in praesentiā senātōrum eīque calceum dē pede dētrahitō et eius faciem cōnspuitō, ita dīcēns: ‘Sīc fit hominī quī frātris suī domum sobole nōn īnstruit.’
+DEU 25:10	Atque illīus apud Isrāēlītās eiusmodī nōmen estō ut eius domus dīcātur Discalceātī.
+DEU 25:11	“Sī, ortō inter aliquōs certāmine, alterīus uxor accesserit, suī virī ab eō ā quō pulsātur dēfendendī ergō, et iniectā manū illīus virīlia prehenderit,
+DEU 25:12	eī manum sine ūllā misericordiā abscinditōte.
+DEU 25:13	“Dīversa pondera, alia maiōra, alia minōra, in fiscō tuō nē habētō.
+DEU 25:14	Dīversās mēnsūrās, aliās maiōrēs, aliās minōrēs, domī nē habētō.
+DEU 25:15	Et pondera et mēnsūrās aequās iūstāsque habētō, ut diū vīvās in terrā quam vōbīs Iova Deus vester dederit.
+DEU 25:16	Etenim nefārius habētur Iovae Deō vestrō quisquis ista facit, quisquis inīquē facit.
+DEU 25:17	“Mementōte quid vōbīs fēcerit Amalēchīta in itinere ēgressīs ex Aegyptō, ut vōbīs in itinere occurrerit nihilque Deum veritus extrēmōs vestrum et īnfirmissimōs quōsque carpserit, vōbīs lassīs atque dēfatīgātīs.
+DEU 25:18	Igitur cum iam vōs quiētōs reddiderit Iova Deus vester ab omnibus vestrīs undique hostibus, in terrā cuius vōbīs occupandam possessiōnem datūrus est,
+DEU 25:19	Amalēchītārum memoriam dē rērum nātūrā abolētōte nēve hoc oblīviōnī mandātōte.
+DEU 26:1	“Cum autem in terram pervēneritis, cuius vōbīs possessiōnem Deus vester Iova dat, eamque occupāveritis et in eā cōnsēderitis,
+DEU 26:2	sūmitō dē prīmitiīs omnium terrae frūgum quās percēperis ā terrā vōbīs ā Iovā Deō vestrō datā; iīsque in sportam inditīs petitō locum quem Iova Deus vester nōminī suō collocandō dēstināverit,
+DEU 26:3	et pontificem quī illīs temporibus erit adītō eīque ita dīcitō:
+DEU 26:4	‘Profiteor hodiē Iovae Deō tuō mē pervēnisse in terram quam iūrāvit Iova maiōribus nostrīs datūrum sē nōbīs.’
+DEU 26:5	Tum pontifex sportam dē tuā manū acceptam ante āram Iovae Deī vestrī repōnet, et tū cōram Iovā Deō vestrō sīc praefāberis:
+DEU 26:6	‘Maiōrēs nostrī, Syrīs eōs opprimentibus, dēscendērunt in Aegyptum, quō cum paucī numerō peregrīnī advēnissent, ibi excrēvērunt in gentem magnam, potentem atque numerōsam.
+DEU 26:7	Deinde cum nōs malīs modīs premerent Aegyptiī nōbīsque dūram servitūtem impōnerent, Iovam Deum maiōrum nostrōrum invocāvimus, quī, audītā vōce nostrā
+DEU 26:8	animadversāque nostrā miseriā, labōre et angustiīs, ēdūxit nōs ex Aegyptō manū validā, bracchiō extentō, magnō cum terrōre, mōnstrīs atque portentīs,
+DEU 26:9	nōbīsque in hunc locum perductīs terram hanc dedit, terram lacte melleque scatentem.
+DEU 26:10	Quamobrem hīc ego afferō prīmitiās frūgum terrae quam mihi Iova dedit.’
+DEU 26:11	Tum illās apud Iovam Deum vestrum repōnitō et eum cōram adōrātō ac laetātor ex omnibus bonīs quae tibi tuaeque familiae dederit, ūnā cum vestrāte Lēvītā atque peregrīnō.
+DEU 26:12	“Cum omnēs tuī prōventūs decumās prōrsus dederis, annō tertiō, quī annus est decumānus, Lēvītae, peregrīnō, pūpillō, viduae datō, iīque apud tē ad satietātem epulantor.
+DEU 26:13	Tum tū apud Iovam Deum vestrum sīc dīcitō: ‘Sacrum domō abstulī idque Lēvītae, peregrīnō, pūpillō, viduae dedī, prōrsus ex praeceptō quō tū mē īnstrūxistī.
+DEU 26:14	Nōn fēcī contrā praecepta tua neque ea sum oblītus; nihil inde in maestitiā comēdī, nihil per immunditiam dētrāxī, nihil in fūnus impendī, Iovae Deō meō dictō audiēns fuī, fēcī prōrsus ut tū mihi praecēpistī.
+DEU 26:15	Aspice dē sacrā tuā sēde, id est dē caelīs, et favē tuō Isrāēlītārum populō et terrae quam nōbīs dedistī, sīcutī maiōribus nostrīs iūrāstī, terrae lacte melleque abundantī.’
+DEU 26:16	“Hodiernō diē Iova Deus vester vōbīs praecipit ut haec īnstitūta atque iūra exsequāminī; cūrātōte ut tōtō corde atque animō exsequāminī.
+DEU 26:17	“Vōs hodiē Iovam prōnūntiātis vōbīs esse Deum vōsque eius esse viīs gressūrōs, dēcrēta, praecepta, iūra cōnservātūrōs et dictō obtemperātūrōs.
+DEU 26:18	Iova quoque hodiē prōnūntiat vōs sibi pecūliārem esse populum (ut vōbīs prōmīsit) quī omnia eius praecepta cōnservētis,
+DEU 26:19	sēque vōbīs maiestātem suprā omnēs ā sē conditās nātiōnēs conciliātūrum, laudis, fāmae, decoris ergō, ut sītis sacer Iovae Deō vestrō populus, quemadmodum prōmīsit.”
+DEU 27:1	Tum Mōsēs ūnā cum Isrāēlīticō senātū populō praecēpit in hunc modum: “Cōnservātōte omnem doctrīnam quā ego vōs hodiē īnstituō.
+DEU 27:2	“Ac quō diē continget vōs, trāiectō Iordāne, in terram venīre vōbīs ā Iovā Deō vestrō datam, ērigitōte saxa ingentia
+DEU 27:3	eīsque gypsō incrustātīs īnscrībitōte in ipsō vestrō trānsitū omnia verba lēgis huius, ut perveniātis in terram vōbīs ā Iovā Deō vestrō datam, terram lacte melleque abundantem, quemadmodum vōbīs Iova Deus vester patrius prōmīsit.
+DEU 27:4	Cum igitur contigerit vōs trāiēcisse Iordānem, ērigitōte saxa haec, dē quibus ego vōbīs hodiē praecipiō, in monte Ebale eaque gypsō obdūcitōte.
+DEU 27:5	Atque ibi āram Iovae Deō vestrō exstruitōte saxeam, nūllō adhibitō ferrō.
+DEU 27:6	Ex impolītīs lapidibus, inquam, āram Deō vestrō Iovae exstruitōte, in eāque illī solida sacrificia et prō salūte facitōte,
+DEU 27:7	et ibi epulantēs apud Iovam Deum vestrum laetitiam agitōte atque in saxīs illīs omnia lēgis huius verba expressē et bene scrībitōte.”
+DEU 27:8	Tum Mōsēs ūnā cum sacerdōtibus Lēvītīs ad ūniversōs Isrāēlītās verba fēcit in hunc modum: “Attende et audī, Isrāēlīta.
+DEU 27:9	Tū hodiernō diē populus sīs Iovae Deī tuī. Audī ergō Iovae Deī tuī vōcem eiusque praecepta dēcrētaque, quibus ego tē hodiē īnstituō, exsequitor.”
+DEU 27:10	Tum Mōsēs illō diē populō praecēpit in hunc modum:
+DEU 27:11	“Hī ad bene precandum populō in monte Garizimō stantō, ubi Iordānem trāiēceritis: Simeōniī, Lēvītae, Iūdaeī, Issachariānī, Iōsēpheī et Beniamītae.
+DEU 27:12	Hī autem ad imprecātiōnem in monte Ebale stantō: Rūbēnītae, Gadīnī, Asēriānī, Zabūlōniī, Daniī et Nephthalēnsēs.
+DEU 27:13	“Tum Lēvītae clārā vōce ad ūniversōs Isrāēlītās haec verba prōnūntiantō:
+DEU 27:14	“‘Exsecrābilis est homō quī simulācrum vel sculptile vel fūsile, quod Iovae nefārium est, fabrīlī manū fēcerit et in occultō posuerit.’
+DEU 27:15	“Et ūniversus populus respondēns dīcitō: ‘Āmēn.’
+DEU 27:16	“‘Exsecrābilis quī patrī mātrīve maledīxerit.’ “Et ūniversus populus: ‘Āmēn.’
+DEU 27:17	“‘Exsecrābilis quī alterīus terminum summōverit.’ “Et ūniversus populus: ‘Āmēn.’
+DEU 27:18	“‘Exsecrābilis quī caecum ā viā āverterit.’ “Et ūniversus populus: ‘Āmēn.’
+DEU 27:19	“‘Exsecrābilis quī peregrīnī, pūpillī, viduae causam perverterit.’ “Et ūniversus populus: ‘Āmēn.’
+DEU 27:20	“‘Exsecrābilis quī suae novercae concubuerit,
+DEU 27:21	quī paternum gremium dētēxerit.’ “Et ūniversus populus: ‘Āmēn.’
+DEU 27:22	“‘Exsecrābilis quī cum ūllā bēstiā rem habuerit.’ “Et ūniversus populus: ‘Āmēn.’
+DEU 27:23	“‘Exsecrābilis quī cum suā sīve ex patre sīve ex mātre sorōre rem habuerit.’ “Et ūniversus populus: ‘Āmēn.’
+DEU 27:24	“‘Exsecrābilis quī cum socrū suā rem habuerit.’ “Et ūniversus populus: ‘Āmēn.’
+DEU 27:25	“‘Exsecrābilis quī alterum occultē cecīderit.’ “Et ūniversus populus: ‘Āmēn.’
+DEU 27:26	“‘Exsecrābilis quī dōnum accēperit, ut hominī per iniūriam vītam ēripiat.’ “Et ūniversus populus: ‘Āmēn.’
+DEU 27:27	“‘Exsecrābilis quī lēgis huius dicta nōn praestiterit atque fēcerit.’ “Et ūniversus populus: ‘Āmēn.’
+DEU 28:1	“Quod sī Iovae Deō vestrō dictō audientēs fueritis eiusque praeceptīs omnibus, quae ego vōbīs hodiē trādō, pārēre cūrāveritis, ipse vōs vicissim suprā omnēs orbis terrārum nātiōnēs ēvehet.
+DEU 28:2	Vōbīsque accident et contingent omnēs hae fēlīcitātēs, modo Iovae Deō vestrō dictō audientēs sītis.
+DEU 28:3	“Fēlīcēs eritis in urbe, fēlīcēs rūrī; fēlīcēs erunt vestrōrum uterōrum, solī, pecoris frūctūs, tum armentōrum tum gregum bālantum fētūra.
+DEU 28:4	“Fēlīcia canistra et mactrae; fēlīcēs eritis advenientēs, fēlīcēs proficīscentēs.
+DEU 28:5	“Atque ita ante vōs dissipābit Iova hostēs vestrōs quī vōs adorientur, ut ūnā viā vōs aggressī septem viīs ante vōs fugiant.
+DEU 28:6	“Favōre prōsequētur Iova penum vestrum atque omnia negōtia, vōsque fortūnābit in terrā vōbīs ā sē dōnātā.
+DEU 28:7	“Vōs sacrum sibi populum cōnstituet, quemadmodum vōbīs iūrāvit, sī modo eius praecepta cōnservābitis
+DEU 28:8	eiusque viīs gradiēminī, ut videntēs omnēs orbis terrārum nātiōnēs vōs Iovae nōmine cēnsērī, ā vōbīs metuant.
+DEU 28:9	Vōs bonīs cumulābit in uterōrum, in pecoris, in solī vestrī fētū, in terrā quam sē vōbīs datūrum esse maiōribus vestrīs iūrāvit.
+DEU 28:10	“Aperiet vōbīs suum bonōrum thēsaurum caelum, in vestramque terram pluviam suō tempore immittet
+DEU 28:11	et omnia vestra opera prosperābit, et multīs gentibus mūtuābitis neque ipsī mūtuābiminī;
+DEU 28:12	efficietque vōs caput, nōn caudam,
+DEU 28:13	superiōrēsque, nōn īnferiōrēs eritis, sī modo obtemperābitis Deī vestrī Iovae praeceptiōnī, quam ut exsequī cūrētis, ego vōbīs hodiē praecipiō,
+DEU 28:14	nēve ab ūllā hārum rērum, dē quibus praecipiō, ad dextram sinistramve dēclīnantēs deōs aliēnōs colendī ergō sequāminī.
+DEU 28:15	“Quod nisi Iovae Deō vestrō dictō audientēs eritis eiusque omnibus praeceptīs et īnstitūtīs, quibus ego vōs hodiē īnstituō, pārēre cūrābitis, haec vōbīs omnia dīra contingent atque ēvenient.
+DEU 28:16	“Īnfēlīcēs eritis in urbe, īnfēlīcēs rūrī; īnfēlīcia vestra canistra et mactrae.
+DEU 28:17	“Īnfēlīcēs uterōrum vestrōrum, solī, pecoris frūctūs, tum armentōrum tum gregum bālantum fētūra.
+DEU 28:18	“Īnfēlīcēs eritis advenientēs, īnfēlīcēs proficīscentēs.
+DEU 28:19	“Incesset vōs Iova angōre, tumultū, prōflīgātiōne, in omnibus quaecumque faciētis operibus, eō usque ut vōs celeriter funditus ēvertat, propter vestrōrum mōrum prāvitātem, quī eum relīquerītis.
+DEU 28:20	Īnfestābit vōs Iova tantā peste ut vōs funditus dē terrā tollat ad quam occupandam vāditis.
+DEU 28:21	Incesset vōs Iova tābe, febre, ārdōre, aestū, armīs, ūrēdine, rōbīgine, vōsque ad perniciem usque persequētur.
+DEU 28:22	Caelō, quod suprā verticem habēbitis, aereō; terrā, quam subter, ferreā ūtēminī.
+DEU 28:23	Efficiet Iova ut terrae vestrae pluvia harēna sit et pulvis, quī dē caelō ad vestrum usque exitium dēferētur.
+DEU 28:24	“Efficiet ut ab hoste vertāminī et in quem viā ūnā exierītis, eundem septem viīs fugiātis, atque in omnia orbis terrārum rēgna dispergāminī,
+DEU 28:25	vestraque cadāvera omnibus ālitibus āeriīs terrestribusque ferīs ita praedae sint ut nōn sit quī eās abigat.
+DEU 28:26	Afficiet vōs Iova ulceribus Aegyptiīs, fīcō, scabiē, prūrīgine īnsānābilī.
+DEU 28:27	Afficiet āmentiā, caecitāte, stupōre cordis,
+DEU 28:28	ut in merīdiē palpantēs, velutī caecus in tenebrīs, improsperās viās habeātis semperque nūllō dēfēnsōre opprimāminī dīripiāminīque.
+DEU 28:29	“Uxōrēs spōnsābitis, et aliī eīs potientur; domōs aedificābitis, et in eīs nōn habitābitis; vīneās cōnserētis, et eās nōn profānābitis.
+DEU 28:30	Vestrī bovēs in oculīs vestrīs mactābuntur, neque eīs vēscēminī; asinī vestrī vōbīs cōram abripientur, neque ad vōs redībunt; ovēs et caprae vestrae trādentur hostibus, nec habēbitis quī dēfendant.
+DEU 28:31	Vestrī fīliī et fīliae populō alterī addīcentur, idque spectantibus oculīs vestrīs et hinc tābēscentibus cottīdiē, nec vōbīs erit subveniendī potestās.
+DEU 28:32	Frūctibus agrī vestrī omnīque vestrō labōre vēscētur vōbīs incognita nātiō, et nihil aliud quam perpetuō opprimēminī et lacerābiminī,
+DEU 28:33	atque in hīs oculōrum vestrōrum spectāculīs dēmentiētis.
+DEU 28:34	Afficiet vōs Iova dīrīs et vōbīs īnsānābilibus ulceribus in genibus, in tībiīs, ā plantā ad verticem.
+DEU 28:35	“Abdūcet vōs Iova, necnōn rēgem quem vōbīs creāveritis, in gentem et vōbīs et maiōribus vestrīs ignōtam, ubi deōs aliēnōs ligneōs lapideōsque colātis
+DEU 28:36	admīrātiōnīque et dictēriīs et fābulīs locum dētis apud omnēs in quās vōs Iova abēgerit nātiōnēs.
+DEU 28:37	“Sēminis multum in agrum efferētis, et parum percipiētis ob lōcustārum calamitātem.
+DEU 28:38	Vīneās cōnserētis colētisque, sed vīnum neque bibētis neque condētis, utpote ā vermibus cōnsūmptum.
+DEU 28:39	Oleam omnibus in vestrīs fīnibus habēbitis, neque oleō ungēminī, quoniam exstirpābitur olea.
+DEU 28:40	Līberōs gignētis, neque eīs fruēminī, quoniam captīvī abībunt.
+DEU 28:41	Omnēs vestrās arborēs terraeque frūgēs corrumpet aerūgō.
+DEU 28:42	“Vestrātēs peregrīnī maiōre indiēs fastīgiō ascendent, vōs maiōre indiēs dēcrēmentō dēscendētis;
+DEU 28:43	illī vōs faenerābunt, vōs illōs nōn item; illī caput, vōs eritis cauda.
+DEU 28:44	“Atque haec quidem tot dīra vōbīs ēvenient vōsque īnsectābuntur et ad interneciōnem īnfestābunt, quoniam Iovae Deō vestrō dictō audientēs nōn fueritis in eius praeceptōrum dēcrētōrumque vōbīs ab eō trāditōrum cōnservātiōne;
+DEU 28:45	eruntque haec tum in vōbīs tum in vestrā prōgeniē signō et exemplō in aeternum,
+DEU 28:46	quoniam Iovae Deō vestrō in rērum omnium cōpiā laetō et hilarī animō nōn servīveritis.
+DEU 28:47	Ergō hostibus, quōs vōbīs Iova immittet, in famē, in sitī, in nūditāte, in rērum omnium pēnūriā serviētis, impōnentque vestrīs cervīcibus iugum ferreum usque ad vestrum exitium.
+DEU 28:48	“Excitābit in vōs Iova remōtam gentem usque ab extrēmīs orbis terrārum fīnibus, aquilā volucriōrem, gentem ignōtae vōbīs linguae, gentem ita crūdēlem ut neque senēs revereātur neque puerōrum miserēscat,
+DEU 28:49	quae vestrī pecoris frūctūs et terrae frūgēs cōnsūmēns vōs ita pervertat ut neque frūmentum neque vīnum neque oleum neque armentōrum fētūram neque ovium caprārumque gregēs vōbīs reliquōs faciat.
+DEU 28:50	Usque adeō vōs disperdet: vōs, ubicumque dēgētis, eō usque obsidēbit dōnec vestra altissima mūnītissimaque moenia et arcēs, quibus cōnfīdētis, in omnibus vestrīs fīnibus dēiēcerit.
+DEU 28:51	“Vōs, inquam, ubicumque terrārum vōbīs ā Iovā Deō vestrō datārum dēgētis, ita premet
+DEU 28:52	ut ipsum vestrī fētum ventris, ipsam līberum vestrōrum, vōbīs ā Iovā Deō vestrō datōrum, carnem comedātis; tantā vōs obsidiōnis angustiā premet hostis.
+DEU 28:53	Quī inter vōs mollissimus et dēlicātissimus erit, is suō ipsīus frātrī et suī complexūs uxōrī reliquīsque nātōrum suōrum quōs reliquōs fēcerit,
+DEU 28:54	hōrum, inquam, ūllī recūsābit impertīrī dē fīliī suī carne quam comedet, quod nihil sibi reliquum fēcerit in tam artā obsidiōne quā vōs hostis in omnibus vestrīs sēdibus urgēbit.
+DEU 28:55	Quae apud vōs ita mollis erit et dēlicāta ut prae mollitiē et dēliciīs pedis vestīgium humī fīgere nōn sustineat, ea et suī complexūs virō et fīliō et fīliae, secundās ex interfeminiō suō ēgressās
+DEU 28:56	et quōs pepererit fīliōs invidēbit eōsque clam in summā indigentiā comedet, prae obsidiōne et angustiā quā vōs hostis in vestrīs moenibus premet.
+DEU 28:57	“Nisi cūrābitis ut pāreātis omnibus verbīs huius lēgis in hōc librō scrīptīs, ut glōriōsum illud et terribile nōmen, Iovam Deum vestrum, metuātis,
+DEU 28:58	praecipuīs et vōs et vestram prōlem afficiet clādibus Iova, clādibus ingentibus et certīs, morbīsque dīrīs et fīxīs,
+DEU 28:59	vōbīsque referet omnēs Aegyptiās aegritūdinēs, ut quās exhorrētis, hae in vōbīs inhaereant.
+DEU 28:60	Tum sī quis morbus, sī quae clādēs est in huius lēgis librō nōn scrīpta, ea vōs ad vestrum usque exitium īnfestābit,
+DEU 28:61	ita ut quī caelī stēllās numerō aequāverītis, paucī numerō supereritis, quoniam Iovae Deō vestrō dictō audientēs nōn fueritis.
+DEU 28:62	Ac quemadmodum laetātus fuerit Iova vōbīs et beneficiīs et numerō augendīs, ita ē dīversō laetābitur perdendīs atque ēvertendīs.
+DEU 28:63	“Itaque exterminābiminī ex terrā quam occupātum ītis; vōsque disperget Iova in omnēs nātiōnēs, quotquot utrōque fīne terrārum continentur; ibique diīs aliēnīs, et vōbīs et maiōribus vestrīs ignōtīs, ligneīs saxeīsque serviētis.
+DEU 28:64	Atque apud illās gentēs neque conquiēscētis neque ubi pedis vestīgium requiēscātis habēbitis.
+DEU 28:65	Tantāque vōs illīc et cordis trepidātiōne et oculōrum tābe et animī aestū afficiet ut vītam ante oculōs quasi suspēnsam habeātis
+DEU 28:66	et noctem diemque paventēs dē vītā vestrā dēspērētis et māne vesperam et vespere māne optētis; tantō animī pavōre tālīque oculōrum spectāculō cōnsternābiminī.
+DEU 28:67	Vōsque in Aegyptum (quam viam nē deinceps repeterētis, ego vōbīs mandāvī) Iova classe reportābit,
+DEU 28:68	in servōs et servās inimīcīs vestrīs sine ūllō assertōre vēndendōs.”
+DEU 29:1	Haec sunt verba foederis quod praecēpit Iova Mōsī feriendum cum Isrāēlītīs in fīnibus Mōabītārum, praeter foedus quod cum eīs in Hōrēbō percusserat.
+DEU 29:2	Igitur Mōsēs convocātīs omnibus Isrāēlītīs ad eōs verba fēcit hōc modō: “Vōs vīdistis quam multa Iova spectantibus vōbīs in Aegyptō fēcerit in Pharaōnem Pharaōniōsque omnēs atque eius terram,
+DEU 29:3	ingentēs illās, mōnstrōsās et portentōsās īnfestātiōnēs dīcō, quās ipsī vestrīs oculīs spectāvistis.
+DEU 29:4	Et tamen hāctenus vōbīs Iova neque cor ad intellegendum neque oculōs ad videndum neque aurēs ad audiendum dedit.
+DEU 29:5	Ego vōs quadrāgintā annōs per sōlitūdinem dūxī, cum neque vestīmenta vōbīs obsolēvērunt neque pedum calceāmenta inveterāta sunt;
+DEU 29:6	neque pānem comēdistis neque vīnum aut tēmētum bibistis, ut intellegātis eum esse Iovam Deum vestrum.
+DEU 29:7	“Atque ubi in hunc locum vēnistis, Sēhōnem Hesebōnis et Ōgum Basanae rēgem, quī nōbīs bellō occurrerant, fūdimus
+DEU 29:8	captumque eōrum agrum Rūbēnītīs, Gadīnīs et dīmidiae Manassēnsium tribuī possidendum dedimus.
+DEU 29:9	“Quāpropter cūrātōte ut omnibus huius foederis verbīs stētis, ut quaecumque agētis prosperē agātis.
+DEU 29:10	Vōs hodiē in Iovae Deī vestrī cōnspectū stātis ūniversī: ducēs, tribūs, senātōrēs, magistrātūs, dēnique omnēs Isrāēlītae,
+DEU 29:11	parvulī, mulierēs, peregrīnī quī in castrīs versantur, ipsīque adeō lignātōrēs et aquātōrēs,
+DEU 29:12	ut in foedus veniātis, quod Iova Deus vester vōbīscum hodiē adhibitō sacrāmentō sancit,
+DEU 29:13	ut et vōs sibi hodiē populum statuat et ipse vōbīs sit Deus, quemadmodum vōbīs prōmīsit et maiōribus vestrīs Ābrahamō, Isaacō et Iacōbō iūrāvit.
+DEU 29:14	Neque vērō vōbīscum tantum ego foedus hoc et sacrāmentum ineō,
+DEU 29:15	sed tum cum eīs quī hīc hodiē praesentēs nōbīscum cōram Iovā Deō nostrō adsunt, tum cum eīs quī hīc hodiē nōbīscum nōn adsunt.
+DEU 29:16	“Scītis enim vōs ut in Aegyptō dēgerīmus utque per gentēs per quās iter fēcistis trānsīverīmus,
+DEU 29:17	eārumque nefanda vīdistis et signa lignea, lapidea, argentea atque aurea, cuiusmodī apud illās habentur.
+DEU 29:18	“Nē quis forte sit in vōbīs aut vir aut fēmina, aut familia aut tribus, cuius mēns hodiē ā Iovā Deō nostrō āversa ad deōrum gentium illārum cultum impellātur; nē quae sit in vōbīs stirps quae fel pariat et absinthium,
+DEU 29:19	quī huiusce sacrāmentī verbīs audītīs sibi cum animō suō blandiātur et impūne fore putet, sī ex animī suī perversitāte vīxerit, atque ita ēbrietāte sitim exuperet.
+DEU 29:20	Eī tantum aberit ut ignōscat Iova, ut in huiusmodī hominem īrā atque impetū suō exārdeat omniaque dīra in hōc dēscrīpta librō eī incumbant et eius nōmen Iova dē rērum nātūrā dēleat
+DEU 29:21	eumque malīs modīs ab omnibus Isrāēlītārum tribubus, ut ferunt omnia foederis dīra in huius lēgis librō scrīpta, sēcernat.
+DEU 29:22	“Dīcetque posterōrum genus, id est vestrī nātī quī post vōs exsistent, et extrāneī quī ex fīnibus longinquīs vēnerint, cum vidēbunt eius terrae clādēs et quibus eam dētrīmentīs affēcerit Iova,
+DEU 29:23	sulfure et sale ita perustam ut neque cōnserātur neque germinet neque ūllae in eā crēscant herbae, quālis est ruīna Sodomae, Gomorrae, Admae et Sebōium, quās īrā percitus Iova ēvertit,
+DEU 29:24	quaerent, inquam, omnēs gentēs cūr haec fēcerit Iova in hanc terram, quisnam sit iste tantae īrae aestus.
+DEU 29:25	“Tum respondēbitur: quoniam, relictō Iovae Deī maiōrum suōrum foedere, quod cum illīs percussisset, cum eōs ex Aegyptō ēdūxisset,
+DEU 29:26	dēfēcerint ad deōs aliēnōs eīsque servierint et eōs adōrārint, deōs quōs neque nōvissent neque cum eīs ūllam rem habuissent,
+DEU 29:27	proptereā Iovam huic terrae īrātum, eī omnēs scrīptās in hōc librō dīrās importāsse
+DEU 29:28	eōsque ex ipsōrum terrā magnō cum īrae et indignātiōnis fervōre āvulsōs aliam in terram (ut tum appārēbit) prōiēcisse.
+DEU 29:29	“Occulta Iovae Deī nostrī sunt; aperta autem et nostra et nostrōrum in perpetuum nātōrum, ad omnia lēgis huius dicta exsequenda.
+DEU 30:1	“Cum autem haec omnia tum fausta tum īnfausta ā mē prōposita vōbīs ēvēnerint et vōs ubicumque gentium ā Iovā Deō vestrō dispersī ad sānitātem redībitis
+DEU 30:2	ad eumque reversī, eius dictīs, quemadmodum ego vōbīs hodiē praecipiō, ūnā cum vestrīs nātīs tōtō corde atque animō pārēbitis,
+DEU 30:3	tum Iova Deus vester vicissim vōs ex captīvitāte revocābit vestrīque misertus ac vōbīs reconciliātus vōs ex omnibus, in quās vōs disperserit, nātiōnibus colliget;
+DEU 30:4	et ita colliget ut, sī ad extrēmōs caelī fīnēs fuerītis dissipātī, inde vōs colligat atque arcessat;
+DEU 30:5	et in terrae ā maiōribus vestrīs possessae possessiōnem immittet plūribusque beneficiīs et maiōre incrēmentō quam maiōrēs vestrōs afficiet;
+DEU 30:6	et tum vestra tum vestrae sobolis corda circumcīdet ad Iovam Deum vestrum tōtō corde tōtōque animō amandum, ut vīvātis.
+DEU 30:7	Haec autem dīra omnia immittet in perduellēs et ōsōrēs quī vōs īnfestāverint.
+DEU 30:8	Tum vōbīs mūtātīs et Iovae oboedientibus omniaque eius praecepta, quae ego vōbīs hodiē trādō, exsequentibus,
+DEU 30:9	abundantiam beneficē cōnferet in omnibus vestrīs quae tractābitis negōtiīs, in ventris, in pecoris, in terrae vestrae fētibus.
+DEU 30:10	Reconciliātus enim Iova tam vestrō bonō dēlectābitur quam maiōrum vestrōrum dēlectātus fuerit, sī eī obtemperantēs eius praecepta et īnstitūta in hōc lēgis librō scrīpta cōnservābitis, sī ad Iovam Deum vestrum tōtō corde tōtōque animō revertēminī.
+DEU 30:11	“Nam haec, quam ego vōbīs hodiē trādō, doctrīna neque difficilior est quam prō vōbīs neque longē posita:
+DEU 30:12	nōn est in caelō, ut dīcātis: ‘Quis nōbīs in caelum ascendet eamque inde nōbīs petet, ut eam audiāmus eīque pāreāmus?’
+DEU 30:13	Neque est trāns mare, ut dīcātis: ‘Quis nōbīs trāiectō marī eam petet, ut eam audiāmus eīque pāreāmus?’
+DEU 30:14	Sed est proximē vōs ōrātiō, in ōre vestrō atque corde, ut eī pāreātis.
+DEU 30:15	“Ēn prōpōnō vōbīs hodiē tum vītam et bonum, tum mortem et malum.
+DEU 30:16	Mē hodiē praeceptōre Iovam Deum vestrum amandō eiusque viīs gradiendō et praecepta, dēcrēta, iūra cōnservandō vīvētis, crēscētis, Deōque vestrō Iovā secundō ūtēminī in terrā quam ītis occupātum.
+DEU 30:17	“Sīn autem mūtātō animō nōn obtemperābitis prōflīgātīque deōs aliēnōs adōrābitis et colētis, hoc vōbīs hodiē cōnfirmō: vōs peritūrōs neque diū aetātem prōductūrōs in terrā ad quam occupandam Iordānem estis trāiectūrī.
+DEU 30:18	“Caelōs hodiē vōbīs terrāsque testor mē vōbīs vītam mortemque prōpōnere, fēlīcitātem et īnfēlīcitātem.
+DEU 30:19	Ēligite ergō vītam, ut et vōs et vestra prōgeniēs Iovam Deum vestrum amandō eīque obtemperandō atque adhaerendō vīvātis
+DEU 30:20	(est enim is vīta vestra et aevī longitūdō), ut terram incolātis
+DEU 30:21	quam sē maiōribus vestrīs Ābrahamō, Isaacō et Iacōbō datūrum pollicitus est.”
+DEU 31:1	Tum Mōsēs ūniversōs Isrāēlītās aggressus in haec verba affātus est:
+DEU 31:2	“Ego hodiē nātus annōs centum et vīgintī nōn poterō deinceps in negōtiīs gerendīs versārī; et Iova mihi praedīxit mē nōn esse istum Iordānem trāiectūrum.
+DEU 31:3	Iova ipse Deus vester vōbīs praeībit, ipse vōbīs gentēs illās ēvertet, eārumque possessiōnem Iosuā duce occupābitis, quemadmodum prōmīsit Iova.
+DEU 31:4	Quī quidem illīs faciet, ut fēcit Amorraeōrum rēgibus, Sēhōnī et Ōgō, eōrumque terrae, quōs quidem ēvertit;
+DEU 31:5	eāsque vōbīs superābit, quibus ūtēminī omnīnō ut postulat mea ad vōs praeceptiō.
+DEU 31:6	Estōte fortēs et īnfrāctī, nōlīte eōs pertimēscere aut formīdāre; nam Iova Deus vester vōbīscum ībit, vōs nōn relictūrus aut dēsertūrus.”
+DEU 31:7	Deinde ēvocātō Iosuā eum in omnium Isrāēlītārum praesentiā sīc affātus est: “Estō fortis et cōnstāns; tū enim cum hōc populō vādēs in terram quam Iova maiōribus eōrum sēsē eī datūrum prōmīsit, eiusque hērēditātem eīs assignābis.
+DEU 31:8	Iova autem ipse tibi praeībit tibique aderit, numquam tē dēstituet aut dēseret; nōlī timēre aut pavēscere.”
+DEU 31:9	Scrīpsit autem Mōsēs hanc lēgem eamque sacerdōtibus Lēvī prōgnātīs, arcae foederis Iovae gestōribus, et omnī Isrāēlītārum senātuī trādidit eīsque ita praecēpit:
+DEU 31:10	“Septimō quōque annō in sollemnitāte annī remissiōnis, fēstō umbrāculōrum,
+DEU 31:11	cum ūniversī convenient Isrāēlītae ad compārendum in Iovae Deī vestrī cōnspectū, in ēlēctō ab eō locō, recitātōte hanc lēgem cōram in auribus omnium Isrāēlītārum,
+DEU 31:12	congregātō populō, virīs, fēminīs, parvulīs et vestrātibus peregrīnīs, ut audiant, ut discant, ut Iovam Deum vestrum vereantur omniaque lēgis huius dicta cūrent exsequenda,
+DEU 31:13	utque imperītī eōrum nātī audiendō discant Iovam Deum vestrum metuere, quamdiū vīvētis in terrā cuius occupandae grātiā Iordānem trāiectūrī estis.”
+DEU 31:14	Tum Iova Mōsī dīxit: “Prope adest cum tibi est moriendum; vocā Iosuam et adeste in ōrāculārī tabernāculō, ut ego eī praecipiam.”
+DEU 31:15	Ergō Mōsēs et Iosua īvērunt et in ōrāculārī tabernāculō adfuērunt, et Iova in tabernāculō appāruit in nūbis columnā suprā tabernāculī ōstium stante.
+DEU 31:16	Mōsemque ita affātus est: “Tē quidem mox cum maiōribus tuīs iacente hic populus eō veniet ut cum diīs aliēnīs eius terrae in quam intrātūrus est meretrīcētur, mē relictō et foedere quod cum eō pepigī violātō.
+DEU 31:17	Tunc ego īrātus eōs dēseram ab eīsque vultum meum abdam; quō fīet ut cōnsūmantur et in multa mala et angustiās incurrant tandemque fateantur, quoniam eōrum Deus inter eōs nōn sit, ea omnia mala sibi ēvēnisse,
+DEU 31:18	cum ego intereā ab eīs vultum meum abdam propter tantum ab eīs commissum scelus, quī ad deōs dēfēcerint aliēnōs.
+DEU 31:19	“Quamobrem scrībite carmen hoc quod tū Isrāēlītās doceās et eīs in ōs īnserās, ut mihi sit hoc carmen testis adversum Isrāēlītās,
+DEU 31:20	cum in terram (quam eōrum maiōribus iūrāvī) lacte melleque scatentem ā mē intrōductī vīctūsque satietāte farctī, ad deōs aliēnōs sē converterint eōsque (mē dēspectuī habitō meōque foedere temerātō) coluerint,
+DEU 31:21	cumque eīs mala multa et angustiae ēvēnerint, ut hoc, inquam, carmen contrā eōs testimōnium dīcat, sī ex eōrum sobolis ōre nōn exciderit, oblīviōnī mandātum. Nōvī enim eōrum mōrēs quibus hodiē praeditī sunt, nōndum ā mē intrōductī in terram quam eīs iūrāvī.”
+DEU 31:22	Scrīpsit ergō Mōsēs carmen hoc eō diē idque docuit Isrāēlītās;
+DEU 31:23	et Iosuam Nunis fīlium hortātus est ut fortem sē et cōnstantem praebēret; ductūrum enim Isrāēlītās in terram quam Deus illīs iūreiūrandō prōmīsisset, ipsumque Deum eī adfutūrum.
+DEU 31:24	Ac postquam perscrīpsit Mōsēs verba lēgis huius in librō atque absolvit,
+DEU 31:25	Lēvītās arcae foederis Iovae gestōrēs sīc alloquitur:
+DEU 31:26	“Accipite hunc lēgis librum et ad latus arcae foederis Iovae Deī vestrī repōnite, ibi testimōniō contrā vōs futūrum.
+DEU 31:27	Ego enim nōvī contumāciam vestram et cervīcis dūritiem; quī cum hodiē mē adhūc vōbīscum vīvente rebellēs fuerītis in Iovam, quid post meum interitum futūrum est?
+DEU 31:28	Congregāte ad mē omnēs vestrārum tribuum senātōrēs vestrōsque magistrātūs, quibus audientibus haec verba ēloquar caelumque et terram tester in eōs.
+DEU 31:29	Sciō enim vōs post meam mortem corruptum īrī et ā viā quam vōbīs praecipiō recessūrōs vōbīsque malum longō post tempore ēventūrum, quoniam scelere vestrō Iovam offenderītis, eum vestrārum manuum opere irrītandō.”
+DEU 31:30	Ergō effātus est Mōsēs in auribus tōtīus Isrāēlītārum conventūs, carminis huius verba ad fīnem usque.
+DEU 32:1	“Attendite, caelī, dum loquor; audī, terra, verba ōris meī.
+DEU 32:2	Dēstīllābit in modum pluviae mea doctrīna, fluet ut rōs ōrātiō mea, ut imber in stirpēs, ut minūta pluvia in herbās.
+DEU 32:3	“Etenim Iovae nōmen appellābō; tribuite Deō nostrō magnitūdinem,
+DEU 32:4	cuius nūminis et integra opera et omnēs rēctae sunt ratiōnēs; quī fidēlis, inīquitātis expers, iūstus rēctusque Deus est.
+DEU 32:5	“Ab hōc, suō vitiō dēgenerant nōn dīcam eius fīliī, sed perdita prōflīgātaque nātiō.
+DEU 32:6	Haeccine Iovae rependis, ō populus stulte atque īnsipiēns? Nōnne is tuus pater est quī tē comparāvit? Nōnne tuus conditor atque auctor?
+DEU 32:7	“Recordāre prīsca tempora, cōnsīderā perpetuōrum saeculōrum annōs; percontāre patrem tuum, quī tibi referet, senēs tuōs, quī tibi nārrābunt.
+DEU 32:8	Suprēmum, cum gentibus possessiōnēs partīrētur hominumque genus dīvideret, cēterīs nātiōnibus fīnēs prō numerō Isrāēlītārum assignāsse.
+DEU 32:9	Nam Iovae pars est eius populus, eius possessiōnis sors Iacōbeī sunt.
+DEU 32:10	“Quōs in dēsertā, inaccessā, fērālī vāstāque terrā nactus circumdūxit, ēdocuit, tamquam suī pūpillam oculī custōdīvit.
+DEU 32:11	Ut aquila nīdum suum excitāns sēsē suprā pullōs suōs vibrat ālīsque passīs exceptōs pennīs suīs tollit,
+DEU 32:12	Iova sōlus, nūllō cum peregrīnō deō, illōs dēdūxit
+DEU 32:13	et in fastīgia terrārum subvēxit, ubi agrōrum prōventibus vēscerentur, et melle dē rūpe et oleō dē rigidā caute lactāvit,
+DEU 32:14	būtȳrō būbulō, lacte bālantum, necnōn adipe agnōrum opīmōrumque arietum et hircōrum, ūnā cum pinguī flōre trīticī et merī ūvārum sanguinis pōtiōne.
+DEU 32:15	“At probī pinguefactī recalcitrārunt; pinguefactī, obēsī, farctī Deum conditōrem suum relīquērunt, nūmen salūtis suae dēspicātī sunt.
+DEU 32:16	Eum per aliēnōs irrītārunt, per scelera incendērunt,
+DEU 32:17	daemonibus, nōn Deō, sacrificantēs, diīs sibi ignōtīs, quī novī recēns vēnērunt, maiōribus vestrīs nōn formīdātī,
+DEU 32:18	nūminis genitōris vestrī immemorēs, Deī vestrī creātōris oblītī.
+DEU 32:19	“Haec vidēns Iova hanc līberum suōrum improbitātem indignē fert et ita fātur:
+DEU 32:20	‘Abscondam ab eīs vultum meum, vidēbō quem habitūrī sint exitum.
+DEU 32:21	Sunt enim perversa nātiō, fīliī perfidī, quī mē per nōn deum irrītārunt, per sua illa inānia incendērunt; quōs ego vicissim per nōn populum irrītābō, per gentem dēmentem incendam.
+DEU 32:22	Nam incēnsus īrācundiā meā ignis ad īma usque tartara exārdēscet cumque suīs terram frūgibus cōnsūmet et montēs adusque fundāmenta īnflammābit.
+DEU 32:23	“‘In illōs mala congeram, in illōs missilia mea cōnsūmam.
+DEU 32:24	Nec sōlum famē adedentur lueque et acerbissimō absūmentur exitiō, vērum etiam in eōs et quadrupedum dentēs et humī serpentium vīrus immittam.
+DEU 32:25	Forīs grassābuntur arma, intrā penetrālia cōnsternātiō, in iuvenēs iuxtā ac virginēs, in lactentēs atque cānōs.
+DEU 32:26	Et quidem statueram eōs ita prōflīgāre eōrum ut memoriam ex hominibus tollerem,
+DEU 32:27	nisi verērer nē hostēs eōrum adversāriī (quā sunt improbitāte) sē ipsōs ignōrantēs, hoc tōtum factum suīs praeclārīs vīribus, nōn Iovae tribuerent;
+DEU 32:28	quippe nātiō ratiōnis expers atque prūdentiae.
+DEU 32:29	“‘Quī utinam tantum saperent ut hoc intellegerent et eōrum exitum sīc cōnsīderārent:
+DEU 32:30	fierīne posset ut persequerētur ūnus mīlle et duo fugārent decem mīlia, nisi illōs ipsōrum nūmen dēderet, nisi Iova addīceret?
+DEU 32:31	Neque enim nūminī nostrō pār est illōrum nūmen, vel hostium nostrōrum iūdiciō.
+DEU 32:32	Nam dē vītibus Sodomītānīs illōrum vītēs sunt dēque Gomorrānīs agrīs,
+DEU 32:33	quibus ūvae felleae, quibus acerbī sunt racēmī, quārum vīnum vīrus est dracōnum dīrumque fel aspidum.
+DEU 32:34	“‘Hoc est sānē apud mē conditum, meīs in capsīs obsignātum.
+DEU 32:35	Mea est ultiō et remūnerātiō, tum cum titubābit eōrum pēs; nam propinquat eōrum diēs interitūs, properant eōrum fāta.’
+DEU 32:36	“Patrōcinābitur enim Iova suō populō; super suīs flectet animum, cum vidēbit eōs languente manū plānē oppressōs atque dēstitūtōs.
+DEU 32:37	‘Et ubinam sunt eōrum diī,’ inquiet, ‘quōrum nūmine frētī fuērunt,
+DEU 32:38	quōrum et adipe sacrificō vēscēbantur et lībātōrium vīnum bibēbant? Surgant et vōbīs opitulentur praesidiōque sint.
+DEU 32:39	“‘Cognōscite iam mē, mē, neque quemquam deum esse praeter mē, quī interficiam et in vītam revocem, quī vulnerem et sānem, nūllō mihi dē manū ēripiente,
+DEU 32:40	quī ēlātā in caelum manū sīc loquor:
+DEU 32:41	ita semper vīvam ut, sī meī ēnsis aciem acuerō causamque in manum sūmpserō, ita ab īnfestīs meīs poenās repetam, ita in ōsōrēs meōs animadvertam
+DEU 32:42	ut et tēla mea sanguine inēbriem et gladium carne pāscam: illa occīsōrum captīvōrumque sanguine, hunc hostis capitālī suppliciō.’
+DEU 32:43	“Dēcantāte, ō gentēs, eius populum, quoniam et suōrum sanguinem ulcīscētur et sūmptō dē suīs adversāriīs suppliciō suōrum terrae plācābitur.”
+DEU 32:44	Igitur Mōsēs ūnā cum Iosuā Nunis fīliō populum adiit et omnibus Isrāēlītīs audientibus omnia carminis huius verba ēlocūtus est.
+DEU 32:45	Quibus fīnītīs eōs ita cohortātur:
+DEU 32:46	“Attendite animīs vestrīs omnia verba quibus ego vōs hodiē commonefaciō, quae vestrīs līberīs praecipiātis, ut omnia lēgis huius verba cūrent exsequenda.
+DEU 32:47	Neque enim haec rēs nihil ad vōs pertinet; nam in eā sita vōbīs vīta est, et per hanc rem diū aetātem prōdūcētis in terrā ad quam occupandam Iordānem trānsitūrī estis.”
+DEU 32:48	Eōdem diē Iova Mōsem affātus est in hunc modum:
+DEU 32:49	“Ascende in istum montem Abarium, montem Nabonem, quī est in Mōabītārum fīnibus ē regiōne Hierichūntis, et aspicitō Chananaeam (quam ego terram Isrāēlītīs possidendam trādō),
+DEU 32:50	in eō monte, in quem ascenderis, moritūrus et ad populārēs tuōs aggregandus, ut mortuus est Aharōn frāter tuus in monte Hōre et ad populārēs suōs allēctus,
+DEU 32:51	quoniam culpam in mē commīsistis in mediō Isrāēlītārum, ad aquam iūrgiī, in Cade Sinis sōlitūdine, quātenus nōn mē sānctum habuistis apud Isrāēlītās.
+DEU 32:52	Nam terram quidem, quam ego sum datūrus Isrāēlītīs, ex adversō vidēbis, sed in eam nōn perveniēs.”
+DEU 33:1	Haec est autem fausta precātiō quā Mōsēs, dīvīnus homō, Isrāēlītīs ante suam mortem bene precātus est.
+DEU 33:2	“Iova dē Sinā vēnit,” inquit, “ex Sēire exortus est eīs, patuit ex monte Pharane vēnitque ob sacrās legiōnēs, ignem disciplīnae eīs habēns ad dextram suam, hominum sānē amātor,
+DEU 33:3	cuius sānctī omnēs sunt in manū tuā, et quidem ad pedēs tuōs prōsternuntur, eō dē tuīs dictīs sūmente.
+DEU 33:4	Lēgem tulit nōbīs Mōsēs, reī pūblicae Iacōbeōrum possidendam,
+DEU 33:5	et fuit inter probōs rēx, coeuntibus populī capitibus ūnā cum tribubus Isrāēlītārum.
+DEU 33:6	“Vīvat Rūbēn, nōn moriātur, sed sit numerō paucus.”
+DEU 33:7	Hoc autem dē Iūdā inquit: “Exaudī, Iova, vōcem Iūdae eumque ad suōs dēdūc; suae eī manūs satis sunt, tē eī contrā eius perduellēs auxiliante.”
+DEU 33:8	Ad Lēvim autem inquit: “Tua integritās et clāritās est tuī virī clēmentis, quem lacessīvistī apud Massam, cum quō iūrgāstī ad aquam iūrgiī,
+DEU 33:9	quī negat sē patrem aut mātrem scīre neque frātrēs agnōscit neque fīliōs nōvit, sed quī tua dicta cōnservant tuumque foedus tuentur.
+DEU 33:10	Sententiās tuās Iacōbeōs, lēgem tuam Isrāēlītās docēbunt; suffītum nāribus tuīs admovēbunt et tōtās victimās ārae tuae impōnent.
+DEU 33:11	Prosperā, Iova, vīrēs eius et eius manuum operī favē; sīc ēlumbā eius īnfestōs atque ōsōrēs ut resurgere nequeant.”
+DEU 33:12	Super Beniamine dīxit: “Iovae dīlēctus tūtō apud eum habitābit, ipsō semper eum prōtegente et inter eius umerōs habitante.”
+DEU 33:13	Super Iōsēphō vērō dīxit: “Fēlīx Iovae dōnō terra eius, ā prōventū caelestī, ā rōre et ā profundō subiacente,
+DEU 33:14	ā prōventū reddituum sōlārium, ā prōventū mātūritātis lūnāris,
+DEU 33:15	ā capite montium perennium, ā prōventū collium aeternōrum,
+DEU 33:16	ā prōventū et cōpiā terrae, et favōre habitātōris rubī, quae capitī Iōsēphī, quae verticī praestantissimī frātrum ventūra sunt.
+DEU 33:17	Prīmōgenitus bōs eius maiestāte praeditus est et cornibus monocerōtiīs, quibus populōs prōtinus ad extrēmum terrārum arietābit. Atque huiusmodī sunt Ephraimī legiōnēs, huiusmodī Manassis cohortēs.”
+DEU 33:18	Tum super Zabūlōne dīxit: “Laetāre, Zabūlōn, in ēgressū tuō, et Issachar in tabernāculīs tuīs.
+DEU 33:19	Populōs in montem invītābunt, tibi iūstitiae sacrificia factūrōs; nam affluentiam marīnam sūgent et obrutōs harēnae thēsaurōs.”
+DEU 33:20	Item super Gadō: “Grātēs Gadum explicantī, leōnis rītū cōnsistentem et bracchium cum vertice rapientem.
+DEU 33:21	Hic, ut sibi prīmum animadvertit tractum opertī rēctōris, populī prīncipēs adīvit, iūstitiae et iūris Iovae mūnere fūnctus est ergā Isrāēlītās.”
+DEU 33:22	Item super Dane: “Dan catulus leōnis, ex Basanā exsiliēns.”
+DEU 33:23	Item super Nephthalī: “Nephthalis, favōre satur et plēnus mūnificentiā Iovae, occidentālia et merīdiāna occupābit.”
+DEU 33:24	Item super Asēre: “Fortūnātus fīliīs Asēr, erit frātribus suīs favōrābilis et pedem suum oleō intinget.
+DEU 33:25	Ferrea aereaque claustra tua, et rōbur aetātī tuae cōnsentāneum.
+DEU 33:26	“Nūllus est Deō probōrum pār, quī caelīs inequitat in tuum auxilium et est in suō aetheriō fastīgiō.
+DEU 33:27	Deī domicilium perenne est, et subter sunt bracchia sempiterna, expelletque ante tē hostem et eum iubēbit ēvertere.
+DEU 33:28	Itaque habitābit Isrāēl tūtō sēparātim, adiciet oculum Iacōbus ad terram frūmentī vīnīque ferācem, illīus caelīs rōre dēstīllantibus.
+DEU 33:29	Beātus es, ō Isrāēl; quis tibi pār est, ō popule cōnservāte per Iovam, auxiliī tuī clipeum, quīque est tuī fastīgiī gladius?
+DEU 33:30	Tibi subicientur hostēs tuī, eōrumque cacūmina prōculcābis.”
+DEU 34:1	Tum Mōsēs ex campīs Mōabīticīs ascendit in Nabonem montem, in iugum Phasgae, ē regiōne Hierichūntis positī, eīque ostendit Iova tōtam Galaadītidem usque ad Danem,
+DEU 34:2	omnemque Nephthalēnsem et Ephraimīnam et Manassēnsem regiōnem Iūdaeamque usque ad ultimum mare,
+DEU 34:3	tum austrālem et campum Hierichūntis, urbis palmiferae, usque ad Sigōrim.
+DEU 34:4	“Et haec,” inquit, “terra est quam Ābrahamō, Isaacō et Iacōbō iūrāvī mē eōrum sēminī datūrum esse; eam tibi tuīs oculīs videndam subiciō, sed eō nōn trānsībis.”
+DEU 34:5	Atque hīc mortuus est Mōsēs, Iovae servus, in terrā Mōabītārum ante ōs Iovae.
+DEU 34:6	Quī eum sepelīvit in valle quādam in terrā Mōabīticā, secundum Bethphegōr, neque quisquam hominum hāctenus eius sepulcrum scīvit.
+DEU 34:7	Mortuus est annōs nātus centum et vīgintī, cum neque oculīs cālīgāret neque viriditātem āmīsisset.
+DEU 34:8	Eum lūxērunt Isrāēlītae in campō Mōabīticō trīgintā diēs; quō lūgendī Mōsis spatiō fīnītō,
+DEU 34:9	Iosuae Nunis fīliō plēnā afflātō sapientiā (nam Mōsēs eī manūs imposuerat) pāruērunt Isrāēlītae fēcēruntque ut Mōsī Iova praecēperat.
+DEU 34:10	Neque exstitit adhūc ūllus in Isrāēlītīs pār Mōsī vātēs, Iovae tam familiāriter nōtō,
+DEU 34:11	tot ostentīs et mīrāculīs quae in Pharaōnem Pharaōniōsque et eius terram dēsignātūrus missus est ā Iovā in Aegyptum,
+DEU 34:12	tum tantā illā potestāte, tot tantīsque prōdigiīs quae cūnctīs spectantibus ēdidit Isrāēlītīs.

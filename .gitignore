@@ -1,6 +1,6 @@
-# Only the USFM text, the PDFs made from it, the README and the LICENSE are committed (with .gitignore and
-# .gitattributes, which marks the PDFs binary): usfm/<stage>/*.usfm,
-# pdf/<stage>/*.pdf, README.md, LICENSE, and the Paratext project files of usfm/3_standardized, usfm/4_formatted and usfm/5_macronized (Settings.xml, custom.vrs, BookNames.xml).
+# Only the USFM text, the PDFs, plain text, web pages and e-books made from it, the README and the LICENSE are committed
+# (with .gitignore and .gitattributes, which marks the binary files): usfm/<stage>/*.usfm,
+# pdf/<stage>/*.pdf, txt/<stage>/*.txt, html/ (pages, assets, fonts and their licences, figures), epub/<stage>/*.epub, README.md, LICENSE, and the Paratext project files of usfm/3_standardized, usfm/4_formatted and usfm/5_macronized (Settings.xml, custom.vrs, BookNames.xml).
 # Everything else stays local: work/ (pipeline, page images, transcripts, notes) and .claude/.
 /*
 !/.gitignore
@@ -24,3 +24,20 @@
 /pdf/**
 !/pdf/**/
 !/pdf/**/*.pdf
+!/txt/
+/txt/**
+!/txt/**/
+!/txt/**/*.txt
+!/html/
+/html/**
+!/html/**/
+!/html/**/*.html
+!/html/assets/*.css
+!/html/assets/*.js
+!/html/assets/fonts/*.woff2
+!/html/assets/fonts/*.txt
+!/html/assets/figures/*.jpg
+!/epub/
+/epub/**
+!/epub/**/
+!/epub/**/*.epub

@@ -1,0 +1,875 @@
+2ES 1:1	Liber Esdrae vātis secundus, fīliī Saraeī, fīliī Azaraeī, fīliī Helciae, fīliī Sadaniae, fīliī Sadōcī, fīliī Achitōbī,
+2ES 1:2	fīliī Achiae, fīliī Phineis, fīliī Ēlis, fīliī Ameriae, fīliī Asieī, fīliī Marimothī, fīliī Arnae, fīliī Oziae, fīliī Borithī, fīliī Abiseī, fīliī Phineis, fīliī Eleazarī,
+2ES 1:3	fīliī Aharōnis, ex tribū Lēvīticā, quī fuit captīvus in Mēdiā, rēgnante Artaxerxe rēge Persārum.
+2ES 1:4	Dominus mē huiusmodī verbīs allocūtus est:
+2ES 1:5	“Ī dēclārātum meīs sua facinora eōrumque nātīs admissa ab eīs in mē crīmina,
+2ES 1:6	ut dēclārent nepōtibus parentum ipsōrum peccāta in ipsīs crēvisse, quippe quī oblītī meī diīs sacrificāverint aliēnīs.
+2ES 1:7	Cumque ego eōs ex Aegyptiā terrā, domō servitūtis, ēdūxerim, irrītāvērunt mē et cōnsilia mea sprēvērunt.
+2ES 1:8	Igitur tū, excussā capitis tuī comā, omnia in eōs mala conice, quī lēgī meae nōn oboedīverint, hominēs indocilēs.
+2ES 1:9	Quamdiū eōs sustinēbō, quibus tanta beneficia contulī,
+2ES 1:10	tot rēgēs propter eōs ēvertī, Pharaōnem Pharaōniōsque et omnem eius exercitum occīdī,
+2ES 1:11	gentēs omnēs eōrum causā perdidī et in oriente regiōnum duārum populōs, Tyrī et Sīdōnis, prōflīgāvī et omnēs adversāriōs eōrum interfēcī?
+2ES 1:12	“Quamobrem tū sīc eōs alloquere: ‘Haec dīcit Dominus:
+2ES 1:13	“Nempe ego vōs per mare trāiēcī et vīcōs vōbīs initiō mūnītōs praebuī; vōbīs et Mōsem ducem et Aharōnem sacerdōtem dedī;
+2ES 1:14	vōbīs lūcem per columnam ignis praestitī et magna apud vōs ēdidī mīrācula. Et vōs meī oblītī estis?” inquit Dominus.
+2ES 1:15	“‘Haec dīcit Dominus omnipotēns: “Vōbīs coturnīx prōdigiō fuit, vōbīs castra ad praesidium dedī, et illīc oblocūtī estis;
+2ES 1:16	nec meō nōmine dē inimīcōrum vestrōrum interitū triumphāstis, sed adhūc usque murmurāstis.
+2ES 1:17	Ubi sunt quae praestitī vōbīs beneficia? Nōnne, cum in dēsertīs ēsurientēs mē invocāssētis, mēcum expostulantēs
+2ES 1:18	quod vōs in sōlitūdinem illam interfectum addūxissem: melius fuisse vōbīs servīre Aegyptiīs quam in sōlitūdine illā morī,
+2ES 1:19	ego vestrōs dolēns gemitūs vōbīs manna ad ēscam dedī, angelōrumque pānem comēdistis?
+2ES 1:20	Nōnne, cum sitīrētis, petram excīdī, flūxitque aqua ad saturitātem? Vōs contrā aestum foliīs arborum tēxī;
+2ES 1:21	vōbīs pinguēs terrās dīvīsī; Chananaeōs, Pherezaeōs, Palaestīnōs vestrā causā exēgī. Quid faciam vōbīs amplius?” inquit Dominus.
+2ES 1:22	“‘Haec dīcit Dominus omnipotēns: “In dēsertīs cum apud fluvium Maram sitīrētis nōminīque meō maledīcerētis,
+2ES 1:23	nōn ignem vōbīs prō maledictīs reddidī, sed immissō in aquam lignō, dulce flūmen effēcī.
+2ES 1:24	“‘“Quid tibi faciam, Iacōbida? Nōn vīs oboedīre, Iūdaee? Trānsferam mē ad aliās gentēs eīsque meum nōmen dabō, ut mea iūra custōdiant.
+2ES 1:25	Quoniam vōs mē relīquistis, et ego vōs relinquam; petentibus vōbīs ā mē misericordiam, nōn miserēbor,
+2ES 1:26	nec invocantēs exaudiam, quī manūs vestrās sanguine maculētis et pedēs impigrōs habeātis ad homicīdia committenda,
+2ES 1:27	tametsī nōn tam mē relīquistis quam vōs ipsōs,” inquit Dominus.
+2ES 1:28	“‘Haec dīcit Dominus omnipotēns: “Nōnne ego vōs monuī, ut pater fīliōs, ut māter fīliās, ut nūtrīx alumnōs suōs,
+2ES 1:29	ut vōs mihi populus, ego vōbīs Deus; vōs mihi fīliī, ego vōbīs pater essem?
+2ES 1:30	Ita vōs collēgī, ut gallīna pullōs suōs sub ālās. Iam quid vōbīs faciam? Repellam vōs ex meō cōnspectū;
+2ES 1:31	mūnus cum mihi afferētis, āvertam ā vōbīs vultum. Nam vestrōs diēs fēstōs et novilūnia ac circumcīsiōnēs repudiō,
+2ES 1:32	quī servōs meōs vātēs vōbīs ā mē missōs cēpistis ac interfēcistis eōrumque corpora laniāstis. Quōrum quidem sanguinem ulcīscar ego,” inquit Dominus.
+2ES 1:33	“‘Haec dīcit Dominus omnipotēns: “Vestra domus erit dēserta; abiciam vōs ut ventus stipulam;
+2ES 1:34	neque nātī sobolem prōpāgābunt, quoniam contemptō meō praeceptō mē offendērunt.
+2ES 1:35	Trādam vestrās domōs venientī populō, quī mē nōn audītō crēdent, quī, cum ego eīs prōdigia nōn exhibuerim, facient quae praecēperō.
+2ES 1:36	Cum vātēs nōn vīderint, sua crīmina cōnfitēbuntur.
+2ES 1:37	Testor ventūrī populī grātiam, cuius parvulī exsultābunt laetitiā, nōn mē corporeīs oculīs videntēs, sed mente crēdentēs quae dīxerō.”’
+2ES 1:38	“Nunc, frāter, aspice quae glōria, et vidē venientem ab oriente populum,
+2ES 1:39	cui ego dabō ducātum Ābrahamī, Isaacī, Iacōbī, Ōsēae, Amōsī, Michaeae, Iōēlis, Abdiae, Iōnae,
+2ES 1:40	Nahūmī, Habacūcī, Sophoniae, Haggaeī, Zacharīae et Malachiae, quī et nūntius Dominī vocātur.”
+2ES 2:1	Haec dīcit Dominus: “Ego istī populō ex servitūte ēductō praecepta dedī per servōs meōs vātēs, quōs audīre nōluērunt, sed mea cōnsilia repudiārunt.
+2ES 2:2	Māter quae eōs genuit dīcit eīs: ‘Īte, fīliī, nam ego vidua sum ac dērelicta.
+2ES 2:3	Ēducāvī vōs cum laetitiā et cum lūctū ac maerōre āmittō, quoniam in Dominum Deum vestrum peccāstis eumque offendistis.
+2ES 2:4	Iam vērō quid vōbīs faciam? Ego vidua sum et dērelicta. Īte, fīliī, petite ā Dominō misericordiam.’
+2ES 2:5	“Ego vērō tē, pater, testem vocō dē mātre fīliōrum, quī foedus meum servāre nōluērunt,
+2ES 2:6	ut et eōs ignōminiae et eōrum mātrem dīreptiōnī expōnās, nē genus eōrum prōpāgētur.
+2ES 2:7	Dispergantur per gentēs nōmina eōrum; dēleantur dē terrā quī sacrāmentum meum sprēverint.
+2ES 2:8	“Hei tibi, Assyrie, quī improbōs abscondis apud tē! Gēns mala, recordāre quid fēcerim Sodomae ac Gomorrae,
+2ES 2:9	quārum terra iacet in bitūminōsīs glaebīs et aggeribus cinerum. Sīc eōs afficiam quī mihi nōn obtemperāverint,” inquit Dominus omnipotēns.
+2ES 2:10	Haec dīcit Dominus Esdrae: “Nūntiā populō meō mē eīs datūrum esse rēgnum Hierosolymītānum, quod eram datūrus Isrāēlītīs,
+2ES 2:11	mihique illōrum glōriam vindicātūrum et eīs aeterna datūrum tabernācula, quae illīs parāveram.
+2ES 2:12	Arborem vītālem habēbunt odōre suāveolentī neque labōrābunt aut fatīgābuntur.
+2ES 2:13	Īte, et adipīscēminī; optāte vōbīs ad paucōs redigī diēs, quī in morā sunt. Iam parātum est vōbīs rēgnum; vigilāte,
+2ES 2:14	testāre caelum et terram mē oppressisse malum et creāsse bonum; nam vīvō ego,” inquit Dominus.
+2ES 2:15	“Māter, amplectere fīliōs tuōs; ēducā eōs cum laetitiā, columbae rītū; cōnfirmā pedēs eōrum; nam ego tē ēlēgī,” inquit Dominus.
+2ES 2:16	“Suscitābōque mortuōs dē locīs suīs ac dē monumentīs ēdūcam, quoniam nōvī meum nōmen in Isrāēlītīs.
+2ES 2:17	Nōlī timēre, māter fīliōrum; nam ego tē ēlēgī,” inquit Dominus.
+2ES 2:18	“Mittam tibi auxiliō servōs meōs, Esāiam et Iēremīam, quōrum cōnsiliō cōnsecrāvī et parāvī tibi arborēs duodecim, variīs gravātās frūctibus,
+2ES 2:19	et totidem fontēs lacte fluentēs et melle, et montēs immēnsōs septem, habentēs rosās et līlia, in quibus gaudiō implēbō fīliōs tuōs.
+2ES 2:20	“Viduam absolve, pūpillō patrōcināre; egentī dā, orphanum tuēre; pūpillō patrōcināre, nūdum vestī;
+2ES 2:21	frāctum et dēbilem cūrā, claudum irrīdēre nōlī, tūtāre mancum, et caecum in cōnspectum meae clāritātis admitte;
+2ES 2:22	senēs iuvenēsque intrā mūrōs tuōs servā;
+2ES 2:23	mortuōs ubi invēneris, signā sepulcrōque mandā, et dabō tibi prīmam in resurrēctiōne meā sessiōnem.
+2ES 2:24	Manē et quiēsce, mī populus; adventat enim requiēs tua.
+2ES 2:25	“Nūtrīx bona, nūtrī fīliōs tuōs, cōnfirmā pedēs eōrum.
+2ES 2:26	Servōrum quōs ego tibi dedī nēmō interībit; eōs enim ego requīram ex numerō tuōrum.
+2ES 2:27	Nōlī fatīscere. Cum enim difficultātis angōrisque diēs advēnerit, plōrantibus ac maerentibus aliīs, tū hilaris eris et cōpiōsa.
+2ES 2:28	Invidēbunt gentēs et nihil adversum tē poterunt,” inquit Dominus.
+2ES 2:29	“Manūs meae tegent tē, nē tuī nātī gehennam videant.
+2ES 2:30	Laetāre, māter, cum tuīs nātīs; nam ego tē līberābō,” inquit Dominus.
+2ES 2:31	“Nātōs tuōs dormientēs recordāre; nam ego eōs ex terrae penetrālibus ēdūcam et ūtar ergā eōs misericordiā, quippe quī sim misericors,” inquit Dominus omnipotēns.
+2ES 2:32	“Amplectere nātōs tuōs, dōnec ego veniam et eīs misericordiam tribuam; nam exūberant fontēs meī, neque grātia mea dēficiet.”
+2ES 2:33	Ego Esdrās mandātum accēpī ā Dominō in monte Hōrēbō ut īrem ad Isrāēlītās, ad quōs cum vēnissem, reiēcērunt mē Dominīque mandātum respuērunt.
+2ES 2:34	Itaque vōbīs dīcō, gentēs, quae audītis et intellegitis, exspectāte pāstōrem vestrum, vōbīs aeternam requiem datūrum. Nam prope adest ille quī in fīne saeculī adveniet.
+2ES 2:35	Parātī estōte ad rēgnī praemia; nam vōbīs perpetua lūx in tenebrīs in aeternitātem lūcēbit.
+2ES 2:36	Fugite umbram saeculī huius, percipite glōriae vestrae iūcunditātem. Ego servātōrem meum palam testor.
+2ES 2:37	Commendātum dōnum accipite et laetāminī, grātiās agentēs eī quī vōs ad rēgna caelestia vocāvit.
+2ES 2:38	Surgite, stāte et numerum vidēte signātōrum in convīviō Dominī,
+2ES 2:39	quī sē ab umbrā saeculī remōvērunt et splendidās ā Dominō vestēs accēpērunt.
+2ES 2:40	Recipe, Sīōn, numerum tuum et conclūde candidātōs tuōs, quī lēgem Dominī obīvērunt.
+2ES 2:41	Fīliōrum tuōrum, quōs optābās, plēnus est numerus. Rogā nūmen Dominī ut sānctus fīat populus tuus, quī vocātus est ab initiō.
+2ES 2:42	Ego Esdrās vīdī in Sīōne tantam turbam, ut eam numerāre nōn possem, quī omnēs carminibus collaudābant Dominum.
+2ES 2:43	Erat autem in eōrum mediō iuvenis prōcērā statūrā, illōs omnēs superēminēns, quī singulōrum capitibus corōnās impōnēbat, ipse cēterīs excelsior.
+2ES 2:44	Ego admīrātiōne mōtus angelum interrogāvī: “Quī sunt hī, domine?” inquam.
+2ES 2:45	Et ille respondēns: “Hī sunt,” inquit mihi, “quī mortālī vestītū dēpositō immortālem sūmpsērunt cōnfessī nōmen Deī. Nunc corōnantur et palmās accipiunt.”
+2ES 2:46	Tum ego: “Ille iuvenis quis est,” inquam angelō, “quī eīs corōnās impōnit et palmās in manūs trādit?”
+2ES 2:47	Et ille mihi respondēns: “Is est Deī Fīlius,” inquit, “quem in vītā cōnfessī sunt.” Hīc ego eōs magnificāre coepī quī fortiter prō nōmine Dominī stetissent.
+2ES 2:48	Tum angelus: “Vāde,” inquit, “nūntiā populō meō quālia et quanta Dominī Deī mīrācula vīderīs.”
+2ES 3:1	Annō ab excidiō urbis trīcēsimō, cum essem in Babylōniā, conturbātus sum in cubīlī meō recumbēns; et subeuntibus animum meum cōgitātiōnibus,
+2ES 3:2	quod et Sīōnis vāstitātem et Babylōniōrum abundantiam vidērem,
+2ES 3:3	animō valdē vexātus coepī religiōsīs verbīs Suprēmum affārī hunc in modum:
+2ES 3:4	“Ō dominātor Domine, tū prīncipiō iussistī (cum terram, idque sōlus, condidissēs) et imperāstī populō
+2ES 3:5	(cum quidem Adāmō corpus dedissēs inanimum, quod et ipsum erat tuārum manuum figmentum, eīque spīritum vītālem afflāvissēs
+2ES 3:6	et adeptum cōram tē vītam in pōmārium dexterā tuā, priusquam tellūs exstāret, cōnsitum indūxissēs),
+2ES 3:7	huic, inquam, ut praescrīptam ā tē vītae viam amāret, mandāvistī. Quam cum omīsisset, irrogāstī prōtinus mortem tum eī tum eius posteritātī. “Inde nātīs gentibus, nātiōnibus, populīs et cognātiōnibus innumerīs,
+2ES 3:8	cum suam quaeque gēns libīdinem sequentēs horrenda adversum tē, contemptīs tuīs praeceptīs, committerent,
+2ES 3:9	tū rūrsus, inductō intereā temporis in orbis incolās dīluviō, eōs perdidistī.
+2ES 3:10	Quodque Adāmō morte, idem ūniversīs illīs accidit ēluviōne.
+2ES 3:11	Quamquam ūnum ex eīs reliquum fēcistī, Nōam cum suā familiā, ex quō iūstī omnēs ortī sunt.
+2ES 3:12	“Sed cum multiplicārī coepissent habitātōrēs terrārum nātōsque et porrō populōs gentēsque multās prōcreāssent, coepēre rūrsus impietāte vincere priōrēs.
+2ES 3:13	Eōrum tū vitiīs offēnsus, tibi ex eīs virum dēlēgistī, Ābrahamum nōmine.
+2ES 3:14	Quem adeō dīlēxistī, ut eī sōlī tuam ostenderēs voluntātem,
+2ES 3:15	statuēnsque cum eō foedus aeternum prōmitterēs tē sēmen eius numquam dērelictūrum.
+2ES 3:16	Huic Isaacum, Isaacō Iacōbum et Ēsaum dedistī, Ēsaōque repudiātō Iacōbum tibi ascīvistī; et eō in numerōsam sobolem auctō,
+2ES 3:17	eius prōgeniem ex Aegyptō dēportātam ad montem Sinam perdūxistī.
+2ES 3:18	Summissīsque caelīs terram dēfīxistī, orbem commōvistī, concussistī profunda, mundum conturbāstī.
+2ES 3:19	Penetrāvitque splendor tuus quattuor ignis portās, cum terrae mōtū, ventō atque gelū, ut Iacōbī sēminī, ut Isrāēlis posteritātī lēgem trāderēs dīligenter tenendam.
+2ES 3:20	“Neque tamen eīs malam exēmistī mentem, ut tua lēx in eīs frūctum ēderet.
+2ES 3:21	Nam ut malā mente praeditus prīmus Adāmus dēlīquit et victus est, sīc et omnēs eō prōgnātī.
+2ES 3:22	Persēditque īnfirmitās atque lēx in hominum animīs, prāvitāte rādīcis; atque ita remōtō bonō remānsit malum.
+2ES 3:23	“Deinde praeteritō certō temporis intervallō, suscitāstī tibi cultōrem nōmine Dāvīdem.
+2ES 3:24	Cui mandāstī urbem tuī nōminis exstruendam, in quā tibi tūs et mūnera lībārentur.
+2ES 3:25	Quod ubi diū factum est, dēlīquērunt urbis incolae,
+2ES 3:26	Adāmī tōtīusque posteritātis eius facta prōrsus imitātī, quippe et ipsī prāvā mente praeditī.
+2ES 3:27	Itaque cīvitātem tuam hostium tuōrum manibus addīxistī.
+2ES 3:28	“Scīlicet meliōra faciunt Babylōniī, ut ideō imperent Sīōnī?
+2ES 3:29	Equidem cum hūc profectus tam innumera vīdissem scelera (nam equidem improbōs multōs hunc iam trīcēsimum annum animadvertō), animō sum attonitus,
+2ES 3:30	quod vidērem ut eōs peccantēs ferās et impiē agentibus ignōscēns populum tuum perdiderīs, cōnservātīs tuīs hostibus;
+2ES 3:31	neque tū cūr ista fīant significāstī, neque mihi venit in mentem quōmodo dēbeat haec expedīrī ratiō.
+2ES 3:32	“Numquid meliōra facit Babylōn quam Sīōn? An tē gēns agnōscit alia praeter Isrāēlītās?
+2ES 3:33	Aut quae nātiōnēs tuīs crēdunt ōrāculīs ut Iacōbeī? Illārum quidem operae pretium nōn appāret, neque labor frūctum ēdidit.
+2ES 3:34	Peragrāns enim gentēs animadvertī abundantēs illās quidem, sed tuōrum mandātōrum immemorēs.
+2ES 3:35	Quod sī vitia nostra in statērā ponderēs et reliquōrum orbis incolārum, nusquam nisi in Isrāēlītīs tuum inveniētur nōmen.
+2ES 3:36	Quandō autem nōn peccāvērunt adversum tē, quī terrās inhabitant? Aut quae adeō gēns tua mandāta servāvit?
+2ES 3:37	Hōrum quidem certōs tuīs obsecūtōs mandātīs inveniēs, at externōrum nōn inveniēs.”
+2ES 4:1	Tum missus ad mē angelus nōmine Ūriēl mihi respondit in hunc modum:
+2ES 4:2	“Excēdit tibi mēns in hāc vītā, dum Suprēmī ratiōnem comprehendere cōnāris.” “Ita est,” inquam, “mī Domine.”
+2ES 4:3	Et ille: “Ad trēs ratiōnēs,” inquit, “tibi ostendendās et trēs similitūdinēs prōpōnendās ego missus sum.
+2ES 4:4	Ex quibus sī tū mihi ūnam explānāveris, ego tibi ratiōnem dēmōnstrābō quam vidēre cupis et tē docēbō unde sit mala mēns.”
+2ES 4:5	Et ego: “Loquere, mī Domine.” Tum ille: “Ī,” inquit, “exāminā mihi pondus ignis aut ventī mētīre flātum aut praeteritam diem revocā.”
+2ES 4:6	At ego respondēns illī: “Quis mortālium facere possit haec quae tū ā mē postulās?”
+2ES 4:7	Et ille: “Sī tē,” inquit, “interrogārem quot sint habitātiōnēs in mediō marī, quot fontēs in ortū profundī, quot vēnae super liquidum aut quī paradīsī sint terminī,
+2ES 4:8	dīcerēs mihi fortassis tē in profundum nōn dēscendisse, nec in orcum adhūc, nec in caelum umquam ascendisse.
+2ES 4:9	Nunc autem tē interrogāvī tantum dē igne et ventō et diē quem praeteriistī, ā quibus abesse nōn potes, et tamen dē eīs mihi nōn respondistī.
+2ES 4:10	Tū quae tua sunt,” inquit, “et tēcum adolēscunt cognōscere nōn potes.
+2ES 4:11	“Et poterit scīlicet vās istud capere Suprēmī ratiōnem, aut iam exterius corruptā vītā intellegere corruptiōnem mihi perspicuam?”
+2ES 4:12	At ego: “Praestāret,” inquam, “nōs nōn esse quam esse et in sceleribus vīvere ac patī nec scīre quamobrem.”
+2ES 4:13	Tum ille mihi respondēns: “Contulī mē,” inquit, “ad terrestrium arborum silvam, quae ita statuēbant:
+2ES 4:14	‘Agite, eāmus illātum marī bellum, ut nōbīs cēdat, et faciāmus nōbīs aliās silvās.’
+2ES 4:15	Similiter et ipsī maris flūctūs in hunc modum dēlīberābant: ‘Agite, ascendāmus terrestrēsque silvās dēbellēmus, ut et ibi nōbīs regiōnem cōnficiāmus aliam.’
+2ES 4:16	Sed et silvae cōnātus fuit irritus; vēnit enim ignis quī eam cōnsūmpsit.
+2ES 4:17	Itidem et cōnātus flūctuum maris; obstitit enim harēna, quae eōs prohibuit.
+2ES 4:18	Quod sī eōrum iūdex essēs, utrum tandem absolverēs aut damnārēs?”
+2ES 4:19	Cui ego respondēns: “Utique vānum cōnsilium iniērunt,” inquam. “Nam et terra silvīs data est et marī locus, quī flūctūs eius ferat.”
+2ES 4:20	Tum ille mihi: “Bene,” inquit, “iūdicāstī. Sed cūr nōn dē tēmet ipsō iūdicās?
+2ES 4:21	Quemadmodum enim terra silvīs data est et mare flūctibus suīs, sīc terrae incolae dumtaxat terrestria possunt intellegere, et caelitēs quae sunt in caelī sublīmitāte.”
+2ES 4:22	At ego: “Precor tē, Domine,” inquam, “ut mihi dētur sēnsus ad intellegendum.
+2ES 4:23	Nōn enim voluī interrogāre dē superiōribus istīs, sed dē hīs quae cottīdiē versantur in nōbīs: cūr Isrāēlīta sit gentium probrīs expositus, cūr dīlēctus tibi populus dēditus sit impiīs nātiōnibus, et nostra lēx patria ad interitum redācta scrīptaeque īnstitūtiōnēs nusquam sint,
+2ES 4:24	et nōs ex hōc saeculō lōcustārum mōre ēmigrēmus, vītam dēgentēs stupentem ac pavidam, nec dignī habeāmur quī misericordiam cōnsequāmur.
+2ES 4:25	Quid vērō faciet ille dē suō nōmine, ā quō nōs nuncupāmur? Haec sunt dē quibus interrogāvī.”
+2ES 4:26	Tum ille mihi respondit huiusmodī verbīs: “Quō plūra scrūtāberis, eō magis mīrābere, nam festīnat praeterīre saeculum
+2ES 4:27	nec capere sustinet quae in futūra tempora iūstīs prōmissa sunt, quoniam plēnum iniūstitiā est saeculum hoc, et īnfirmitātibus.
+2ES 4:28	“Quae autem interrogās, dīcam: sēminātum est malum, necdum vēnit eius interitus.
+2ES 4:29	Quod nisi ēversum fuerit quod sēminātum est et abierit locus ubi sēminātum est malum, nōn veniet ubi sēminātum est bonum.
+2ES 4:30	Nam malī sēminis grānum sēminātum est in Adāmī corde prīncipiō. Quod quantum impietātis et hāctenus generāvit et, dōnec veniat trītūra, generābit?
+2ES 4:31	Aestimā autem apud tē grānum malī sēminis, quantum impietātis frūctum generāverit,
+2ES 4:32	cumque innumerābilēs spīcae resecandae sint, quam magna tandem facienda sit trītūra.”
+2ES 4:33	Et ego: “Quōmodo,” inquam, “et quandō haec? Cūr et paucī et malī sunt annī nostrī?”
+2ES 4:34	“Nē cōnāre suprā Suprēmum,” inquit ille mihi respondēns. “Frūstrā enim eum superāre nīteris et modum excēdis.
+2ES 4:35	Nīmīrum haec eadem scīscitātae sunt animae iūstōrum in penetrālibus suīs dīcentēs: ‘Quousque ita spērābimus? Aut quandō nōbīs continget frūctus metendae mercēdis nostrae?’
+2ES 4:36	Ad quae respondit Ieremiel, angelōrum prīmārius, hīs verbīs: ‘Cum implētus fuerit numerus sēminum in vōbīs;
+2ES 4:37	nam ipse statērā ponderāvit aevum et mēnsūrā tempora mēnsus est et numerō tempora numerāvit, nōn commovenda aut labefactanda, dōnec impleātur praedicta mēnsūra.’”
+2ES 4:38	At ego: “Ō dominātor Domine,” inquam, “atquī nōs omnēs plēnī sumus impietāte,
+2ES 4:39	ut forte propter nōs nōn sint perficiendae iūstōrum messēs, propter peccāta incolārum terrae.”
+2ES 4:40	Tum ille mihi respondēns: “Ī,” inquit, “interrogā praegnantem an, perāctīs eius novem mēnsibus, possit adhūc uterus in sē retinēre partum.”
+2ES 4:41	“Nōn potest,” inquam ego, “Domine.” Et ille: “Apud īnferōs,” inquit, “animārum prōmptuāria sunt vulvae similia.
+2ES 4:42	Quemadmodum enim festīnat illa pariēns effugere partūs necessitātem, sīc et illa festīnant reddere quae commendāta sunt.
+2ES 4:43	Ab initiō tibi dēmōnstrābuntur quae vidēre cupis.”
+2ES 4:44	Hīc ego: “Sī quid apud tē grātiā valeō,” inquam, “et sī fierī potest, et ego sum idōneus,
+2ES 4:45	dēmōnstrā mihi utrum plūs quam praeterierit sit futūrum, an plūra praeterierint quam sint futūra.
+2ES 4:46	Quid praeterierit, sciō; quid autem futūrum sit, ignōrō.”
+2ES 4:47	Atque ille: “Cōnsiste,” inquit mihi, “ad dexteram, et ego tibi rem istam similitūdine interpretāns dēmōnstrābō.”
+2ES 4:48	Tum ego cōnsistēns aspexī fornācem ārdentem praeter mē trānseuntem. Cumque praeteriisset flamma, vīdī superesse fūmum.
+2ES 4:49	Posteā trānsiit praeter mē nūbēs aquae plēna, quae multō impetū pluviam dēmīsit. Quō pluviae impetū praeteritō, superāvērunt in eā guttae.
+2ES 4:50	Tum ille mihi: “Sīc tēcum cōgitā,” inquit, “quantō et pluvia guttās et ignis fūmum superat, tantō maiōrem esse modum quī praeteriit.”
+2ES 4:51	Superantibus autem guttīs atque fūmō, sīc ōrāvī: “Cēnsēs mē ad illa tempora vīctūrum? Aut quid illīs temporibus futūrum est?”
+2ES 4:52	Et ille mihi respondēns: “Signa quidem eōrum,” inquit, “dē quibus tū mē interrogās, ex parte possum tibi dīcere, sed dē vītā tuā tibi dīcere missus nōn sum, neque sciō.
+2ES 5:1	“Quod autem ad signa attinet, tempus erit cum terrae incolīs multum impōnētur tribūtum, et abditā vēritātis viā, sterilis erit ā fidē regiō.
+2ES 5:2	Eritque maior iniūstitia quam vel ista quam tū ipse vidēs, vel quam ōlim audīvistī.
+2ES 5:3	Vel quam nunc tuīs imprimēns vestīgiīs vidēs rēgnāre regiōnem, ea cernētur dēserta.
+2ES 5:4	“Quod sī tibi dederit Suprēmus vīvere, vidēbis post tertiam tubam, cum relūcēscet subitō sōl noctū et lūna ter in diē,
+2ES 5:5	et stīllābit ex lignō sanguis, et lapis sonitum reddet, et populī commovēbuntur.
+2ES 5:6	Rēgnābitque quem nōn spērant incolae terrae, et volucrēs commigrābunt,
+2ES 5:7	et Sodomīticus lacus piscēs ēiciet, sonitumque noctū ēdet multīs incognitum, quem eius sonitum audiant omnēs.
+2ES 5:8	Lābēs fīent multīs locīs, ignis frequenter exsistet, ferae aliō migrābunt, mēnstruālēs mulierēs parient mōnstra,
+2ES 5:9	in dulcibus aquīs invenientur salsae, et amīcī omnēs invicem oppugnābunt. “Tunc et sēnsūs abdentur, et intellēctus sēcēdet in penetrāle suum,
+2ES 5:10	atque ā multīs quaesītus nōn inveniētur. Eritque tam multa in terrīs iniūstitia ac incontinentia,
+2ES 5:11	ut alia regiō aliam interroget num in eā versētur iūstitia iūstum faciēns, idque illa neget.
+2ES 5:12	Atque illō tempore quod spērābunt hominēs, nōn impetrābunt; labōrābunt, nec succēdent eōrum āctiōnēs.
+2ES 5:13	“Haec tibi signa dīcere permissum est mihi. Quod sī ōrāveris iterum et plōrāveris, sīcut et nunc, ac septem diēs ieiūnāveris, audiēs rūrsum hīs maiōra.”
+2ES 5:14	Hīc cum ego expergēfactus et corpore vehementer horrērem et animō ita labōrārem, ut dēficerem, vēnit,
+2ES 5:15	mēque prehēnsum angelus, quī mēcum loquēbātur, cōnfirmāvit et in pedēs statuit.
+2ES 5:16	Secundā autem nocte vēnit ad mē Salathiēl, dux populī, et “Ubi erās?” inquit. “Cūr trīstī vultū es?
+2ES 5:17	An nescīs tibi crēditōs esse Isrāēlītās in eōrum exsiliī regiōne?
+2ES 5:18	Age igitur, sūme cibum, nēve nōs dērelinquās, ut suum gregem pāstor īnferōrum lupōrum potestātī.”
+2ES 5:19	At ego: “Discēde ā mē,” inquam eī, “nēve ad mē accēde.” Hōc ille audītō discessit ā mē.
+2ES 5:20	Et ego diēs septem eiulāns plōrānsque ieiūnāvī, sīcut mihi mandāverat Ūriēl angelus.
+2ES 5:21	Deinde exāctīs septem diēbus, cum iterum mihi perquam molestae essent mentis cōgitātiōnēs, rediit animō meō intellegendī aviditās.
+2ES 5:22	Iterumque coepī apud Suprēmum verba facere hunc in modum:
+2ES 5:23	“Dominātor Domine, tū ex omnibus terrārum silvīs atque arboribus ūnam tibi vīneam,
+2ES 5:24	ex omnibus terrīs ūnam vallem, ex omnibus orbis flōribus ūnum līlium dēlēgistī;
+2ES 5:25	ex omnibus maris undīs ūnum tibi rīvum replēvistī, ex omnibus aedificātīs urbibus Sīōnem tibi cōnsecrāstī;
+2ES 5:26	ex omnibus creātīs volucribus ūnam tibi nōmināstī columbam; ex omnibus conditīs pecudibus ūnam tibi ovem prōspexistī;
+2ES 5:27	ex omnī populōrum multitūdine ūnum tibi populum quaesīvistī, et omnium probātissimam lēgem huic tibi tam cārō populō trādidistī.
+2ES 5:28	“Nunc, Domine, cūr ūnum plūribus addīxistī? et stirpem ūnam aliīs obruistī? ūnicumque tuum inter multōs disperdidistī,
+2ES 5:29	ab eīs conculcātum quī tuīs prōmissīs adversantēs, ōrāculīs tuīs nōn crēdunt?
+2ES 5:30	Quod sī odiō tuum prōsequeris populum, dēbet tuīs manibus castīgārī.”
+2ES 5:31	Haec cum ego verba locūtus essem, missus ad mē angelus, quī mē prius superiōre nocte convēnerat,
+2ES 5:32	sīc mēcum locūtus est: “Audī mē et īnstruam tē; intende mihi et apud tē plūra dīcam.”
+2ES 5:33	Cui ego: “Loquere,” inquam, “mī Domine.” Et ille: “Valdē tū quidem mente ānxius es Isrāēlītārum causā. Num tū eōs plūs amās quam quī eōs fēcit?”
+2ES 5:34	“Nēquāquam, Domine,” inquam ego. “Sed prae dolōre locūtus sum. Torquet enim mē continua cupiditās cōnantem Suprēmī ratiōnem comprehendere eiusque iūdiciī partem pervestīgāre.”
+2ES 5:35	At ille: “Nōn potes.” “Cūr,” inquam ego, “Domine? Quōrsum nātus sum? Aut cūr mihi nōn fuit uterus meae mātris sepulcrum, ut Iacōbidārum et generis Isrāēlīticī labōrēs ac aerumnās nōn vidērem?”
+2ES 5:36	Et ille: “Ēnārrā mihi,” inquit, “quae nōndum ēvēnērunt, aut dispersās guttās collige, aut fac āridōs flōrēs revirēscere,
+2ES 5:37	aut clausās cellās aperī et inclūsōs in eīs flātūs prōdūc; dēmōnstrā mihi vōcis imāginem, et ostendam tibi quod rogās et cognōscere labōrās.”
+2ES 5:38	At ego: “Ō dominātor Domine,” inquam, “quis vērō est quī possit ista scīre, nisi quī cum hominibus nōn habitet?
+2ES 5:39	Nēdum ut īnsipiēns ego possim dē iīs dē quibus tū mē interrogāstī dīcere.”
+2ES 5:40	Tum ille: “Quōmodo nūllum eōrum quae dicta sunt praestāre potes, sīc iūdicium meum aut ultimum, quod meīs prōmīsī, beneficium pervestīgāre nōn potes.”
+2ES 5:41	Cui ego: “Sed sī tū, Domine, iīs adfutūrus es quī ad extrēmum erunt, quid fīet iīs quī ante mē fuērunt? aut nōbīs aut post nōs futūrīs?”
+2ES 5:42	At ille: “Circulō simile dīcō iūdicium meum,” inquit, “nec posteriōrēs tardius nec priōrēs citius.”
+2ES 5:43	Tum ego: “Nōn poterās simul et eōs quī fuērunt et quī sunt et quī futūrī sunt facere, ut citius iūdicium tuum exhibērēs?”
+2ES 5:44	Et ille mihi respondēns: “Neque creāta rēs,” inquit, “creātōrī potest praecurrere, neque mundus eōs quī in eō creandī sunt simul capere.”
+2ES 5:45	Et ego: “Quemadmodum, ut tūte mihi dīxistī, creātam rērum nātūram simul in vītam prōdūxistī, idque sustinēbat nātūra rērum, ita et nunc posset praesentēs simul ferre.”
+2ES 5:46	At ille: “Interrogā,” inquit mihi, “mulieris uterum, cum parit, cūr id spatiō temporis faciat, et ab eō rogā ut decem simul ēdat.”
+2ES 5:47	“Nōn potest sānē,” inquam ego, “sed temporis intervallō.”
+2ES 5:48	Et ille: “Ego quoque,” inquit, “uterum terrae iīs quī in eā sēminātī sunt tribuī ad certum tempus.
+2ES 5:49	Ut enim īnfāns nōn parit senīlia, sīc ego disposuī ā mē creātum aevum.”
+2ES 5:50	Tum ego interrogāns: “Postquam mihi iam aperuistī viam,” inquam, “pergam apud tē loquī. Māter nostra quam mihi dīxistī, estne iuvenis adhūc? an iam senectūtī propinquat?”
+2ES 5:51	Et ille mihi respondēns: “Interrogā genetrīcem,” inquit, “ut tibi dīcat
+2ES 5:52	cūr quōs nunc parit nōn sint eīs parēs quī ante tē nātī sunt, sed statūrā minōrēs; et dīcet illa tibi aliōs vigente iuventūte nātōs esse, aliōs sub tempus senectūtis, uterō dēficiente.
+2ES 5:53	Cōnsīderā ergō tū quoque, et vōs iīs quī ante vōs fuērunt esse statūrā minōrēs,
+2ES 5:54	et eōs quī post vōs futūrī sunt fore vōbīs minōrēs, quoniam senēscit iam rērum nātūra iuvenīlemque virtūtem āmittit.”
+2ES 5:55	Et ego: “Quaesō, Domine, sī quid apud tē auctōritātis habeō, dēmōnstrā mihi per quem creātam ā tē rērum nātūram cūrēs.”
+2ES 6:1	Et ille mihi: “Ab orbis terrārum prīmōrdiō,” inquit, “antequam stārent mundī terminī, antequam spīrārent concursūs ventōrum,
+2ES 6:2	antequam streperent tonitruum sonitūs, antequam fulgurum splendōrēs coruscārent, antequam firmārentur fundāmenta paradīsī,
+2ES 6:3	antequam decōrī flōrēs appārērent, antequam mōbilēs cōnfirmārentur virtūtēs, antequam innumera colligerentur agmina angelōrum,
+2ES 6:4	antequam extollerētur sublīmitās āeris, antequam liquidī dīmēnsiōnēs nōminārentur, antequam aestuārent in Sīōne camīnī,
+2ES 6:5	antequam pervestīgārentur praesentēs annī, antequam dēgenerārent eōrum mōrēs quī nunc peccant, et cōnsignātī essent quī fidem congererent,
+2ES 6:6	haec ego tunc excōgitāvī, factaque sunt per mē sōlum, nōn per alium; per eundem mē, nōn per alium, fīnienda.”
+2ES 6:7	Tum ego subiēcī: “Quae erit temporum dīvīsiō, aut quandō priōris fīnis et sequentis initium?”
+2ES 6:8	Et ille: “Ab Ābrahamō,” inquit, “usque ad Isaacum, ex quō cum nātī sunt Iacōbus et Ēsaus, tenēbat Iacōbī manus in initiō calcem Ēsaī;
+2ES 6:9	nam huius aevī fīnis est Ēsaus, et sequentis prīncipium Iacōbus,
+2ES 6:10	hominis manus inter calcem et manum: aliud nōlī quaerere, Esdra.”
+2ES 6:11	At ego rūrsum: “Ō dominātor Domine,” inquam, “sī quid apud tē grātiā valeō,
+2ES 6:12	ōrō ut mihi fīnem signōrum tuōrum dēmōnstrēs, quōrum partem mihi superiōre nocte dēmōnstrāstī.”
+2ES 6:13	Tum ille mihi respondēns: “Surge,” inquit, “in pedēs tuōs et audī plēnissimae vōcis sonitum.
+2ES 6:14	Erit autem quīdam quasi terrae mōtus, nec tamen commovēbitur locus in quō tū stābis.
+2ES 6:15	Ideō eō loquente, nē expavēscitō; nam dē fīne sermō, et dē terrae fundāmentō intellegitur.
+2ES 6:16	Itaque cum fit dē eīs sermō, tremīscit et commovētur. Scit enim haec tandem esse mūtanda.”
+2ES 6:17	Hīs audītīs, cum in pedēs assurrēxissem, audīvī loquentem vōcem, sonō quālis est multitūdinis aquae, et ita dīcentem:
+2ES 6:18	“Adveniunt tempora quibus ego adventābō, ut terrae habitātōrēs invīsam.
+2ES 6:19	Cum autem animadvertere incipiam in eōs quī iniūstē nocuerint iniūstitiā suā,
+2ES 6:20	perāctā Sīōnis calamitāte, aevō quod verget ad interitum cōnsignātō, haec signa ēdam: librī in caelī cōnspectū aperientur, spectantibus ūniversīs,
+2ES 6:21	et īnfantēs anniculī suīs loquentur vōcibus, et praegnantēs immātūrōs parient īnfantēs trimēstrēs et quadrimēstrēs, quī revīvīscent ac suscitābuntur.
+2ES 6:22	Subitōque culta loca cernentur inculta, plēnaeque cellae repente exsistent vacuae,
+2ES 6:23	et tuba cum eiusmodī sonitū canet, ut eā audītā omnēs prōtinus expavēscant.
+2ES 6:24	Atque illō tempore amīcī amīcōs hostīliter oppugnābunt, expavēscente simul terrā, et cessābunt vēnae fontium, et per trēs hōrās nōn fluent.
+2ES 6:25	“Ac quisquis haec omnia quae tibi praedīxī ēvāserit, salvus erit, meamque salūtem et vestrī aevī fīnem vidēbit.
+2ES 6:26	Vidēbunt autem exceptī hominēs, quī ex quō nātī sunt, mortem nōn sēnserint, et incolārum mūtāta mēns in alium sēnsum convertētur.
+2ES 6:27	Dēlēbitur enim malum, et exstinguētur dolus.
+2ES 6:28	Flōrēbit autem fidēs, vincētur perfidia, et ostendētur vēritās, quae tamdiū frūctū caruerit.”
+2ES 6:29	Haec illō mēcum loquente, ego paulātim intuēbar in eum ante quem stābam,
+2ES 6:30	atque ille mihi: “Ego vēnī tibi ostēnsum,” inquit, “tempus ventūrae noctis.
+2ES 6:31	Quod sī iterum et ōrāveris et septem diēbus ieiūnāveris, ego hīs maiōra tibi rūrsus expōnam, quae interim audīverō.
+2ES 6:32	Audīta est enim vōx tua Suprēmō; nam vīdit ille potēns tuam probitātem, et quā ā puerīs pudīcitiā sīs praeditus perspicit.
+2ES 6:33	Ideōque mē mīsit, ut tibi dēmōnstrārem haec omnia, tēque monērem ut cōnfīdās intrepidē,
+2ES 6:34	nēve temere ita superiōra tempora cōgitāre cōnēris, ut ultimōrum temporum ratiōnem nōn habeās.”
+2ES 6:35	Posteā iterum flēvī, itidemque ieiūnāvī septem diēs, ut trēs septēnāriōs quī mihi dictī erant peragerem.
+2ES 6:36	Octāvā autem nocte rūrsum mente perturbātus coepī apud Suprēmum loquī,
+2ES 6:37	quippe animō valdē īnflammātō ānxiāque mente, atque ita locūtus sum:
+2ES 6:38	“Ō Domine, tū prīncipiō creandae rērum nātūrae prīmō diē caelum terramque fierī iussistī; estque ad dictum tuum opus perfectum.
+2ES 6:39	Cumque spīritus esset et tenebrae circumfūsae silentiumque, nōndum vōcis hūmānae sonō abs tē profectō,
+2ES 6:40	iussistī dē tuīs cellīs lūcidum prōdīre lūmen, quō tuum appārēret opus.
+2ES 6:41	“Secundō autem diē āeris auram creāstī eīque imperāstī ut aquās interiecta sīc dīvideret, ut eārum pars sūrsum ēmicāret, pars īnfrā manēret.
+2ES 6:42	“Diē tertiō aquās in septimam terrae partem cōnfluere imperāstī, siccātāsque partēs sex reservāstī, ut ex hīs essent quae tibi ministrārent, sata dīvīnitus et culta.
+2ES 6:43	Nam simulac verbum tuum fuerat prōlātum, fīēbat opus.
+2ES 6:44	Exstitit enim subitō immēnsa frūgum cōpia, et oblectāmenta gustātus multifōrmia, flōrēsque colōre immūtābilī, et frāgrantēs incrēdibiliter odōrēs. Atque haec diē tertiō facta sunt.
+2ES 6:45	“Quārtō diē sōlis splendōrem, lūnae lūmen, stēllārum ōrdinem fierī iussistī,
+2ES 6:46	eīsque ut hominī creandō servīrent imperāstī.
+2ES 6:47	“Quīntō diē iussistī partī septimae, ubi erat aquae affluentia, ut animantēs, volucrēs piscēsque prōcreāret, id quod factum est.
+2ES 6:48	Ēdiditque aqua stupida et inanima, nūtū dīvīnō iussās animantēs, ut inde mīrācula tua praedicent nātiōnēs.
+2ES 6:49	“Ac tum quidem duo reservāstī animantia, quōrum ūnum Behemoth, alterum Leviathanem nōmine dīxistī.
+2ES 6:50	Et alterum ab alterō sēparāstī, quod ea nōn poterat septima pars, quō sē aqua collēgerat, capere.
+2ES 6:51	Et Behemothō quidem partem ūnam, quae tertiō diē āruit, habitandam dedistī, ubi mīlle montēs sunt.
+2ES 6:52	Leviathanī autem septimam dedistī partem ūmidam, eumque reservāstī ā quibus et quandō volēs dēvorandum.
+2ES 6:53	“Sextō diē terrae imperāstī ut pecora, ut ferās, ut serpentēs cōram tē prōcreāret,
+2ES 6:54	et īnsuper Adāmum, quem tuīs omnibus operibus dominum praefēcistī, ā quō tum cēterī omnēs tum dēlēctus ā tē populus genus dūcimus.
+2ES 6:55	“Haec autem omnia dīxī apud tē, Domine, quī propter nōs creāstī mundum.
+2ES 6:56	Reliquās autem gentēs Adāmō prōgnātās adeō prō nihilō dūcis, ut eārum salīvae similium multitūdinem cum guttā quae dē vāse dēstīllat comparēs.
+2ES 6:57	Atquī, Domine, gentēs istae, quae prō nihilō habentur, fēcērunt ut nōbīs imperārent nōsque cōnficerent,
+2ES 6:58	cum nōs tuus populus, quem prīmōgenitum, quem ūnigenitum, quem dēliciās tuās vocāstī, sīmus eōrum manibus addictī.
+2ES 6:59	Quod sī propter nōs creātus est mundus, cūr nōn cum mundānīs habēmus possessiōnem? Quousque dūrātūra sunt haec?”
+2ES 7:1	Hīs dictīs cum fīnem fēcissem, missus ad mē angelus īdem quī priōribus noctibus fuerat missus
+2ES 7:2	ita mihi dīxit: “Surge, Esdra, et audī verba quae ego tibi locūtum veniō.”
+2ES 7:3	Et ego: “Loquere, mī Deus,” inquam. Atque ille: “Mare positum est,” inquit, “in adeō spatiōsō locō, ut sit altum et immēnsum,
+2ES 7:4	sed aditū in locō ita angustō positō, ut sit flūminibus similis.
+2ES 7:5	Sī quis igitur id mare ingredī et id vidēre aut in potestātem suam velit redigere, quōmodo, nisi trānsierit angustiās, poterit in apertum aequor venīre?
+2ES 7:6	“Item aliud: urbs est in campestrī locō aedificāta ac posita, eaque omnium bonōrum plēna,
+2ES 7:7	introitū angustō et in praecipitī positō, ut sit ad dexteram ignis, ad sinistram alta aqua,
+2ES 7:8	interiecta inter ignem et aquam sēmita, vix quae hominis vestīgium capiat.
+2ES 7:9	Sī cui igitur hērēditāte data sit haec urbs, sī is oppositum perīculum numquam pertrānsierit, poteritne adipīscī hērēditātem suam?”
+2ES 7:10	“Ita est,” inquam, “Domine.” Et ille: “Tālis est,” inquit, “et Isrāēlītārum condiciō.
+2ES 7:11	Cum enim propter eōs creāvissem mundum, et Adāmus contrā īnstitūta mea fēcisset, vindicātum est in id facinus.
+2ES 7:12	Factīque sunt huius vītae aditūs angustī, cruciābilēs et labōriōsī, iīque paucī ac malī et perīculōrum plēnī et labōrī vehementer obnoxiī,
+2ES 7:13	cum sint maiōris aevī introitūs spatiōsī, tūtī et frūctum immortālitātis afferentēs.
+2ES 7:14	Quod nisi quī vīvunt per angusta haec et vāna fuerint ingressī, nōn poterunt assequī quae sunt reposita.
+2ES 7:15	“Nunc ergō cūr conturbāris aut commovēris tū, cum sīs interitūrus ac mortālis?
+2ES 7:16	Cūr nōn futūra potius quam praesentia mente agitās?”
+2ES 7:17	Et ego respondēns: “Ō dominātor Domine,” inquam, “sī tū lēge tuā statuistī ut haec iūstī possideant, impiī autem pereant,
+2ES 7:18	cum iūstī angusta ferant, spērantēs ampla, quī fit ut quī agunt impiē, iī et angusta patiantur neque ampla illa vīsūrī sint?”
+2ES 7:19	Et ille: “Nūllus est,” inquit, “iūdex suprēmō Deō prūdentior.
+2ES 7:20	Pereunt enim in praesentiā multī, quia neglegitur prōposita Deī lēx.
+2ES 7:21	Etenim praeceptum dat Deus venientibus, quandōcumque vēnerint, quid faciendō et quid observandō vītam adeptūrī sint et poenās ēvītātūrī.
+2ES 7:22	“At hī nōn obtemperant, sed eī contrāveniunt,
+2ES 7:23	et vānīs ūtentēs cōgitātiōnibus prōpōnunt sibi fraudēs scelerum.
+2ES 7:24	Suprēmum esse negant, eius ratiōnēs ignōrant, lēgem spernunt, repudiant prōmissa, sententiīs eius fidem nōn habent, nec praescrīpta ab eō opera praestant.
+2ES 7:25	Quāpropter, ō Esdra, inānia inānibus et plēna plēnīs.
+2ES 7:26	“Scītō futūrum esse ut veniant signa quae ego tibi praedīxī, appāreatque spōnsa, et exsistēns ostendātur, quae nunc subdūcitur, terra,
+2ES 7:27	ac quisquis ex praedictīs malīs ēvāserit, videat mīrācula mea.
+2ES 7:28	“Patefīet enim fīlius meus Iēsus cum suīs comitibus et laetābuntur quī reliquī fuerint annīs quadringentīs.
+2ES 7:29	Post eōs annōs moriētur fīlius meus Chrīstus, et omnēs spīritū praeditī hominēs,
+2ES 7:30	et convertētur orbis in antīquum silentium diēbus septem, sīcut in priōribus poenīs, ita ut nēmō supersit.
+2ES 7:31	“Perāctīs autem septem diēbus, excitābitur quod nōndum vigilat saeculum, et moriētur corruptum.
+2ES 7:32	Terraque reddet quae in eā dormient, et humus quī in eō silentiō habitābunt, et cellae dēpositās apud sē reddent animās,
+2ES 7:33	et aderit Suprēmus prō tribūnālī; praeteritīsque miseriīs perībit patientia.
+2ES 7:34	Iūs autem sōlum remanēbit, vēritās stābit, fidēs convalēscet,
+2ES 7:35	praemium subsequētur, mercēs exhibēbitur, vigilābunt virtūtēs, et vitia dominātum āmittent.”
+2ES 7:36	Et ego: “Prīmus Ābrahamus,” inquam, “ōrāvit prō Sodomītīs, et Mōsēs prō patribus quī in dēsertīs peccāverant,
+2ES 7:37	et eius posterī prō Isrāēlītīs, Achazī et Samūēlis tempore,
+2ES 7:38	et Dāvīd propter clādem, et Solomō prō ventūrīs in fānum,
+2ES 7:39	et Ēlīās prō iīs quī pluviam obtinuērunt, et prō mortuō ut revīvīsceret,
+2ES 7:40	et Ezechiās prō populō, tempore Senachēribī; dēnique multī prō multīs.
+2ES 7:41	Quod sī nunc, cum perversitās incrēvit auctaque est iniūstitia, ōrent iūstī prō impiīs, cūr nunc quoque nōn fīat idem?”
+2ES 7:42	At ille mihi respondēns: “Praesēns,” inquit, “saeculum nōn est fīnis: auctōritās in eō frequenter locum habet, proptereā ōrārunt illī prō īnfirmīs.
+2ES 7:43	Sed iūdiciī diēs erit huius temporis fīnis et futūrae immortālitātis initium, cum praeterierit perversitās,
+2ES 7:44	perierit intemperantia, excīsa fuerit diffīdentia, crēverit autem iūstitia, ortā vēritāte.
+2ES 7:45	Tunc enim nēmō vel perditum servāre vel dēprimere victōrem poterit.”
+2ES 7:46	Tunc ego subiēcī: “Hoc id ipsum est,” inquam, “quod prīmum et postrēmum dīcō, vidēlicet praestitisse nōn dare terram Adāmō, aut cum iam dedisset, ā peccandō eum cohibēre.
+2ES 7:47	Quid enim prōdest hominibus et hanc vītam agere miserē et mortuōs exspectāre supplicium?
+2ES 7:48	“Ō Adāme, quid fēcistī? Quod enim tū peccāstī, nōn tuus ūnīus cāsus fuit, sed et noster, quī ex tē ortī sumus.
+2ES 7:49	Quid enim prōdest nōbīs prōmissum esse tempus immortāle, sī nōs agimus opera mortālia?
+2ES 7:50	Aut prōpositam nōbīs esse spem perennitātis, sī nōs pessimī vānī sumus?
+2ES 7:51	Aut dēsignātās nōbīs incolumēs et tūtās habitātiōnēs, sī nōs male nōs gerimus?
+2ES 7:52	Aut repositam esse Suprēmī glōriam ad eōs prōtegendōs quī patienter sē gesserint, sī nōs pessimīs sumus mōribus?
+2ES 7:53	Aut exhibendum esse Paradīsum, cuius frūctus incorruptus persevērat, in quō est sēcūritās ac remedium,
+2ES 7:54	sī nōs eō nōn ingrediēmur, quippe in iniūcundīs versātūrī locīs?
+2ES 7:55	Aut stēllīs splendidiōrēs fore faciēs eōrum quī abstinentiā fuerint ūsī, sī nostrae faciēs erunt tenebrīs nigriōrēs,
+2ES 7:56	quippe quī nōn cōgitēmus vīventēs, cum crīmina committimus, post mortem nōs esse datūrōs poenās?”
+2ES 7:57	Tum ille mihi respondēns: “Haec est,” inquit, “certāminis ratiō, quod hominī in terrīs nātō certandum est,
+2ES 7:58	ut sī victus fuerit, patiātur quod tū dīxistī; sīn vīcerit, assequātur quod dīcō ego.
+2ES 7:59	Nam haec est vīta, dē quā Mōsēs cum vīveret loquēbātur, populum hīs verbīs alloquēns: ‘Ēlige tibi vītam, ut vīvās.’
+2ES 7:60	Sed illī nec eī nec eius successōribus vātibus crēdidērunt, sed nec mihi quī eōs monuī,
+2ES 7:61	nōn tam perniciōsōs eīs esse trīstēs cāsūs, quantō gaudiō fruitūrī sunt quibus persuāsa salūs est.”
+2ES 7:62	Tum ego: “Sciō, Domine,” inquam, “Suprēmum ex eō misericordem vocārī,
+2ES 7:63	quod et eōrum quī nōndum in hanc vītam vēnērunt, et eōrum quī in eius lēge versantur, miserētur.
+2ES 7:64	Item facilis est, quī facilitāte ūtātur in eōs quī peccant, tamquam in sua opera;
+2ES 7:65	et mūnificus, quī largīrī velit quantum rēs postulat;
+2ES 7:66	et multae beneficentiae, quī tam multiplicia cōnferat beneficia, tum in eōs quī nunc sunt, tum in eōs quī fuērunt aut futūrī sunt.
+2ES 7:67	Nisi enim multā fuerit ūsus beneficentiā, nōn revīvīscet mundus cum hīs quī eum possessūrī sunt.
+2ES 7:68	Condōnat item; nisi enim prō suā bonitāte condōnāret, ut quī culpam commīsērunt suīs crīminibus leventur, nōn posset vel deciēs mīllēsima pars hominum revīvīscere;
+2ES 7:69	et nisi iūdex sermōne suō cūrātīs ignōsceret ac tot crīmina dēlēret,
+2ES 7:70	fortassis ex innumerābilī multitūdine vix superessent perpaucī.”
+2ES 8:1	Tum ille rūrsum mihi: “Hoc aevum,” inquit, “fēcit Suprēmus propter multōs, futūrum autem propter paucōs.
+2ES 8:2	Dīcam autem apud tē similitūdinem, Esdra. Quemadmodum sī terram interrogēs, dīcet tibi sē multum terrae praebēre, unde fīant fictilia, sed paululum pulveris, unde fīat aurum, sīc sē habet praesentis aevī negōtium,
+2ES 8:3	multīs quidem creātīs, sed paucīs servandīs.”
+2ES 8:4	At ego: “Haurī ergō, ō anima mea, sēnsum et vorā prūdentiam,
+2ES 8:5	postquam audiendī ac vāticinandī cupiditāte vēnistī; nec enim tibi datum est amplius quam vīvendī spatium.
+2ES 8:6	“Ō Domine, nisi mihi permittās ut tē ōrēmus, nostrīsque cordibus et sēnsibus sēmen ac cultum, unde frūctus exsistat, adhibeās, undenam possit quisquam corruptus vīvere quī hominis locum sustineat?
+2ES 8:7	Nam et tū sōlus es, et nōs ūnum sumus manuum tuārum opificium, ut dīxistī.
+2ES 8:8	“Cumque iam in uterō fōrmātum corpus est, eīque membra praestitistī, cōnservātur ignī et aquā tuum opificium, et novem mēnsibus patitur rēs ā tē fōrmāta, id quod ā tē in eā creātum est.
+2ES 8:9	Et quod servat autem et quod servātur utrumque servātur; servātusque porrō uterus tandem reddit quae in eō adolēvērunt.
+2ES 8:10	Cūrās enim tū ex ipsīs membrīs, hoc est mammīs, praebendum lac subrūmī fētuī,
+2ES 8:11	ut quod fōrmātum est nūtriātur aliquamdiū, ut eum posteā tuā benignitāte compōnās.
+2ES 8:12	Eum tuā iūstitiā ēnūtrīs, lēge ērudīs, iūdiciō corrigis, et tamquam rem ā tē creātam necās,
+2ES 8:13	eundemque ut opus tuum revocās in vītam.
+2ES 8:14	Quod sī perdis eum quī tantīs labōribus est cōnfōrmātus, facile est tuō iussū perficī ut et id quod factum est servētur.
+2ES 8:15	“Quamobrem, Domine, dīcam nōn dē cūnctīs hominibus (nam dē cēterīs tū potius vīderis)
+2ES 8:16	sed dē populō tuō, cuius vicem ego doleō; dē hērēditāte tuā, propter quam lūgeō; dē Isrāēlītīs, dē Iacōbeīs, quōrum vicem doleō ac aegrē ferō.
+2ES 8:17	Ingrediar, inquam, tē tum prō mē tum prō iīs ōrāre, quoniam videō lāpsūs nostrōs, quī inhabitāmus terram.
+2ES 8:18	Audīvī autem quam celeriter ventūrus sit iūdex futūrus.
+2ES 8:19	Quāpropter audī vōcem meam et attende sermōnem meum, dum loquor apud tē.”
+2ES 8:20	Sequitur ōrātiō Esdrae priusquam animō excēderet: “Domine,” inquam, “quī sempiternus permanēs, cuius oculī in sublīme per āerem ēlātī sunt,
+2ES 8:21	cuius solium inaestimābile, glōria incomprehēnsibilis est, cui angelōrum trepidus astat exercitus,
+2ES 8:22	quōrum cūra circā ventum ignemque versātur, cuius ōrātiō vēra et dicta cōnstantia sunt, cuius iussum potēns et īnstitūtum terribile,
+2ES 8:23	cuius aspectus undās exsiccat, et indignātiō liquefacit montēs, et certa fidēs est,
+2ES 8:24	exaudī tuī cultōris ōrātiōnem, auscultā figmentī tuī precēs,
+2ES 8:25	quī dōnec vīvam loquar, dōnec sentiam fābor.
+2ES 8:26	“Nē spectā tuī dēlicta populī, sed eōs quī tibi vērē serviunt.
+2ES 8:27	Nē intende in impia gentium studia, sed quī ōrācula tua inter dolōrēs tuentur.
+2ES 8:28	Nē eōrum ratiōnem habē quī sē ergā tē gerunt perfidē, sed eōs recordāre quī tenent ad arbitrium tuum religiōnem.
+2ES 8:29	Nōlī eōs perdere quī brūtīs sunt mōribus, sed eōs respice quī lēgem tuam praeclārē docent.
+2ES 8:30	Nē eīs succēnsē quī bēstiīs peiōrēs habentur, sed eōs dīlige quī semper tuae iūstitiae cōnfīdunt et glōriae.
+2ES 8:31	“Nam nōs quidem maiōrēsque nostrī eiusmodī labōrāmus morbīs, ut tū propter nōs nocentēs sīs appellandus misericors.
+2ES 8:32	Sī enim volueris miserērī nostrī, fīet ut vocēre misericors, nōbīs quidem iūstitiae opera nōn habentibus.
+2ES 8:33	Nam iūstī quidem, quibus sunt opera multa reposita, ex suīs ipsōrum operibus mercēdem accipient.
+2ES 8:34	“Quid est enim homō, ut eī succēnseās? Quid est mortāle genus, ut tē eī tam acerbum praebeās?
+2ES 8:35	Certē enim nēmō nāscitur quī nōn impiē agat; nēmō exstat quī nōn dēlinquat.
+2ES 8:36	Enimvērō hōc ipsō praedicābitur iūstitia bonitāsque tua, Domine, sī eōrum misertus fueris quī rēctē factōrum facultātem nōn habent.”
+2ES 8:37	Tum ille mihi respondēns: “Rēctē nōnnūlla locūtus es,” inquit. “Et ut habent verba tua, sīc fīet.
+2ES 8:38	Nec enim vērē animadvertam in nocentum mōrēs ante mortem, ante iūdicium, ante exitium,
+2ES 8:39	sed mē iūstōrum mōribus oblectābō, memor et peregrīnōs esse et cōnservandōs ac remūnerandōs.
+2ES 8:40	Ut ergō dīxī, sīc sē rēs habet.
+2ES 8:41	“Ut enim agricola spargit ille quidem in terrā multa sēmina pangitque frequentēs plantās, sed nōn suō tempore omnia sata ēvādunt nec omnia plantāta rādīcantur, sīc et in orbe satī nōn omnēs servābuntur.”
+2ES 8:42	Tum ego sīc subiēcī: “Sī placet, ego loquar.
+2ES 8:43	Quemadmodum sēmen agricolae, nisi ēnātum fuerit, aut tempestīvē tuam accēperit pluviam, aut sī pluviae multitūdine fuerit corruptum, perit,
+2ES 8:44	sīc etiam hominī accidit, quī manibus tuīs fōrmātus est, et cuius tū exemplum nōminātus: sīquidem et tū eī assimilāris, propter quem omnia fōrmāstī, et ipsum cum agricolae sēmine comparās.
+2ES 8:45	Nē saevī in nōs sed parce tuīs et hērēditātis tuae miserēre, tū quī es ergā opificium tuum misericors.”
+2ES 8:46	At ille mihi respondēns: “Alia,” inquit, “in praesentiā agenda sunt, alia in futūrum.
+2ES 8:47	Multum sānē ab eō abes ut possīs plūs opificium meum dīligere quam ego. Et ad tē quidem frequenter accēdō, sed ad iniūstōs numquam.
+2ES 8:48	Ideō autem in pretiō es apud Suprēmum, quoniam tū tē, sīcutī decet, summittis, nec eum tē iūdicās, ut inter iūstōs magnopere glōriēris.
+2ES 8:49	Itaque multīs et miserīs afficientur calamitātibus, quī postrēmī in orbe dēgent, quod sē superbissimē gesserint.
+2ES 8:50	“Tū autem disce tibi, tuīque similium glōriae studētō.
+2ES 8:51	Vōbīs enim apertus est paradīsus, plantāta vītālis arbor, praeparātum futūrum tempus, praeparāta abundantia, aedificāta urbs, explōrāta requiēs, perfecta bonitās, perfecta sapientia.
+2ES 8:52	Vōbīs nihil reī est cum rādīce malī; vōbīs dētracta est īnfirmitās atque tābēs, et in orcī oblīviōnem fūgit interitus.
+2ES 8:53	Ac praeteritīs dolōribus, exhibētur ad extrēmum thēsaurus immortālitātis.
+2ES 8:54	“Nē pergās igitur scīscitārī dē eōrum multitūdine quī peritūrī sunt.
+2ES 8:55	Nam et ipsī lībertātem adeptī, Suprēmum spernunt eius lēgem contemnentēs et viās relinquentēs.
+2ES 8:56	Accēdit eō quod eius iūstōs opprimunt,
+2ES 8:57	animō negantēs esse Deum, idque cum sē moritūrōs sciant.
+2ES 8:58	Ut enim vōs excipient, quae suprā dicta sunt, sīc eōs sitis et cruciātus, quae praeparāta sunt. Nōn enim voluit hominem perīre,
+2ES 8:59	sed ipsī creātī creātōris suī nōmen coinquinant, ingrātī in auctōrem vītae suae.
+2ES 8:60	Quāpropter iūdicium meum iam propinquat,
+2ES 8:61	id quod nōn cuivīs, sed tibi paucīsque tuī similibus dēmōnstrāvī.”
+2ES 8:62	Tum ego: “Tū quidem nunc, Domine,” inquam, “mihi signa multa dēmōnstrāstī quae ad extrēmum ēditūrus es, sed quō tempore, nōn dēmōnstrāstī.”
+2ES 9:1	Tum ille mihi respondēns: “Mētīre tempus per sēmet ipsum,” inquit, “et cum vīderis aliquam praedictōrum signōrum partem praeteriisse,
+2ES 9:2	tum intellegēs id esse tempus quō invīsūrus est Suprēmus orbem ā sē factum.
+2ES 9:3	Cumque exstiterint in orbe terrae mōtus et populōrum turbātiō,
+2ES 9:4	tunc intellegēs dē iīs locūtum fuisse Suprēmum ā temporibus quae iam ōlim ante tē fuērunt.
+2ES 9:5	Sīcut enim quidquid in orbe fit, id et initium habet et exitum, eumque manifestum,
+2ES 9:6	sīc et Suprēmī tempora initia habent prōdigiīs praeclārīsque factīs manifesta, et exitūs āctiōne ac signīs.
+2ES 9:7	“Quisquis autem ēvāserit suīsque factīs ac fidē, quā crēdideritis, potuerit effugere,
+2ES 9:8	is ex suprādictīs perīculīs supererit et meam salūtem vidēbit in terrā fīnibusque meīs, quī mē ceu sacrum ā mundō sēcrēverim.
+2ES 9:9	Ac tum miserī erunt, quī nunc abūtuntur meīs īnstitūtīs, et in tormentīs agent, quī ea contemptim reiciunt.
+2ES 9:10	Nam quī mē nōn agnōverint, vīventēs beneficia cōnsecūtī,
+2ES 9:11	et quī lēgem meam fastīdierint, cum adhūc lībertātem habērent cumque esset adhūc eīs apertus paenitentiae locus, nōn attenderint, sed sprēverint,
+2ES 9:12	iīs erit post mortem in cruciātū cognōscendum.
+2ES 9:13	“Porrō tū nōlī cūriōsius quaerere quōmodo cruciandī sint impiī,
+2ES 9:14	sed quaere quōmodo iūstī servandī sint, et quōrum sit saeculum, et propter quōs saeculum, aut quandō.”
+2ES 9:15	At ego: “Iamdūdum dīxī,” inquam, “et nunc dīcō, posthāc dictūrus idem, plūrēs esse peritūrōs quam servandōs,
+2ES 9:16	quemadmodum plūs est flūctus quam gutta.” Et ille:
+2ES 9:17	“Quālis ager,” inquit, “mihi tālia et sēmina; et quālēs flōrēs, tālēs et colōrēs;
+2ES 9:18	et quālis opifex, tāle et opificium; et quālis agricola, tālis cultūra, quoniam tempus erat saeculī.
+2ES 9:19	Ergō cum hīs quī nunc sunt, ante conditum mundum parārem, in quō habitārent, nēmō mihi contrādīcēbat;
+2ES 9:20	tunc enim quisque, at nunc creātōrum in hōc conditō mundō, sēmināriō perpetuō et lēge inexplicābilī, corruptī sunt mōrēs.
+2ES 9:21	Igitur mundum cōnsīderāns, animadvertī perīculum esse ab exortīs in eō mōribus. Quō vīsō, multum eī pepercī mihique acinum ex ūvā et plantārium ex tam cōpiōsō genere servāvī.
+2ES 9:22	Pereat ergō multitūdō, quae frūstrā nāta est; et servētur meus acinus atque plantārium, quod multō cum labōre fēcī.
+2ES 9:23	“Tū vērō sī porrō septem aliōs diēs trānsēgeris (nōn ieiūnābis autem in eīs,
+2ES 9:24	sed in flōridum profectus campum, ubi nūlla domus aedificāta sit, vēscēris dumtaxat campī flōribus, neque carnem gustābis neque bibēs vīnum, sed tantum flōribus ūtēris,
+2ES 9:25	Suprēmum sine intermissiōne precāns), veniam eō colloquarque tēcum.”
+2ES 9:26	Igitur profectus ego, ut ille mihi dīxerat, in campum quī vocātur Ardath, mānsī ibi in flōribus, vēscēns herbīs terrestribus, quārum cibus mihi saturitātem attulit.
+2ES 9:27	Exāctīs autem diēbus septem, cum mihi in grāmine recubantī mēns iterum, ut anteā, turbārētur,
+2ES 9:28	coepī apertō ōre apud Suprēmum sīc verba facere:
+2ES 9:29	“Ō Domine, tū tē nōbīs ostendēns appāruistī maiōribus nostrīs in inaccessā īnfrūctuōsāque sōlitūdine, cum ex Aegyptō ēmigrāssent.
+2ES 9:30	Eōsque Isrāēlītās, Iacōbī prōgeniem, monuistī ut tē audīrent tuaque dicta attenderent;
+2ES 9:31	tē enim lēgem tuam in eīs sēminātūrum esse, quae frūctum in eīs ēderet, ex quō glōriam essent adeptūrī sempiternam.
+2ES 9:32	“Vērum maiōrēs nostrī acceptam lēgem nōn exsecūtī sunt nec tua iūra cōnservārunt, itaque nōn compāruit frūctus lēgis; nec enim poterat, quippe tuus.
+2ES 9:33	Nam quī accēpērunt periērunt, quī nōn custōdierint quod fuerat in eīs sēminātum.
+2ES 9:34	“Solet autem fierī ut, cum accēperit terra sēmen, vel nāvem mare, vel vās aliquod cibum aut pōtiōnem,
+2ES 9:35	eō pereunte in quō sēminātum est aut in quod aliquid immissum est, pereat simul id quod sēminātum aut immissum ac positum est, nec apud nōs remaneant, quae illīs capiēbantur. Sed in nōbīs nōn ita fit.
+2ES 9:36	Sīquidem nōs quī lēgem accēpimus peccandō periimus, nostrumque cor, quod eam accēpit.
+2ES 9:37	At lēx nōn periit, sed vim suam retinuit.”
+2ES 9:38	Haec cum animō sermōcināns oculōs retrō vertissem, vīdī in dexterā parte mulierem, quae magnā vōce lūgēns plōrābat cum gravī animī dolōre, discissīs vestīmentīs, pulvere cōnspersō capite.
+2ES 9:39	Itaque omissīs quibus intentus eram cōgitātiōnibus, conversus ad eam dīxī:
+2ES 9:40	“Quid flēs? Aut quid animō dolēs?”
+2ES 9:41	Et illa: “Sine mē, mī domine,” inquit, “dēflēre mē ipsam et dolōrī indulgēre; nam vehementī animī maerōre graviter angor.”
+2ES 9:42	Cui ego: “Quid tibi accidit?” inquam. “Dīc mihi.”
+2ES 9:43	Et illa: “Sterilis fueram,” inquit, “domine, neque pepereram, habēns marītum per annōs trīgintā.
+2ES 9:44	Quibus trīgintā annīs cum Suprēmum per singulās hōrās atque diēs, interdiū noctūque, comprecāta forem,
+2ES 9:45	accidit post annōs trīgintā ut mē Deus exaudīverit meamque miseriam et calamitātem respiciēns mihi fīlium dederit. Quō quidem valdē dēlectātī sumus ego virque meus et omnēs cīvēs meī, nūmenque multum celebrāvimus.
+2ES 9:46	Eum ego multō cum labōre nūtrīvī.
+2ES 9:47	Cumque adolēvisset et eō vēnisset, ut ductūrus esset uxōrem, ēgī convīviī diem.
+2ES 10:1	“Sed accidit ut ingressus in thalamum suum fīlius meus caderet ac morerētur, cum quidem omnēs ēvertissēmus lūmina.
+2ES 10:2	Deinde cum omnēs meī cīvēs ad mē cōnsōlandam surrēxissent, quiēvī usque ad sequentis diēī noctem.
+2ES 10:3	Et postquam omnēs cōnsōlandī meī, ut quiēscerem, fīnem fēcērunt, surrēxī noctū et aufūgī vēnīque, ut vidēs, in hunc campum,
+2ES 10:4	et cōgitō iam nōn revertī in urbem, sed hīc permanēre et neque cibum neque pōtiōnem capere, sed sine intermissiōne lūgēre ac ieiūnāre, dōnec moriar.”
+2ES 10:5	Tum ego omissīs in quibus eram sermōnibus eī cum īrācundiā respondī hīs verbīs:
+2ES 10:6	“Ō omnium mulierum stultissima, nōn vidēs lūctum nostrum et quae nōbīs contingunt?
+2ES 10:7	Nam Sīōn māter nostra, omnī maerōre et miseriā afflīcta, lūget gravissimē.
+2ES 10:8	Et nunc, cum maestī lūgeāmus omnēs, quippe omnēs trīstia patientēs, tū ūnum fīlium maerēs?
+2ES 10:9	“Interrogā enim terram, et dīcet tibi sē eam esse quae dēbeat lūgēre cāsum tam multōrum in eā nāscentium.
+2ES 10:10	Cum enim ex ipsā ab initiō nātī sint omnēs et aliī porrō oritūrī, abeunt paene omnēs in interitum, exitiumque fit eōrum tantae multitūdinis.
+2ES 10:11	Utram igitur pār est lūgēre magis? hancne quae tantam multitūdinem āmittit? an tē, quae ūnīus causā dolēs?
+2ES 10:12	“Quod sī mihi dīcēs: ‘At nōn est plānctus meus terrae similis; nam ego ventris meī fētum perdidī, quem cum aerumnīs ac dolōribus genitum pepereram,
+2ES 10:13	cum terrae (ut est terrae nātūra) multitūdō praesēns, ut fit, abeat,’
+2ES 10:14	respondēbō, sīcut tū cum labōre peperistī, sīc et terram dare frūctum suum hominī, eī quī eam ab initiō excoluit.
+2ES 10:15	“Quamobrem comprime apud tēmet ipsam dolōrem tuum et fortiter fer quī tibi contigērunt cāsūs.
+2ES 10:16	Sī enim Deī dēcrētum approbāveris eiusque cōnsilium tempestīvē admīseris, ex eō laudem inveniēs.
+2ES 10:17	Quāpropter in urbem ad virum tuum tē cōnfer.”
+2ES 10:18	At illa: “Nōn faciam,” inquit, “nec in urbem mē recipiam, sed hīc moriar.”
+2ES 10:19	Tum ego plūribus cum eā agere pergēns:
+2ES 10:20	“Nōlī istud facere,” inquam, “sed obsequere suādentī. Quot enim cāsūs Sīōnis? Cōnsōlētur tē dolor Hierosolymae.
+2ES 10:21	Vidēs enim nostrum fānum in vāstitātem redāctum, ēversam āram, templum dīrutum,
+2ES 10:22	oppressōs cantūs, tacēre carmina, periisse laetitiam, candēlābrī lūmen exstīnctum, dīreptam arcam ōrāculārem, sacrārium pollūtum, paene profānātum nōmen ā quō nuncupāmur, nostrōs līberōs contumēliā affectōs, sacerdōtēs cremātōs, Lēvītās abāctōs in captīvitātem, stuprātās virginēs, violātās uxōrēs, iūstōs raptōs, parvulōs perditōs, iuvenēs servīre, mīlitēs dēbilitātōs,
+2ES 10:23	et quod est omnium maximum, īnsigne Sīōnis, quae suā glōriā prīvāta est, quippe quae sit in hostium nostrōrum manūs trādita.
+2ES 10:24	Quamobrem tū excute tantum istum maerōrem et tot dolōrēs dēpōne, ut tibi reconciliētur nūmen ac requiem et laxāmentum labōrum afferat Suprēmus.”
+2ES 10:25	Haec mē eī dīcente, accidit ut subitō fulgeret eius faciēs atque speciēs, aspectusque coruscus fieret, adeō ut ad eam valdē expavēscerem.
+2ES 10:26	Ac dum quidnam id esset cōgitō, ecce tantum illa repente tantīque terrōris sonitum vōce ēmīsit, ut eō mulieris sonō terra commovērētur.
+2ES 10:27	Deinde aspicientī mihi mulier nusquam compārēbat, sed urbs cōnstruēbātur, appārēbatque magnōrum fundāmentōrum locus. Itaque territus magnā vōce exclāmāvī:
+2ES 10:28	“Ubi est,” inquam, “Ūriēl angelus, quī prīmum ad mē vēnit? Nam is mē in hunc tantum mentis excessum addūxit, ubi ad extrēmum mihi periit rēs, et precēs turpiter cecidērunt.”
+2ES 10:29	Haec loquente mē, supervēnit ille mihi.
+2ES 10:30	Quem cum ceu mortuum, iacentem et exanimātum vīdisset, prehēnsum dexterā meā cōnfirmāvit et in pedēs ērēctum sīc allocūtus est:
+2ES 10:31	“Quid tibi est? Cūr mente animīque sēnsū turbātus es? Quid conturbāris?” Cui ego:
+2ES 10:32	“Quoniam tū mē dērelīquistī, quī quidem tua dicta exsecūtus sum, profectus in campum ubi vīdī quod mē nōn posse ēnārrāre videō.”
+2ES 10:33	Et ille: “Stā virīliter,” inquit mihi, “et ego tē commonēbō.” Cui ego:
+2ES 10:34	“Loquere tū mēcum, mī Domine; nōlī mē dērelinquere, nē frūstrā moriar;
+2ES 10:35	nam et vīdī quae nesciēbam et audiō quae nesciō,
+2ES 10:36	nisi forte fallitur meus sēnsus, animusque somniat.
+2ES 10:37	Quāpropter ōrō tē ut mihi tuō dēclārēs hunc mentis excessum.” Tum ille mihi respondēns:
+2ES 10:38	“Audī mē,” inquit, “dum tē doceō et dē eīs quae timēs disserō; nam tibi Suprēmus multa patefacit arcāna.
+2ES 10:39	Vīdit rēctum īnstitūtum tuum, quī propter populārēs tuōs sine intermissiōne maerērēs et Sīōnis vicem tantopere dolērēs.
+2ES 10:40	“Haec est ergō vīsiōnis interpretātiō, quae tibi paulō ante appāruit.
+2ES 10:41	Quam vīdistī lūgentem, cōnātus es cōnsōlārī,
+2ES 10:42	at nunc iam mulieris speciem nōn vidēs, sed vīsa tibi est urbs aedificārī.
+2ES 10:43	“Quod autem tibi cāsum fīliī suī nārrābat, haec est explicātiō.
+2ES 10:44	Haec mulier, quam tū vīdistī, Sīōn est. Quod autem tibi dīxit ea quam modo ut urbem cōnstruī cernēbās,
+2ES 10:45	quod, inquam, tibi dīxit sē annōs trīgintā fuisse sterilem, id eō pertinet quod fuērunt, scīlicet annī trīgintā, cum in eā nōndum fieret rēs dīvīna.
+2ES 10:46	Quibus annīs trīgintā exāctīs, cōnstrūxit urbem Solomō remque dīvīnam fēcit; tunc fuit cum peperit sterilis fīlium.
+2ES 10:47	Quod autem tibi dīxit eum sē labōriōsē nūtrīvisse, ea est habitātiō Hierosolymīs.
+2ES 10:48	Rūrsumque quod tibi dīxit fīlium suum ingressum thalamum suum fortuītō cāsū lāpsum interiisse, ea est quae contigit ruīna Hierosolymae.
+2ES 10:49	“Quod autem illīus fōrmam vīdistī et, quoniam fīlium lūgēret, eam cōnsōlārī cōnātus es, dēnique dē iīs quae contigērunt, haec tibi sunt aperienda.
+2ES 10:50	Vidēns scīlicet Suprēmus tē propter eam animō maerēre tōtōque pectore angī, ostendit tibi eius glōriae clāritātem decorisque pulchritūdinem.
+2ES 10:51	Nam ideō tē in campō manēre iussī, ubi nūllum esset domūs aedificium.
+2ES 10:52	Sciēbam enim Suprēmum haec tibi ostēnsūrum esse.
+2ES 10:53	Proptereā iussī ut venīrēs in agrum, ubi nūllum esset aedificiī fundāmentum.
+2ES 10:54	Nec enim poterat opus hūmānī aedificiī eō sustinērī locō ubi Suprēmī urbs dēmōnstranda foret.
+2ES 10:55	“Quōcircā nōlī timēre aut animō expavēscere, sed ingressus vidē aedificiī splendōrem ac magnitūdinem, quantum tibi licet oculōrum aciē vidēre.
+2ES 10:56	Posteā audiēs quantum aurium tuārum audītū tibi audīre fās est.
+2ES 10:57	Nam tū imprīmīs beātus es et homō paucōrum apud Suprēmum vocāris.
+2ES 10:58	Manēbis autem hīc crāstinā nocte,
+2ES 10:59	et tibi obiciet Suprēmus summārum rērum vīsa, quās faciet Suprēmus terrae incolīs, postrēmīs temporibus.”
+2ES 10:60	Itaque ego noctem illam et sequentem dormīvī, sīcut ille mihi mandāverat.
+2ES 11:1	Vīsus sum autem mihi vidēre in somnīs ascendentem ex marī aquilam, duodecim habentem pennātās ālās et tria capita.
+2ES 11:2	Quam vidēbam in tōtum orbem ālās suās expandere et omnēs caelī ventōs cōnfertim in eam flāre.
+2ES 11:3	Deinde vīdī dē pennīs eius nāscentēs contrāriās pennās, quae in minūtās exiguāsque pennulās ēvādēbant.
+2ES 11:4	Et eius quidem capita quiēscēbant, mediō capite cēterīs maiōre, quod tamen cum eīs quiēscēbat.
+2ES 11:5	Eam aquilam vīdī suīs volāre pennīs et in orbe rēgnāre in eius habitātōrēs,
+2ES 11:6	eīque omnia sub caelō ita esse subiecta, ut nēmō eōrum, quīcumque sunt in terrīs creātī, eī contrā venīret.
+2ES 11:7	Deinde vidente mē cōnstitit in unguēs suōs aquila ēmīsitque pennīs suīs vōcem dīcēns:
+2ES 11:8	“Nōlīte omnēs simul vigilāre; dormīte suō quisque locō et suō quisque tempore vigilāte,
+2ES 11:9	capita autem serventur ad extrēmum.”
+2ES 11:10	Animadvertī autem vōcem nōn ex eius capitibus exīre, sed ex mediō corpore.
+2ES 11:11	Numerānsque contrāriās eius pennās dēprehendī octō.
+2ES 11:12	Deinde vīdī surgere ā dexterā parte ūnam pennam, quae tōtō orbe rēgnāvit.
+2ES 11:13	Cumque rēgnāret, vēnit eī fīnis, ita ut eius vestīgium nusquam appārēret.
+2ES 11:14	Deinde exstitit altera, quae rēgnāvit, et ea quidem multō tempore tenuit.
+2ES 11:15	Cumque rēgnāsset, eius fīnis vēnit, ita ut nusquam esset, quemadmodum prior.
+2ES 11:16	Est autem ad eam ēmissa vōx dīcēns: “Audī tū, quae tamdiū tenuistī orbem. Haec ego tibi nūntiō, antequam incipiās nusquam esse:
+2ES 11:17	nēmō post tē nōn modo tempus tuum, sed nē dīmidium quidem tenēbit.”
+2ES 11:18	Deinde exstitit tertia, quae, postquam prīncipātum, sīcut et priōrēs, tenuit, ipsa quoque ēvānuit.
+2ES 11:19	Atque idem contingēbat omnibus aliīs singulātim, ut prīncipātum gererent rūrsumque abolēscerent.
+2ES 11:20	Deinde spectante mē per intervalla temporis, pennae sequentēs ērigēbantur ā dexterā parte, ut tenērent et ipsae prīncipātum, et ex hīs erant quae tenērent, sed quae statim ēvānēscerent;
+2ES 11:21	nōnnūllae etiam eārum ērigēbantur, sed prīncipātum nōn obtinēbant.
+2ES 11:22	Posteā animadvertī nusquam exstāre duodecim pennās et duās pennulās,
+2ES 11:23	et nihil in aquilae corpore superesse nisi duo quiēscentia capita et sex pennulās.
+2ES 11:24	Deinde ex sex pennulīs vīdī recēdere duās et sub capite quod erat ad dexteram partem manēre, quattuor in locō suō manentibus.
+2ES 11:25	Deinde vīdī cum subālārēs ērigere sē et prīncipātum occupāre cōnārentur.
+2ES 11:26	Quārum ūna ērēcta quidem est, sed statim ēvānuit.
+2ES 11:27	Itemque sequentēs vēlōcius quam priōrēs ēvānuērunt.
+2ES 11:28	Deinde vīdī duās quae supererant, ipsās quoque inter sēsē rēgnāre cōnantēs.
+2ES 11:29	Quod cōnantibus eīs, intereā ūnum quiēscentium capitum, quod erat medium, expergēfīēbat;
+2ES 11:30	erat autem hoc duōrum capitum maius.
+2ES 11:31	Tum animadvertī duo capita sēcum coalēscere. Conversumque caput cum comitibus suīs comēdit subālārēs duās, quae rēgnum affectābant.
+2ES 11:32	Hoc autem caput tōtum orbem perterruit et in eō orbis incolīs multā cum vexātiōne imperāvit et potentātum tenuit orbis terrārum suprā omnēs ālās quae fuerant.
+2ES 11:33	Posteā vīdī medium quoque caput, ut et ālās, subitō ēvānēscere,
+2ES 11:34	superantibus duōbus capitibus, quae et ipsa similiter in orbem et orbis incolās rēgnum tenuērunt.
+2ES 11:35	Deinde animadvertī ā dexterae partis capite laevum dēvorārī,
+2ES 11:36	et vōcem audīvī dīcentem mihi: “Prōspice in adversum et quod vidēs cōnsīderā.”
+2ES 11:37	Vīdī autem quendam quasi concitātum ex silvā leōnem rugientem, quī hūmānā vōce sīc affābātur aquilam:
+2ES 11:38	“Audī tū, dum ego tē ex Suprēmī mandātō alloquor.
+2ES 11:39	Tū nīmīrum id es quod dē quattuor animālibus (quibus rēgnum in meum orbem tribuī, ut per ea venīret fīnis eōrum temporum) superāstī,
+2ES 11:40	et quārtum exortum, omnia superiōra animālia dēvīcistī et orbis saeculum potentātū magnō cum terrōre tenuistī,
+2ES 11:41	tōtumque orbem cum gravissimā vexātiōne tenuistī ac tantō tempore orbem terrārum fraudulenter inhabitāstī hominēsque nōn ex aequō rēxistī.
+2ES 11:42	Nam mānsuētōs vexāstī, quiēscentēs laesistī, dīlēxistī mendācēs, dēstrūxistī habitātiōnēs hominum frūgī et eōrum mūrōs dēiēcistī, quī tibi nōn nocēbant.
+2ES 11:43	“Itaque contumēlia superbiaque tua ad suprēmum nūmen pervēnit.
+2ES 11:44	Aspexitque Suprēmus superba tempora, quae ecce fīnīta sunt, complētaque tua scelera.
+2ES 11:45	Proptereā perī tū, aquila, cum tuīs horribilibus ālīs, pessimīs pennulīs, malīs capitibus, dēterrimīs unguibus,
+2ES 11:46	dēnique cum tōtō istō corpore nēquam, ut recreētur tōtus orbis et, ā tuā vī līber, eō ēvādat, ut aequitātem misericordiamque spēret suī conditōris.”
+2ES 12:1	Intereā leōne aquilam hīs verbīs alloquente, animadvertī reliquum caput ēvānēscere,
+2ES 12:2	necnōn quattuor ālās illās, quae ad illud trānsierant et ad rēgnandum surrēxerant, quārum fuerat exīle rēgnum tumultūsque plēnum.
+2ES 12:3	Eās, inquam, perīre vīdī et tōtum corpus aquilae cōnflagrāre, orbe vehementer expavēscente. Hīc ego, prae turbātiōne et mentis excessū gravīque timōre expergēfactus, sīc cum animō meō locūtus sum:
+2ES 12:4	“Ēn tū mihi huius reī causa es, quī Suprēmī scrūtēre ratiōnēs.
+2ES 12:5	Cum igitur adeō fatīgātus animō et mente invalidus sim, ut prae tantō metū, quō sum hāc nocte perculsus, nē paululum quidem virtūtis in mē sit,
+2ES 12:6	ōrābō Suprēmum ut mē cōnfirmet ad extrēmum.”
+2ES 12:7	“Dominātor Domine,” inquam, “sī apud tē grātiā valeō, sī apud tē cumprīmīs iūstus habeor, aut certē sī in cōnspectum tuum meae perveniunt precēs,
+2ES 12:8	cōnfirmā mē, mihique tuō vīsum hoc horribile interpretandō ēnucleā, ut plēnissimē cōnsōlēris animum meum,
+2ES 12:9	quandoquidem mē dignum habuistī cui postrēma temporum ostenderēs.”
+2ES 12:10	Tum ille: “Haec est,” inquit, “huius vīsī interpretātiō.
+2ES 12:11	“Quam vīdistī ex marī ascendentem aquilam, id vīsum est quod Daniēlī frātrī tuō per vīsum ostēnsum est,
+2ES 12:12	sed nōn etiam dēclārātum; ideō ego tibi nunc interpretābor.
+2ES 12:13	Futūrum est ut exsistat in orbe rēgnum, cuius terror erit omnibus id antegressīs rēgnīs ācrior.
+2ES 12:14	In eō rēgnābunt duodecim rēgēs singulātim.
+2ES 12:15	Quōrum secundus rēgnum adeptus diūtius tenēbit quam quisquam ex duodecim.
+2ES 12:16	Haec est interpretātiō duodecim ālārum quās vīdistī.
+2ES 12:17	“Quam autem vōcem loquentem audīstī, nōn ex eius capitibus, sed ex mediō corporis exeuntem,
+2ES 12:18	haec fore significat ut post illīus rēgnī tempus nāscantur nōn mediocrēs contentiōnēs, adeō ut propemodum cadat, neque tamen tum cadat, sed in prīstinum restituātur statum.
+2ES 12:19	“Quod autem vīdistī subālārēs octō cohaerentēs eius ālīs, significat fore
+2ES 12:20	ut exsistant in eō rēgēs octō, quōrum erunt tempora brevia et annī citātī.
+2ES 12:21	Et eōrum duo quidem perībunt, ac propinquante mediō tempore, quattuor servābuntur ad tempus īnstante iam eius fīnis tempore; duo autem ad extrēmum servābuntur.
+2ES 12:22	“Quod autem vīdistī tria capita quiēscentia, haec est significātiō.
+2ES 12:23	Sub eius extrēmum suscitābit Suprēmus tria rēgna et revocābit in ea multa.
+2ES 12:24	Quae quidem orbī et orbis incolīs maiōre cum vexātiōne imperābunt quam quisquam superiōrum; ideōque aquilae capita vocantur,
+2ES 12:25	quoniam eius scelera īnstaurābunt eīque extrēmam manum impōnent.
+2ES 12:26	“Quod autem vīdistī caput maius ēvānēscere, significat eōrum ūnum in lectō suō illum quidem, sed cum cruciātū moritūrum;
+2ES 12:27	nam duo superstitēs gladiō cōnficientur.
+2ES 12:28	Alter enim gladiō socium cōnficiet, cāsūrus et ipse tandem gladiō.
+2ES 12:29	“Quod autem vīdistī duās subālārēs ad dexterae partis caput trānseuntēs,
+2ES 12:30	haec est interpretātiō. Hī sunt quōs in fīnem eius reservat Suprēmus, hoc est rēgnum exīle et turbārum plēnum.
+2ES 12:31	“Quem vīdistī autem leōnem ex silvā experrēctum ac rugientem et cum aquilā loquentem eamque et eius flāgitia omnī ōrātiōne suā, sīcut audīvistī, arguentem,
+2ES 12:32	hic est ventus quem Suprēmus adversus eōs et eōrum scelera reservat ad extrēmum, quī eōs coarguet eōrumque nēquitiam cōram convincet.
+2ES 12:33	Sistet enim eōs iūdiciō vīvōs et, cum coarguerit, pūniet.
+2ES 12:34	Nam meōrum quidem reliquōs per aerumnās līberābit, quī meīs in fīnibus ēvāserint, et eōs oblectābit, dōnec ultima iūdiciī diēs veniat, dē quā tibi locūtus sum prīncipiō.
+2ES 12:35	“Hoc est somnium quō tū ūsus es, et haec eius nōtiōnēs.
+2ES 12:36	Ac tū quidem sōlus dignus habitus es quī hoc Suprēmī arcānum scīrēs.
+2ES 12:37	Igitur haec quae vīdistī omnia in librō scrībe et in abditō locō repōne,
+2ES 12:38	eaque docētō populārium tuōrum sapientēs, quōrum mentēs scīs haec arcāna capere ac custōdīre posse.
+2ES 12:39	Tū autem dūrā hīc adhūc diēs aliōs septem, ut tibi ostendātur quidquid Suprēmō vīsum fuerit.” Hīs ille dictīs discessit ā mē.
+2ES 12:40	Intereā cum audīvisset omnis populus, exāctīs septem diēbus, mē tamen in urbem nōn revertisse, coiērunt ab īnfimīs ad summōs ūniversī et mē aggressī huiusmodī verbīs allocūtī sunt:
+2ES 12:41	“Quid in tē peccāvimus? Aut quā tē affēcimus iniūriā, ut nōbīs dērelictīs manērēs in hōc locō?
+2ES 12:42	Nam tū sōlus nōbīs ex omnī populō superes, quasi quaedam ūva ex vīneā, aut lucerna in obscūrō locō, aut portus ac nāvis ēlāpsa ex tempestāte.
+2ES 12:43	Parumne sunt nōbīs quae contigēre mala?
+2ES 12:44	Quod sī tū nōs dērelinquis, quantō nōbīs melius esset in Sīōnis incendiō cōnflagrāsse?
+2ES 12:45	Nec enim meliōrēs sumus iīs quī ibi sunt mortuī.” Haec cum illī magnā vōce plōrantēs dīcerent, ego respondī in hanc sententiam:
+2ES 12:46	“Bonō este animō, Isrāēlītae, et nōlīte maerēre, Iacōbī posterī.
+2ES 12:47	Habet enim in memoriā vōs Suprēmus, neque vestrī oblītum est nūmen in rēbus adversīs.
+2ES 12:48	Nec ego vērō dērelīquī vōs aut ā vōbīs discessī, sed in hunc locum vēnī, ut prō vāstātā Sīōne precārer et misericordiam ōrārem vestrō fānō afflīctō.
+2ES 12:49	Quōcircā redīte domum; ego veniam ad vōs post hōsce diēs.”
+2ES 12:50	Ita populus, sīcutī iussī, profectus est in urbem.
+2ES 12:51	Ego in campō, sīcut ille mihi mandāverat, mānsī septem diēs, per quōs diēs flōribus tantum terrestribus et herbārum vīctū ūsus sum.
+2ES 13:1	Trānsāctīs autem septem diēbus, vīsus sum mihi per nocturnum somnium vidēre exsurgentem ex marī ventum,
+2ES 13:2	quī eius flūctūs omnēs conturbāret;
+2ES 13:3	deinde convalēscentem illum hominem cum cōpiīs caelestibus, ita ut quōcumque vultum suum aspiciendī grātiā converteret, tremerent quaecumque sub eō cernerentur,
+2ES 13:4	et quōcumque ferrētur ex eius ōre vōx, ārdērent quīcumque eius audīrent sonitūs, quemadmodum pervāstātur incendiō grassante terra.
+2ES 13:5	Deinde animadvertī innumerābilem hominum multitūdinem ā quattuor caelī plāgīs coīre ad oppugnandum hominem quī ex marī exstiterat.
+2ES 13:6	Quem quidem vīdī in magnum montem, quem ipse sibi excīderat, ēvolāre.
+2ES 13:7	Quī mōns, ex quā regiōne aut locō excīsus esset cum vidēre studērem, nōn potuī.
+2ES 13:8	Posteā vīdī omnēs quī ad eum oppugnandum convēnerant pertimēscentēs illōs quidem, sed tamen audentēs pugnāre.
+2ES 13:9	At ille, ut vīdit venientis impetum multitūdinis, nōn extulit manum suam nec ēnse ūsus est aut ūllō bellī tēlō,
+2ES 13:10	sed (ut vīdī) dumtaxat mīsit ex ōre suō quendam quasi flātum ignis, ex labiīs suīs flammantem spīritum et ex linguā scintillās ac procellās ēiaculāns.
+2ES 13:11	Quae omnia commixta simul, scīlicet flātus ignis, flammeus spīritus et procellārum vīs, irruērunt cum impetū in multitūdinem, quae erat parāta pugnāre, et omnēs ita cremātī sunt, ut subitō ex innumerābilī multitūdine nihil exstāret praeter pulverem tantum nīdōremque fūmī. Quō vīsō equidem extimuī.
+2ES 13:12	Deinde vīdī ipsum hominem dē monte dēscendentem et vocantem ad sē multitūdinem aliam pācātam.
+2ES 13:13	Ad quem accēdēbant hominēs multī, partim vultū hilarī, partim maestō, nōnnūllī vīnctī, aliī nōnnūllōs obviōs addūcentēs. Tum ego, prae tantō pavōre aeger, expergēfactus sīc locūtus sum:
+2ES 13:14	“Tū, quī prīncipiō mihi tuō haec mīrācula dēmōnstrāstī mēque dignum habuistī cuius precēs admitterēs,
+2ES 13:15	nunc quoque mihi somnium hoc interpretātiōne explānā.
+2ES 13:16	Quantum enim animō coniciō, miserī futūrī sunt quī erunt illō tempore superstitēs, sed multō miseriōrēs, quī nōn erunt;
+2ES 13:17	nam quī superstitēs nōn erunt dolēbunt.
+2ES 13:18	Intellegō nunc quae in postrēma tempora immineant et quae sint vel illīs vel superstitibus ēventūra.
+2ES 13:19	Sunt enim in magna perīcula multāsque rēs adversās ventūrī, sīcut ostendunt haec somnia.
+2ES 13:20	Attamen tolerābilius est perīclitantem eō venīre, ut nunc videam quae futūra sint in posterum, quam velutī quandam in mundō nūbem trānsīre.”
+2ES 13:21	Tum ille mihi sīc respondit: “Et vīsiōnis interpretātiōnem tibi dīcam et quae postulās aperiam.
+2ES 13:22	“Quod dē superstitibus dīxistī, sīc est interpretandum.
+2ES 13:23	Quī perīculum illō tempore pertulerit, is sē servāverit; quī in perīculum inciderint, hī sunt quī opera fidemque praestant Omnipotentī.
+2ES 13:24	Itaque scītō beātiōrēs fore superstitēs quam mortuōs.
+2ES 13:25	“Hae sunt vīsiōnis sententiae.
+2ES 13:26	Quod vīdistī virum ex meditulliō maris ascendentem, hic est quem multīs temporibus reservat Suprēmus, quī per sēmet ipsum līberābit opificium suum īdemque compōnet superstitēs.
+2ES 13:27	“Quod autem vīdistī ex eius ōre prōdīre quendam quasi spīritum ignemque et procellam,
+2ES 13:28	quodque nec ēnsem nec ūllum bellicum tenēbat tēlum, sed impetū suō multitūdinem perdidit, quae eum vēnerat oppugnātum, sīc est interpretandum.
+2ES 13:29	Erit tempus illud cum dēgentēs in terrīs cūrābit līberandōs Suprēmus
+2ES 13:30	incolīsque terrae mentēs attonitās suō reddet adventū.
+2ES 13:31	Cōnābuntur autem aliī aliōs expugnāre, cīvitās cīvitātem, regiō regiōnem, gēns adversa gentī rēgnumque rēgnō.
+2ES 13:32	Cum autem haec fīent et contigerint signa quae ego tibi superius ostendī, tunc patefīet fīlius meus, quem vīdistī ut virum ascendentem.
+2ES 13:33	“Cuius audītā vōce, gentēs omnēs, omissō suō quīque in patriā bellō, quod inter sēsē gerent,
+2ES 13:34	convenient eōdem, multitūdine innumerābilī, sīcut ad eum oppugnandum ventūrī.
+2ES 13:35	At ipse in Sīōnis montis cacūmine stābit.
+2ES 13:36	Sīōn autem veniet et omnibus ostendētur parāta ac cōnstrūcta, sīcut excīsum sine manibus montem vīdistī.
+2ES 13:37	Ipse vērō fīlius meus mōrēs et scelera coarguet eōrum hominum quī propter ingeniī suī prāvitātem venient in tempestātem
+2ES 13:38	et cruciāmenta flammārum similia, quibus cruciandī sunt, eōsque nūllō negōtiō per lēgem perdet, ignī cōnsimilem.
+2ES 13:39	“Quod autem eum vīdistī colligentem ad sē aliam pācātam multitūdinem,
+2ES 13:40	hae sunt decem tribūs, ex patriā suā relēgātae Ōsēae rēgis tempore, quem captīvum abdūxit Salmanasar Assyriae rēx, quī illōs flūmen trāductōs in aliēnam terram trānstulit.
+2ES 13:41	Illī vērō cōnsilium cēpērunt, relictō gentium vulgō, in ulteriōrem et numquam hūmānō generī habitātam regiōnem proficīscī
+2ES 13:42	et vel ibi exsequī iūra sua, quae in patriā nōn fuerant exsecūtī.
+2ES 13:43	Ingressī sunt autem per angustōs aditūs flūminis Euphrātis.
+2ES 13:44	Nam tum Suprēmus, ēdēns eīs mīrācula, flūminis vēnās cohibuit, dōnec trānsiissent.
+2ES 13:45	Fuit autem per eam regiōnem (quae vocātur Arsareth) faciendum longum iter ūnīus annī et dīmidiī.
+2ES 13:46	“Tunc ibi cōnsēdērunt usque ad tempus ultimum. Unde cum erunt item reditūrī,
+2ES 13:47	sistet iterum Suprēmus vēnās flūminis, ut trānsīre possint; hinc est quod pācātam multitūdinem vīdistī.
+2ES 13:48	“Cēterum quī tuōrum populārium supersunt, hī sunt quī inveniuntur intrā fīnēs meōs.
+2ES 13:49	Fīet igitur ut, cum ille perdendam cūrābit eārum quae coīverint gentium multitūdinem, prōtegat eōs quī ex populō supererunt,
+2ES 13:50	ac tum eīs quamplūrima portenta ostendat.”
+2ES 13:51	Tum ego: “Dominātor Domine,” inquam, “hoc mihi ostende: cūr virum vīderim ex mediō maris ascendentem.”
+2ES 13:52	Et ille: “Quemadmodum quid sit in fundō maris rīmārī aut scīre nōn possīs, ita nōn poterit quisquam in terrā vidēre fīlium meum aut eius comitēs, nisi suō tempore.
+2ES 13:53	Haec est interpretātiō somniī quod vīdistī, dē quō sōlus hīc perspicuē doctus es.
+2ES 13:54	Etenim quoniam, omissā lēge tuā, meae vacāstī ac studuistī
+2ES 13:55	et, vītā sapienter īnstitūtā, scientiam mātrem vocāstī tuam,
+2ES 13:56	proptereā ostendī tibi reposita apud Suprēmum praemia. Cēterum post aliōs trēs diēs tibi alia prōloquar graviaque ac mīrābilia expōnam.”
+2ES 13:57	Tum ego dīgressus recēpī mē in campum, celebrāns laudānsque magnopere Suprēmum dē mīrāculīs quae suō tempore faceret,
+2ES 13:58	quīque et tempus et temporum cāsūs gubernāret. Ibique mānsī trīduum.
+2ES 14:1	Tertiō autem diē cum sedērem sub quercū, ecce ad mē perlāta vōx est ex rubō hīs verbīs: “Esdra, Esdra.” Et ego:
+2ES 14:2	“Quid vīs, Domine?” simulque in pedēs surrēxī. Atque ille:
+2ES 14:3	“Appāruī in rubō,” inquit, “et Mōsem allocūtus sum, cum meī servīrent in Aegyptō.
+2ES 14:4	Eōque missō meōs ex Aegyptō ēdūxī, et eum adductum in montem Sinam multōs diēs apud mē dētinuī,
+2ES 14:5	eīque multa nārrāvī mīrābilia et temporum arcāna ac fīnem ostendī,
+2ES 14:6	praecēpīque quās rēs palam faceret, quās contrā cēlāret.
+2ES 14:7	“Nunc tē moneō
+2ES 14:8	ut quae signa ego dēmōnstrāvī, quae tū somnia vīdistī, quāsque audiistī interpretātiōnēs, in mente repōnās tuā.
+2ES 14:9	Nam tū ex omnibus exceptus versābere reliquus cum cōnsiliō meō, ūnā cum tuī similibus, dōnec tempora fīniantur.
+2ES 14:10	Excessit enim saeculum ex iuventūte, vergentibus ad senectūtem temporibus.
+2ES 14:11	“Nam in duodecim partēs dīvīsum est saeculum, quārum decem et dīmidia trānsiērunt;
+2ES 14:12	superest autem, quantum eius est post dīmidium decimae partis.
+2ES 14:13	“Quamobrem compōne domum tuam, castīgā populārēs tuōs, eōrum inopēs cōnsōlāre et iam vitiīs renūntiā;
+2ES 14:14	omitte mortālēs cōgitātiōnēs, abice hūmāna negōtia, īnfirmam nātūram tandem exue et, molestissimīs tibi cōgitātiōnibus seorsum positīs, properā ex istīs migrāre temporibus.
+2ES 14:15	Nam quae iam contigisse mala vidēs, hīs rūrsum dēteriōra fīent;
+2ES 14:16	quō magis enim seniō ēlanguēscet saeculum, eō plūra incolīs accident mala,
+2ES 14:17	quippe longius recēdente vērō et accēdente falsō. Iamiam enim futūrum est, quod tū per vīsum vīdistī.”
+2ES 14:18	At ego respondēns: “Tuō quidem arbitrātū, Domine,” inquam.
+2ES 14:19	“Vērumtamen ut ego vādam sīcut tū mihi praecēpistī et praesentem populum castīgem, quī posthāc nāscentur quis commonēbit?
+2ES 14:20	Ergō mundus et quī in eō dēgunt versantur in tenebrīs sine lūmine;
+2ES 14:21	nam tua lēx incēnsa est, ideōque nēmō scit quae ā tē vel facta vel futūra sint opera.
+2ES 14:22	“Quod sī quid auctōritāte apud tē valeō, afflā mē Sānctō Spīritū ut scrībam quidquid in mundō factum est ā prīncipiō, quae erant in lēge tuā scrīpta, ut possint hominēs invenīre viam, et quī in posterum vīvere volent vīvant.”
+2ES 14:23	Tum ille mihi respondēns: “Ī,” inquit, “convocātum populum et eīs interdīcitō nē tē quaerant per diēs quadrāgintā.
+2ES 14:24	Deinde comparātīs multīs buxeīs tabulīs, adhibitīs Sareā, Dabriā, Selemiā, Echanō et Asiele, quī quīnque celeriter scrībendī perītī sunt, hūc redītō;
+2ES 14:25	ego in tuā mente ingeniī lūmen accendam, quod nōn exstinguētur, quīn absolūta fuerint quae scrībere coeperīs.
+2ES 14:26	Quibus perfectīs, alia palam faciēs, alia sapientibus occultē trādēs. Incipiēs autem crās hāc hōrā scrībere.”
+2ES 14:27	Igitur dīgressus ego, sīcut ille mihi praecēperat, convocātō omnī populō, hanc ōrātiōnem habuī:
+2ES 14:28	“Audīte, Isrāēlītae, haec verba.
+2ES 14:29	Peregrīnātī ōlim maiōrēs nostrī in Aegyptō et inde līberātī,
+2ES 14:30	cum vītālem accēpissent lēgem, eam nōn sunt exsecūtī, eandemque vōs quoque post eōs violāstis.
+2ES 14:31	Cumque vōbīs regiō et Sīōnia terra sorte data foret, et maiōrēs vestrī et vōs crīmen commīsistis nec praeceptās vōbīs ā Suprēmō ratiōnēs obiistis.
+2ES 14:32	Itaque ille iūstus iūdex cum sit, abstulit ā vōbīs aliquandō quod dōnāverat.
+2ES 14:33	“Nunc (quandoquidem vōs ūnā cum vestrīs cōnsanguineīs hīc adestis)
+2ES 14:34	sī affectiōnibus vestrīs imperāveritis et animō bene mōrātī fueritis, et vīvī salvī eritis et post mortem misericordiam cōnsequēminī.
+2ES 14:35	Futūrum est enim post mortem iūdicium, cum revīvīscēmus, cum quidem et iūstōrum appārēbunt nōmina et impiōrum facta ostendentur.
+2ES 14:36	Nunc igitur ad mē nēmō accēdat aut mē quaerat per diēs quadrāgintā.”
+2ES 14:37	Igitur assūmptīs quīnque virīs, sīcut ille mihi mandāverat, profectus sum in campum, ibique mānsimus.
+2ES 14:38	Ubi postera diēs advēnit, ecce vōx vocāvit mē dīcēns: “Esdra, aperī ōs tuum et bibe quod ego tibi propīnō.”
+2ES 14:39	Cumque ego ōs aperuissem, ecce mihi pōculum plēnum porrigēbātur, plēnum quasi aquā, colōre ignis similī.
+2ES 14:40	Quod ubi accēpī atque bibī, cor mihi vexābātur ingeniō, inque pectore mihi crēscēbat sapientia, animī meī dūrante memoriā,
+2ES 14:41	ita ut apertum ōs meum nōn sit clausum deinceps,
+2ES 14:42	Suprēmō quīnque virīs ingenium dante et illīs dictātās lymphātiōnēs nocturnās, quās nesciēbant, scrībentibus.
+2ES 14:43	Sūmēbant autem cibum noctū, mē et interdiū loquente et noctū sine intermissiōne.
+2ES 14:44	Scrīptī sunt autem per quadrāgintā diēs librī quattuor et ducentī.
+2ES 14:45	Quibus quadrāgintā diēbus perāctīs,
+2ES 14:46	locūtus est Suprēmus hīs verbīs: “Quae prīma scrīpsistī, in prōpatulō prōpōne et dignīs et indignīs legenda,
+2ES 14:47	sed ultimōs septuāgintā servābis, quōs doctīs populārium tuōrum trādās.
+2ES 14:48	In hīs enim ingeniī vēna, sapientiae fōns et scientiae flūmen inest.” Atque ego ita fēcī.
+2ES 15:1	“Ēloquere autem, audiente populō meō, fātidica verba quae tibi in ōs suggeram,” inquit Dominus,
+2ES 15:2	“et facitō ut in chartā scrībantur; sunt enim certa atque vēra.
+2ES 15:3	Nē timuerīs contrāriōs tibi cōnātūs nēve tē turbet contrādīcentium incrēdulitās;
+2ES 15:4	nam omnis incrēdulus in incrēdulitāte suā moriētur.”
+2ES 15:5	“Ego indūcam,” inquit Dominus, “in orbem terrārum mala, gladiōs, famem, mortem, interitum,
+2ES 15:6	quoniam tōtum orbem plānē polluērunt vitia, perductīs ad summum nefāriīs hominum factīs.
+2ES 15:7	Quāpropter iam nōn cōnīvēbō ad eōrum scelera,” inquit Dominus, “quae irreligiōsē perpetrant,
+2ES 15:8	nec ea sustinēbō quae agunt improbē, cum innoxius īnsōnsque sanguis ad mē conquerātur, animaeque iūstōrum vōciferentur assiduē.
+2ES 15:9	Ulcīscar eōs,” inquit Dominus, “et omnīs innoxiī sanguinis poenās ab illīs repetam.
+2ES 15:10	Ēn meus populus ovium rītū dūcitur ad caedem; enimvērō nōn patiar eum habitāre in Aegyptō,
+2ES 15:11	sed potentī manū sublīmīque bracchiō ēdūcam, omnemque illam regiōnem, ut ōlim, clāde affectam dēpopulābor.”
+2ES 15:12	Lūgēbit Aegyptus et eius fundāmenta, clāde et suppliciō affecta, quod eī Deus irrogābit.
+2ES 15:13	Lūgēbunt cultōrēs eius agricolae, quippe cōnsūmptīs eōrum frūgibus ūrēdine, grandine ac horribilī sīderātiōne.
+2ES 15:14	Vae orbī et eius incolīs,
+2ES 15:15	quibus imminent arma et calamitās, cōnsurgentque bellō gentēs aliae in aliās, habentēs in manibus tēla,
+2ES 15:16	et īnstabilitāte labōrantēs hominēs aliī aliōs invādent, nōn cūrantēs rēgem suum, prīncipēsque āctiōnum suārum ratiōnem suā potentiā mētientur,
+2ES 15:17	eō usque ut, sī quis in urbem īre cupiat, nōn possit!
+2ES 15:18	Nam illōrum superbiā cīvitātēs turbābuntur, domūs ēvertentur, formīdābunt hominēs,
+2ES 15:19	nōn miserēbitur alter alterīus, armīs domōs abolendō et dīreptīs facultātibus magnam pēnūriam pānis et calamitātem afferendō.
+2ES 15:20	“Ego terrendōs ā mē,” inquit Deus, “rēgēs orbis, quotquot sunt, ab oriente, ab austrō, ab Eurō et ā Libanō convocābō, ut in eōs regerantur eīsque reddantur quae illīs intulerint;
+2ES 15:21	ac quālia hāctenus ēlēctīs meīs faciunt, tālia eīs faciam ac penitus rependam.” Haec dīcit Dominus Deus:
+2ES 15:22	“Nōn parcet mea dextera sontibus nec abstinēbit meus gladius ab eīs quī terram innoxiō sanguine respergunt.
+2ES 15:23	Profectus ab eius īrā ignis terram funditus cōnsūmet et fontēs strāminis modō concremābit.
+2ES 15:24	Vae peccantibus et mea praecepta nōn exsequentibus!” inquit Dominus.
+2ES 15:25	“Nōn parcam illīs. Abstinēte, fīliī, ā violentiā, nōlīte meum contāmināre fānum.”
+2ES 15:26	Nōvit enim Dominus omnēs quī in sē dēlinquunt, ideōque eōs necī ac caedī addīcit.
+2ES 15:27	Iam enim invādent orbem terrārum mala, in quibus haerēbitis; nec enim līberābit vōs Deus, quī in eum peccāverītis.
+2ES 15:28	Ecce speciēs horribilis, cuius faciēs est ab oriente:
+2ES 15:29	prōdeunt Arabicōrum dracōnum nātiōnēs multīs cum curribus, quōrum numerus fertur mōre ventī per terram, ut iam metū trepident omnēs quī illōs audiunt.
+2ES 15:30	Carmoniī, īrā furentēs ēgressīque ut aprī ex silvā, invādent magnā vī, et cum illīs proeliō congressī vāstābunt Assyriae terrae partem.
+2ES 15:31	Deinde memorēs nātūrae suae dracōnēs vincent, et sē magnā virtūte cōnspīrantēs ad persequendōs illōs convertent,
+2ES 15:32	ita ut illī hōrum virtūte perturbātī ac perdomitī pedēs in fugam convertant,
+2ES 15:33	et eōs ab Assyriōrum fīnibus subsessor obsideat ūnumque eōrum cōnficiat, ita ut eōrum exercitus timōre ac tremōre corripiātur, sitque adversus eōrum rēgēs contentiō.
+2ES 15:34	Ecce nūbēs ab oriente et ā septentriōne ad merīdiem faciē perhorridā, plēnā īrae ac procellae.
+2ES 15:35	Quae nūbēs inter sēsē collīsae frequentia sīdera ad terram dēturbābunt, eōrumque stēllam, adeō ut in pugnā pertingat sanguis ad ventrem
+2ES 15:36	et hominum tābum ad cingulam camēlī, multusque sit in orbe timor atque tremor,
+2ES 15:37	horrentibus quī supplicium illud vidēbunt, et terrōre perculsīs.
+2ES 15:38	Posteā movēbuntur frequentēs ā merīdiē ac septentriōne nimbī, et partim ab occidente.
+2ES 15:39	Victōrēsque ab oriente ventī nūbem illam īrā concitātam discutient, et sīdus orientālī occidentālīque ventō terrōrī futūrum superābitur,
+2ES 15:40	et ēvectae ingentēs validaeque nūbēs, plēnae īrae, et sīdus, ut tōtum orbem et eius habitātōrēs perterreant, omnem altum ēminentemque locum perfundent terribilī sīderātiōne:
+2ES 15:41	ignī, grandine, volantibus gladiīs et tantā aquā, ut prae eius abundantiā campī alveīque compleantur omnēs.
+2ES 15:42	Dēicient eōrum urbēs, mūrōs, montēs, collēs, silvārum arborēs, prātōrum faenum ac frūmenta.
+2ES 15:43	Ac cōnstanter ad Babylōnem usque prōgressae eam obterent et aggressae obsidēbunt,
+2ES 15:44	ac tantā sīderātiōne atque īrā perfundent, ut ferātur pulvis et fūmus in caelum, et eam omnēs fīnitimī lūgeant,
+2ES 15:45	quīque remānserint in eā serviant ēversōribus.
+2ES 15:46	Et tū, Asia, Babylōnis speī socia, et eius persōnae glōria,
+2ES 15:47	vae tibi, misera, quae, similis istīus, fīliās tuās meretrīciē ōrnās, ut amātōribus tuīs glōriōsa placeās, quī tēcum semper scortārī cupiunt,
+2ES 15:48	imitāta odiōsae illīus omnia opera atque mōrēs!
+2ES 15:49	“Proptereā,” inquit Deus, “immittam tibi mala, viduitātem, paupertātem, famem, arma, pestem, ita ut tuae domūs violentiā ac caede dēvāstentur,
+2ES 15:50	tuaeque virtūtis glōria mōre flōris ārēscat, exortō quī in tē ēmissus fuerit ārdōre.
+2ES 15:51	Aegrōtābis ut inops, ā mulieribus vulnerāta ac multāta, ita ut tē recreāre nequeant potentēs et amātōrēs.
+2ES 15:52	Nōn equidem sīc in tē animātus essem,” inquit Dominus,
+2ES 15:53	“nisi ēlēctōs meōs omnī tempore altō manuum ictū occīderēs
+2ES 15:54	et eōrum caede ēbria dīcerēs tibi exōrnandam esse vultūs tuī speciem.
+2ES 15:55	“Meretrīcātūs tuī mercēdem habēs in sinū, ideōque poenās dabis.
+2ES 15:56	Ut tū meōs ēlēctōs,” inquit Dominus, “sīc Deus tē tractābit ac in tantum malī addūcet,
+2ES 15:57	ut tuī nātī famē intereant, et tū armīs cadās, et tuae excīdantur urbēs, tuīque omnēs sub dīō cadant armīs;
+2ES 15:58	et quī erunt in montibus famē pereant et suās ipsōrum carnēs comedant sanguinemque bibant prae famē pānis et aquae sitī.
+2ES 15:59	“Īnfēlīx tū, maria permeābis rūrsumque patiēre mala,
+2ES 15:60	atque illī in trānsitū cīvitātem occīsam allīdent et nōnnūllam terrae tuae portiōnem obterent
+2ES 15:61	et tuae glōriae partem abolēbunt, rūrsum ad ēversam Babylōnem reversī.
+2ES 15:62	Et tū, dīruta, eris illīs prō stipulā, et ipsī tibi ignis erunt tēque cōnficient, et urbēs tuās, terram, montēs, omnēs silvās et frūctiferās arborēs ignī combūrent;
+2ES 15:63	tuōs nātōs captīvōs abdūcent, cēnsum tuum praedae habēbunt, tuīque vultūs glōriam dēlēbunt.”
+2ES 16:1	Hei tibi, Babylōn et Asia! Hei tibi, Aegypte et Syria!
+2ES 16:2	Amicīte vōs centōnibus et ciliciīs, et vestrōs lāmentāminī nātōs et dolēte; nam vōbīs imminet calamitās.
+2ES 16:3	Immittuntur in vōs arma, quae quis āvertat?
+2ES 16:4	Immittitur in vōs ignis, quem quis exstinguat?
+2ES 16:5	Immittuntur in vōs mala, quae quis repellat?
+2ES 16:6	Quis leōnem repellat ēsurientem in silvā? aut ignem exstinguat in stipulīs, ubi semel exārserit?
+2ES 16:7	Quis sagittam repellat ā fortī sagittāriō missam?
+2ES 16:8	Dominō fortī immittente mala, quis repellat?
+2ES 16:9	Exortum ex eius īrācundiā incendium quis restinguat?
+2ES 16:10	Quis eō coruscante nōn timeat? Tonante quis nōn paveat?
+2ES 16:11	Dominō comminante, quis nōn funditus ad ipsīus aspectum dispereat?
+2ES 16:12	Terra tremit ā fundāmentīs, mare flūctūs ciet ab īmō; eius et flūctūs disturbantur et piscēs ad Dominī aspectum virtūtisque glōriam.
+2ES 16:13	Nam eius dextera fortis est, quae tendit arcum; sagittae acūtae, quae ab eō iaciuntur, nōn dēfectūrae, cum in terrae fīnēs mittī coeperint.
+2ES 16:14	Ēn ēmittuntur nōn revocanda mala, quīn terram invādant.
+2ES 16:15	Ignis accenditur nōn exstinguendus, quīn terrae fundāmenta cōnsūmat.
+2ES 16:16	Quemadmodum nōn redit sagitta ā validō missa sagittāriō, sīc nōn revocābuntur missa in terram mala.
+2ES 16:17	Hei mihi, hei mihi! Quis mē temporibus illīs dēfendet?
+2ES 16:18	Ingruunt multī dolōrēs et gemitūs; ingruit multa famēs et interitus; ingruunt bella potestātibus formīdanda; ingruunt mala quibus omnēs trepident.
+2ES 16:19	In quibus malīs quid faciam cum advēnerint?
+2ES 16:20	Immittētur famēs, clādēs, calamitās, angustia, quae flagella sint ad vītae corrēctiōnem;
+2ES 16:21	neque tamen sē ā suīs crīminibus āvocābunt nec erunt umquam flagellōrum memorēs.
+2ES 16:22	Tum cum erit tanta annōnae vīlitās in terrīs, ut sibi putent hominēs partam salūtem, pullulābunt in orbe mala,
+2ES 16:23	arma, famēs et ingēns perturbātiō, adeō ut multī ex orbis incolīs famē intereant, et cēterōs quī ex famē superāverint, perdant arma,
+2ES 16:24	strātīs stercorum modō mortuīs, nūllō eōs cōnsōlante.
+2ES 16:25	Dērelinquētur enim terra dēserta, et eius urbēs ēvertentur, nūllō relictō quī terram colat aut cōnserat.
+2ES 16:26	Arborēs frūctūs ēdent, quōs nēmō legat;
+2ES 16:27	ūva mātūra fīet, quam nēmō calcet;
+2ES 16:28	tanta erit locōrum sōlitūdō, eō usque ut hominem homō vidēre cupiat aut eius audīre vōcem.
+2ES 16:29	Supererunt enim tantum ex singulīs urbibus dēnī et ex pāgīs bīnī, quī sē in dēnsīs nemoribus et rūpium antrīs abdiderint.
+2ES 16:30	Ac quemadmodum reliquae fīunt in olīvētō et singulīs arboribus ternae aut quaternae olīvae,
+2ES 16:31	aut sīcut in vīndēmiandā vīneā racēmī relinquuntur ab hīs quī dīligenter vīneam scrūtantur,
+2ES 16:32	sīc reliquī fīent illā tempestāte trēs aut quattuor ab iīs quī ferrō eōrum domōs rīmābuntur.
+2ES 16:33	Itaque supererit dēserta tellūs; eius et agrī squālēbunt et viae sēmitaeque omnēs germinābunt spīnās, quod in eā nōn obversābuntur hominēs.
+2ES 16:34	Lūgēbunt spōnsīs carentēs virginēs, lūgēbunt virīs carentēs fēminae, lūgēbunt eārum fīliae auxiliō dēstitūtae,
+2ES 16:35	illārum et spōnsīs bellō absūmptīs et virīs famē cōnfectīs.
+2ES 16:36	Audīte vērō et cognōscite haec, cultōrēs Dominī:
+2ES 16:37	ecce dicta Dominī; haec accipite, nē Dominī dictīs nōn crēdātis,
+2ES 16:38	quī dīcit īnstāre mala sine dubiō.
+2ES 16:39	Quemadmodum cum praegnāns fīlium nōnō mēnse paritūra est, īnstante hōrā partūs, ante duās aut trēs hōrās, eius ventrem circumveniunt dolōrēs; prōdeunte autem īnfante dē ventre, nūllum pūnctum temporis intermittunt,
+2ES 16:40	ita nōn cūnctābuntur in terrās prōdīre mala, quibus gemat mundus, dolōre circumsessus.
+2ES 16:41	“Audīte ōrātiōnem, mea plēbs, parāte vōs ad pugnam et in malīs estōte perinde ac advenae terrae.
+2ES 16:42	Quī vēndit, perinde estō ac fugitūrus; quī emit, perinde ac perditūrus.
+2ES 16:43	Quī mercātur, perinde ac frūctum nōn captūrus; quī aedificat, perinde ac nōn habitātūrus.
+2ES 16:44	Quī serit, perinde ac nōn messūrus; quī vīneam putat, quasi nōn vīndēmiātūrus.
+2ES 16:45	Quī mātrimōnia contrahunt, perinde ac nōn genitūrī līberōs; et caelibēs, perinde ac viduī.
+2ES 16:46	Nam quī labōrant, frūstrā labōrant;
+2ES 16:47	eōrum enim frūgēs metent aliēnigenae, facultātēs rapient, domōs ēvertent, fīliōs captīvōs abigent, ut ad captīvitātem atque famem līberōs gignant.
+2ES 16:48	Tum quī rapīnā negōtiantur, quō prōlixius urbēs, domōs, possessiōnēs, persōnās suās exōrnant,
+2ES 16:49	eō magis in eōs saeviam ob ipsōrum peccāta,” inquit Dominus.
+2ES 16:50	Quōmodo animāta est in meretrīcem mulier honesta et probitāte praestāns,
+2ES 16:51	sīc animāta erit virtūs in vitium, quod sē ipsum exōrnat, idque cōram accūsābit, cum vēnerit quī omnium in terrīs peccātōrum inventōrem coerceat.
+2ES 16:52	Quōcircā nōlīte eam aut eius opera imitārī,
+2ES 16:53	nam brevī futūrum est ut, sublātīs ex orbe vitiīs, rēgnet in vōbīs iūstitia.
+2ES 16:54	Nē neget nocēns sē peccāsse; nam carbōnibus ignītīs flagrābit eius caput quī sē in Dominum Deum eiusque glōriam peccāsse negāverit.
+2ES 16:55	Sīquidem nōvit Dominus omnia hominum opera, studia, cōgitātiōnēs atque mentēs,
+2ES 16:56	quippe quō iubente facta terra est, eōdem iubente factum caelum est,
+2ES 16:57	eiusque mandātō fīxae sunt stēllae, quārum ipse numerum nōvit.
+2ES 16:58	Quī profunda eōrumque cellās habet explōrātās, quī mare et eius capācitātem mēnsus est,
+2ES 16:59	quī mare in mediīs conclūsit aquīs et terram super aquās mandātō suō suspendit,
+2ES 16:60	quī caelum quasi cameram extendit idque suprā aquās fīxit,
+2ES 16:61	quī statuit in saltibus fontēs aquārum et in montium verticibus lacūs, ēmittendīs ex ēditā rūpe flūminibus ad irrigandam terram,
+2ES 16:62	quī fīnxit hominem eiusque cor in mediō corpore posuit
+2ES 16:63	eīque spīritum, vītam, ingenium et omnipotentis Deī afflātum iniēcit, quī omnia fēcit, omnia rīmātur in terrae latebrīs abstrūsa,
+2ES 16:64	hic vestrōs mōrēs nōvit et quae cum animīs vestrīs cōgitātis, peccantēs et volentēs occultāre peccāta vestra.
+2ES 16:65	Quamobrem Dominus omnia opera vestra rīmātus trādūcet vōs omnēs.
+2ES 16:66	Vōsque pudēbit, prōditīs vestrīs peccātīs cōram hominibus, cum quidem ipsa crīmina accūsātōrēs aderunt in illā diē.
+2ES 16:67	Quid agētis, aut quōmodo peccāta vestra cōram Deō eiusque angelīs abdētis?
+2ES 16:68	Cum iūdex sit Deus, eum timēte, dēsistite ā peccātīs vestrīs, vestraque crīmina oblīviōne sempiternā dēdiscite, et Deus vōs ex omnibus rēbus adversīs ēripiet ac līberābit.
+2ES 16:69	Nam excandēscet in vōs permultōrum ārdor, quī raptōs quōsdam vestrum deastrīs ad cibum mactābunt.
+2ES 16:70	Quibus quī cōnsēnserint, eīs erunt dērīsuī ac ostentuī, ab eīsque conculcābuntur.
+2ES 16:71	Nam per loca et fīnitimās urbēs multum īnfestābuntur reverentēs Dominī,
+2ES 16:72	illīs tamquam īnsānīs nēminī parcentibus, dīripiendō ac dēpopulandō, quī adhūc Dominum reverēbuntur.
+2ES 16:73	Quōrum et facultātēs vāstābunt ac dīripient et ipsōs ex ipsōrum domibus ēicient.
+2ES 16:74	“Tunc patēbit ēlēctōrum meōrum probātiō, ut aurum quod probātur ignī.
+2ES 16:75	Audīte, mihi dīlēctī,” inquit Dominus. “Cum aderunt calamitōsa tempora, dēfendam vōs ab eīs.
+2ES 16:76	Nē timuerītis nēve haesitāverītis; nam Deus est dux vester
+2ES 16:77	et eōrum quī mandāta praeceptaque mea exsequuntur,” inquit Dominus Deus. Nē vōs praegravent peccāta vestra nēve exuperent vestra crīmina.
+2ES 16:78	Vae quī peccātīs suīs obrutī et crīminibus coopertī sunt,
+2ES 16:79	quemadmodum obruitur ager silvā, et spīnīs obducta eius sēmita invia fit hominibus, atque ita interclūsa, ignī cōnsūmenda dēstinātur!

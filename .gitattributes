@@ -1,2 +1,8 @@
 # PDFs are binary: no line-ending conversion or text diffs (git took Bible.pdf and OldTestament.pdf for text)
 *.pdf binary
+# Web fonts and figures of the HTML pages, and the e-books, are binary too
+*.woff2 binary
+*.jpg binary
+*.epub binary
+# The plain text keeps Unix line ends and its tabs
+*.txt text eol=lf

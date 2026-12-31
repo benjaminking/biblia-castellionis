@@ -1,0 +1,953 @@
+1CH 1:1	Adāmus, Sēthus, Enōssus,
+1CH 1:2	Cenan, Mahalaleēl, Iaredus,
+1CH 1:3	Henōchus, Mathūsala, Lamechus,
+1CH 1:4	Nōa, Sēmus, Chamus, Iaphetus.
+1CH 1:5	Iaphetī fīliī Gomer, Magōgus, Madaeus, Iavan, Thubal, Mesecus et Thiras.
+1CH 1:6	Gomeris fīliī Ascanas, Riphatus et Thogorma.
+1CH 1:7	Iavanis fīliī Elisa, Tharsis, Cittimus et Dodanimus.
+1CH 1:8	Chamī fīliī Chūs, Misraimus, Phūtus et Chanaān.
+1CH 1:9	Chūs fīliōs habuit Sabam, Hevilam, Sabatam, Ragmam et Sabathacam.
+1CH 1:10	Ragma Sabam et Dodanem.
+1CH 1:11	Chūs etiam Nembrōdum genuit, quī prīmus hērōum fuit in terrīs.
+1CH 1:12	Misraimus genuit Lūdim, Anamim, Lahabim, Naphtuim, Pathrusim et Casluhim.
+1CH 1:13	Unde ortī sunt Palaestīnī et Cappadocēs.
+1CH 1:14	Chanaān genuit Sīdōnem prīmum,
+1CH 1:15	Hetum, Iebūsem, Amorrem, Gergesem, Hevem,
+1CH 1:16	Arcem, Sinem, Arvadem, Samarem et Hēmathem.
+1CH 1:17	Sēmī fīliī fuērunt Elamus, Assūr, Arphaxadus, Lȳdus, Aramus, Usus, Hūl, Gether et Masechus.
+1CH 1:18	Arphaxadus genuit Salam. Sala Hebrem.
+1CH 1:19	Heber duōs, ūnum nōmine Phalegum, quod eius temporibus dīvīsa terra est, alterum Ioctanem.
+1CH 1:20	Ioctan Almōdadum, Salephum, Hazarmōtum, Iaram,
+1CH 1:21	Hadoramum, Uzalem, Declam,
+1CH 1:22	Ebalem, Abimaēlem, Sabam,
+1CH 1:23	Ophirēn, Hevilam et Iōbabum. Hī omnēs Ioctanis fīliī.
+1CH 1:24	Sēmus, Arphaxadus, Sala,
+1CH 1:25	Heber, Phalegus, Ragus,
+1CH 1:26	Serūgus, Nachōr, Thara,
+1CH 1:27	Ābramus, quī et Ābrahamus.
+1CH 1:28	Ābrahamī fīliī Isaacus et Ismaēl.
+1CH 1:29	Quōrum porrō prōgeniēs haec est: Ismaēlis prīmōgenitus Nabaiōthus, Cēdar, Adbeēl, Mabsamus,
+1CH 1:30	Masma, Dūma, Massa, Hadar, Thema,
+1CH 1:31	Ietūr, Naphis, Cedma. Hī fuērunt Ismaēlis fīliī.
+1CH 1:32	Ex Cetūrā Ābrahamī concubīnā nātī sunt fīliī Zamram, Iocsan, Madan, Madian, Isboccus et Sua. Iocsanis fīliī Saba et Dodan.
+1CH 1:33	Madianis Epha, Epher, Henōchus, Abida et Eldaa. Hī omnīnō fuēre Cetūrae fīliī.
+1CH 1:34	Genuit autem Ābrahamus Isaacum. Isaacus fīliōs habuit Ēsaum et Isrāēlem.
+1CH 1:35	Ēsaī fīliī fuērunt Eliphazus, Ragūēl, Ieus, Ieglomus et Cora.
+1CH 1:36	Eliphazī Theman, Ōmar, Sephis, Gatamus, Cenazus, Thamna et Amalēchus.
+1CH 1:37	Ragūēlis Nahatus, Zara, Samma et Meza.
+1CH 1:38	Sēiris Lōtan, Sōbal, Sebeōn, Ana, Disōn, Eser et Disan.
+1CH 1:39	Lōtan fīliōs habuit Horim et Homamum, et sorōrem Thamnam.
+1CH 1:40	Sōbalis fīliī Alian, Manahathus, Ebal, Sephis et Ōnamus. Sebeōnis Aia et Ana.
+1CH 1:41	Anae Disōn. Disōnis Hamran, Esban, Iethran et Charan.
+1CH 1:42	Eseris Balaan, Zaavan et Iachan. Disōnis Uzus et Aran.
+1CH 1:43	Rēgēs autem quī in Idūmaeā rēgnāvērunt, antequam sub rēgum imperiō essent Isrāēlītae, hī sunt: Bala Beōris fīlius, cuius oppidī nōmen fuit Denaba.
+1CH 1:44	Mortuō Balā successit in rēgnum Iōbabus Zarae fīlius, Bosrēnsis.
+1CH 1:45	Iōbabō Husamus ex terrā Themaniōrum.
+1CH 1:46	Husamō Adadus Badadī fīlius, quī Madianītās dēvīcit in agrō Mōabīticō. Eius oppidī nōmen est Avita.
+1CH 1:47	Adadō successit Samla Masrecānus.
+1CH 1:48	Samlae Saulus ā Robōthīs, quī locus est apud fluvium.
+1CH 1:49	Saulō Baalhanan Achobōris fīlius.
+1CH 1:50	Baalhananī Adadus, cuius urbs fuit nōmine Pai; uxor autem Metabeēl fīlia Matredis, Mezaabī fīliae.
+1CH 1:51	Mortuō Adadō hī fuēre ducēs Idūmaeī:
+1CH 1:52	Thamna, Alia, Iethethus, Oolibama, Ēla, Pinōn,
+1CH 1:53	Cenazus, Theman, Mapsar,
+1CH 1:54	Magdiēl et Iramus. Hī fuēre ducēs Idūmaeī.
+1CH 2:1	Isrāēlis fīliī fuēre Rūbēn, Simeōn, Lēvis, Iūdās, Issachar, Zabūlōn,
+1CH 2:2	Dan, Iōsēphus, Beniamin, Nephthalis, Gadus et Asēr.
+1CH 2:3	Iūdae fīliī Ēr, Onan et Sēla, quōs trēs ex Suae Chananaeī fīliā sustulit. Sed Ēre Iūdae prīmōgenitō ā Iovā, cui displicēbat, necātō,
+1CH 2:4	sustulit Iūdās ex Thamare suā nurū Pharem et Zaram. Ita fuērunt omnīnō Iūdae fīliī quīnque.
+1CH 2:5	Pharis fīliī fuērunt Hesrōn et Hamūl.
+1CH 2:6	Zarae Zambris, Ethan, Heman, Chelcol et Dara, quīnque omnīnō.
+1CH 2:7	Charmis autem Achar, is quī turbāvit Isrāēlītās, sacrilegiī crīmine commissō.
+1CH 2:8	Ethanis Azariās.
+1CH 2:9	Hesrōn sustulit Ierameēlem, Ramum et Calubaim.
+1CH 2:10	Ramus Amminadabum. Amminadabus Nahasōnem Iūdaeōrum prīncipem.
+1CH 2:11	Nahasōn Salmam. Salma Boozum.
+1CH 2:12	Boozus Ōbēdem. Ōbēd Isaeum.
+1CH 2:13	Isaeus prīmum Eliabum, alterum Abinadabum, tertium Semmaam,
+1CH 2:14	quārtum Nathanaēlem, quīntum Raddaim,
+1CH 2:15	sextum Asomum, septimum Dāvīdem.
+1CH 2:16	Hōrum sorōrēs fuēre Sarūia et Abigail. Sarūiae fīliī trēs, Abisaeus, Iōabus et Asaēl.
+1CH 2:17	Abigail genuit Amasam ex Iethre Ismaēlītā.
+1CH 2:18	Calebus Hesrōnis fīlius uxōrem dūxit Azūbam et Ieriōtham; ex illā fīliōs habuit Iaserem, Sōbabum et Ardonem.
+1CH 2:19	Mortuā Azūbā, dūxit Calebus Ephratham, ex quā sustulit Hurem.
+1CH 2:20	Hur genuit Ūrim. Ūris Beselēlem.
+1CH 2:21	Posteā congressus Hesrōn cum Machiris patris Galaadī fīliā, quam dūxerat annum agēns sexāgēsimum, prōcreāvit ex eā Segūbum.
+1CH 2:22	Segūbus Iairem, quī vīgintī tria oppida habuit in Galaadītide.
+1CH 2:23	Iairiīs vīcōs Iairiōs ēripuērunt Gessūraeī et Syrī, vidēlicet Canatham et eius colōniās, oppida sexāgintā. Hī sunt omnīnō Machiris Galaadītārum patris posterī.
+1CH 2:24	Post Hesrōnis obitum Calebus cum Ephrathā congressus est. Hesrōnis uxor erat Abia, quae ex eō peperit Ashūrem Thecūae patrem.
+1CH 2:25	Ierameēl Hesrōnis prīmōgenitus fīliōs habuit prīmum Ramum, Bunam, Aranem, Asomum et Achiam.
+1CH 2:26	Habuit et alteram Ierameēl uxōrem nōmine Ataram, quae fuit māter Onamī.
+1CH 2:27	Ramus Ierameēlis prīmōgenitus fīliōs habuit Moosum, Iaminem et Acharem.
+1CH 2:28	Onamus Sammaim et Iadam. Sammais Nadabum et Abisūrem.
+1CH 2:29	Abisūr ex uxōre suā Abihaile sustulit Ahbanem et Mōlidem.
+1CH 2:30	Nadabī fīliī fuēre Saledus et Apphaimus, quōrum Saledus sine prōle mortuus est.
+1CH 2:31	Apphaimus fīlium habuit Iesim. Iesis Sesanem. Sesan Oholaim.
+1CH 2:32	Iada Sammais frāter Iethrem et Iōnathanem. Iether sine līberīs dēcessit.
+1CH 2:33	Iōnathan habuit Phalethum et Zazam. Hī sunt Ierameēle prōgnātī.
+1CH 2:34	Sesan fīliōs nōn habuit, sed fīliās. Is servum cum habēret Aegyptium, nōmine Ieraam,
+1CH 2:35	dedit eī fīliam suam in mātrimōnium, quae ex eō peperit Attaim.
+1CH 2:36	Attais genuit Nathanem. Nathan Zabadum.
+1CH 2:37	Zabadus Ophlalem. Ophlal Ōbēdem.
+1CH 2:38	Ōbēd Iehum. Iehus Azariam.
+1CH 2:39	Azariās Halēsum. Halēsus Eleasam.
+1CH 2:40	Eleasa Sisamaim. Sisamais Sellūmum.
+1CH 2:41	Sellūmus Iecamiam. Iecamiās Elisamam.
+1CH 2:42	Calebō Ierameēlis frātrī fīliī fuēre Mesa prīmōgenitus, Ziphī pater, et fīliī Maresae patris Hebrōnis.
+1CH 2:43	Hebrōnī Cora, Thapūa, Recemus et Samma.
+1CH 2:44	Samma genuit Rahamum, Iercaamī patrem. Recemus Sammaim.
+1CH 2:45	Cuius fīlius fuit Maōn Bethsūris pater.
+1CH 2:46	Epha Calebī concubīna genuit Haranem, Mōzam et Gazezum. Haran genuit Gazezum.
+1CH 2:47	Iahdais fīliī fuēre Regemus, Iōthamus, Gēsan, Phalethus, Epha et Saaphus.
+1CH 2:48	Calebī concubīna Maacha genuit Sabrem et Tharanam.
+1CH 2:49	Peperit et Saaphum Madmēnae, et Sevam Macbēnae et Gabaae patrem. Calebī fīlia fuit Axa.
+1CH 2:50	Hōs fīliōs habuit Calebus Huris fīlius, Ephrathae prīmōgenitus: Sōbalem Cariathiarimī,
+1CH 2:51	Salmam Bethlehemī et Harephum Bethgaderis patrem.
+1CH 2:52	Habuit etiam fīliōs Sōbal, Cariathiarimī pater, dīmidiae Manuhotae vātēs.
+1CH 2:53	Cariathiarimī familiae fuēre Iethrīna, Haphutīna, Sumatīna et Masaraīna, ā quibus ortī sunt Saratheī et Esthaoleī.
+1CH 2:54	Salmae fīliī Bethlehemus et Netōphatis, ōrnāmenta domūs Iōabī, et dīmidium Manahtītārum, Sareītārum.
+1CH 2:55	Litterātōrum Iabēnsium familiae sunt Thiratiōrum, Simeatiōrum et Suchatiōrum, id est Cenaeōrum, ortōrum ab Hammathō auctōre stirpis Rēchabītārum.
+1CH 3:1	Dāvīdis fīliī, quōs Hebrōne sustulit, fuēre nātū prīmus Amnōn, ex Achinoamā Iezraelītide. Secundus Daniēl, ex Abigaile Carmēlītide.
+1CH 3:2	Tertius Absalōmus, Maachā nātus, fīliā Talmais rēgis Gessūris. Quārtus Adōniās Hagithā nātus.
+1CH 3:3	Quīntus Saphatiās, ex Abitale. Sextus Iethraamus, ex Eglā eius uxōre.
+1CH 3:4	Hōs sex Hebrōne prōgenuit, ubi septem annōs et sex mēnsēs rēgnāvit.
+1CH 3:5	Hierosolymae autem, ubi trīgintā trēs annōs rēgnāvit, hōs fīliōs prōcreāvit: Semaam, Sōbabum, Nathanem et Solomōnem; hōs quattuor ex Bēthsabā Ammiēlis fīliā.
+1CH 3:6	Praetereā novem, vidēlicet Iebaharem, Elisamam, Eliphaletum,
+1CH 3:7	Nogam, Nephegum, Iaphiam,
+1CH 3:8	Elisamam, Eliadam et Eliphaletum.
+1CH 3:9	Hī omnīnō fuēre Dāvīdis fīliī, praeter nātōs ex concubīnīs et Thamarem illōrum sorōrem.
+1CH 3:10	Solomō fīlium habuit Roboamum. Roboamus Abiam. Abiās Asam. Asa Iōsaphatum.
+1CH 3:11	Iōsaphatus Iōramum. Iōramus Ochoziam. Ochoziās Iōam.
+1CH 3:12	Iōās Amasiam. Amasiās Azariam. Azariās Iōthamum.
+1CH 3:13	Iōthamus Achazum. Achazus Ezechiam. Ezechiās Manassem.
+1CH 3:14	Manassēs Amōnem. Amōn Iōsiam.
+1CH 3:15	Iōsiae fīliī fuēre prīmus Iōannēs, alter Iōacimus, tertius Sedeciās, quārtus Sellūmus.
+1CH 3:16	Iōacimī fīlius fuit Iechoniās; huius porrō Sedeciās.
+1CH 3:17	Iechoniae Asir Salathiēlis pater,
+1CH 3:18	Melchiramus, Phadaiās, Seneser, Iercemiās, Hōsama et Nadabiās.
+1CH 3:19	Phadaiae Zorobabel et Simeis. Zorobabelis Mosolamus et Ananiās (hī sorōrem habuēre Solōmitham).
+1CH 3:20	Praetereā quīnque, Hasūba, Ohel, Barachiās, Hasadiās et Iosabhesed.
+1CH 3:21	Ananiae fīliī Phaltiās et Esāiās; huius porrō Raphaiās, cuius Arnan, cuius Abdiās, cuius Secheniās.
+1CH 3:22	Secheniae fīlius Semeiās. Semeiae sex, Hattūs, Iegaal, Bariās, Naariās et Saphatus.
+1CH 3:23	Naariae trēs, Eliōēnais, Ezechiās et Azricamus.
+1CH 3:24	Eliōēnais fīliī septem, Odūiās, Eliasibus, Pheleiās, Accūbus, Iōhannēs, Dalaiās et Ananis.
+1CH 4:1	Iūdae fīliī Phares, Hesrōn, Charmis, Hur et Sōbal.
+1CH 4:2	Sōbalis fīlius Raiās genuit Iahathum. Iahathus Ahumaim et Lahadum. Hae sunt Sarathītārum gentīlitātēs,
+1CH 4:3	atque haec familiārum capita: Etamus, Iezrael, Iesema et Iedebās, quī sorōrem habuērunt nōmine Hazlelpōnim.
+1CH 4:4	Phanūēl pater fuit Gedōris, et Ezēr pater Hōsae. Hī sunt ab Hure nātī, Ephrathae prīmōgenitō, patris Bethlehemī.
+1CH 4:5	Ashūr Thecūae pater duās habuit uxōrēs, Heleam et Naaram.
+1CH 4:6	Ex Naarā genuit Ahuzamum, Hephrem, Temenim et Ahastarim. Hī sunt Naarā nātī.
+1CH 4:7	Ex Heleā nātī sunt Sarethus, Seohar et Ethnan.
+1CH 4:8	Cōs genuit Anubum, Sobēbam et gentīlitātēs Aharehelis Harumī fīliī.
+1CH 4:9	Fuit autem Iabēs frātrum suōrum nōbilissimus, Iabēs ā mātre proptereā nōminātus, quod illa dīxisset sē cum dolōre peperisse.
+1CH 4:10	Is Iabēs Isrāēlītārum Deum ōrāvit ut sibi favēret, suōs fīnēs amplificāret, sēcum faceret sēque malō īnfestārī nōn sineret; atque ea postulāta Deus eī concessit.
+1CH 4:11	Chelubus autem Suhae frāter Machirem Esthōnis patrem genuit.
+1CH 4:12	Esthōn genuit Bethrapham, Pasēam et Tehinnam conditōrem oppidī Nahae. Hī sunt Rēchānī.
+1CH 4:13	Cenezī fīliī fuērunt Othoniēl et Saraiās. Othoniēlis Hathathus.
+1CH 4:14	Meonothais genuit Ophram. Saraiās Iōabum, auctōrem vallis fabrōrum; nam fabrī fuērunt.
+1CH 4:15	Calebus Iephonis fīlius fīliōs habuit Irum, Elam et Naamum. Ela Cenazum.
+1CH 4:16	Iehalleleēl Ziphim, Zipham, Thiriam et Asaraēlem.
+1CH 4:17	Esdrās Iethrem, Meredum, Ephrem et Ialōnem. Genuit et Mariam, Sammaim et Iesbam, Esthamōae patrem.
+1CH 4:18	Eius uxor Iudia genuit Iaredum Gedōris patrem et Hebrem Sōchōnis et Iacutiēlem Zanōae. Atque hī sunt ā Bithiā nātī, Pharaōnis fīliā, quam dūxerat Meredus.
+1CH 4:19	Fīliī autem uxōris Hodiae sorōris Nahamī, patris Ceilae, fuēre Garmis et Esthamōa Maachatīta.
+1CH 4:20	Simōnis Amnōn, Rinna, Benhanan et Thilōn. Ieseis fīliī Zōhethus et Benzōhetus.
+1CH 4:21	Sēla Iūdae fīlius fīliōs habuit Ērem Lēchae et Ladam Maresae patrem, et familiās officīnae līnāriae, domūs Asbeae,
+1CH 4:22	et Iōcimum et Cōzēbam et Iōam et Saraphum, quī Mōabītīs imperāvērunt, et Iasubilahemum et antīqua gesta.
+1CH 4:23	Hī figulī et habitātōrēs satōrum saepiumque; cum rēge in eius opere illīc habitārunt.
+1CH 4:24	Simeōnis fīliī fuēre Namūēl, Iamin, Iaribus, Zera, Saulus.
+1CH 4:25	Saulī fīlius Sellūmus. Sellūmī Mibsamus. Mibsamī Misma.
+1CH 4:26	Mismae Hamūēl. Hamūēlis Zaccūr. Zaccūris Semeis.
+1CH 4:27	Semeis fīliōs habuit sēdecim et fīliās sex. Eius frātrēs nōn multōs habuērunt fīliōs, neque omnēs eōrum familiae aequāvērunt ā Iūdā prōgnātōs.
+1CH 4:28	Incoluērunt autem Bērsabam et Mōladam et Hazersūal
+1CH 4:29	et Bleam et Ezemam et Tholadam
+1CH 4:30	et Bathūēl et Hormam et Siceleg
+1CH 4:31	et Bethmarcabōtha et Hazarsūsimam et Bethbireim et Saaraimam. Haec fuērunt illōrum oppida usque ad rēgnum Dāvīdis.
+1CH 4:32	Pāgī autem Etama, Ain, Remmōn, Thocen et Asan, oppida quīnque.
+1CH 4:33	Omnēsque eōrum pāgī circum oppida illa positī usque ad Baal. Hae fuērunt eōrum sēdēs et diciō.
+1CH 4:34	Mesōbabus autem et Iamlechus et Iōsa Amasiae fīlius
+1CH 4:35	et Iōēl et Iehus Iosibiae fīlius, Saraiae nepōs, Asiēlis pronepōs,
+1CH 4:36	et Eliōēnais et Iacoba et Iesohaiās et Asaiās et Adiēl et Iesimeēl et Banaiās
+1CH 4:37	et Ziza Siphaeis fīlius, Allōnis nepōs, Iadaiae pronepōs, Simris abnepōs, Samaiae atnepōs,
+1CH 4:38	hī, inquam, veniunt in nōmina prīncipum suārum gentīlitātum, suārumque patriārum domōrum multitūdinem prōpāgārunt.
+1CH 4:39	Cum enim prōgressī usque ad aditum Gedōris, quā sōl in vallem exoritur, ad explōranda suō pecorī pāscua,
+1CH 4:40	nactī essent pāscuum pingue atque bonum terramque spatiōsam et ōtiō ac fēlīcitāte fruentem (fuit enim ante ā Chamī prōgnātīs habitāta),
+1CH 4:41	profectī sunt eō iī quī suprā nōminātim scrīptī sunt, temporibus Ezechiae Iūdaeae rēgis, illōrumque tabernācula et quae exstābant aedificia funditus ēvertērunt, et in locō illōrum pāscua pecorī suō nactī ad hunc diem habitārunt.
+1CH 4:42	Nōnnūllī etiam eōrum, vidēlicet Simeōniōrum, hominēs quīngentī, montem Sēirem aggressī, ducibus Phaltiā, Naariā, Raphaiā et Oziēle Iesis fīliīs,
+1CH 4:43	Amalēchītārum reliquiās vīcērunt, ibique ad hunc diem habitārunt.
+1CH 5:1	Rūbēnis autem Isrāēlis prīmōgenitī (fuit enim is prīmōgenitus, sed ob violātum ab eō patris lectum geniālem, data est eius aetātis praerogātīva fīliīs Iōsēphī Isrāēlis fīliī, nōn tamen ut is prīmōgenitus cēnsērētur;
+1CH 5:2	nam Iūdās frātrum fortissimus illum superāvit potentātū, sed aetātis praerogātīva fuit Iōsēphī),
+1CH 5:3	Rūbēnis, inquam, Isrāēlis prīmōgenitī, fuēre fīliī Henōchus, Phallus, Hesrōn et Charmis.
+1CH 5:4	Iōēlis fīlius fuit Samaiās; huius fīlius Gōgus, nepōs Semeis,
+1CH 5:5	pronepōs Micha, abnepōs Raia, atnepōs Baal, trinepōs Beēra.
+1CH 5:6	Quī Rūbēnēnsium prīnceps captīvus abductus est ā Theglathphalnasare Assyriae rēge.
+1CH 5:7	Eius frātrēs in familiās et nātiōnēs recēnsītī fuērunt, prīncipēs Ieiēl et Zacharīās.
+1CH 5:8	Bela autem Azanis fīlius, Semae nepōs, Iōēlis pronepōs, Aroēr incoluit usque ad Nabonem et Baalmeōnem.
+1CH 5:9	Ab oriente autem occupāvit quod est ab Euphrāte fluviō ad ingressum sōlitūdinis; habuērunt enim multa pecora in Galaadītide.
+1CH 5:10	Ac Saulī temporibus bellum gessērunt cum Hagarēnīs, iīsque victīs eōrum tabernācula occupārunt, quāquā ad orientem patet Galaadītis regiō.
+1CH 5:11	Gadītae autem ē regiōne eōrum habitārunt in Basanā usque ad Salecham,
+1CH 5:12	Iōēle prīncipe, secundum quem erat Saphamus. Ianais autem et Saphatus in Basanā.
+1CH 5:13	Eōrum frātrēs, familiārum patrēs, fuēre Michāēl, Mosollamus, Seba, Iōrais, Iacan, Zia et Heber.
+1CH 5:14	Quī septem nātī sunt ex Abihaile Hūris fīliō, Iadoae nepōte, Galaadī pronepōte, Michāēlis abnepōte, Iesisais atnepōte, Iahdonis Busī fīliī trinepōte.
+1CH 5:15	Quōrum familiae prīnceps fuit Ahis Abdiēlis fīlius, Gūnis nepōs.
+1CH 5:16	Incoluērunt autem Galaadītidem et Basanam eiusque colōniās et omnia Sarōnis, quāquā patent, pōmēria.
+1CH 5:17	Hī omnēs cēnsī sunt temporibus Iōthamī Iūdaeae et Ieroboamī Isrāēlītārum rēgis.
+1CH 5:18	Rūbēnītārum et Gadītārum et dīmidiae tribūs Manassēnsis bellātōrum, quī scūtum et ēnsem ferre arcumque torquēre possent et reī mīlitāris perītī essent, fuēre quadrāgintā quattuor mīlia septingentī sexāgintā, quī arma ferre possent.
+1CH 5:19	Hī bellum gessērunt cum Hagarēnīs, quī Ietūraeōs et Naphiēnsēs et Nodabānōs auxiliārēs habēbant.
+1CH 5:20	Dēque illīs et omnibus illōrum auxiliāribus victōriam obtinuērunt (nam in proeliō Deum invocārunt, isque ab eīs, quippe in eō fīdūciam habentibus, exōrātus est).
+1CH 5:21	Illōrumque pecora cēpērunt, camēlōrum quīnquāgintā mīlia, ovium et caprārum ducenta quīnquāgintā mīlia, asinōrum duo mīlia, hominum centum mīlia,
+1CH 5:22	multīs in proeliō caesīs (nam dīvīnitus pugnātum est), inque locō illōrum habitārunt usque ad captīvitātem.
+1CH 5:23	Hominēs autem dīmidiae tribūs Manassēnsis terram illam incoluērunt ā Basanā ad Baalhermōnem et Senir et montem Hermōnem; adeō multī erant.
+1CH 5:24	Eōrum familiārum capita fuērunt Hepher, Iiseis, Eliēl, Azriēl, Iēremīās, Hōdaviās et Iahdiēl, hominēs bellicōsī et illūstrēs, familiārum suārum prīncipēs.
+1CH 5:25	Sed cum in Deum patrium crīmen commīsissent et incolārum (quōs Deus in eōrum grātiam vāstāverat) diīs sēsē prōstituissent,
+1CH 5:26	excitāvit Isrāēlītārum Deus Phūlem Assyriae et Theglathphalnasarem item Assyriae rēgem, quī Rūbēnītās, Gadītās et dīmidiam tribum Manassēnsem captīvōs abdūxērunt Halam, Habōr, Haram
+1CH 5:27	et ad fluvium Gōzanem, quae captīvitās adhūc dūrat.
+1CH 6:1	Lēvis fīliī fuēre Gērsōn, Cahathus et Meraris.
+1CH 6:2	Cahathī Amramus, Isaar, Hebrōn et Oziēl.
+1CH 6:3	Amramī Aharōn, Mōsēs et Maria. Aharōnis Nadabus, Abius, Eleazarus et Ithamarus.
+1CH 6:4	Eleazarus genuit Phineem. Phinees Abisūam.
+1CH 6:5	Abisūa Buquim. Buquis Ozim.
+1CH 6:6	Ozis Zaraiam. Zaraiās Meraiōthum.
+1CH 6:7	Meraiōthus Amariam. Amariās Achitōbum.
+1CH 6:8	Achitōbus Sadōcum. Sadōcus Achimaam.
+1CH 6:9	Achimaās Azariam. Azariās Iōhannem.
+1CH 6:10	Iōhannēs Azariam, eum quī sacerdōtiō fūnctus est in templō ā Solomōne Hierosolymīs exstrūctō.
+1CH 6:11	Azariās genuit Amariam. Amariās Achitōbum.
+1CH 6:12	Achitōbus Sadōcum. Sadōcus Sellūmum.
+1CH 6:13	Sellūmus Helciam. Helciās Azariam.
+1CH 6:14	Azariās Saraiam. Saraiās Iōsedecum.
+1CH 6:15	Iōsedecus migrāvit, cum captīvōs abdūxit Iova Iūdaeōs et Hierosolymītānōs per Nabūchodonosorem.
+1CH 6:16	Lēvis fīliī fuērunt Gērsomus, Cahathus et Meraris.
+1CH 6:17	Gērsomī Lebnis et Semeis.
+1CH 6:18	Cahathī Amramus, Isaar, Hebrōn et Oziēl.
+1CH 6:19	Meraris Moholis et Mūsis. Atque hae sunt Lēvīticārum gentīlitātum familiae.
+1CH 6:20	Gērsomī fīlius fuit Lebnis. Lebnis Iahathus. Iahathī Zimma.
+1CH 6:21	Zimmae Iōa. Iōae Iddō. Iddonis Zera. Zerae Ieathrais.
+1CH 6:22	Cahathī autem fīlius fuit Amminadabus. Amminadabī Cora. Corae Assir.
+1CH 6:23	Assiris Elcana. Elcanae Abiasaphus. Abiasaphī Assir.
+1CH 6:24	Assiris Tahathus. Tahathī Ūriēl. Ūriēlis Oziās. Oziae Saulus.
+1CH 6:25	Elcanae fīliī fuērunt Amasais, Achimōthus et Elcana.
+1CH 6:26	Elcanae Sophais. Sophais Nahathus.
+1CH 6:27	Nahathī Eliabus. Eliabī Iōramus. Iōramī Elcana.
+1CH 6:28	Samūēlis fīliī fuērunt prīmus Vasnis et Abiās.
+1CH 6:29	Meraris fīlius fuit Moholis; huius porrō Lebnis, huius Semeis, huius Oza,
+1CH 6:30	huius Sammaa, huius Haggiās, huius Asaiās.
+1CH 6:31	Sequuntur quōs praefēcit Dāvīd canendī negōtiō in templō Iovae, postquam requiēvit arca.
+1CH 6:32	Ministrāruntque in eō negōtiō ante tabernāculum ōrāculāris tentōriī, dōnec cōnstrūxit Solomō Iovae templum Hierosolymīs, suum mūnus, ut rītus eōrum ferēbat, obeuntēs.
+1CH 6:33	Hī sunt igitur quī obībant, ūnā cum fīliīs suīs ex Cahathī fīliīs. Heman cantor, Iōēlis fīlius, Samūēlis nepōs,
+1CH 6:34	Elcanae pronepōs, Iōramī abnepōs, Eliēlis atnepōs, Toae trinepōs,
+1CH 6:35	Sūphī fīliī, Elcanae nepōtis, Mahathī pronepōtis, Amasais abnepōtis,
+1CH 6:36	Elcanae atnepōtis, Iōēlis trinepōtis; Azariae porrō fīliī, Sophoniae nepōtis,
+1CH 6:37	Tahathī pronepōtis, Assiris abnepōtis, Abiasaphī atnepōtis, Corae trinepōtis,
+1CH 6:38	Isaaris fīliī, Cahathī nepōtis, Lēvis pronepōtis, Isrāēlis abnepōtis.
+1CH 6:39	Eius frāter fuit Asaphus, quī eī dexter astābat, Barachiae fīlius, Sammaae fīliī,
+1CH 6:40	Michāēlis fīliī, Baaseiae fīliī, Malchiae fīliī,
+1CH 6:41	Ethnis fīliī, Zerae fīliī, Adaiae fīliī,
+1CH 6:42	Ethanis fīliī, Zimmae fīliī, Semeis fīliī,
+1CH 6:43	Iahathī fīliī, Gērsomī fīliī, Lēvis fīliī.
+1CH 6:44	Ad sinistram astābant Merarēnsēs eōrum cōnsanguineī, Ethan Cisis fīlius, Abdis fīliī, Malūchī fīliī,
+1CH 6:45	Hasabiae fīliī, Amasiae fīliī, Helciae fīliī,
+1CH 6:46	Amzis fīliī, Banis fīliī, Samēris fīliī,
+1CH 6:47	Moholis fīliī, Mūsis fīliī, Meraris fīliī, Lēvis fīliī.
+1CH 6:48	Hōrum cōnsanguineīs mandātum erat tōtīus tabernāculī mūnus templī dīvīnī.
+1CH 6:49	Aharōn autem eiusque fīliī adolēbant ad āram victimāriam et ad āram suffītōriam, tōtum sānctiōris sānctuāriī opus administrantēs et prō Isrāēlītīs supplicantēs, quemadmodum Mōsēs Deī servus praecēperat.
+1CH 6:50	Hī sunt autem Aharōne prōgnātī: Eleazarus, ā quō Phinees, ā quō Abisūa,
+1CH 6:51	ā quō Buquis, ā quō Ozis, ā quō Zaraiās,
+1CH 6:52	ā quō Meraiōthus, ā quō Amariās, ā quō Achitōbus,
+1CH 6:53	ā quō Sadōcus, ā quō Achimaās.
+1CH 6:54	Eōrum autem sēdēs in arcēs per eōrum fīnēs distribūtae sīc habent.
+1CH 6:55	Aharōniōrum Cahathīnae cognātiōnī (nam eius fuit sors) tribūta est Hebrōn in Iūdaeā, cum suīs undique pōmēriīs.
+1CH 6:56	Oppidānus autem ager eiusque pāgī datī sunt Calebō Iephonis fīliō.
+1CH 6:57	Sed Aharōnis nātīs data sunt oppida asȳla Hebrōn et Lebna cum suīs pōmēriīs,
+1CH 6:58	Iattir et Esthemea cum suīs pōmēriīs, Hilen cum suīs pōmēriīs,
+1CH 6:59	Dabir cum suīs pōmēriīs, Asan cum suīs pōmēriīs, Bethsames cum suīs pōmēriīs.
+1CH 6:60	Ex tribū autem Beniamītārum, Gabaa cum suīs pōmēriīs, Allemeta cum suīs pōmēriīs, Anathōtha cum suīs pōmēriīs. Quōrum omnium oppidōrum summa est trēdecim, prō illōrum gentīlitātibus.
+1CH 6:61	Cahathītīs autem reliquīs ex gentīlitāte tribūs, ex dīmidiā tribū dīmidiae Manassēnsis, sorte obvēnērunt oppida decem.
+1CH 6:62	Gērsomiōrum gentīlitātibus ex tribū Issachariānā et Asēriānā et Nephthalēnsī et Manassēnsī in Basanā trēdecim.
+1CH 6:63	Merarēnsium ex Rūbēnēnsī et Gadēnsī et Zabūlōniā, duodecim.
+1CH 6:64	Dedērunt igitur Isrāēlītae Lēvītīs oppida cum suīs pōmēriīs.
+1CH 6:65	Eaque oppida quae suīs appellantur nōminibus sorte distribuērunt ex tribū Iūdae et Simeōniōrum et Beniamītārum.
+1CH 6:66	Cahathītārum autem gentīlitātibus, quī suōrum fīnium oppida habuērunt ex Ephraimī tribū, tribuērunt oppida perfugiī,
+1CH 6:67	Sichemam in monte Ephraimītārum, Gazer,
+1CH 6:68	Iochmaam, Bethōrōnem,
+1CH 6:69	Aialōnem et Gethremmōnem, cum suīs quodque pōmēriīs.
+1CH 6:70	Ex dīmidiā autem tribū Manassis Aner et Balaam, cum suīs utrumque pōmēriīs. Atque haec reliquōrum Cahathītārum gentīlitātī.
+1CH 6:71	Gērsomiīs autem ex gentīlitāte dīmidiae tribūs Manassis, Gaulōnem in Basanā et Astarōtha, cum suīs utrumque pōmēriīs.
+1CH 6:72	Ex tribū Issachariānā Cadem, Dabratham,
+1CH 6:73	Ramōtha et Aneman, cum suīs quodque pōmēriīs.
+1CH 6:74	Ex Asēriānā tribū Masal, Abdōnem,
+1CH 6:75	Hucocam et Rohōbam, cum suīs quodque pōmēriīs.
+1CH 6:76	Ex Nephthalēnsī Cadem in Galilaeā, Hammōnem et Cariathaimum, cum suīs quamque pōmēriīs.
+1CH 6:77	Merarēnsibus reliquīs dedērunt ex tribū Zabūlōniā Remmōnonem et Tabōr, cum eōrum pōmēriīs.
+1CH 6:78	Trāns Iordānem autem Hierichūntium ab oriente Iordānis ex tribū Rūbēnēnsī, Beser in sōlitūdine cum suīs pōmēriīs,
+1CH 6:79	Iasam, Cedēmōtha et Mephaatham, cum suīs quodque pōmēriīs.
+1CH 6:80	Ex tribū Gadēnsī, Ramōtha in Galaadītide, Mahanaimum,
+1CH 6:81	Hesebōnem et Iazēr, cum eōrum pōmēriīs.
+1CH 7:1	Issacharis fīliī quattuor, Thōla, Phūa, Iasūbus et Semerōn.
+1CH 7:2	Thōlae fīliī Ozis, Raphaia, Ieriēl, Iahmais, Iebsamus et Samūēl, Thōlānārum familiārum prīncipēs, virī mīlitārēs, in suās stirpēs dēscrīptī, quōrum numerus Dāvīdis tempore fuit vīgintī duo mīlia sescentī.
+1CH 7:3	Ozis fīliī Iezrahia. Iezrahiae Michāēl, Abadiās, Iōēl, Iesiās, quīnque, omnēs prīncipēs.
+1CH 7:4	Et praeter eōs in suārum familiārum stirpēs dēscrīptōs, gregāriī mīlitēs trīgintā sex mīlia; nam multās uxōrēs et fīliōs habuērunt.
+1CH 7:5	Eōrum cōnsanguineī, tōtīus Issachariānōrum generis bellicōsissimī, fuērunt octōgintā septem mīlia, omnium cēnsū habitō.
+1CH 7:6	Beniaminis fīliī fuēre trēs, Bela, Becher et Iediaēl.
+1CH 7:7	Belae fīliī Ezbōn, Ozis, Oziēl, Ierimōthus et Iris, quīnque familiārum prīncipēs, hominēs mīlitārēs, quōrum cēnsa sunt capita vīgintī duo mīlia trīgintā quattuor.
+1CH 7:8	Bechris fīliī Zemira, Iōās, Eliezer, Eliōēnais, Omris, Ieremōthus, Abiās, Anathōthus et Alamethus.
+1CH 7:9	Hōrum omnium Bechris fīliōrum, quī capita fuēre familiārum recēnsītīs generibus, fuēre mīlitum vīgintī mīlia ducentī.
+1CH 7:10	Iediaēlis fīliī Balan. Balanis Ieus, Beniamin, Aōdus, Chanaana, Zethan, Tharsis et Abisahar.
+1CH 7:11	Hōrum omnium Iediaēlis fīliōrum, familiārum prīncipum, recēnsītī sunt mīlitēs septendecim mīlia ducentī, quī arma ferre possent.
+1CH 7:12	Iris fīliī fuēre Suphimus et Huphimus. Aheris autem Husimus.
+1CH 7:13	Nephthalis fīliī Iaziēl, Gōnis, Ieser et Sellūmus, ex Balā nātī.
+1CH 7:14	Manassēs fīlium habuit Asriēlem, sustulitque ex concubīnā suā Arammiā Machirem, Galaadī patrem.
+1CH 7:15	Machir uxōrēs dedit Huphimō et Suphimō, sorōremque habuit nōmine Maacham; alterī nōmen fuit Salphaadus, quī Salphaadus fīliās habuit.
+1CH 7:16	Maacha Machiris uxor fīlium peperit, quem Pharem nōmināvit, cui frāter fuit nōmine Sares. Eius fīliī Ūlamus et Recemus.
+1CH 7:17	Ūlamī porrō Bedan. Hī sunt Galaadō prōgnātī, Machiris fīliō, Manassis nepōte.
+1CH 7:18	Eius soror Molecheta genuit Isudum, Abiezerum et Moholam.
+1CH 7:19	Semidae fīliī fuērunt Ahian, Sechemus, Lechis et Aniamus.
+1CH 7:20	Ephraimī fīlius fuit Sūthela. Sūthelae Baradus. Baradī Thahathus. Thahathī Eleada. Eleadae Thahathus. Thahathī Zabadus.
+1CH 7:21	Zabadī Sūthela, Ezer et Eleadus, quī ā Gethānīs indigenīs, ad quōrum capienda pecora dēscenderant, occīsī sunt.
+1CH 7:22	Hōs cum Ephraimus eōrum parēns diū lūxisset et ad eum cōnsōlandum vēnissent eius frātrēs,
+1CH 7:23	congressus cum uxōre suā sustulit ex eā fīlium, quem Bariam appellāvit, quoniam illa in malō fuisset domī eius.
+1CH 7:24	Fīliam habuit Seēram, quae Bethōrōnem īnferiōrem superiōremque cōnstrūxit et Ozensaram.
+1CH 7:25	Habuit et fīlium Rapham. Rapha Resephum et Thelam. Thela Thahanem.
+1CH 7:26	Thahan Ladanem. Ladan Ammiūdum. Ammiūdus Elisamam.
+1CH 7:27	Elisamās Nonem. Non Iosuam.
+1CH 7:28	Hōrum possessiō et sēdēs fuit Bēthēl cum suīs colōniīs, et ad Naaranis orientem atque vesperum, Gazer, Sichema et Adaia, cum eōrum colōniīs.
+1CH 7:29	Secundum Manassēnsium fīnēs autem Bethsean, Thanachum, Mageddō et Dōr, cum eōrum colōniīs. In hīs habitārunt Iōsēphī Isrāēlis fīliī posterī.
+1CH 7:30	Asēris fīliī Iemna, Isūa, Isūais et Baria, et eōrum soror Sera.
+1CH 7:31	Bariae fīliī Heber et Malciēl, Barzaithī pater.
+1CH 7:32	Heber genuit Iaphlētum, Somērum et Hōthamum, eōrumque sorōrem Suam.
+1CH 7:33	Iaphlētus hōs habuit fīliōs: Pasachum, Bimealem et Asvathum.
+1CH 7:34	Somēr Ahim, Rogam, Iehubbam et Aramum.
+1CH 7:35	Benhelemus autem frāter eius Sōpham, Iemnan, Selem et Amalem.
+1CH 7:36	Sōpha Suam, Harnephrem, Sūalem, Berim, Iemram,
+1CH 7:37	Seserem, Hōdum, Samman, Salusam, Iethranem et Beēram.
+1CH 7:38	Iether Iephonem, Phaspham et Aram.
+1CH 7:39	Ōlla Aram, Haniēlem et Resiam.
+1CH 7:40	Hī omnēs Asēre prōgnātī familiārum capita fuērunt,
+1CH 7:41	ēgregiī mīlitēs ducēsque praecipuī.
+1CH 7:42	Hōrum cēnsa sunt capita, eōrum quī arma ferre possent, vīgintī sex mīlia.
+1CH 8:1	Beniamin genuit Balam prīmum, Asbēlem secundum, Ahram tertium,
+1CH 8:2	Nōham quārtum et Rapham quīntum.
+1CH 8:3	Balae fīliī fuērunt Addar, Gēra, Abbiūdus,
+1CH 8:4	Abisūa, Naaman, Ahoa,
+1CH 8:5	Gēra, Sephuphan et Huramus.
+1CH 8:6	Hī fuēre Ehudī fīliī, capita familiārum incolārum Gabaae, quī trānslātī sunt in Manahatham:
+1CH 8:7	Naaman et Achiās et Gēra, is quī eōs trānstulit, genuitque Ozam et Achihudum.
+1CH 8:8	Saharaimus autem genuit in agrō Mōabīticō, postquam Husimam et Baaram uxōrēs suās dīmīsit,
+1CH 8:9	genuit, inquam, ex Hodesā suā uxōre Iōbabum, Zibiam, Mesam, Malcamum,
+1CH 8:10	Ieuzum, Sachiam et Marmam, quī eius fīliī fuērunt auctōrēs familiārum.
+1CH 8:11	Ex Husimā autem genuit Abitōbum et Elphaalem.
+1CH 8:12	Elphaalis fīliī fuērunt Heber, Misaamus et Samedus, quī Ōnōnem Lodamque et eius colōniās cōnstrūxit.
+1CH 8:13	Baria autem et Sama, Aialōnēnsium familiārum conditōrēs, Gethae incolās fugārunt.
+1CH 8:14	Eius Bariae fīliī fuērunt Ahiō, Sesacus, Ieremōthus,
+1CH 8:15	Zabadiās, Aradus, Ader,
+1CH 8:16	Michāēl, Iespha et Iōha.
+1CH 8:17	Elphaalis autem fīliī Zabadiās, Mosollamus, Ezechis, Heber,
+1CH 8:18	Esmaris, Iezlia et Iōbabus.
+1CH 8:19	Semeis fīliī Iacimus, Zechris, Zabdis,
+1CH 8:20	Eliōēnais, Zillethais, Eliēl,
+1CH 8:21	Adaiās, Baraiās et Samarathus.
+1CH 8:22	Sesacī autem Iesphan, Heber, Eliēl,
+1CH 8:23	Abdōn, Zechris, Hanan,
+1CH 8:24	Ananiās, Elamus, Antōthiās,
+1CH 8:25	Iephdaiās et Phanuēl.
+1CH 8:26	Ierohamī Samsaris, Sahariās, Athaliās,
+1CH 8:27	Iaaresiās, Ēlīās et Zichris.
+1CH 8:28	Atque hī familiārum conditōrēs in suī generis capita distribūtī Hierosolymam incoluērunt.
+1CH 8:29	Gabaōnem autem incoluērunt Abigabaōn, quī uxōrem habuit nōmine Maacham,
+1CH 8:30	eiusque prīmōgenitus fīlius Abdōn, Sūr, Cis, Baal,
+1CH 8:31	Nadabus, Gedor, Ahiō, Zacher.
+1CH 8:32	Macelōthus autem genuit Sammaam. Atque hī quidem Hierosolymīs ūnā cum suīs cōnsanguineīs habitārunt.
+1CH 8:33	Nēr genuit Cim. Cis Saulum. Saulus Iōnathanem, Malchisūam, Abinadabum et Esbaalem.
+1CH 8:34	Iōnathanī fīlius fuit Meribbaal. Meribbaal genuit Micham.
+1CH 8:35	Micha fīliōs habuit Pithōnem, Melechum, Thaream et Achazum.
+1CH 8:36	Achazus Iōadam. Iōadās Alemethum, Azmōthum et Zamrim. Zamris Mozam.
+1CH 8:37	Moza Banam, cuius fīlius fuit Rapha, nepōs Eleasa, pronepōs Asēl.
+1CH 8:38	Asēlī fuēre sex fīliī, quōrum nōmina sunt Azricamus, Bochris, Ismaēl, Saariās, Abdiās et Hanan.
+1CH 8:39	Hī omnēs fuērunt Asēlis fīliī, cuius frāter Esecus fīliōs habuit prīmum Ūlamum, deinde Ieusum, tertiō Eliphaletum.
+1CH 8:40	Ūlamus fīliōs habuit hominēs bellicōsōs et sagittāriōs, quī tot fīliōs et nepōtēs habuērunt, ut essent centum quīnquāgintā. Atque hī omnēs ā Beniaminis fīliīs.
+1CH 9:1	Omnēs autem Isrāēlītae recēnsītī (quemadmodum scrīptum exstat in librō Isrāēlītārum et Iūdaeōrum) Babylōnem ob suam culpam trānslātī sunt.
+1CH 9:2	Prīmī autem regiōnis Isrāēlītārum habitātōrēs, quī suārum cīvitātum possessiōnēs tenuērunt, fuēre sacerdōtēs, Lēvītae et Nathinaeī.
+1CH 9:3	Hierosolymīs autem habitārunt ex Iūdaeīs, Beniamītīs, Ephraimītīs et Manassēnsibus.
+1CH 9:4	Ūthais Ammiūdī fīlius, Omris nepōs, Imris pronepōs, Banis abnepōs, ex fīliīs Pharis Iūdae fīliī.
+1CH 9:5	Ex Silōniīs Asaiās prīmōgenitus et eius fīliī.
+1CH 9:6	Ex Zarae fīliīs Iehuēl eōrumque cognātī sescentī nōnāgintā.
+1CH 9:7	Ex Beniamītīs Sallus Mosollamī fīlius, Hōdaviae nepōs, Hassenuae pronepōs,
+1CH 9:8	et Iabnia Ierohamī fīlius, et Ela Ozis fīlius, Michris nepōs, et Mosollamus Saphatiae fīlius, Ragūēlis nepōs, Iabniae pronepōs.
+1CH 9:9	Eōrumque cognātī sua genera efficientēs, nōngentī quīnquāgintā sex, iīque omnēs familiārum conditōrēs atque capita.
+1CH 9:10	Ex sacerdōtibus autem Iadaiās, Iōiaribus, Iachin,
+1CH 9:11	Azariās Helciae fīlius, Mosollamī nepōs, Sadōcī pronepōs, Meraiōthī abnepōs, Achitōbī atnepōs, dīvīnī templī antistes;
+1CH 9:12	et Adaiās Ierohamī fīlius, Phassuris nepōs, Melchiae pronepōs; et Maasais Adiēlis fīlius, Iahzerae nepōs, Mosollamī pronepōs, Mesillemithī abnepōs, Immēris atnepōs.
+1CH 9:13	Eōrumque cognātī familiārum conditōrēs mīlle septingentī sexāgintā, hominēs strēnuī, dīvīnī templī mūneris cūrātōrēs.
+1CH 9:14	Ex Lēvītīs Samaiās Hasūbī fīlius, Azricamī nepōs, Hasabiae pronepōs, ex Merarēnsibus;
+1CH 9:15	et Bacbaccar faber et Galal; et Mathaniās Michae fīlius, Zichris nepōs, Asaphī pronepōs.
+1CH 9:16	Et Abdiās Samaiae fīlius, Galalis nepōs, Ieduthūnis pronepōs; et Barachiās Asae fīlius, Elcanae nepōs, quī Netōphatiōs incoluit pāgōs.
+1CH 9:17	Iānitōrēs autem Sellūmus, Accūbus, Talmōn et Achiman, quōrum frāter Sellūmus praecipuus erat.
+1CH 9:18	Atque hī hāctenus ad portam rēgiam orientālem iānitōrēs fuērunt, ut ferēbant vicēs Lēvītārum.
+1CH 9:19	Sellūmus autem Cōris fīlius, Abiasaphī nepōs, Corae pronepōs, eiusque cōnsanguineī Corānī, eiusdem cum eō familiae, hoc mūneris opus habēbant, ut tabernāculī vestibula custōdīrent, cum eōrum maiōrēs, Iovae castrīs praefectī, aditum custōdīvissent.
+1CH 9:20	Quōrum antistes ante fuerat Phinees Eleazarī fīlius, Iovā ūsus secundō.
+1CH 9:21	Zacharīās Meselemiae fīlius prō ōrāculārī tabernāculō iānitōrem agēbat.
+1CH 9:22	Hī omnēs praecipuī vestibulōrum iānitōrēs erant ducentī duodecim, per suōs pāgōs dēscrīptī, et ā Dāvīde et Samūēle dīvīnō suīs in mūneribus cōnstitūtī.
+1CH 9:23	Igitur hī eōrumque fīliī portārum Iovae templī, vidēlicet aedis tabernāculī, custōdiam agēbant.
+1CH 9:24	Idque ā quattuor terrārum regiōnibus, ab oriente, ab occidente, ā septentriōnibus et ā merīdiē.
+1CH 9:25	Eōrum autem cōnsanguineī, suīs in pāgīs dēgentēs, eīs in septēnōs diēs per vicēs succēdēbant.
+1CH 9:26	Nam quattuor praecipuīs iānitōribus, vidēlicet Lēvītīs, ea erat mandāta prōvincia, ut templī dīvīnī cellīs praeessent et thēsaurīs, et circum dīvīnum templum excubārent.
+1CH 9:27	Sīquidem eōrum erat et custōdiam agere et singulīs aperīre mātūtīnīs.
+1CH 9:28	Quīdam eōrum īnstrūmentō praeerant ūsuāriō, quod ad numerum conderent prōmerentque.
+1CH 9:29	Aliīs tōta sacrī īnstrūmentī supellex erat mandāta, tum simila, vīnum, oleum, tūs et arōmata.
+1CH 9:30	Ex sacerdōtum fīliīs erant quī unguenta cōnficerent ex arōmatibus.
+1CH 9:31	Mathathiās Lēvīta Sellūmī prīmōgenitus, Corānus, reī patellāriae mūnus gerēbat.
+1CH 9:32	Ex Cahathīnīs eōrum cōnsanguineīs erant quī praeessent pānibus ōrdināriīs per singula sabbata parandīs.
+1CH 9:33	Cantōrēs erant Lēvīticārum familiārum patrēs in cellīs immūnēs, quippe in opere diēs et noctēs occupātī.
+1CH 9:34	Quī quidem Hierosolymīs habitābant, eōrum posterīs in ipsōrum succēdentibus prīncipātum.
+1CH 9:35	Gabaōne habitārunt Gabaōnītārum pater Iechiēl, quī uxōrem habuit nōmine Maacham,
+1CH 9:36	eiusque fīlius prīmōgenitus Abdōn, Sūr, Cis, Baal, Nēr, Nadabus,
+1CH 9:37	Gedor, Ahiō, Zacharīās et Macelōthus.
+1CH 9:38	Macelōthus genuit Samaam. Atque hī quidem Hierosolymīs ūnā cum suīs cōnsanguineīs habitārunt.
+1CH 9:39	Nēr genuit Cim. Cis Saulum. Saulus Iōnathanem, Malchisūam, Abinadabum et Esbaalem.
+1CH 9:40	Iōnathan fīlium habuit Meribbaalem. Meribbaal Micham.
+1CH 9:41	Micha Pithōnem, Melechum, Thaream et Achazum.
+1CH 9:42	Achazus Iaaram. Iaara Alemethum, Azmōthum et Zamrim.
+1CH 9:43	Zamris Mozam.
+1CH 9:44	Moza Baanam, cuius fīlius fuit Raphaiās, nepōs Eleasa, pronepōs Asēl.
+1CH 9:45	Asēlī fuēre sex fīliī, quōrum nōmina sunt Azricamus, Bochrus, Ismaēl, Saariās, Abdiās et Hanan. Hī fuērunt Asēlis fīliī.
+1CH 10:1	In pugnā autem Palaestīnōrum cum Isrāēlītīs fugātī Isrāēlītae et in monte Gelbōe caesī occubuērunt.
+1CH 10:2	Saulōque et eius fīliīs īnstantēs Palaestīnī Iōnathanem, Abinadabum et Malchisūam Saulī fīliōs occīdērunt.
+1CH 10:3	Saulus autem, proeliō pressus et ā sagittāriīs dēprehēnsus vulneribusque cōnfectus,
+1CH 10:4	armigerō suō imperāvit ut sē strictō ēnse trānsadigeret, nē, sī praepūtiātī illī vēnissent, sibi illūderent. Sed recūsante prae nimiō terrōre armigerō, gladium cēpit eīque incubuit. Tum armiger, Saulum mortuum esse vidēns,
+1CH 10:5	incubuit et ipse gladiō et mortuus est.
+1CH 10:6	Atque ita mortuī sunt Saulus simulque trēs eius fīliī et tōta familia.
+1CH 10:7	Tum Isrāēlītae quīcumque in valle erant, videntēs illōs fūgisse Saulumque et eius fīliōs mortuōs esse, dēsertīs oppidīs suīs fūgērunt, eaque aggressī Palaestīnī in eīs habitārunt.
+1CH 10:8	Postrīdiē cum ad spoliandōs occīsōs vēnissent Palaestīnī, Saulum eiusque fīliōs in Gelbōe monte prōstrātōs nactī, Saulum spoliārunt.
+1CH 10:9	Et dētractīs eius armīs, caput eī abscidērunt atque in Palaestīnam in omnēs partēs mīsērunt, quō bene gestārum rērum nūntius in aede statuārum eōrum atque in populō dīvulgārētur.
+1CH 10:10	Arma eius in aede deī suī posuērunt; calvam in templō Dagōnis suspendērunt.
+1CH 10:11	Sed Iabēnsēs Galaadītae, audītō quid Saulō fēcissent Palaestīnī,
+1CH 10:12	profectī sunt fortissimī quīque, et sublāta Saulī eiusque fīliōrum corpora Iabem dēportāvērunt, et ossibus sub quercū Iabe sepultīs, septem diēs ieiūnārunt.
+1CH 10:13	Mortuus est autem suā culpā Saulus, quam commīserat in Iovam, tum quia Iovae mandātum nōn erat exsecūtus, tum quia Apollinis, nōn Iovae, ōrāculum scīscitātus erat.
+1CH 10:14	Hanc ob causam Iova, illō interfectō, rēgnum ad Dāvīdem Isaeī fīlium trānstulit.
+1CH 11:1	Convēnērunt autem omnēs Isrāēlītae Hebrōnem ad Dāvīdem eīque dēmōnstrārunt sē eius esse cognātōs et cōnsanguineōs,
+1CH 11:2	quō duce etiam anteā, rēgnante Saulō, ūsī fuissent. Nunc Iovam eī, ipsīus Deum, suōrum Isrāēlītārum gubernātiōnem atque imperium dēstināre.
+1CH 11:3	Tum rēx cum omnibus Isrāēlītārum senātōribus, quī ad eum Hebrōnem convēnerant, foedus apud Iovam Hebrōne fēcit, atque ab illīs rēx Isrāēlītārum ūnctus est, quemadmodum Iova per Samūēlem mandāverat.
+1CH 11:4	Deinde cum omnibus Isrāēlītīs aggressus Hierosolymam, quae eadem Iebūsa est,
+1CH 11:5	negantibus Iebūsaeīs Iebūsae incolīs eō irruptūrum esse, arcem Sīōnem cēpit, quae est Dāvīdis urbs.
+1CH 11:6	Cumque prōnūntiāsset Dāvīd quisquis prīmus Iebūsaeum occīdisset, hunc imperātōrem et prīncipem fore, prīmus ascendit Iōabus Sarūiae fīlius factusque est imperātor.
+1CH 11:7	Habitāvit autem Dāvīd in eā arce, ideōque Dāvīdis urbs est appellāta.
+1CH 11:8	Urbemque ā Mellōne circumquāque aedificāvit. Iōabus autem reliqua urbis īnstaurāvit.
+1CH 11:9	Crēscēbatque Dāvīdis indiēs potestās, et eī aderat armipotēns Iova.
+1CH 11:10	Sequitur ut dīcendum sit dē fortissimīs mīlitum quōs habuit Dāvīd, ā quibus et ab omnibus Isrāēlītīs rēx factus atque cōnfirmātus est, ut Isrāēlītīs Iova mandāverat.
+1CH 11:11	Igitur fortissimōrum quōrumque Dāvīdicōrum numerus hic est. Iasobaamus Hachmonis fīlius ex trīgintā praecipuus, quī hastā suā vibrandā trecentōs ūnō cōnflīctū perēmit.
+1CH 11:12	Secundum hunc fuit Eleazarus Dōdōnis fīlius, Achōīta, ūnus dē tribus fortissimīs.
+1CH 11:13	Hic cum Dāvīde fuit apud Phasdammimum, tum cum, fugātō ā Palaestīnīs (quī eō ad proeliandum convēnerant) exercitū, cōnstitērunt in quōdam fundō, quī ibi hordeō plēnus erat, eumque dēfendērunt.
+1CH 11:14	Et caesīs Palaestīnīs, nōbilem, Iovae mūnere, victōriam adeptī sunt.
+1CH 11:15	Hī trēs ex trīgintā praecipuīs cum aliquandō ad Dāvīdem, ad petram in spēluncam Odollam dēscendissent, Palaestīnīs in valle gigantum castra habentibus,
+1CH 11:16	Dāvīd, quī in arce erat, Palaestīnōrum praesidiō ad Bethlehemam positō,
+1CH 11:17	optāvit dīxitque cupere sibi darī ad bibendum aquam ex Bethlehemae puteō quī erat ad portam.
+1CH 11:18	Tum illī trēs per Palaestīnōrum castra prōrūpērunt haustamque dē Bethlehemae puteō ad portam positō aquam Dāvīdī attulērunt. Quamquam nōluit Dāvīd bibere, sed eam Iovae lībāvit.
+1CH 11:19	“Absit,” inquit, “hoc ā mē per Deum meum, ut committam ut hōrum hominum sanguinem, hoc est vītae perīculum, bibam. Hanc enim vītae suae perīculō attulērunt.”
+1CH 11:20	Haec fēcēre trēs illī hērōes. Abisaeus quoque Iōabī frāter, alterōrum trium praecipuus, hastam suam in trecentōrum necem vibrāvit atque inter alterōs trēs nōmen habuit, cēterīs duōbus praestantior.
+1CH 11:21	Eamque ob rem prīnceps eōrum, quamquam ad trēs superiōrēs nōn pervēnit.
+1CH 11:22	Banaiās etiam Iōiadae fīlius, virī fortissimī et multīs rēbus gestīs clārī, Capsēlēnsis, duōs Mōabīticōs immānēs leōnēs interēmit et in medium antrum nivālī tempore dēgressus leōnem occīdit.
+1CH 11:23	Īdem interfēcit Aegyptium quendam, hominem quīnque cubitōrum prōcēritāte spectandum. Cum quō hastam habente, quae textōriī iugī īnstar erat, ipse baculum habēns congressus, hastam illī dē manū extorsit eumque ipsīus hastā perēmit.
+1CH 11:24	Haec sunt Banaiae Iōiadae fīliī facinora, quī in trium alterōrum fortium numerum vēnit,
+1CH 11:25	praecipuae inter trīgintā virtūtis, quamquam ad trēs priōrēs nōn pervēnit. Hōc Dāvīd ūsus est ā cōnsiliīs.
+1CH 11:26	Fortēs item mīlitēs fuērunt: Asaēl Iōabī frāter, Elehanan Dōdōnis fīlius Bethlehemīta,
+1CH 11:27	Sammōthus Harorius, Helēs Phalōnius,
+1CH 11:28	Ira Accis fīlius Thecūānus, Abiezer Anathōthānus,
+1CH 11:29	Sobocheus Husathēnsis, Ilais Achōiēnsis,
+1CH 11:30	Maharais Netōphatīta, Heledus Baanae fīlius Netōphatīta,
+1CH 11:31	Ithais Ribais fīlius Gabaānus Beniamīta, Banaiās Pharathōnēnsis,
+1CH 11:32	Hūrais ā flūmine Gaā, Abiēl Arbathēnsis,
+1CH 11:33	Azmōthus Baharumēnsis, Eliabba Saalbōnēnsis,
+1CH 11:34	Hassemī Gezonēnsis fīliī, Iōnathan Sagis fīlius Hararēnsis,
+1CH 11:35	Achiamus Sacharis fīlius Hararēnsis, Eliphal Hūris fīlius,
+1CH 11:36	Hepher Mecheratēnsis, Achiās Phalōniēnsis,
+1CH 11:37	Hesro Carmēlīta, Naaris Esbais fīlius,
+1CH 11:38	Iōēl Nathanis frāter, Mibahar Garis fīlius,
+1CH 11:39	Selecus Ammōnīta, Naharais Bērōthēnsis, Iōabī Sarūiae fīliī armiger,
+1CH 11:40	Ira Iethraeus, Ūriās Hettaeus,
+1CH 11:41	Zabadus Oolais fīlius, Adina Sizae fīlius Rūbēnīta,
+1CH 11:42	Rūbēnītārum prīnceps; et praeter eum trīgintā,
+1CH 11:43	Hanan Maachae fīlius, Iōsaphatus Mathaniēnsis,
+1CH 11:44	Oziās Astharōthēnsis, Sama et Iahiēl Gōthamī Aroērēnsis fīliī,
+1CH 11:45	Iediaēl Samris fīlius, Iōha eius frāter Tisiēnsis,
+1CH 11:46	Eliēl Mahavimus, Ieribais et Iōsaviās Elnaamī fīliī, Iethma Mōabīta,
+1CH 11:47	Eliēl et Ōbēd et Iasiēl Mosobaiānus.
+1CH 12:1	Sequuntur hī quī ad Dāvīdem vēnērunt ad Siceleg, cum adhūc Saulum Cis fīlium vītāret, mīlitēs auxiliārēs,
+1CH 12:2	vel inter fortissimōs recēnsendī, sagittāriī et lapidēs dextrā sinistrāque iacientēs et tēla arcū iaculantēs, ex Saulī cōnsanguineīs Beniamītīs.
+1CH 12:3	Quōrum prīnceps erat Achiezer et Iōās Samaae Gabaānī fīliī, Iaziēl et Phalēthus Azmōthī fīliī, Baracha et Iehus Anathōthēnsēs,
+1CH 12:4	Ismaiās Gabaōnēnsis ex trīgintā fortissimus eōrumque praefectus, Iēremīās, Iahziēl, Iōhannēs, Iōzabadus Gaderathēnsis,
+1CH 12:5	Elusais, Ierimōthus, Baaliās, Samariās, Saphatiās Haruphiēnsis,
+1CH 12:6	Elcana, Iesiās, Azareel, Iōezer, Iasobaamus Corānī,
+1CH 12:7	Iōēla et Zabadiās Ierohamī fīliī, ex Gedulā.
+1CH 12:8	Ex Gadītīs quoque sēsē contulērunt ad Dāvīdem in sōlitūdine praesidium habentem, mīlitēs fortissimī et in armīs exercitātī, scūtātī, iaculātōrēs, leōnibus truculentiōrēs et capreīs in percurrendīs montibus vēlōciōrēs.
+1CH 12:9	Hōrum prīnceps erat Ezer, alter Abdiās, tertius Eliabus,
+1CH 12:10	Masmanna quārtus, Iēremīās quīntus,
+1CH 12:11	Attais sextus, Eliēl septimus,
+1CH 12:12	Iōhannēs octāvus, Elzabadus nōnus,
+1CH 12:13	Iēremīās decimus, Machbanais ūndecimus.
+1CH 12:14	Hī erant ex Gadītīs ducēs exercitūs, quōrum minimus centuriō, maximus tribūnus erat mīllēnārius.
+1CH 12:15	Quī quidem Iordānem mēnse prīmō tōtīs redundantem rīpīs trāiēcērunt et omnēs vallium incolās ad orientem atque occidentem fugārunt.
+1CH 12:16	Vēnērunt et Beniamītārum atque Iūdaeōrum quīdam ad Dāvīdem praesidium habentem, quibus ēgressus obviam Dāvīd ita locūtus est:
+1CH 12:17	“Sī pācātī et auxiliandī grātiā ad mē venītis, ego animum coniūnctum vōbīscum habēbō; sīn ut mē prōdātis meīs hostibus crīminis expertem, Deum ego nostrum patrium testem atque vindicem appellō.”
+1CH 12:18	Hīc Amasaeus prīnceps trīgintā, dīvīnō afflātū praeditus: “Tū vērō salvē, Dāvīd, Isaeī fīlī,” inquit, “ūnā cum tuō comitātū; salvē et tū et auxiliārēs tuī, quandoquidem tibi Deus tuus auxiliātur.” Tum Dāvīd illōs admīsit ōrdinumque ducēs cōnstituit.
+1CH 12:19	Fuērunt et ex Manassēnsibus quī dēfēcērunt ad Dāvīdem, cum Palaestīnōs contrā Saulum ad proelium comitārētur; quamquam eīs auxiliātus nōn est, utpote ā proceribus Palaestīnīs cōnsultō dīmissus, veritīs nē ipsōrum perīculō ad Saulum dominum suum dēficeret.
+1CH 12:20	Igitur ad eum Siceleg euntem dēfēcērunt ex Manassēnsibus Adna, Iōzabadus, Iediēl, Michāēl, Iōsabadus, Elius et Salathaeus, Manassēnsium cōpiārum ducēs.
+1CH 12:21	Quī Dāvīdī auxiliō fuēre contrā latrōcinia, quippe mīlitēs omnēs fortissimī, fuēruntque prīncipēs exercitūs.
+1CH 12:22	Iamque tam multī indiēs ad Dāvīdem ferendī auxiliī causā cōnfluēbant, ut ingēns et plānē dīvīnum agmen esset.
+1CH 12:23	Igitur mīlitum quī Hebrōnem ad Dāvīdem convēnērunt, ut ad eum Saulī rēgnum ex Iovae mandātō trānsferrent, numerī summa est haec:
+1CH 12:24	Iūdaeī scūtātī et iaculātōrēs sex mīlia octingentī, ad mīlitiam parātī.
+1CH 12:25	Ex Simeōniīs mīlitēs fortissimī septem mīlia centum.
+1CH 12:26	Ex Lēvītīs quattuor mīlia sescentī,
+1CH 12:27	et Iōiada Aharōniōrum dux et cum eō tria mīlia septingentī.
+1CH 12:28	Et Sadōcus iuvenis mīles fortissimus eiusque paterna familia, prīncipēs duo et vīgintī.
+1CH 12:29	Ex Beniamītīs Saulī cognātīs tantum tria mīlia, quippe multīs adhūc eōrum Saulīnae domūs cūram agentibus.
+1CH 12:30	Ex Ephraimītīs vīgintī mīlia octingentī, mīlitēs fortissimī et suārum familiārum illūstrissimī.
+1CH 12:31	Ex dīmidiā tribū Manassēnsī octōdecim mīlia, quī nōminātim vēnērunt ad Dāvīdem rēgem creandum.
+1CH 12:32	Ex Issachariānīs ratiōnis temporum perītīs scientibusque quid esset Isrāēlītīs faciendum, prīncipēs ducentī, ā quōrum ōre pendēbant omnēs eōrum cōnsanguineī.
+1CH 12:33	Ex Zabūlōniīs mīlitēs bellicōsī et omnium bellicōrum tēlōrum perītī, quīnquāgintā mīlia, sine ūllā simulātiōne alacrēs.
+1CH 12:34	Ex Nephthalēnsibus prīncipēs mīlle et cum eīs scūtātōrum et hastātōrum trīgintā septem mīlia.
+1CH 12:35	Ex Daniīs reī bellicae perītī vīgintī octō mīlia sescentī.
+1CH 12:36	Ex Asēriānīs mīlitēs in armīs exercitātī quadrāgēsiēs mīlle.
+1CH 12:37	Ex Trānsiordānīnīs Rūbēnītīs et Gadītīs et dīmidiā tribū Manassēnsī, omnium bellicōrum īnstrūmentōrum perītī, centum vīgintī mīlia.
+1CH 12:38	Omnēs hī virī bellicōsī in aciem ērēctī, animīs integrīs, Hebrōnem convēnērunt ad Dāvīdem omnium Isrāēlītārum rēgem creandum, omnibus etiam reliquīs Isrāēlītīs ad Dāvīdem rēgem creandum concordantibus.
+1CH 13:1	Illīc postquam trīduum cum Dāvīde epulātī sunt (suppeditābant enim eōrum cōnsanguineī; praetereā eōrum vīcīnī, tum Issachariānī tum Zabūlōniī et Nephthalēnsēs, vīctum afferēbant in asinīs, camēlīs, mūlīs et būbus:
+1CH 13:2	vidēlicet farīnae cibāria, palathās, ūvās passās, vīnum, oleum, bovēs, ovēs et caprās, magnā cōpiā, utpote laetantibus Isrāēlītīs),
+1CH 13:3	cōnsilium iniit Dāvīd cum tribūnīs et centuriōnibus omnibusque ducibus, atque ita omnem Isrāēlītārum coetum allocūtus est:
+1CH 13:4	“Sī vōbīs ita vidētur et sī huius reī Iova Deus noster auctor est, mittāmus passim ad nostrōs cōnsanguineōs in omnibus Isrāēlītārum fīnibus reliquōs, necnōn ad sacerdōtēs et Lēvītās in suōrum pōmēriōrum oppidīs agentēs,
+1CH 13:5	ut ad nōs conveniant, quō Deī nostrī arcam (unde ōrācula temporibus Saulī nōn petiimus) ad nōs trānsferāmus.”
+1CH 13:6	Ad hoc faciendum cum omnis multitūdō cōnsentīret (placēbat enim ea rēs omnibus),
+1CH 13:7	convocāvit Dāvīd omnēs Isrāēlītās ā Sihore Aegyptī usque ad Hēmatham, ad dīvīnam arcam Cariathiarimō petendam.
+1CH 13:8	Cum quibus Baalatham, hoc est Cariathiarimum, quod in Iūdaeā positum est, profectus est ad dēportandam illinc arcam Deī Iovae, cherūbīs īnsidentis, ubi eius nōmen invocābātur.
+1CH 13:9	Hanc dīvīnam arcam, novō plaustrō impositam, ex aedibus Abinadabī extulērunt, Ozā et Haione plaustrum agentibus, Dāvīde autem omnibusque Isrāēlītīs cōram Deō summā vī lūdentibus, carminibus, citharīs, nablīs, tympanīs, cymbalīs et tubīs.
+1CH 13:10	Ubi ad Chidonis āream ventum est, Oza manum ad tenendam arcam, succussantibus būbus, admōvit, et īrātus in eum Iova ob admōtam arcae manum, eum occīdit.
+1CH 13:11	Eō ibi ante Deum mortuō, hanc Ozae ā Iovā strātī caedem aegrē tulit Dāvīd; ideōque locum illum Ozae strāgem appellāvit, quod nōmen manet ad hunc diem.
+1CH 13:12	Tum Dāvīd, Deum veritus, eius arcam ad sē īnferre nōn ausus, eam ad sē in urbem Dāvīdis invehī nōluit,
+1CH 13:13	sed in aedēs Obededomī Gethānī intulit, ubi ea trēs mēnsēs fuit.
+1CH 13:14	Fortūnāvitque Iova Obededomī domum atque omnēs eius facultātēs.
+1CH 14:1	Mīsit autem Hiramus Tyriōrum rēx lēgātōs ad Dāvīdem ūnā cum māteriā cedrinā caementāriīsque et lignāriīs fabrīs, quī eī domum cōnstruerent.
+1CH 14:2	Intellēxitque Dāvīd sē rēgem Isrāēlītārum ā Iovā esse creātum et in rēgnum suum ēlātum, propter illīus Isrāēlīticum populum.
+1CH 14:3	Dūxit autem et aliās uxōrēs Hierosolymīs aliōsque līberōs utrīusque sexūs prōcreāvit.
+1CH 14:4	Atque haec sunt eōrum nōmina quī eī Hierosolymīs nātī sunt: Sammūa, Sōbabus, Nathan, Solomō,
+1CH 14:5	Iebahar, Elisūa, Eliphaletus,
+1CH 14:6	Noga, Naphegus, Iaphia,
+1CH 14:7	Elisama, Beeliada et Eliphaletus.
+1CH 14:8	At Palaestīnī, postquam intellēxērunt Dāvīdem omnium esse Isrāēlītārum rēgem ūnctum, expedītiōnem ūniversī adversus eum fēcērunt. Quō audītō Dāvīd eīs occurrit.
+1CH 14:9	Cumque illī vallem gigantum occupāvissent,
+1CH 14:10	Dāvīd, cōnsultō Deō dē aggrediendīs Palaestīnīs et dē victōriā per illum cōnsequendā, postquam Iova aggredī iussit
+1CH 14:11	et dē illīs victōriam prōmīsit, Dāvīd illōs ad Baalpharasimum profectōs illīc superāvit et ita dīxit: “Per mē fūdit hostēs meōs Deus, sīcutī funditur aqua.”
+1CH 14:12	Atque inde locus ille Baalpharasimum est appellātus, ubi relictōs ab illīs ipsōrum deōs Dāvīd ignī cremārī iussit.
+1CH 14:13	Cumque iterum Palaestīnī vallem occupāssent, cōnsuluit iterum Dāvīd Deum, cuius respōnsum fuit hoc:
+1CH 14:14	“Nōlī eōs ā tergō adorīrī, sed ab eīs dīgressus eōs quā sunt mōrī aggredere.
+1CH 14:15	Ac simulac incessūs sonitum in mōrōrum cacūminibus audīveris, prōdītō in proelium; nam tibi Deus ad concīdendum agmen Palaestīnōrum praeībit.”
+1CH 14:16	Hoc Dāvīd, sīcut ā Deō iussus erat, fēcit; et caesum est agmen Palaestīnōrum ā Gabaōne ad Gazer.
+1CH 14:17	Pervulgātumque est Dāvīdis nōmen in omnibus terrīs, et eius terrōrem Iova cūnctīs gentibus incussit.
+1CH 15:1	Posteā fēcit sibi Dāvīd domōs in urbe Dāvīdis locumque arcae dīvīnae parāvit et tabernāculum tetendit.
+1CH 15:2	Deinde negāns aliōrum esse dīvīnam arcam ferre quam Lēvītārum (quippe quōs Iova ad ferendam Iovae arcam et ad eī semper ministrandum ēlēgisset),
+1CH 15:3	omnēs Isrāēlītās Hierosolymam convocāvit ad Iovae arcam in locum eī ā sē praeparātum dēportandam.
+1CH 15:4	Congregāvitque Aharōniōs et Lēvītās ex Cahathīnīs,
+1CH 15:5	Ūriēlem prīncipem et eius cōnsanguineōs centum vīgintī.
+1CH 15:6	Ex Merarēnsibus Asaiam prīncipem et eius cōnsanguineōs ducentōs vīgintī.
+1CH 15:7	Ex Gērsomiīs Iōēlem prīncipem et eius cōnsanguineōs centum trīgintā.
+1CH 15:8	Ex Elisaphaniīs Semeiam prīncipem et eius cōnsanguineōs ducentōs.
+1CH 15:9	Ex Hebrōniīs Eliēlem prīncipem et eius cōnsanguineōs octōgintā.
+1CH 15:10	Ex Oziēlīnīs Amminadabum prīncipem et eius cōnsanguineōs centum duodecim.
+1CH 15:11	Deinde convocātīs Sadōcō et Abiathare pontificibus, et Lēvītīs Ūriēle, Asaiā, Iōēle, Semeiā, Eliēle et Amminadabō, eīs ita praecēpit:
+1CH 15:12	“Vōs, quī Lēvīticārum familiārum prīncipēs estis, lūstrāminī ūnā cum cōnsanguineīs vestrīs, ut Iovae Deī Isrāēlītārum arcam in locum eī ā mē praeparātum ferātis.
+1CH 15:13	Nam anteā dēfectū vestrum Iova in nōs strāgem ēdidit, quod eum rīte nōn sumus percontātī.”
+1CH 15:14	Igitur lūstrātī sunt pontificēs et Lēvītae ad arcam Iovae Deī Isrāēlītārum portandam.
+1CH 15:15	Eamque pālīs impositam umerīs tulērunt Lēvītae, quemadmodum Mōsēs ex Deī mandātō praecēperat.
+1CH 15:16	Et Dāvīd Lēvītārum prīncipibus mandāvit ut cognātōs suōs cantōrēs mūsicīs praeficerent īnstrūmentīs, nablīs, citharīs et cymbalīs, quī concentum ēdentēs laetitiam agerent.
+1CH 15:17	Itaque statuērunt Lēvītae Hemanem Iōēlis fīlium, et ex eius cōnsanguineīs Asaphum Barachiae, et ex Merarēnsibus eōrum cōnsanguineīs Ethanem Cusaiae fīlium,
+1CH 15:18	et cum eīs cognātōs eōrum secundī ōrdinis: Zacharīam Iaaziēlis fīlium, Semiramōthum, Iehiēlem, Ōnnim, Eliabum, Banaiam, Maaseiam, Mathathiam, Eliphaleum, Macneiam, Obededomum et Ieiēlem iānitōrēs.
+1CH 15:19	Cēterum cantōrēs Heman, Asaphus et Ethan cymbalīs praeerant aereīs ad personandum.
+1CH 15:20	Zacharīās autem et Oziēl et Semiramōthus et Iehiēl et Ōnnis et Eliabus et Maaseiās et Banaiās nablīs sonābant et puellīs praeerant.
+1CH 15:21	At Mathathiās, Eliphaleus, Macneiās, Obededomus, Ieiēl et Azaziās octāvae praeerant ad praecinendum.
+1CH 15:22	Chōneniās autem Lēvītārum prīnceps ōrāculīs praeerat et moderābātur, utpote perītus.
+1CH 15:23	Barachiās et Elcana erant arcae iānitōrēs.
+1CH 15:24	Secheniās, Iōsaphatus, Nathanaēl, Amasaeus, Zacharīās, Banaiās et Eliezer, sacerdōtēs, tubīs clangēbant ante arcam dīvīnam. Obededomus et Iehiās erant arcae iānitōrēs.
+1CH 15:25	Igitur Dāvīde et Isrāēlītīs senātōribus cōpiārumque ducibus profectīs ad arcam foederis Iovae ex aedibus Obededomī cum laetitiā auferendam,
+1CH 15:26	cum Lēvītae arcam ferentēs dīvīnitus adiuvārentur, immolātī sunt septem taurī totidemque arietēs.
+1CH 15:27	Dāvīd autem amictus erat praetextā byssinā, necnōn omnēs Lēvītae arcam gestantēs et cantōrēs et ūnā cum cantōribus Chōneniās ōrāculōrum praefectus; sed ipse Dāvīd īnsuper indūtus erat ephodō līneō,
+1CH 15:28	omnibus Isrāēlītīs arcam foederis Iovae cum clangōre et buccinae, tubārum cymbalōrumque sonitū agentibus, et nablīs citharīsque resonantibus.
+1CH 15:29	Postquam arca in urbem Dāvīdis pervēnit, Michol Saulī fīlia rēgem Dāvīdem per fenestram cōnspicāta tripudiantem atque lūdentem, eum animō dēspicāta est.
+1CH 16:1	Intrōductā arcā dīvīnā et in tabernāculō, quod eī Dāvīd tetenderat, collocātā, facta sunt Deō solida sacrificia et prō salūte.
+1CH 16:2	Postquam solidum sacrificium et prō salūte perēgit Dāvīd, populō per Iovae nōmen bene precātus,
+1CH 16:3	partītus est in omnēs Isrāēlītās, tum in virōs tum in fēminās, virītim singulōs pānēs offāsque et vīnī lagēnās.
+1CH 16:4	Deinde ex Lēvītīs ante arcam Iovae administrōs cōnstituit, quī Iovam Isrāēlītārum Deum praedicārent, celebrārent atque collaudārent.
+1CH 16:5	Quōrum Asaphus prīnceps esset, Zacharīās secundus ab eō. Ieiēl autem et Semiramōthus et Iehiēl et Mathathiās et Eliabus et Banaiās et Obededomus et Ieiēl īnstrūmentīs ūterentur, nablīs et citharīs, Asaphō cymbala pulsante.
+1CH 16:6	Banaiās autem et Iaziēl sacerdōtēs tubīs perpetuō ante arcam foederis dīvīnī.
+1CH 16:7	Eō prīmum diē statuit Dāvīd ut Iova per Asaphum et eius cōnsanguineōs celebrārētur.
+1CH 16:8	Concelebrāte Iovam, huius nōmen invocāte, huius nātūram per populōs dēclārāte.
+1CH 16:9	Hunc canite, hunc cantāte, huius tot mīra facinora meditāminī.
+1CH 16:10	In huius sacrō nōmine vōs iactāte; laetētur animus eōrum quī Iovae student.
+1CH 16:11	Quaerite Iovam eiusque potentiam; huius vultum semper expetite.
+1CH 16:12	Huius mīra facinora, huius prōdigia, ab eōque lātās sententiās recolite.
+1CH 16:13	Ō Isrāēlis stirps, eius cultōris, ō Iacōbō prōgnātī, eius ēlēctī,
+1CH 16:14	is Iova Deus noster est, cuius iūrisdictiō tōtō patet orbe terrārum.
+1CH 16:15	Recordāminī semper foederis (reī ab eō in mīlle aetātēs dēcrētae)
+1CH 16:16	quod eī cum Ābrahamō, et iūrisiūrandī quod cum Isaacō intercēdit,
+1CH 16:17	quod quidem Iacōbō, quod Isrāēlī dēcrētō sānxit et foedere sempiternō,
+1CH 16:18	sēsē eīs datūrum esse Chananaeam, hērēditātis eōrum sortem, prōmittēns.
+1CH 16:19	Igitur cum et numerō paucī atque exiguī et in illā peregrīnī fuerint
+1CH 16:20	et ex aliā gente in aliam et ex aliō rēgnō in aliam īverint nātiōnem,
+1CH 16:21	tamen tantum āfuit eōs ut ā quōquam iniūriā afficī permīserit, ut etiam eōrum causā rēgēs castīgāverit:
+1CH 16:22	“Nē tangite ūnctōs meōs; nē vātibus meīs nocēte.”
+1CH 16:23	Canite Iovam, tōtus orbis, huius victōriam ēnūntiāte indiēs.
+1CH 16:24	Huius glōriam per gentēs, huius mīra facinora per omnēs nārrāte nātiōnēs.
+1CH 16:25	Etenim perquam magnus et laudābilis est Iova et omnium deōrum maximē terribilis.
+1CH 16:26	Cum enim omnēs diī cēterārum nātiōnum deastrī sint, Iova caelum fēcit,
+1CH 16:27	auctōritāte et decore praeditus, cum potentiā et cum maiestāte versāns.
+1CH 16:28	Tribuite Iovae, ō nātiōnum genera, tribuite Iovae glōriam atque potentiam.
+1CH 16:29	Tribuite Iovae dignam eius nōmine glōriam; afferte fertum et in eius venīte cōnspectum; adōrāte Iovam decenter atque sānctē.
+1CH 16:30	Hunc tōtus orbis terrārum, atque adeō tōtus mundus, immōbilis cōnstāns, pertimēscat.
+1CH 16:31	Laetētur caelum, exsultet terra, perque gentēs praedicētur rēgnāre Iovam.
+1CH 16:32	Intonet mare et quidquid eō continētur; gestiant agrī et quaecumque sunt in eīs.
+1CH 16:33	Tum silvārum ovent arborēs in adventum Iovae, ad iūdicandum orbem terrārum venientis.
+1CH 16:34	Concelebrāte Iovam, quī bonus est, cuiusque perennis est clēmentia, atque ita dīcite:
+1CH 16:35	“Servā nōs, Deus salūtis nostrae; collige nōs et ā cēterīs tuēre gentibus, ut tuum sacrum nōmen celebrēmus, ut nōs in tuā laude ostentēmus.”
+1CH 16:36	Laudētur Iova Deus Isrāēlītārum ab omnī aeternitāte in omnem aeternitātem.
+1CH 16:37	Tum ūniversus populus respondit: “Āmēn,” Iovamque laudāvit.
+1CH 16:38	Igitur statuit ibi Dāvīd apud arcam foederis Iovae Asaphum eiusque cognātōs, quī semper apud arcam cottīdiānā ministrārent operā, Obededomō eiusque cōnsanguineīs sexāgintā octō (erat autem Obededomus Ieduthūnis fīlius) et Hōsā iānitōribus.
+1CH 16:39	Sadōcum autem pontificem eiusque cognātōs sacerdōtēs apud Iovae tabernāculum in sacellō Gabaōnēnsī,
+1CH 16:40	quī semper Iovae solida sacrificia facerent ad āram victimāriam, māne et vespere, omniaque scrīpta in lēge, quam Iova tulit Isrāēlītīs,
+1CH 16:41	et cum eīs Hemanem et Ieduthūnem reliquōsque dēlēctōs, quī sunt suīs nōminibus appellātī, ad celebrandum Iovam, cuius perennis est clēmentia.
+1CH 16:42	In quibus Heman et Ieduthūn tubīs sonārent et cymbalīs et dīvīnī carminis īnstrūmentīs, Ieduthūnis fīliīs iānitōrēs agentibus.
+1CH 16:43	Igitur omnī populō domum dīgressō, Dāvīd ad domum suam faustīs ōminibus prōsequendam sē convertit.
+1CH 17:1	Postquam Dāvīd domī suae cōnsēdit, Nathanī vātī ostendit nōn convenīre ut, Dāvīde cedrinam incolente domum, arca foederis Iovae manēret sub linteīs.
+1CH 17:2	Cui Nathan respondit ut faceret quidquid eī esset in animō; nam eī adesse Deum.
+1CH 17:3	Sed eā nocte Deus cum Nathane locūtus est in hunc modum: “Ī renūntiātum haec meō Dāvīdī:
+1CH 17:4	‘Sīc dīcit Iova: “Nōn tū mihi domum ad habitandum cōnstruēs,
+1CH 17:5	quī, ex quō Isrāēlītās ēdūxī, domum adhūc nōn habitāvī, sed in tentōriō atque tabernāculō subinde migrāvī.
+1CH 17:6	Quamdiū inter tot Isrāēlītās versātus sum, ecquod tandem ūllī praesidum Isrāēlītārum, cui meōs Isrāēlītās gubernandōs commīserim, verbum fēcī dē cōnstruendā mihi domō cedrinā?”
+1CH 17:7	“‘Quamobrem sīc dīcit armipotēns Iova,’ inquiēs, meum Dāvīdem alloquēns, ‘“Ego tē ā caulā, ab agendō pecore, assūmptum, meōrum Isrāēlītārum imperātōrem fēcī.
+1CH 17:8	Tibique omnibus in rēbus gerendīs adfuī, et excīsīs tuā causā omnibus tuīs hostibus, tuum nōmen eōrum nōminī adaequāvī quī sunt in orbe terrārum maximī.
+1CH 17:9	Meīsque Isrāēlītīs locum assignāvī, ubi ā mē quasi cōnsitī permaneant neque amplius perturbentur neque deinceps ab improbīs dīvexentur, sīcutī cum ōlim tum ex quō eīs gubernātōrēs praefēcī.
+1CH 17:10	“‘“Igitur, subāctīs omnibus tuīs hostibus, hoc tibi nūntiō: mē Iovam tibi esse domum īnstrūctūrum.
+1CH 17:11	Ac cum plēnā aetāte ad maiōrēs tuōs concesseris, excitābō tuam post tē prōgeniem, eum quī ex tuīs erit fīliīs, cuius rēgnum stabiliam.
+1CH 17:12	Is mihi domum cōnstruet, eiusque solium in perpetuum cōnfirmābō.
+1CH 17:13	Huic ego pater, hic mihi fīlius erit; neque eum meā prīvābō clēmentiā, ut tuum antecessōrem prīvāvī,
+1CH 17:14	sed eum meā in domō atque rēgnō stabiliam in perpetuum, eiusque solium firmum manēbit in sempiternum.”’”
+1CH 17:15	Haec omnia verba omneque ōrāculum postquam ad eum modum Dāvīdī Nathan exposuit,
+1CH 17:16	Dāvīd rēx Iovam adiit et cōram eō stāns sīc est locūtus: “Quis ego sum, ō Iova Deus, aut quae mea stirps est, ut mē hūc usque addūxisse parum tibi vīsum fuerit, Deus,
+1CH 17:17	nisi etiam meae stirpī prōspicerēs in longinquum mihique hūmānō mōre magnificē prōvidērēs, ō Iova Deus?
+1CH 17:18	“Ecquā tandem maiōre ā tē afficī glōriā tuus Dāvīd possit,
+1CH 17:19	quī mē tuum agnōverīs, Iova, meāque causā et quia sīc tibi placitum est fēcerīs ut haec tot et tanta repraesentārēs?
+1CH 17:20	“Ō Iova, nōn sōlum tibi pār nūllus est, sed nē est quidem deus ūllus praeter tē, quantum ipsī nostrīs auribus audīvimus.
+1CH 17:21	Nam quae omnīnō gēns est in orbe terrae cum tuīs Isrāēlītīs cōnferenda, quam sibi Deus redēmptum īverit suamque fēcerit, quō tibi magnum et terribile nōmen comparārēs,
+1CH 17:22	dum tuōrum causā, ā tē ex Aegyptō redēmptōrum, gentēs exigis eōsque tuōs Isrāēlītās in sempiternum facis et eīs tē, Iova, Deum praebēs?
+1CH 17:23	“Quamobrem, Iova, quod tū mihi tuō meaeque stirpī pollicitus es, id sanciātur in perpetuum, et prōmissa facitō.
+1CH 17:24	Ita firmum magnumque tuum erit nōmen in sempiternum, et armipotēns Iova Deus Isrāēlītārum iterum atque iterum praedicābitur, et domus tuī Dāvīdis per tē stabilis erit.
+1CH 17:25	“Nam tū mihi, mī Deus, in aurem indicāstī tē mihi domum esse īnstrūctūrum; quae causa fuit ut ego tē precārī sim ausus.
+1CH 17:26	Et nunc, Iova, tū Deus es. Prōmīsistī autem hoc mihi beneficium.
+1CH 17:27	Quārē age iam, fēlīcitā meam stirpem, ut ea per tē perpetuō dūret; nam tē, Iova, fēlīcitante, fēlīx erit in sempiternum.”
+1CH 18:1	Posteā vīcit Dāvīd Palaestīnōs, eīsque subāctīs Getham eiusque colōniās ēripuit.
+1CH 18:2	Vīcit et Mōabītās et in potestātem suam redāctōs vectīgālēs habuit.
+1CH 18:3	Vīcit etiam Adarezerum Sōphēnae rēgem apud Hēmatham, tum cum profectus est ad porrigendum imperium suum ad fluvium Euphrātem,
+1CH 18:4	et eī mīlle currūs ēripuit, et septem equitum, et vīgintī peditum mīlia; corrūpitque currūs omnēs praeter centum, quōs reliquōs fēcit.
+1CH 18:5	Praetereā ex Syrīs Damascēnīs, quī ad auxiliandum Adarezerō Sōphēnae rēgī vēnerant, occīdit hominum vīgintī duo mīlia.
+1CH 18:6	Redāctamque sub imperium suum Syriam Damascēnōrum vectīgālem habuit, Iovā ūsus dēfēnsōre in omnibus suīs expedītiōnibus.
+1CH 18:7	Cēpit et pharetrās aureās Adarezeriānōrum, quās Hierosolymam intulit.
+1CH 18:8	Tum ex Tebathā et Chune, oppidīs Adarezerī, ingentem vim aeris abstulit, ex quō Solomō fēcit lacum aereum columnāsque et vāsa aerea.
+1CH 18:9	Quod postquam intellēxit Thous Hēmathae rēx, Adarezerī Sōphēnae rēgis vīrēs omnēs frāctās esse ā Dāvīde,
+1CH 18:10	mīsit Adoramum fīlium suum ad Dāvīdem rēgem, quī eum salūtāret et eī dē dēbellātō victōque Adarezerō (nam Thoō bella cum Adarezerō intercesserant) grātulārētur.
+1CH 18:11	Mīsit et omnis generis vāsa aurea, argentea atque aerea. Quae etiam Iovae cōnsecrāvit rēx Dāvīd ūnā cum argentō atque aurō quod ex tot gentibus abstulerat, vidēlicet Idūmaeīs, Mōabītīs, Ammōnītīs, Palaestīnīs et Amalēchītīs.
+1CH 18:12	Nam Idūmaeōs vīcerat Abisaeus Sarūiae fīlius in valle salis, caesīs eōrum octōdecim mīlibus;
+1CH 18:13	et Idūmaeae praesidia imposuerat, tōtā Idūmaeā in potestātem redāctā Dāvīdis, Iovā Dāvīdem in omnibus expedītiōnibus cōnservante.
+1CH 18:14	Rēgnāvit autem Dāvīd in omnēs Isrāēlītās, iūre et aequitāte ergā suōs omnēs ūtēns.
+1CH 18:15	Exercitūs duce ūsus est Iōabō Sarūiae fīliō. Ā commentāriīs Iōsaphatō Achiludī fīliō.
+1CH 18:16	Pontificibus Sadōcō Achitōbī et Abimelechō Abiatharis fīliō. Scrībā Sūsā.
+1CH 18:17	Cerethaeōrum Phelethaeōrumque praefectō Banaiā Iōiadae fīliō. Suōrum autem fīliōrum operā imprīmīs ūtēbātur.
+1CH 19:1	Posteā Ammōnītārum rēge Nahā mortuō, cum eī fīlius eius Hanōn in rēgnō successisset,
+1CH 19:2	Dāvīd, ut Hanōnī Nahae fīliō beneficia rependeret quibus ab illīus patre fuerat affectus, mīsit ad eum lēgātōs, quī eum dē patre cōnsōlārentur.
+1CH 19:3	Sed postquam Dāvīdicī in Ammōnītārum fīnēs ad Hanōnem eius cōnsōlandī causā pervēnērunt, persuāsēre prīncipēs Ammōnītārum Hanōnī Dāvīdem nōn ipsīus patris apud eum honōrandī causā cōnsōlātōrēs eī mīsisse, sed eōs ad explōrandam, speculandam et ēvertendam terram vēnisse.
+1CH 19:4	Itaque comprehendit Hanōn Dāvīdicōs eōsque totondit et, abscissīs eōrum usque ad natēs mediīs vestibus, eōs dīmīsit.
+1CH 19:5	Quibus discēdentibus, postquam dē eīs rēgī Dāvīdī nūntiātum est, mīsit illīs obviam (eōs enim magnopere pudēbat) iussitque ut Hierichūnte manērent, dōnec renātā barbā redīrent.
+1CH 19:6	Tum Ammōnītae videntēs sē īnfēnsum habēre Dāvīdem, mīsērunt, cum ipsī tum Hanōn, mīlle argentī talenta ad condūcendum ex Mesopotamiā et ex Syriā Maacham, et ex Sōphēnē currūs et equitēs.
+1CH 19:7	Conductīsque trīgintā duōbus curruum mīlibus et rēge Maachā cum eius cōpiīs, profectī castra posuērunt ante Mēdabam.
+1CH 19:8	Hoc ubi audīvit Dāvīd, Ammōnītās ex suīs collēctōs urbibus ad bellandum adesse, mīsit Iōabum cum omnī fortissimōrum exercitū.
+1CH 19:9	Iōabus, cum prōgressī Ammōnītae aciem ante portam urbis, rēgēs autem, quī advēnerant, seorsum in agrō īnstrūxissent,
+1CH 19:10	vidēns pugnam sibi et ā fronte et ā tergō imminēre, dēlēgit ex omnī Isrāēlītārum rōbore quōs Syrīs oppōneret;
+1CH 19:11	reliquōs Abisaeō frātrī suō, quī contrā Ammōnītās īnstruerentur, commīsit, ita dīcēns:
+1CH 19:12	“Sī mē Syrī urgēbunt, tū mihi ferēs auxilium; sīn tē Ammōnītae prement, ego tibi subveniam.
+1CH 19:13	Praestā tē fortem, et prō nostrīs populāribus prōque Deī nostrī urbibus pugnēmus fortiter, et Iova, quod eī vīsum fuerit, faciet.”
+1CH 19:14	Hīs dictīs Iōabus cum suīs mīlitibus proeliō cum Syrīs congreditur eōsque in fugam vertit.
+1CH 19:15	Itaque videntēs Ammōnītae Syrōs fugere, versī sunt et ipsī in fugam ab illīus frātre Abisaeō urbemque repetiērunt, et Iōabus Hierosolymam vēnit.
+1CH 19:16	Tum Syrī videntēs sē ab Isrāēlītīs esse superātōs, missīs lēgātīs Syrōs excīvērunt quī trāns flūmen incolēbant, quibus praeerat Sōphacus dux exercitūs Adarezeriānī.
+1CH 19:17	Quod ubi Dāvīdī nūntiātum est, coāctīs omnibus Isrāēlītīs, trāiectō Iordāne illōs aggressus, cōpiās contrā eōs īnstrūxit; et aciē ōrdinātā commissōque proeliō terga Syrī vertērunt Isrāēlītīs.
+1CH 19:18	Interfēcitque Dāvīd ex Syrīs quadrīgāriōrum septem mīlia, peditum quadrāgintā mīlia; Sōphacumque imperātōrem occīdit.
+1CH 19:19	Tum videntēs Adarezeriānī sē Isrāēlītīs īnferiōrēs, pācem fēcēre cum Dāvīde eīque serviērunt; nec voluēre Syrī deinceps Ammōnītīs auxilium ferre.
+1CH 20:1	Deinde ineunte vēre, quō tempore solent expedītiōnēs ā rēgibus fierī, Iōabus ēductō exercitū Ammōnītārum fīnēs dēpopulātus, Rabbam obsidēre aggressus est, Dāvīde Hierosolymīs habitante, captamque ēvertit.
+1CH 20:2	Et Dāvīd rēgis illōrum corōnam (quam gemmīs ōrnātam aurī talentum pendere reperit) illīus dētractam capitī suō imposuit urbisque plūrimam praedam extulit.
+1CH 20:3	Oppidānōs autem omnēs ēdūxit et serrīs trībulīsque ferreīs et secūribus excruciāvit; idemque omnibus Ammōnītārum oppidīs fēcit. Atque ita cum omnibus cōpiīs Hierosolymam revertit.
+1CH 20:4	Posteā exstitit proelium apud Gazer cum Palaestīnīs, cum quidem interfēcit Sobocheus Husathēnsis Saphaim gigantibus prōgnātum, atque ita subāctī sunt illī.
+1CH 20:5	Item aliud fuit cum Palaestīnīs proelium, in quō perēmit Elehanan Iairis fīlius Bethlehemīta Goliathī frātrem Gethaeum, cuius hastae lignum aequābat magnitūdine iugum textōrium.
+1CH 20:6	Item alia commissa pugna est apud Getham, ubi quīdam magnā statūrā fuit, sēnōs, id est vīgintī quattuor, habēns digitōs, et ipse dē stirpe gigantēā.
+1CH 20:7	Quem Isrāēlītīs convīciantem occīdit Iōnathan Samaae frātris Dāvīdis fīlius.
+1CH 20:8	Quattuor hī Gethae gigantibus prōgnātī ā Dāvīde Dāvīdicīsque dēiectī sunt.
+1CH 21:1	Sed Isrāēlītīs īnfestus Satan Dāvīdem impulit ad numerandōs Isrāēlītās.
+1CH 21:2	Itaque Dāvīd Iōabō et populī prīmāriīs ita dīxit: “Īte, numerāte Isrāēlītās ā Bērsabā ad Danem usque et mihi numerum referte, ut sciam quot sint.”
+1CH 21:3	Cui Iōabus: “Iovam precor,” inquit, “ut suōs centuplicet. Quī quidem cum sint omnēs in tuā, domine rēx, potestāte, cūr tandem istud quaerendō Isrāēlītīs noxiam importēs?”
+1CH 21:4	Sed victus rēgis imperiō Iōabus profectus est et, peragrātīs omnibus Isrāēlītārum fīnibus, Hierosolymam reversus Dāvīdī numerum recēnsītōrum hominum retulit.
+1CH 21:5	Fuērunt autem in ūniversum Isrāēlītae ūndeciēs centēna mīlia quī arma ferre possent; Iūdaeōrum quadringenta septuāgintā mīlia quī arma ferre possent.
+1CH 21:6	Lēvītīs et Beniamītīs inter eōs nōn recēnsītīs, quod Iōabus ā mandātō rēgis abhorrēbat.
+1CH 21:7	Eā rē offēnsus Deus Isrāēlītīs clādem intulit.
+1CH 21:8	Estque Deō cōnfessus Dāvīd sē eā rē faciendā peccāsse graviter, et sibi tam imprūdenter commissam culpam ignōscī postulāvit.
+1CH 21:9	At Iova Gadō Dāvīdis fātidicō mandāvit ut Dāvīdem adīret eīque trēs ā Iovā prōpōneret optiōnēs, quārum ūnam ēligeret quam sibi ab illō fierī vellet.
+1CH 21:10	Ergō Dāvīdem aggressus Gadus eī dīxit ita:
+1CH 21:11	“Sīc dīcit Iova: ‘Ēlige num mālīs trienniī famem, an trēs mēnsēs ab adversāriīs tuīs superārī et hostīlī ēnse comprehendī, an ut trīduum terra ēnse Iovae et pestilentiā īnfestētur et omnēs Isrāēlītārum fīnēs ā Iovae angelō vāstentur.’
+1CH 21:12	Quārē vidē quam rem eī referam quī mē mīsit.”
+1CH 21:13	Et Dāvīd: “Magnā premor angustiā,” inquit Gadum alloquēns. “Mālō cadere in Iovae manum, quī singulārī est praeditus misericordiā, quam in manum hominum incidere.”
+1CH 21:14	Tum Iova peste affēcit Isrāēlītās, cecidēruntque ex eīs septuāgintā hominum mīlia; mīsitque Deus angelum Hierosolymam ad eam dēpopulandam.
+1CH 21:15	Deinde eum contemplātus Iova grassantem revocāvit supplicium et “Hāctenus,” inquit, vāstātōrem angelum alloquēns, “iam cohibē manum tuam.” Ita Iovae angelus cōnstitit apud āream Ornanis Iebūsaeī.
+1CH 21:16	Quem angelum cōnspicātus Dāvīd stantem inter terram et caelum strictumque et in Hierosolymam porrēctum gladium manū tenentem, abiēcit sē prōnum, tum ipse tum senātōrēs, centōnibus indūtī, et Deum sīc allocūtus est:
+1CH 21:17	“Nōnne ego populum iussī numerārī,” inquit, “nōnne ego is sum quī peccāvī et scelus commīsī? Hae quidem ovēs quid commīsērunt? Ō Iova mī Deus, impete mē tuā manū meamque stirpem patriam, nēve tuus afficiātur clāde populus.”
+1CH 21:18	Tum Iovae nūntius Gadō mandāvit ut Dāvīdī praeciperet ut āram Iovae cōnstrūctum īret in āreā Ornanis Iebūsaeī.
+1CH 21:19	Et Dāvīd, quemadmodum Iovae nōmine praeceptum erat ā Gadō, profectus est.
+1CH 21:20	Tum respiciēns Ornan, quī tum trīticum trītūrābat, angelum animadvertit;
+1CH 21:21	et quattuor eius fīliīs, quī apud eum aderant, sēsē abdentibus, cōnspicātus ad sē venientem Dāvīdem, eī, ex āreā ēgressus, summissō ad terram vultū honōrem praebuit.
+1CH 21:22	Et Dāvīd Ornanī dīxit: “Addīce mihi istīus āreae locum, in quō Iovae āram cōnstruam, et addīce plēnō pretiō, ut populī strāgēs coerceātur.”
+1CH 21:23	Cui Ornan: “Cape,” inquit, “et ūtere, domine rēx, tuō arbitrātū. Ēn tibi dō et bovēs ad victimās et trībulās ad ligna et trīticum ad fertum; omnia dō.”
+1CH 21:24	At rēx Dāvīd: “Immō iūstō pretiō emam,” inquit Ornanī. “Neque enim Iovae tua offeram aut solidum sacrificium grātīs faciam.”
+1CH 21:25	Ita solvit Ornanī Dāvīd prō eō locō siclōs aurī pondere sescentōs.
+1CH 21:26	Ibique exstrūctā Iovae ārā, solidum sacrificium et prō salūte fēcit Iovamque invocāvit; et Iova eum, igne dē caelō in āram victimāriam dēmissō, exaudīvit angelōque iussit ut gladium referret in vāgīnam.
+1CH 21:27	Tum Dāvīd vidēns sē ā Iovā in Ornanis Iebūsaeī āreā exaudītum esse, sacrificāvit ibi.
+1CH 21:28	Nam cum Iovae tabernāculum, quod Mōsēs in dēsertīs fēcerat, et āra victimāria esset eō tempore in sacellō Gabaōne,
+1CH 21:29	nōn potuit Dāvīd eō in Deī cōnspectum ad eius scīscitandum ōrāculum venīre, quippe angelī Iovae gladiō territus.
+1CH 22:1	Igitur Dāvīd, statuēns id esse Iovae Deī templum eamque Isrāēlītārum āram victimāriam,
+1CH 22:2	iussīs peregrīnīs quī erant in Isrāēlītārum fīnibus congregārī, cōnstituit lapicīdās, quī quadrātōs lapidēs ad dīvīnī templī cōnstrūctiōnem caederent.
+1CH 22:3	Tum magnam ferrī cōpiam ad clāvōs portārum ōstiīs adhibendōs et ad commissūrās comparāvit aerisque pondus immēnsum
+1CH 22:4	et cedrinam māteriam innumerābilem, quippe Sīdōniīs et Tyriīs eī magnam eius cōpiam advehentibus.
+1CH 22:5	Statuerat enim Dāvīd (quoniam eius fīlius Solomō puer tenellus esset et Iovae fānum esset cōnstruendum, quod magnitūdine, quod excellentiā, quod fāmā, quod magnificentiā omnibus in terrīs celebrārētur) apparātum sibi esse faciendum, eōque multa ante suum interitum praeparāvit.
+1CH 22:6	Deinde ēvocātō fīliō suō Solomōnī praecēpit ut Iovae Isrāēlītārum Deō templum cōnstrueret, et cum eō sīc locūtus est:
+1CH 22:7	“Fīlī, cum habērem in animō nōminī Iovae Deī meī templum cōnstruere,
+1CH 22:8	Iova mēcum locūtus est in hanc sententiam: ‘Sanguinis multum fūdistī et ingentia bella gessistī; nōn tū meō nōminī templum cōnstruēs, quī tantum sanguinis humī apud mē fūderīs.
+1CH 22:9	Sed tibi nāscētur fīlius, quī vir erit quiētus, cuique ego ab omnibus undique hostibus quiētem praestābō;
+1CH 22:10	nam et Solomō nōminābitur et pācem atque ōtium praebēbō Isrāēlītīs eius aevō.
+1CH 22:11	Hic nōminī meō templum cōnstruet, hic mihi fīlius, ego eī pater erō, eiusque in Isrāēlītās rēgnī solium firmābō in sempiternum.’
+1CH 22:12	“Nunc, mī fīlī (quod tibi secundus bene vertat Iova), cōnstruitō Iovae Deō tuō templum, ut ipse tibi mandat.
+1CH 22:13	Dabit autem tibi Iova sollertiam atque prūdentiam, tibique ad Isrāēlītās praecepta et dē cōnservandā Iovae Deī tuī lēge dabit.
+1CH 22:14	Atque tum dēmum prosperē agēs, sī dēcrēta et iūra, quae Iova Mōsī ad Isrāēlītās praecēpit, cūrābis exsequenda.
+1CH 22:15	Estō fortis atque cōnstāns intrepidusque et impavidus.
+1CH 22:16	“Equidem prō meā tenuitāte praeparāvī ad Iovae templum aurī centum mīlia talentōrum, argentī deciēs centēna mīlia, aeris autem et ferrī immēnsam vim; necnōn ligna saxaque parāvī, ad quae tū addēs alia.
+1CH 22:17	Iam vērō artificēs habēs magnā cōpiā, lautumōs fabrōsque lapidāriōs et lignāriōs, et tam multōs omnium perītōs artium, aurumque et argentum et aes et ferrum innumerābile. Age sānē, aggredere opus, adiuvante Iovā.”
+1CH 22:18	Tum autem praecēpit Dāvīd omnibus prīncipibus Isrāēlītīs ut Solomōnem fīlium suum adiuvārent. “Adest quidem vōbīs Iova Deus vester,” inquit, “et vōbīs ōtium fēcit undique; addīxit enim mihi incolās, estque terra Iovae et eius populō subācta.
+1CH 22:19	Quāpropter mentēs animōsque vestrōs ad Iovae Deī vestrī studium applicāte, et Iovae Deī sānctuārium cōnstruere aggrediminī ad īnferendam foederis Iovae arcam et sacra Deī vāsa in aedem Iovae nōminī cōnstruendam.”
+1CH 23:1	Igitur Dāvīd, iam senex et mātūrus aevī, Solomōnem fīlium suum Isrāēlītārum rēgem cōnstituit
+1CH 23:2	et omnēs Isrāēlītārum prīncipēs et sacerdōtēs Lēvītāsque congregāvit.
+1CH 23:3	Numerandōsque cūrāvit Lēvītās quī trīcēsimum annum excēderent, quōrum virītim recēnsītōrum numerus fuit virōrum trīgintā octō mīlia.
+1CH 23:4	Hōrum fuēre quī templī Iovae opus sollicitārent, vīgintī quattuor mīlia; magistrātūs et iūdicēs sex mīlia;
+1CH 23:5	iānitōrēs quattuor mīlia; quī Iovam laudārent īnstrūmentīs ā Dāvīde factīs ad dīcendās laudēs, quattuor mīlia.
+1CH 23:6	Hōs Dāvīd in classēs distribuit ā Lēvis fīliīs, Gērsōne, Cahathō et Merarī dēnōminātās.
+1CH 23:7	Gērsōnidae fuēre Leedan et Semeis.
+1CH 23:8	Leedanis fīliī prīmus Iehiēl, Zethamus et Iōēl, trēs.
+1CH 23:9	Semeis trēs item: Solōmithus, Haziēl et Haran. Hī fuēre Leedaniārum familiārum prīncipēs.
+1CH 23:10	Semeis fīliī fuēre quattuor: Iahathus, Ziza, Iaus et Baria.
+1CH 23:11	Quōrum Iahathus prīmus, Ziza secundus fuit; Iaus et Baria, quī nōn multōs habuēre fīliōs, prō ūnā cēnsī sunt familiā.
+1CH 23:12	Cahathī fīliī fuēre quattuor: Amramus, Isaar, Hebrōn et Oziēl.
+1CH 23:13	Amramī porrō Aharōn et Mōsēs. Aharōn ūnā cum fīliīs dēstinātus est in perpetuum cōnsecrandō sānctiōrī sānctuāriō, ad Iovae suffiendum atque ministrandum et eius celebrandum nōmen in sempiternum.
+1CH 23:14	Mōsis fīliī, hominis dīvīnī, recēnsītī sunt in tribū Lēvīticā.
+1CH 23:15	Quī fuēre Gērsomus et Eliezer.
+1CH 23:16	Gērsomī Sabuēl prīmus.
+1CH 23:17	Eliezerī Rohobiās prīmus, nec habuit Eliezer aliōs.
+1CH 23:18	Rohobiae fīliī permultī fuērunt.
+1CH 23:19	Isaaris fuit Solōmithus prīmus.
+1CH 23:20	Hebrōnis prīmus Ieriās, secundus Amariās, tertius Iahaziēl, quārtus Iecameamus.
+1CH 23:21	Oziēlis fīliī fuēre prīmus Micha, secundus Iesia.
+1CH 23:22	Meraris fīliī fuēre Moholis et Mūsis. Moholis Eleazarus et Cis.
+1CH 23:23	Eleazarus obiit sine fīliīs; tantum fīliās habuit, quās dūxēre Cis fīliī, eārum cognātī.
+1CH 23:24	Mūsis fīliōs habuit trēs: Moholim, Ederum et Ieremōthum.
+1CH 23:25	Hī fuēre Lēvis fīliī, patriārum auctōrēs familiārum, ad nōminum numerum recēnsītī virītim, quī vīcēsimum excēdentēs annum opus in mūnere templī Iovae facerent.
+1CH 23:26	Statuerat enim Dāvīd (quoniam Iova Isrāēlītārum Deus suum populum quiētum reddidisset isque Hierosolymīs permānsūrus esset perpetuō)
+1CH 23:27	Lēvītīs quidem nōn esse deinceps portandum tabernāculum et eius operātiōnis omne īnstrūmentum.
+1CH 23:28	Nam ultimō iussū Dāvīdis is est numerus īnstitūtus Lēvītārum quī vīgintī annīs essent maiōrēs, quī Aharōnis fīliīs subditī in aede Iovae operārentur, in ātriīs, in cellīs, in omnium pūrificātiōne sacrōrum et in dīvīnī templī mūnere obeundō;
+1CH 23:29	tum ad pānem ōrdinārium, ad similam, ad fertum, ad crustula nōn fermentāta, ad sartāginem, ad patellam, ad omnēs mēnsūrās et dīmēnsiōnēs;
+1CH 23:30	tum ut adessent singulīs mātūtīnīs ad Iovam celebrandum atque laudandum itidemque vespertīnīs;
+1CH 23:31	utque Iovae omnia facerent solida sacrificia in sabbatīs, novilūniīs et sollemnibus, prō īnstitūtō eōrum numerō atque rītū perpetuō apud Iovam;
+1CH 23:32	quīque ōrāculāris tabernāculī et sacrāriī et Aharōnis fīliōrum suōrum cōnsanguineōrum cūram gererent ad operātiōnem templī Iovae.
+1CH 24:1	Aharōnis autem fīliōrum classēs sīc habent. Aharōnis fīliī fuerant Nadabus, Abius, Eleazarus et Ithamarus.
+1CH 24:2	Sed mortuīs Nadabō et Abiū praesente patre, nūllīs superstitibus fīliīs, sacerdōtium cēpērunt Eleazarus et Ithamarus.
+1CH 24:3	Eleazarō Sadōcus, Ithamarō Abimelechus prōgnātī sunt. Quōs Dāvīd in eōrum mūneris vicēs dīvīsit,
+1CH 24:4	et ita dīvīsit, ut, quoniam eīs virītim recēnsendīs plūrēs exstābant Eleazarī posterī quam Ithamarī, statueret ex Eleazariānīs familiārum prīncipēs sēdecim, ex Ithamariānīs octō.
+1CH 24:5	Dīvīsī sunt autem sortibus inter sē quī essent sacrāriī dīvīnārumque rērum prīncipēs, Eleazarō et Ithamarō prōgnātī.
+1CH 24:6	Eōs dēscrīpsit Semeiās Nathanaēlis fīlius, scrība Lēvīticus apud rēgem et apud prīncipēs, et Sadōcus pontifex, et Abimelechus Abiatharis fīlius, et patrēsfamiliās sacerdōtum Lēvītārumque, ita ut Eleazarō bīnae, Ithamarō singulae ascrīberentur familiae.
+1CH 24:7	Obtigit autem prīma sors Iōiaribō, secunda Iedaiae,
+1CH 24:8	tertia Harimō, quārta Seōrimō,
+1CH 24:9	quīnta Melciae, sexta Miiaminī,
+1CH 24:10	septima Hacōzō, octāva Abiae,
+1CH 24:11	nōna Iēsūae, decima Secheniae,
+1CH 24:12	ūndecima Eliasibō, duodecima Iacimō,
+1CH 24:13	decima tertia Hopphae, decima quārta Iesebeabō,
+1CH 24:14	decima quīnta Belgae, decima sexta Emmērō,
+1CH 24:15	decima septima Hēzirō, decima octāva Happisessō,
+1CH 24:16	decima nōna Phethaiae, vīcēsima Hezechēlī,
+1CH 24:17	vīcēsima prīma Iachinī, vīcēsima secunda Gamūlī,
+1CH 24:18	vīcēsima tertia Dalaiae, vīcēsima quārta Maaziae.
+1CH 24:19	Hōc maximē ōrdine dēstinātī sunt mūnerī suō ad ventitandum in Iovae templum, ut eōrum rītus ferēbat, praesidente eōrum patre Aharōne, ut eī praecēperat Iova Deus Isrāēlītārum.
+1CH 24:20	Ex reliquīs Lēvis fīliīs et Amramī fīliīs erat Sūbaēl, ex Sūbaēlis Iehediās.
+1CH 24:21	Rohobiae fīliōrum prīmus Iesiās.
+1CH 24:22	Isaaris Solōmōthus. Solōmōthī Iahathus.
+1CH 24:23	Cuius fīliī fuēre Ieriās prīmus, Amariās secundus, Iahaziēl tertius, Iecameamus quārtus.
+1CH 24:24	Oziēlis fīlius fuit Micha. Michae fīlius Samir.
+1CH 24:25	Frāter autem Iesiās. Iesiae fīlius Zacharīās.
+1CH 24:26	Meraris fīliī Moholis et Mūsis. Iaaziae Beno.
+1CH 24:27	Merarī prōgnātī sunt ex Iaaziā Beno, Sohamus, Zaccūr et Hebris.
+1CH 24:28	Ex Moholī Eleazarus, quī fīliōs nōn habuit.
+1CH 24:29	Cis fīlius fuit Ierameēl.
+1CH 24:30	Mūsis fīliī fuēre Moholis, Eder et Ierimōthus. Hī fuērunt Lēvī prōgnātī, familiārum auctōrēs, quī et ipsī iēcēre sortēs cum suīs cōnsanguineīs Aharōniīs cōram Dāvīde rēge,
+1CH 24:31	cum quidem Sadōcus et Achimelechus, et sacerdōtālium Lēvīticārumque familiārum prīncipēs essent praecipuī patrēs familiārum, cum suīs cognātīs nātū minōribus comparātī.
+1CH 25:1	Sēcrēvit autem Dāvīd, et exercitūs ducēs ad mūnus obeundum, fīliōs Asaphī, Hemanis et Ieduthūnis, vāticinantium in citharīs, nablīs et cymbalīs, quōrum hominum quī suī mūneris opere fungerentur numerus fuit.
+1CH 25:2	Asaphī fīliī fuēre Zaccūr, Iōsēphus, Nathaniās et Asarēla, quī Asaphō sub rēge vāticinantī suberant.
+1CH 25:3	Ieduthūnis fīliī fuēre Godoliās, Seris, Esāiās, Hasabiās et Mathathiās, quī sex patrī suō Ieduthūnī suberant, in citharā vāticinantī, Iovam celebrandō atque laudandō.
+1CH 25:4	Hemanis fīliī fuēre Bocciās, Mathaniās, Oziēl, Sabuēl, Ieremōthus, Ananiās, Hananis, Ēliatha, Giddalthis, Rōmamthiezer, Iosbecassa, Mallothis, Hōthir et Mahaziōthus.
+1CH 25:5	Hī omnīnō fuērunt Hemanis fīliī, fātidicī rēgiī, in dictīs dīvīnīs, ad ēvehendum cornū, quōs quattuordecim fīliōs dedit Deus Hemanī, et fīliās trēs.
+1CH 25:6	Hī omnēs patrī suō subditī canēbant in templō Iovae cymbalīs, nablīs et citharīs ad dīvīnī templī mūnus, praesidentibus rēge et Asaphō et Ieduthūne et Hemane.
+1CH 25:7	Hōrum, inquam, et simul eōrum cognātōrum, Iovānum carmen ēdoctōrum, omnium perītōrum, numerus fuit ducentī octōgintā octō.
+1CH 25:8	Quī iactīs sortibus inter sē prōcūrātiōnem partītī sunt, minōrēs pariter ac maiōrēs, iūnctīs perītīs cum discipulīs.
+1CH 25:9	Prīma sors Asaphānōrum obtigit Iōsēphō. Secunda Godoliae.
+1CH 25:10	Tertia Zaccūrī.
+1CH 25:11	Quārta Isaarī.
+1CH 25:12	Quīnta Nathaniae.
+1CH 25:13	Sexta Bocciae.
+1CH 25:14	Septima Asarēlae.
+1CH 25:15	Octāva Esāiae.
+1CH 25:16	Nōna Mathaniae.
+1CH 25:17	Decima Semeī.
+1CH 25:18	Ūndecima Azarēlī.
+1CH 25:19	Duodecima Hasabiae.
+1CH 25:20	Decima tertia Sūbaēlī.
+1CH 25:21	Decima quārta Mathathiae.
+1CH 25:22	Decima quīnta Ieremōthō.
+1CH 25:23	Decima sexta Ananiae.
+1CH 25:24	Decima septima Iosbecassae.
+1CH 25:25	Duodēvīcēsima Hananī.
+1CH 25:26	Ūndēvīcēsima Mallothī.
+1CH 25:27	Vīcēsima Ēliathae.
+1CH 25:28	Vīcēsima prīma Hōthirī.
+1CH 25:29	Vīcēsima secunda Giddalthī.
+1CH 25:30	Vīcēsima tertia Mahaziōthō.
+1CH 25:31	Vīcēsima quārta Rōmamthiezerō. Quī omnēs, cum suīs quisque fīliīs et cognātīs, erant duodēnī.
+1CH 26:1	Quod ad iānitōrum classēs attinet, ex Corānīs erat Meselemiās Corae fīlius, Asaphō nātus.
+1CH 26:2	Meselemiae fīliī fuēre Zacharīās prīmus, Iediaēl secundus, Sabadiās tertius, Iathniēl quārtus,
+1CH 26:3	Elamus quīntus, Iōhannēs sextus, Eliōēnais septimus.
+1CH 26:4	Obededomō fīliī fuēre Semeiās prīmus, Iōsabadus secundus, Iōa tertius, Sachar quārtus, Nathanaēl quīntus,
+1CH 26:5	Ammiēl sextus, Issachar septimus, Phollethais octāvus; eum enim fēcundāvit Deus.
+1CH 26:6	Eius fīliō Semeiae nātī sunt fīliī, suae patriae familiae dominātōrēs; erant enim virī ēgregiī.
+1CH 26:7	Fuērunt igitur Semeiae fīliī Othnis, Raphaēl, Ōbēd, Elzabadus, cuius cognātī erant virī fortēs, Elius et Samachiās.
+1CH 26:8	Quī omnēs Obededomō prōgnātī eōrumque fīliī et cōnsanguineī, hominēs ēgregiī et ad mūnus obeundum rōbustī, erant sexāgintā duo Obededomānī.
+1CH 26:9	Meselemiās fīliōs et frātrēs habuit, virōs ēgregiōs, octōdecim.
+1CH 26:10	Hōsa Merarī prōgnātus fīliōs habuit Semrim prīmum (quamquam is nōn erat prīmōgenitus, sed eī pater dederat prīncipātum),
+1CH 26:11	Helciam secundum, Tebaliam tertium, Zacharīam quārtum; summa Hōsae tum fīliōrum tum cognātōrum erat trēdecim.
+1CH 26:12	Hīs fortium prīncipibus id in Iovae templō mandātum ministerium est, ut prōcūrātiōnēs cum suīs partītī frātribus, iānitōrum vicēs obīrent.
+1CH 26:13	Igitur iactīs per familiās sortibus, minōrēs pariter ac maiōrēs sortītī sunt portās.
+1CH 26:14	Atque orientālis quidem sors ēvēnit Selemiae; eius autem fīliō Zacharīae prūdentī cōnsiliāriō, iactīs sortibus, obtigit septentriō.
+1CH 26:15	Obededomō merīdiēs; eius autem fīliīs ēvēnit cūria.
+1CH 26:16	Suphimō et Hōsae occidentālia, cum portā ēmissāriī in sēmitā clīvōsā, custōdiīs inter sē comparātīs.
+1CH 26:17	Ad orientem Lēvītae sex, ad septentriōnēs per diem quattuor, ad merīdiem per diem quattuor, ad cūriam autem bīnī.
+1CH 26:18	Ad armārium occidentāle quattuor, ad sēmitam duo, ad armārium.
+1CH 26:19	In hunc modum distribūtī sunt iānitōrēs ex Corānīs et Merarēnsibus.
+1CH 26:20	Ex Lēvītīs Achaiās dīvīnī templī et sacrōrum thēsaurīs praeerat.
+1CH 26:21	Ā Leedane Gērsōnīta nātus est auctor familiae Iehiēlis.
+1CH 26:22	Cuius fīliī Zethamus et Iōēl, eius germānus, thēsaurīs templī Iovae praeerant.
+1CH 26:23	Dē Amramānīs, dē Isaariānīs, dē Hebrōnēnsibus, dē Oziēlīnīs
+1CH 26:24	Sabuēl autem, Gērsomō Mōsis fīliō prōgnātus, erat quaestor aerārius.
+1CH 26:25	Eius frātris Eliezerī fīlius fuit Rohobiās, nepōs Esāiās, pronepōs Iōramus, abnepōs Zechris, atnepōs Solōmithus.
+1CH 26:26	Is Solōmithus eiusque frātrēs praeerant omnibus thēsaurīs sacrōrum, quae cōnsecrāverant Dāvīd rēx, et familiārum prīncipēs, tribūnī et centuriōnēs, et cēterī ducēs exercitūs,
+1CH 26:27	idque ex bellīs et manubiīs, ad īnstaurandum Iovae templum.
+1CH 26:28	Omnia etiam ā Samūēle vāte et Saulō Cis fīliō et Abnēre Nēris et Iōabō Sarūiae fīliō, omnia dēnique cōnsecrāta administrābantur ā Solōmithō et eius frātribus.
+1CH 26:29	Ex Isaariānīs Chōneniās et eius fīliī praeerant Isrāēlītārum operī externō; erantque magistrātūs et iūdicēs.
+1CH 26:30	Ex Hebrōnēnsibus Hasabiās et eius cōnsanguineī, mīlitēs mīlle septingentī, prōcūrātiōnem habēbant Isrāēlītārum Trānsiordānīnōrum, ad occidentem, tum quod ad omne Iovae opus, tum quod ad rēgia mūnia pertinēbat.
+1CH 26:31	Quōrum Hebrōnēnsium stirpis et familiārum prīnceps erat Ieriās Hebrōnēnsis. Quibus Hebrōnēnsibus annō rēgnī Dāvīdis quadrāgēsimō conquīsītīs, inventī sunt in eīs mīlitēs apud Iazēr Galaadītārum,
+1CH 26:32	iīque Ieriae cōnsanguineī, duo mīlia septingentī familiārum prīmāriī, quōs Dāvīd rēx Rūbēnītīs et Gadītīs et dīmidiae Manassēnsium tribuī praefēcit ad omnia vel dīvīna vel rēgia obeunda negōtia.
+1CH 27:1	Ex reliquīs autem Isrāēlītīs certus erat numerus prīmāriōrum familiārum et tribūnōrum et centuriōnum eōrumque magistrātuum, quī rēgī ministrārent in omnibus classium mūneribus, quae per vicēs in singulōs annī mēnsēs circumagēbantur, quārum singulārum classium erant mīlia vīcēna quaterna.
+1CH 27:2	Prīmae classī mēnsis prīmī praeerat Iasobaamus Zabdiēlis fīlius, ā Phare genus dūcēns, omnium exercitūs ducum prīmārius.
+1CH 27:3	Secundī mēnsis classī praeerat Dōdais Ahohīta, duce classis Macelōthō.
+1CH 27:4	Tertiī exercitūs tertiō mēnse prīnceps erat Banaiās Iōiadae fīlius, pontifex,
+1CH 27:5	is quī nōn sōlum illōrum trīgintā fortissimus erat, vērum etiam illīs praeerat, duce classis eius Ammizabadō eius fīliō.
+1CH 27:6	Quārtus mēnse quārtō erat Asaēl Iōabī frāter, vicāriō Zabadiā eius fīliō.
+1CH 27:7	Quīntus mēnse quīntō prīnceps Samahōthus Iazeraēnsis.
+1CH 27:8	Sextus mēnse sextō Ira Accis fīlius, Thecūānus.
+1CH 27:9	Septimus mēnse septimō Helēs Phalōniēnsis, ad Ephraimum genus referēns.
+1CH 27:10	Octāvus mēnse octāvō Sobocheus Husathītha Zarānus.
+1CH 27:11	Nōnus mēnse nōnō Abiezer Anathōthēnsis, Ieminī prōgnātus.
+1CH 27:12	Decimus mēnse decimō Maharais Netōphatīta, Zarānus.
+1CH 27:13	Ūndecimus mēnse ūndecimō Banaiās Pharathōnius, ab Ephraimō ortus.
+1CH 27:14	Duodecimus mēnse duodecimō Heldais Netōphatīta, Othoniēlīnus. Hōrum singulae classēs vīcēna quaterna mīlia continēbant.
+1CH 27:15	Tribuum autem Isrāēlīticārum ducēs erant:
+1CH 27:16	Rūbēnēnsis Eliezer Zichris fīlius, Simeōniae Saphatiās Maachae.
+1CH 27:17	Lēvīticae Hasabiās Camūēlis.
+1CH 27:18	Aharōniōrum Sadōcus.
+1CH 27:19	Iūdaeae Elius, ex Dāvīdis cōnsanguineīs.
+1CH 27:20	Issachariānae Amris Michāēlis fīlius.
+1CH 27:21	Zabūlōniae Iesmaiās Abdiae.
+1CH 27:22	Nephthalēnsis Ieremōthus Azriēlis.
+1CH 27:23	Ephraimītārum Hōsēa Azaziae.
+1CH 27:24	Dīmidiae Manassēnsium tribūs Iōēl Phadaiae.
+1CH 27:25	Alterīus dīmidiae Galaadīticae Iaddō Zacharīae.
+1CH 27:26	Beniaminēnsis Iasiēl Abnēris.
+1CH 27:27	Danēnsis Azarēl Ierohamī.
+1CH 27:28	Hī erant tribuum Isrāēlītārum prīncipēs.
+1CH 27:29	Sed eōrum summam nōn fēcit Dāvīd quī erant vīgintī annīs minōrēs, cum dīxisset Iova sēsē Isrāēlītās ad caelestium stēllārum numerum esse multiplicātūrum. Quōs Iōabus Sarūiae fīlius numerāre quidem coepit, sed nōn pernumerāvit.
+1CH 27:30	Ob eamque rem cum saevītum esset in Isrāēlītās, nōn est numerus relātus in ratiōnēs Annālium rēgis Dāvīdis.
+1CH 27:31	Fiscō rēgis praeerat Asmōthus Adiēlis fīlius; rūsticānō autem oppidōrum et pāgōrum castellōrumque fiscō praepositus erat Iōnathan Oziae fīlius.
+1CH 27:32	Rūsticīs agricultūrae operis praeerat Ezris Chelūbī fīlius.
+1CH 27:33	Vīneīs Semeis Ramathēnsis.
+1CH 27:34	Rem vīnāriam ā cellīs vīnāriīs prōcūrābat Zabdis Siphmius.
+1CH 27:35	Olīvēta et fīcēta campestria Baalhanan Gederiēnsis.
+1CH 27:36	Cellās oleāriās Iōās.
+1CH 27:37	Bovēs in Sarōne pāscentēs Setrais Sarōnius.
+1CH 27:38	Bovēs in vallibus pāscentēs Sōphatus Adlais fīlius.
+1CH 27:39	Camēlōs Ōbil Ismaēlīta. Asinās Iadiās Meronothēnsis.
+1CH 27:40	Ovēs et caprās Iazis Hagarēnus.
+1CH 27:41	Hī omnīnō fuēre praefectī reī Dāvīdis rēgis.
+1CH 27:42	Iōnathan Dāvīdis patruus erat cōnsiliārius, vir prūdēns et litterātus.
+1CH 27:43	Ipse et Iehiēl Hacmonis fīlius erat cum rēgis fīliīs.
+1CH 27:44	Achitophel rēgius cōnsiliārius.
+1CH 27:45	Chūsaeus Arachius erat rēgis familiāris.
+1CH 27:46	Achitophelis vicāriī erant Iōiada Banaiae fīlius et Abiathar.
+1CH 27:47	Rēgiī exercitūs dux erat Iōabus.
+1CH 28:1	Convocāvit autem rēx Dāvīd Hierosolymam omnēs Isrāēlītārum prīncipēs, et tribuum et classium, quī rēgī ministrābant, tribūnōsque et centuriōnēs et omnēs tum suae tum suōrum fīliōrum reī et facultātum prōcūrātōrēs, cum spadōnibus et fortissimīs quibusque atque mīlitibus.
+1CH 28:2	Eōsque, cum in pedēs assurrēxisset, sīc allocūtus est: “Audīte mē, meī cōnsanguineī atque populārēs. Cum mihi esset in animō requiētis aedem cōnstruere arcae foederis Iovae et scamnō pedum Deī nostrī, iamque aedificiī apparātum fēcissem,
+1CH 28:3	negāvit Deus mē suō nōminī aedem esse cōnstrūctūrum, quī vir essem mīlitāris sanguinemque fūdissem.
+1CH 28:4	“Cumque mē Iova Deus Isrāēlītārum ex omnī meā stirpe paternā dēlēgerit, quī rēx essem Isrāēlītārum in perpetuum (nam et ex Iūdaeīs ductōrem ēlēgit, et ex Iūdaeā stirpe meam domum patriam, et porrō ex meī patris fīliīs libuit eī mē omnium rēgem Isrāēlītārum cōnstituere),
+1CH 28:5	ex meīs omnibus fīliīs, quōs mihi multōs Iova largītus est, Solomōnem fīlium meum dēlēgit, quī in Isrāēlīticō Iovānī rēgnī soliō sedeat.
+1CH 28:6	Mihique significāvit hunc Solomōnem fīlium meum ipsīus esse templum et ātria cōnstrūctūrum; sēsē enim eum sibi dēlēgisse fīlium sēque eī futūrum patrem
+1CH 28:7	et eius rēgnum in perpetuum esse cōnfirmātūrum sine dubiō, sī modo is operam dederit ut ipsīus praecepta et iūra exsequātur.
+1CH 28:8	“Quamobrem spectantibus omnibus Isrāēlītīs, quae Iovae cīvitās est, et audiente Deō nostrō, cūrāte ut omnibus Iovae Deī vestrī praeceptīs studeātis, quō tam bonam terram et possideātis ipsī et posterīs vestrīs hērēditāriam relinquātis in perpetuum.
+1CH 28:9	“Et tū, Solomō, fīlī mī, cognōsce tuī patris Deum eīque sincērā mente libentīque animō servītō. Nam omnium mentēs perscrūtātur Iova omniumque cōgitātiōnum cōnāta perspicit. Quem sī quaesīveris, inveniētur tibi; sīn dēserueris, abiciet tē in perpetuum.
+1CH 28:10	Vidē nunc ut, cum tē Iova ad aedem sānctuāriī cōnstruendam dēlēgerit, fortiter tē gerās.”
+1CH 28:11	Dedit autem Dāvīd Solomōnī fīliō suō exemplar porticūs eiusque aediculārum et cellārum et cubiculōrum et interiōrum conclāvium aedisque propitiātōriī.
+1CH 28:12	Tum exemplar omnium quae habēbat in animō, ātriōrum templī Iovae et omnium undique exhedrārum, ad dīvīnī templī et cōnsecrātōrum repositōria,
+1CH 28:13	tum ad sacerdōtum Lēvītārumque classēs et ad omne opus omnemque supellectilem in opere mūneris templī Iovae adhibendam.
+1CH 28:14	Aurī quoque certum pondus dedit ad omnem dīversī ministeriī supellectilem, certumque argentī pondus ad omnia vāsa et ad omne variī operātūs īnstrūmentum.
+1CH 28:15	Itemque certum pondus aurī ad aurea candēlābra, quae suās quaeque lucernās aureās habērent, et argentī ad argentea, eōrumque itidem lucernārum, prout cuiusque candēlābrī mūnus postulāret.
+1CH 28:16	Item certum aurī pondus ad mēnsās ōrdināriās, prout ad quamque mēnsam opus esset, et argentī ad argenteās;
+1CH 28:17	tum ad fuscinās, ad phialās et paterās, aurum pūrum, et ad crātērēs tum aureōs tum argenteōs, certum aurī argentīque pondus, ad cuiusque crātēris ratiōnem.
+1CH 28:18	Praetereā ad āram suffītōriam certum aurī pūrgātī pondus et ad exemplar quadrīgae aureōrum cherūbōrum, quōrum expānsīs ālīs arca foederis Iovae obtegerētur.
+1CH 28:19	Atque hōrum omnium operum exemplar dīxit sē Dāvīd ex ipsīus Iovae manūs dēscrīptiōne didicisse.
+1CH 28:20	“Praestā tē fortem et cōnstantem,” inquit, Solomōnem fīlium alloquēns, “et intrepidum atque impavidum praebē; nam Iova Deus, Deus meus, tibi adest nec tē dēseret aut relinquet, quīn omne mūneris templī Iovae opus absolverīs.
+1CH 28:21	Adfutūrae sunt tibi ad omne templī mūnus classēs sacerdōtum et Lēvītārum, necnōn in omnī opere omnēs eius reī perītī ultrō ad omne mūnus suam tibi praestābunt operam, et prīncipēs omnisque populus tuīs omnibus pārēbunt imperiīs.”
+1CH 29:1	Deinde ad omnem cōntiōnem loquēns rēx Dāvīd inquit: “Solomōnem fīlium meum ūnum ēlēgit Deus, puerum et tenellum, cum tamen magnum sit opus; nōn enim hominis palātium erit, sed Iovae Deī.
+1CH 29:2	“Equidem prō vīribus meīs praeparāvī ad Deī meī templum aurum ad aurea, argentum ad argentea, aes ad aerea, ferrum ad ferrea, ligna ad lignea opera; onychas gemmās et caelātūrae aptās, tum fūcātās et versicolōrēs, dēnique magnam cōpiam omnis generis pretiōsōrum lapidum atque marmoris.
+1CH 29:3	Praetereā (ut sum ergā Deī meī templum bene animātus) habeō aurī argentīque pecūlium, quod ad Deī meī templum dōnō, praeter ea omnia quae ad aedem sacrāriī praeparāvī, tria mīlia talentōrum aurī Ophiriēnsis
+1CH 29:4	et septem mīlia talentōrum argentī perpūrgātī, ad aedium parietēs incrustandōs;
+1CH 29:5	breviter aurum ad aurea et argentum ad argentea et ad omnia ab artificibus facienda opera, tum sī quis erit hodiē quī ultrō Iovae cōnferat.”
+1CH 29:6	Tum prīncipēs familiārum et tribuum Isrāēlīticārum, tribūnīque et centuriōnēs, necnōn rēgiī operis praefectī suā sponte dedērunt ad opus dīvīnī templī,
+1CH 29:7	aurī talentōrum quīnque mīlia, drachmārum decem mīlia, argentī talentōrum decem mīlia, aeris talentōrum octōdecim mīlia, ferrī talentōrum centum mīlia.
+1CH 29:8	Praetereā quibus suppetēbant gemmae, dedērunt ad thēsaurum templī Iovae, in manum Iehiēlis Gērsōnītae.
+1CH 29:9	Quae quidem eōrum voluntāria līberālitās, quī tam sincērā mente Iovae contulissent, magnam cum cēterīs voluptātem attulit, tum Dāvīdī rēgī.
+1CH 29:10	Itaque sīc Iovae grātiās ēgit in oculīs tōtīus cōntiōnis: “Agō tibi grātiās immortālēs, Iova Deus Isrāēlis parentis nostrī.
+1CH 29:11	Tua est, ō Iova, magnitūdō et potentia et maiestās et dignitās et auctōritās, dēnique omnia et caelestia et terrestria tua sunt; tuum est, Iova, rēgnum et suprā omnia excellēns prīncipātus.
+1CH 29:12	Ā tē et dīvitiae proficīscuntur et glōria; tū domināris omnibus; tibi in manū vīrēs sunt et potentia; tibi in manū est et magnum facere et cōnfirmāre quemlibet.
+1CH 29:13	Quārē nōs tē, Deus noster, celebrāmus tuum praeclārum collaudantēs nōmen.
+1CH 29:14	“Enimvērō quis ego sum aut quī sunt meī, ut ad haec ultrō tibi cōnferenda vīrēs impendāmus? Nam ā tē sunt omnia et ā tē accepta tibi referimus.
+1CH 29:15	Etenim peregrīnī sumus nōs apud tē et inquilīnī, sīcut omnēs maiōrēs nostrī; estque nostra in terrīs aetās quasi umbra quaedam dēspērāta.
+1CH 29:16	Ō Iova Deus noster, haec cōpia, quam nōs ad templum tibi tuōque sacrō nōminī cōnstruendum comparāvimus, omnis ā tē profecta, omnis tua est.
+1CH 29:17	Equidem cum sciam, mī Deus, tē mentēs explōrāre et probitāte dēlectārī, ego, bonō certē animō, et haec omnia sponte contulī, et nunc tuōs, quī hīc adsunt, ultrō tibi cōnferentēs libenter vīdī.
+1CH 29:18	Iova Deus Ābrahamī, Isaacī et Isrāēlis, maiōrum nostrōrum, tuēre perpetuō hanc tuōrum voluntātis atque mentis affectiōnem eōrumque animōs ergā tē compōne.
+1CH 29:19	Itemque Solomōnī fīliō meō integram mentem dā, ut tua praecepta, monita et placita obeat omniaque exsequātur et praeparātum ā mē dēlūbrum cōnstruat.”
+1CH 29:20	Haec locūtus Dāvīd omnem cōntiōnem hortātus est ut Iovae Deō suō grātiās agerent; et illī ūniversī Iovae maiōrum suōrum Deō grātiās ēgērunt Iovamque et rēgem summissē venerātī sunt,
+1CH 29:21	et Iovae rem dīvīnam fēcērunt eīque solidīs sacrificiīs hostiās immolārunt postrīdiē eius diēī, taurōs mīlle, arietēs mīlle, ovēs mīlle, cum eōrum vīnī lībātiōne, et praetereā magnam victimārum cōpiam, omnium Isrāēlītārum nōmine.
+1CH 29:22	Eōque diē apud Iovam ingentī cum laetitiā epulātī, Solomōnem Dāvīdis fīlium iterum rēgem creāvērunt eumque Iovānum ducem et Sadōcum pontificem ūnxērunt.
+1CH 29:23	Ita sēdit in soliō Iovānō rēx factus Solomō prō Dāvīde patre suō, et quidem fēlīciter; eīque pāruērunt omnēs Isrāēlītae, et omnēs tum prīncipēs tum mīlitēs;
+1CH 29:24	necnōn omnēs Dāvīdis rēgis fīliī, Solomōnī rēgī manūs dedērunt.
+1CH 29:25	Eīque Iova ingentī apud omnēs Isrāēlītās dignitāte auctō, tantam rēgnī conciliāvit auctōritātem, quanta nūllīus ante eum fuerat rēgis Isrāēlītārum.
+1CH 29:26	Dāvīd igitur Isaeī fīlius, quī rēgnum tenuerat in omnēs Isrāēlītās, cum rēgnāsset in Isrāēlītās annōs quadrāgintā, vidēlicet Hebrōne septem, Hierosolymīs trēs et trīgintā, mortuus est in cānitiē fēlīcī, aetātis dīvitiārumque plēnus et glōriae. Cui successit in rēgnum fīlius eius Solomō.
+1CH 29:27	Cēterum Dāvīdis rēgis gesta ā prīmīs ad ultima scrīpta exstant in librō Samūēlis vātis et in librō Nathanis vātis et in librō Gadī fātidicī, ūnā cum omnī eius rēgnō atque potentiā et temporibus quae tum eī et Isrāēlītīs tum omnibus orbis terrārum rēgnīs accidērunt.

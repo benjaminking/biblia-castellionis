@@ -1,0 +1,865 @@
+LEV 1:1	Vocavit autem Iova Mosem et cum eo ex oraculi tabernaculo verba fecit ad hunc modum:
+LEV 1:2	“Edissere apud Israelitas his verbis: ‘Si quis vestrum Iovae munus afferet (hoc autem, cum ex pecore facietis, ex bove et balante facitote),
+LEV 1:3	si solidum sacrificium erit munus ex bove, marem integrum adducito, eum ad ostium oracularis tabernaculi sistito, ad Iovae favorem sibi conciliandum;
+LEV 1:4	victimaeque capiti manum suam imponito, ut ea supplicatione favor ei concilietur.
+LEV 1:5	Tum bove natus ante Iovam immolator, eiusque sanguinem Aharonis filii sacerdotes afferunto et eum circumspergunto super aram positam ad ostium oracularis tabernaculi.
+LEV 1:6	Victima deglubitor et frustulatim dissecator.
+LEV 1:7	Tum Aharonis pontificis filii ignem super ara statuunto, ligni struem in ignem excitanto;
+LEV 1:8	ex frustis caput et sebum super ligna igni imposita congerunto.
+LEV 1:9	Intestina autem et crura aqua laventur, et omnia sacerdos in ara adoleto, cuius cremandae victimae odore Iova deleniatur.
+LEV 1:10	“‘Sin ex balantibus erit munus, ex ovibus aut capris, marem integrum ad solidum sacrificium afferto;
+LEV 1:11	isque ad latus altaris aquilonare ante Iovam immolator; sanguinem Aharonis filii sacerdotes super aram circumspergunto;
+LEV 1:12	victima in frusta dissecator. Caput et sebum sacerdos super struem igni in altari impositam statuito.
+LEV 1:13	Intestina et crura aqua lavanto. Totum sacerdos libato et in ara adoleto, cuius solidi sacrificii odor Iovam deleniat.
+LEV 1:14	“‘Sin ex avibus solidum sacrificium Iovae faciet, de turturibus aut de columba natis afferto.
+LEV 1:15	Id sacerdos ad aram sistito eiusque caput extorqueto et in ara adoleto. Sanguis in costam altaris exprimitor.
+LEV 1:16	Ingluviem cum ipsis plumis eximito et apud aram ad orientem in cinerarium abicito.
+LEV 1:17	Corpus alis divellito, neque dividito, et in ara adoleto super strue rogali, ut eius solidi sacrificii odore Iova deleniatur.
+LEV 2:1	“‘Si quis autem Iovae ferti munus offeret, ex simila libamen esto; eam oleo conspergito et tus superimponito
+LEV 2:2	atque ad filios Aharonis sacerdotes afferto. Sacerdos inde plenum pugillum similaginis et olei cum toto ture comprehendito et monumentum illud in ara adoleto, ut eius flagrantiae odore Iova delectetur.
+LEV 2:3	Reliquum ex ferto Aharoni et eius natis cedat, ex Iovae re divina sacrosanctum.
+LEV 2:4	“‘Si ferti munus clibanarium facies, similagineae placentae sine fermento in oleo subactae et crusta non fermentata oleo illita sunto.
+LEV 2:5	“‘Sin patellarium, similagineum in oleo subactum non fermentatum esto.
+LEV 2:6	Id in parvula frusta comminuito et oleo inspergito. Hoc fertum erit.
+LEV 2:7	“‘Sin sartaginarium facies, ex simila in oleo fiat.
+LEV 2:8	Ex his factum fertum Iovae afferto et pontifici offerto, qui porro pontifex id ad aram obmoveat
+LEV 2:9	et ex eo monumentum eximat et in ara adoleat, cuius flagrantiae odore Iova deleniatur.
+LEV 2:10	Reliquiae ferti Aharoni et eius natis cedunto, ex Iovae re divina sacrosanctae.
+LEV 2:11	“‘Omne fertum quod Iovae libabitis sine fermento fiat; nihil enim vobis fas est aut ex fermento aut ex melle Iovae in re divina adolere.
+LEV 2:12	Primogeniorum libamen Iovae libatote tantum; super ara quidem ad odoris suavitatem ne ponatur.
+LEV 2:13	“‘Omne tui ferti libamentum sale condito; tuum fertum sale foederis Dei tui ne defraudato, quin in omni tuo libamine salem libes.
+LEV 2:14	“‘Si vero de primitiis fertum Iovae obmovebis, de primore fructu igne tosto, de polenta contusa fertum primitiarum tuarum obmoveto;
+LEV 2:15	oleum adhibeto, tus imponito; huiusmodi fertum esto;
+LEV 2:16	eius monumentum pontifex de illa polenta et oleo una cum toto ture comburito. Huiusmodi Iovae res divina erit.
+LEV 3:1	“‘Si autem pro salute sacra faciet, si bubus faciet, marem feminamve integrum in conspectum Iovae adducito
+LEV 3:2	et sui muneris capiti manum imponito, idque in introitu oracularis tabernaculi immolator. Sanguinem Aharonis filii sacerdotes in aram circumfundunto.
+LEV 3:3	Ipse ex hostia salutari Iovae in re divina obmoveto omentum et totos lactes et ambos renes una cum eorum adipe lumbis adhaerente fibramque iecoris cum renibus exemptam.
+LEV 3:4	Hoc Aharonis filii in ara adolento, super victimam rogali strui impositam,
+LEV 3:5	cuius flagrantiae odore Iova deleniatur.
+LEV 3:6	“‘Quod si ovino caprinove munere Iovae sacra pro salute faciet, marem feminamve integrum afferto.
+LEV 3:7	Si ovem afferet, eam ante Iovam sistito;
+LEV 3:8	capiti eius manum imponito eamque ante oraculare tabernaculum mactato. Sanguinem Aharonis filii in aram circumfundunto.
+LEV 3:9	Ipse ex hostia pro salute Iovae libato adipem, caudam totam a spina penitus revulsam, omentum et totos lactes, ambos renes cum eorum adipe lumbis adhaerente
+LEV 3:10	fibramque iecoris cum renibus exemptam.
+LEV 3:11	Hoc pontifex in ara adoleto, Iovae dapem rei divinae.
+LEV 3:12	“‘Si caprinum munus erit, id ante Iovam sistito;
+LEV 3:13	eius capiti manum imponito idque ante oraculare tabernaculum mactato. Sanguinem filii Aharonis in aram circumfundunto.
+LEV 3:14	Ipse ex eo Iovae libato omentum et lactes totos, ambos renes cum eorum adipe qui est super lumbis
+LEV 3:15	fibramque iecoris cum renibus exemptam.
+LEV 3:16	Haec pontifex in ara adoleto, Iovae dapem rei divinae iucundi odoris, ut omnis adeps Iovae sit.
+LEV 3:17	Hoc institutum in posterum, ubicumque habitabitis, tenetote, ne ullo adipe neve ullo sanguine vescamini.’
+LEV 4:1	“Et haec Israelitis eloquere,” inquit.
+LEV 4:2	“‘Si quis quid per imprudentiam deliquerit et aliquid illicitum contra quodlibet Iovae praeceptum fecerit,
+LEV 4:3	si pontifex unctus deliquerit in noxiam populi, afferto pro illo a se commisso delicto taurum bovillum integrum Iovae ad piaculum.
+LEV 4:4	Illum taurum ad ostium oracularis tabernaculi coram Iova sistito, eius capiti manum imponito et eum coram Iova mactato.
+LEV 4:5	Sanguinem ipse pontifex unctus partim in oraculare tabernaculum inferto
+LEV 4:6	et digito suo illo sanguine intincto, septies ante Iovam contra siparium sanctuarii spargito;
+LEV 4:7	partim imbuito cornua arae suffitus odorati coram Iova, quae est in oraculari tabernaculo; reliquum omnem tauri sanguinem effundito ad radicem arae victimariae, quae est in introitu oracularis tabernaculi.
+LEV 4:8	Omnem autem piacularis tauri adipem ex eo detrahito: omentum et totos lactes et ambos renes cum eorum adipe lumbis adhaerente
+LEV 4:9	fibramque iecoris cum renibus demptam,
+LEV 4:10	quemadmodum detrahitur in bove pro salute immolando. Ea sacerdos in ara victimaria adoleto.
+LEV 4:11	Corium autem tauri et totum corpus cum capite et cruribus et interaneis atque fimo,
+LEV 4:12	denique totum taurum extra castra efferto in locum purum quo eicitur cinis, ibique eum super strue super cinerario igni cremato.
+LEV 4:13	“‘Sin autem cuncta Israelitarum res publica imprudens insciensque aliquid illicitum contra quodvis Iovae praeceptum fecerint et noxam contraxerint,
+LEV 4:14	postquam commissum delictum innotuerit, tum civitas taurum bovillum pro delicto afferunto et eum ante oraculare tabernaculum adducunto.
+LEV 4:15	Eius capiti civitatis senatores manus suas coram Iova imponunto. Eum pontifex unctus coram Iova mactato.
+LEV 4:16	Sanguinem partim in oraculare tabernaculum inferto
+LEV 4:17	et digito suo illo sanguine intincto, septies coram Iova ante siparium irrorato;
+LEV 4:18	partim imbuito cornua arae Iovae appositae in oraculari tabernaculo. Reliquum omnem effundito ad radicem arae victimariae, quae est in introitu oracularis tabernaculi,
+LEV 4:19	et detractum ex eo omnem adipem in ara adoleto.
+LEV 4:20	Tauro facito item uti faciet tauro piaculari, illisque veniam supplicando exorato.
+LEV 4:21	Taurum extra castra efferto eumque cremato item uti cremaverit taurum priorem. Et haec quidem civitatis erit expiatio.
+LEV 4:22	“‘Si quis honoratus deliquerit et aliquid illicitum contra quodvis Iovae Dei sui praeceptum inscienter fecerit, ita uti in noxa sit, ubi ei delictum ab ipso commissum innotuerit,
+LEV 4:23	adducito munus suum, caprum caprinum marem, integrum.
+LEV 4:24	Eius capiti manum imponito eumque mactato in loco in quo solent solidi sacrificii victimam coram Iova, quod sit piaculum.
+LEV 4:25	Tum de sanguine piaculi pontifex digito sumito et arae victimariae cornua imbuito; reliquum ad radicem eiusdem arae effundito.
+LEV 4:26	Adipem omnem in ara adoleto, uti adipem sacrificii pro salute, et illi delicti veniam exorato.
+LEV 4:27	Item si quis privatus homo per imprudentiam deliquerit, aliquid illicitum contra quodvis praeceptorum Iovae committendo, ita uti sese noxia obligaverit,
+LEV 4:28	cognito delicto munus suum adducito, caprum feminam integrum, ad expiationem delicti a se commissi.
+LEV 4:29	Eius capiti manum imponito, eaque mactetur eodem in loco ubi mactabitur solidi sacrificii victima.
+LEV 4:30	Sanguine pontifex digito suo arae victimariae cornua inficito, reliquum omne ad arae radicem effundito.
+LEV 4:31	Adipem omnem adimito, uti adimitur adeps ex hostia pro salute, et in ara pontifex adoleto, uti eo odore Iovam deleniat, proque illo supplicando ei veniam exoret.
+LEV 4:32	Quod si ovem pro delicto afferet, feminam integram ducito,
+LEV 4:33	eius capiti manum imponito, eaque pro delicto immoletur in eodem loco in quo immolatur solidi sacrificii victima.
+LEV 4:34	Sanguine illius piaculi pontifex digito suo cornua arae victimariae imbuito, reliquum omne ad radicem arae effundito.
+LEV 4:35	Adipem omnem detrahito, uti detrahitur adeps ovis in sacrificio pro salute. Ea in ara adoleto ad Iovae rem divinam, et pro illius commisso peccato supplicet, ut ei ignoscatur.
+LEV 5:1	“‘Si quis deliquerit, ut si ad iusiurandum vocatus de re quapiam cuius conscius sit, seu viderit ipse seu aliunde didicerit, tamen non indicaverit, ita uti culpam commiserit;
+LEV 5:2	aut si quis ullam rem immundam tetigerit, ut cadaver animalis immundi, ut cadaver pecoris immundi, ut cadaver serpentis immundi, et id inscienter, in quo inquinatus et in noxia sit;
+LEV 5:3	aut denique si tetigerit quodvis hominis inquinamentum quo inquinari possit, et id per inscitiam, quod cum resciverit, in noxia sit;
+LEV 5:4	aut si quis inconsideratis verbis iuraverit, sive ad malum sive ad bonum, ad quidvis in quo temere iurant homines, et id per inscitiam, quod ubi resciverit, in noxa sit ob aliquod illorum;
+LEV 5:5	si noxam, inquam, commiserit in aliquo illorum, tum se in eo deliquisse confessus,
+LEV 5:6	ducito pro illace culpa ad Iovam piaculum, pro delicto quod commiserit, ovem aut caprum feminam piacularem, et pontifex pro eius peccato supplicet.
+LEV 5:7	Quod si eius facultas non erit adipiscendo pecori, afferto pro commissa culpa duos turtures aut duos columba natos ad Iovam, unum ad piaculum, alterum ad solidum sacrificium.
+LEV 5:8	Eos ad pontificem adducito, qui eum qui erit piacularis priorem obmoveat eique caput secundum cervicem intorqueat, neque avellat,
+LEV 5:9	et de sanguine piaculari ad arae latus irroret; reliquum sanguinis ad imam aram effundat. Haec expiatio erit.
+LEV 5:10	Alterum autem, ut ritus est, solidum faciat et pro illius commisso delicto supplicet, ut ei remittatur.
+LEV 5:11	Quod si eius facultas non perveniet ad duos turtures aut duos columba natos, afferto libamen pro commisso delicto, siliginis ephi decimam partem, in quam neque oleo utatur neque tus adhibeat, quoniam piaculum est.
+LEV 5:12	Eam ad pontificem afferto. Pontifex eius siliginis plenum suum pugillum sumito in monumentum et in ara re divina Iovae adoleto (haec expiatio erit)
+LEV 5:13	et pro illius commisso in aliquo illorum delicto supplicato, ut ei remittatur; libamen autem pontifici pro ferto erit.’
+LEV 5:14	Si quis autem,” inquit porro Iova Mosi, “crimen subiverit, Iovae sacris per imprudentiam defraudatis,
+LEV 5:15	adducito pro noxa sua ad Iovam arietem integrum de pecore noxalem, qui aestimetur argenti siclis duobus, sacri ponderis.
+LEV 5:16	Et quod de sacro detraxerit reddito et praeterea quintam partem addito et pontifici dato. Pontifex pro eo supplicato ariete illo noxali, ut ei remittatur.
+LEV 5:17	Deinde si quis deliquerit et aliquid illicitum contra quodlibet praeceptorum Iovae fecerit insciens, ut in noxa sit, culpamque subiverit,
+LEV 5:18	ducito arietem integrum de pecore habita aestimatione pro noxa ad sacerdotem, qui supplicet pro commissa ab eo imprudentia, ut ei remittatur.
+LEV 5:19	Haec procuratio erit commissae contra Iovam noxae.”
+LEV 6:1	Item Mosem Iova sic allocutus est:
+LEV 6:2	“Qui deliquerit et crimen in Iovam commiserit, commissumque aut depositum alteri abnegaverit, quive quid alteri eripuerit aut fraudem fecerit,
+LEV 6:3	aut invenerit amissum et abnegaverit atque peieraverit in unoquovis eorum in quibus committendis homines delinquunt,
+LEV 6:4	si deliquerit, inquam, et noxam contraxerit, reddito ereptum, aut fraudatum, commissum, aut repertum;
+LEV 6:5	denique quidquid peieraverit, reddito summam addita parte quinta eamque rei domino reddito quo die noxam procurabit;
+LEV 6:6	proque sua noxa ducito ad Iovam arietem integrum de grege, habita aestimatione pro multa ad pontificem, illique pontifex apud Iovam veniam exorato uniuscuiusvis rei in qua multam commiserit.
+LEV 6:7	“Porro Aharoni et eius natis hoc modo praecipito,” inquit:
+LEV 6:8	“‘Haec solidi sacrificii lex esto.
+LEV 6:9	Victima in rogo super ara esto totam noctem ad mane, igne arae in ea ardente.
+LEV 6:10	Pontifex lineum indusium lineaque subligacula corpus indutus cinerem redactum ex incensione victimae ex ara tollito et apud aram ponito.
+LEV 6:11	Deinde depositis illis vestimentis, alia induito et cinerem extra castra in locum purum exportato.
+LEV 6:12	Ignis autem in ara inexstinctus ardeto, struemque in ea sacerdos omnibus matutinis incendito et victimam insuper ordinato in eaque adipes victimarum pro salute adoleto,
+LEV 6:13	igni semper in ara inexstincto ardente.
+LEV 6:14	“‘Ferti autem lex haec esto. Qui de filiis Aharonis id coram Iova ante aram libabit,
+LEV 6:15	sumito pugillum eius, videlicet de siligine ferti et oleo, et omne tus impositum ferto, eaque in ara ad odoris suavitatem adoleto, monumentum ad Iovam.
+LEV 6:16	Reliquum ex ea Aharon et eius filii comedunto, idque cum panibus sine fermento, in loco sacro, videlicet in atrio oracularis tabernaculi;
+LEV 6:17	neve id cum fermento coquitor. Hanc ego portionem de mea re divina illis assigno, quae sit sacrosancta, sive delictum sive noxa procuretur.
+LEV 6:18	Hac vescuntor omnes Aharone nati mares, quod quidem institutum posteris vestris circa Iovae rem divinam aeternum tradatur, ut ea non nisi consecrati attingant.’
+LEV 6:19	“De libamine autem Aharonis aut eius filiorum,” inquit, “quod Iovae libabunt quo die ungentur, sic accipe.
+LEV 6:20	Decima pars ephi similaginis perpetuum fertum esto, cuius dimidium mane, dimidium vespere libetur,
+LEV 6:21	ita ut in patella cum oleo paretur et sic tostum fertum et coctum atque comminutum Iovae ad odoris suavitatem libetur.
+LEV 6:22	Hoc pontifex in eius locum unctus de filiis eius facito, ita ut aeterno ritu Iovae totum adoleatur.
+LEV 6:23	Atque etiam omne sacerdotis fertum solidum esto, neve comeditor.
+LEV 6:24	Haec item Aharoni et eius filiis exponito ad hunc modum,” inquit:
+LEV 6:25	“‘Haec piaculi lex esto. Quo in loco immolabitur solidi sacrificii victima, inibi immolator piaculum ante Iovam, quod sit sacrosanctum.
+LEV 6:26	Pontifex qui expiabit eo vescitor, et vescitor in loco sacro, in atrio oracularis tabernaculi.
+LEV 6:27	Quisquis piaculi corpus attinget, consecrator. Quod si quod vestimentum eius sanguine aspersum fuerit, vestimentum illud lavator in loco sacro.
+LEV 6:28	Vas autem in quo coctum fuerit, si erit fictile, frangitor; si aereum, detergetor et aqua abluitor.
+LEV 6:29	Omnes mares de sacerdotibus eo vescuntor, ut quod sit sacrosanctum.
+LEV 6:30	At nullum piaculum de cuius sanguine illatum fuerit in oraculare tabernaculum ad supplicandum in sacrario comeditor, sed igni cremator.
+LEV 7:1	“‘Noxae autem haec lex esto. Noxa sacrosancta est.
+LEV 7:2	Quo in loco immolatur solidi sacrificii victima, inibi noxam immolanto. Eius sanguinem pontifex in aram circumfundito.
+LEV 7:3	Adipem omnem ex ea libato, caudam, omentum,
+LEV 7:4	renes ambos et adipem qui eis supra lumbos adhaeret fibramque iecoris cum renibus ademptam, et ea in ara adoleto.
+LEV 7:5	Hoc pro noxa Iovae sacrificium fiet.
+LEV 7:6	Eo omnes mares de sacerdotibus vescuntor, et vescuntor in loco sacro, ut quod sacrosanctum sit.
+LEV 7:7	Delicti et noxae legem unam habento. Pontifex qui eo supplicabit id habeto.
+LEV 7:8	Et sane pontifex qui alicuius solidum sacrificium faciet pellem victimae quam immolabit sibi habeto.
+LEV 7:9	Omne fertum clibano coctum omneque sartaginarium aut patellarium pontifex qui id libabit sibi habeto.
+LEV 7:10	Omne autem fertum in oleo subactum et aridum omnes Aharonis filii pariter habento.
+LEV 7:11	“‘Hostiae autem quam quis Iovae pro salute obmovebit haec lex esto.
+LEV 7:12	Si gratitudinis ergo obmovebit, libato praeter hostiam gratitudinis placentas non fermentatas in oleo subactas et crustula sine fermento oleo conspersa tostamque similam, placentas in oleo subactas;
+LEV 7:13	supra placentas panis fermentati libationem facito, praeter hostiam gratitudinis pro eius salute.
+LEV 7:14	Ex eo unum libato, ex tota libatione, exceptum Iovae; idque sacerdos qui sanguinem victimae pro salute fundet sibi habeto.
+LEV 7:15	Carnem autem hostiae gratitudinis pro salute, quo die libabitur, comedunto; ex ea nihil reliqui in diem posterum faciunto.
+LEV 7:16	Sin autem votivum aut voluntarium sacrificium faciet, quo die hostiam immolabit, comedunto, aut postridie reliquias comedunto.
+LEV 7:17	Quod autem de carne hostiae in tertium diem superaverit, igni cremator.
+LEV 7:18	Quod si comesum fuerit de carne hostiae pro salute die tertio, qui id libaverit, non litabit, neque id ei ducetur, sed erit taetrum; quique id gustaverit, poenas dabit.
+LEV 7:19	Carne quoque quae quid immundum attigerit ne vescuntor, igni cremator. Illa carne non nisi mundi vescuntor.
+LEV 7:20	Si quis, dum erit in impuritate, gustaverit carnem hostiae Iovae pro salute factae, is de suorum numero tollitor.
+LEV 7:21	Si quis post contactum aliquid impurum, sive ea impuritas hominis sive bestiae immundae fuerit, aut quaecumque impurae rei foeditas est, gustaverit carnem hostiae Iovae pro salute factae, is de suorum numero tollitor.’
+LEV 7:22	“Hoc quoque Israelitis ad hunc modum exponito,” inquit:
+LEV 7:23	“‘Adipe bovis aut ovis aut caprae nullo vescimini.
+LEV 7:24	Adipem morticini aut raptitii ad rem quamlibet adhibere liceto, vesci ne liceto.
+LEV 7:25	Nam quisquis vescitur adipe pecoris quo Iovae sacra facta fuerint, is qui vescetur de numero suorum tollitor.
+LEV 7:26	Sanguine nullo usquam vescimini, neu volucris neu pecoris.
+LEV 7:27	Quisquis ullum sanguinem gustaverit, is de numero suorum tollitor.’
+LEV 7:28	“Haec quoque ad hunc,” inquit, “modum Israelitis dicito:
+LEV 7:29	‘Qui hostiam pro salute sua Iovae obmovebit, de ea pro salute hostia libamen suum Iovae dato,
+LEV 7:30	et dato suis manibus Iovae rem divinam, videlicet adipem cum pectore, pectus ut Iovae porriciatur;
+LEV 7:31	adipem pontifex in ara adoleto, pectus Aharon et eius filii habento.
+LEV 7:32	Armum dextrum pontifici de hostiis pro vestra salute exceptum datote.
+LEV 7:33	Quem armum dextrum is de filiis Aharonis qui sanguinem hostiae et adipem libabit habeat sibi in portionem;
+LEV 7:34	nam pectus porrectitium et armum excepticium ego sumo ab Israelitis de eorum pro salute hostiis, quae Aharoni pontifici et eius filiis aeterno instituto ab Israelitis assignem.’”
+LEV 7:35	Atque haec quidem est unctio Aharonis et eius filiorum ab Iovae re divina, quo die stati sunt ad gerendum sacerdotium Iovae,
+LEV 7:36	quae Iova eis, in quem diem ungerentur, ab Israelitis assignavit instituto perpetuo et ad posteros quoque perventuro.
+LEV 7:37	Haec lex est solidi sacrificii, ferti, expiationis, noxae, initiationis et sacrificii pro salute,
+LEV 7:38	quam tradidit Iova Mosi in monte Sina, tum cum in solitudine Sina Israelitis praecepta dedit de eorum muneribus Iovae obmovendis.
+LEV 8:1	Deinde Mosi praecepit Iova
+LEV 8:2	uti, adhibito Aharone una cum eius filiis vestibusque et oleo unctorio et piaculari tauro duobusque arietibus et canistro panum sine fermento,
+LEV 8:3	omnem multitudinem ante oraculare tabernaculum convocaret.
+LEV 8:4	Id quod fecit Moses, sicut a Iova iussus est; convocataque contione pro oraculari tabernaculo,
+LEV 8:5	eis quae Iova fieri praecepisset exposuit.
+LEV 8:6	Deinde Aharonem et eius filios produxit eosque aqua abluit;
+LEV 8:7	tum illi tunicam accommodavit eumque cinctu succinxit, praetexta vestivit, ephodum imposuit eumque ephodi textura illa subtili cinxit et eo amicivit.
+LEV 8:8	Tum monile adiecit et in monili posuit “Claritas et integritas.”
+LEV 8:9	Eius capiti infulam imposuit et in infula secundum frontem auream sacri coronamenti laminam, sicut iussus a Iova fuerat.
+LEV 8:10	Deinde sumpto oleo unctorio tabernaculum et omnia quae in eo continebantur inunxit atque consecravit.
+LEV 8:11	Tum de eo in aram septies effudit, aramque cum omni sua supellectile et labrum cum suo scapo ad ea consecranda unxit.
+LEV 8:12	Deinde oleo unctionis caput Aharonis perfudit eumque ungendo consecravit.
+LEV 8:13	Postea filios Aharonis produxit, tunicis ornavit, cinctibus succinxit, galeris obnupsit, quomodo a Iova fuerat ei mandatum.
+LEV 8:14	Deinde taurum piacularem admovit; eum, cum eius capiti Aharon et eius filii manus imposuissent,
+LEV 8:15	immolavit, sanguinem sumpsit et eo cornua arae undique suo digito intinxit atque eam expiavit; reliquum sanguinem ad arae radicem effudit eamque lustravit, ut in ea supplicari posset.
+LEV 8:16	Deinde sumpsit totos lactes fibramque iecoris et renes ambos cum eorum adipe, eaque in ara adolevit.
+LEV 8:17	Taurum autem eiusque pellem et carnem et stercus igni cremavit extra castra, sicut ei Iova praeceperat.
+LEV 8:18	Item produxit arietem ad solidum sacrificium eumque, ubi eius capiti manus suas imposuerunt Aharon et eius filii,
+LEV 8:19	mactavit; sanguinem in aram circumfudit,
+LEV 8:20	arietem frustatim laceravit; caput, frusta, sebum adolevit,
+LEV 8:21	intestina et crura aqua abluit totumque arietem in ara adolevit. Hoc est solidum suavis odoris sacrificium; haec est Iovae res divina, qualem fieri Iova Mosi praecepit.
+LEV 8:22	Deinde arietem alterum, videlicet initiatorium, produxit; cuius capiti ubi Aharon et eius filii manus suas imposuerunt,
+LEV 8:23	eum Moses immolavit sumpsitque de eius sanguine et eo infimam auriculam Aharonis dextram pollicemque tum manus tum pedis dextrum intinxit.
+LEV 8:24	Tum Aharonis filios produxit et eorum item auriculas infimas dextras pollicesque et manuum et pedum dextros sanguine intinxit, reliquum sanguinem in aram circumfudit.
+LEV 8:25	Deinde sumpsit adipem et caudam totosque lactes et fibram iecoris et renes ambos cum suo pingui et armum dextrum;
+LEV 8:26	tum de canistro panum sine fermento Iovae appositorum sumpsit placentam sine fermento unam, placentam panis oleo confecti unam, crustum unum, eaque adipibus et armo dextro imposuit
+LEV 8:27	omniaque palmis Aharonis et eius filiorum imposuit et coram Iova porrexit.
+LEV 8:28	Deinde ex illorum manibus desumpta in ara adolevit super solidi sacrificii victima. Haec est initiatio ad odoris suavitatem; haec est Iovae res divina.
+LEV 8:29	Postea sumpsit Moses pectus idque ante Iovam porrexit, quam partem Moses ipse ex ariete initiatorio habuit, sicut ei praeceperat Iova.
+LEV 8:30	Deinde sumpsit Moses de oleo unctorio et de sanguine qui erat super ara, eoque Aharonem cum suis vestimentis una cum eius filiis eorumque vestimentis conspersit et cum suis utrosque vestimentis consecravit. Tum eis ad hunc modum praecepit:
+LEV 8:31	“Coquite carnem ad portam oracularis tabernaculi et inibi eam comedite panemque qui est in canistro initiatorio, quemadmodum praeceptum mihi est ut eo Aharon et eius filii vescantur.
+LEV 8:32	Reliquias autem carnis atque panis igni crematote.
+LEV 8:33	Neve ex introitu oracularis tabernaculi disceditote per septem dies, donec peractum sit vestrae initiationis spatium; nam vobis septem diebus manus initiabuntur;
+LEV 8:34	quod, ut hodie fit, iussit Iova fieri ad supplicandum pro vobis.
+LEV 8:35	Manete autem in introitu tabernacularis oraculi interdiu noctuque per septem dies et Iovae mandata conservate, ne morte plectamini; nam mihi ita praeceptum est.”
+LEV 8:36	Fecit igitur Aharon et eius filii ea omnia quae praeceperat Iova per Mosem.
+LEV 9:1	Ubi dies octava venit, convocavit Moses Aharonem et eius filios et senatores Israelitas
+LEV 9:2	Aharonique mandavit uti vitulum bove natum ad expiationem et arietem ad solidum sacrificium sumeret integros quos ante Iovam sisteret
+LEV 9:3	utque Israelitis mandaret uti sumerent caprum ad expiationem, vitulumque et ovem, anniculos, integros, ad solidum sacrificium,
+LEV 9:4	bovemque item et arietem ad sacrificium pro salute, quibus coram Iova sacrificarent, fertumque in oleo subactum; eo enim die Iovam eis esse appariturum.
+LEV 9:5	Tum illi sumpserunt quae iusserat Moses, in conspectu oracularis tabernaculi, accessitque coetus universus et ante Iovam constitit.
+LEV 9:6	Tum Moses quid eis faciendum Iova praecepisset exposuit; nam Iovae splendorem eis esse appariturum.
+LEV 9:7	Deinde Aharoni iussit ut ad aram accederet suumque piaculum et solidum sacrificium faceret et pro se proque populo supplicaret, populique libationem procuraret et pro eo supplicaret, quemadmodum praeceperat Iova.
+LEV 9:8	Tum Aharon ad aram accessit vitulumque sui piacularem immolavit;
+LEV 9:9	et sanguine sibi a suis filiis subministrato digitum suum intinxit et eo arae cornua imbuit; reliquum ad arae radicem effudit.
+LEV 9:10	Adipem renesque et fibram iecoris ex piaculo in ara adolevit, sicut Mosi Iova praeceperat.
+LEV 9:11	Carnem et pellem igni cremavit extra castra.
+LEV 9:12	Tum victimam ad solidum sacrificium immolavit sanguinemque sibi suppeditatum a filiis in aram circumfudit
+LEV 9:13	et victimam sibi ab iisdem cum frustis et capite traditam adolevit in ara.
+LEV 9:14	Tum intestina et crura lavit et ea super victima in ara adolevit.
+LEV 9:15	Deinde populi munus protulit, caprumque populi piacularem cepit et immolavit; populumque expiavit uti prius
+LEV 9:16	et productam solidam victimam fecit, uti ritus ferebat.
+LEV 9:17	Deinde fertum libavit et ex eo plenum volae suae in ara adolevit, praeter solidum sacrificium matutinum.
+LEV 9:18	Tum immolavit bovem et arietem sacrificii pro salute populi, sanguinemque sibi a filiis suggestum in aram circumfudit.
+LEV 9:19	Adipem bovis et arietis, caudam et omentum atque renes et fibram iecoris,
+LEV 9:20	adipes, inquam, pectoribus ab illis impositos adolevit in ara;
+LEV 9:21	pectora autem et armum dextrum Iovae porrexit, sicut praeceperat Moses;
+LEV 9:22	sublataque in populum manu ei bene precatus est atque ita demum ab expiationis et solidi sacrificii et pro salute operatione descendit.
+LEV 9:23	Tum ingressi sunt Moses et Aharon in oraculare tabernaculum egressique populo bene precati sunt; apparuitque Iovae splendor universo populo,
+LEV 9:24	et profectus a Iovae conspectu ignis victimam in ara et adipes peredit; quo viso universus populus in faciem cum laeto clamore procidit.
+LEV 10:1	Tum Aharonis filii, Nadabus et Abius, ceperunt suum uterque turibulum, igneque et suffimine imposito libaverunt coram Iova ignem alienum, illius iniussu.
+LEV 10:2	Itaque profectus a Iovae conspectu ignis eos confecit et in Iovae conspectu exanimavit.
+LEV 10:3	Et Moses Aharoni: “Hoc illud est quod praedixerat Iova,” inquit, “cum diceret sese in iis qui ad se accederent effecturum in totius populi conspectu ut augustus et gloriosus esse videatur.” Aharon vero obmutuit.
+LEV 10:4	Tum Moses evocavit Misaelem et Elisaphanem Ozielis patrui Aharonis filios eisque mandavit ut accederent et cognatos suos ex conspectu sanctuarii extra castra auferrent;
+LEV 10:5	id quod illi ex eius mandato fecerunt eosque cum tunicis sublatos ex castris exportarunt.
+LEV 10:6	Deinde Moses Aharonem eiusque filios, Eleazarum et Ithamarum, ita commonuit: “Capita vestra ne tondete neve vestibus este dissolutis, ne et ipsi morte poenas detis et in universam rem publicam saeviatur; sed universum consanguineorum vestrorum Israelitarum genus deploret a Iova ustulatos.
+LEV 10:7	At vos ab introitu oracularis tabernaculi ne abscesseritis, ne morte plectamini, qui quidem Iovae olei unctione delibuti sitis.”
+LEV 10:8	Haec illi ad praescriptum Mosis fecerunt.
+LEV 10:9	Et Iova Aharoni praecepit ne vinum aut temetum biberet ipse neve eius filii in oraculare tabernaculum ingressuri, ne morte multarentur, utque id aeternum institutum posteris eorum traderetur,
+LEV 10:10	tum ad sacrum a profano pollutumque a mundo discernendum,
+LEV 10:11	tum ad instruendos Israelitas omnibus institutis quae eis Iova per Mosem elocutus est.
+LEV 10:12	Tum Moses ad Aharonem et Eleazarum Ithamarumque, reliquos eius filios, inquit: “Sumite quod ferti ex Iovae re divina reliquum est idque sine fermento comedite apud aram; nam sacrosanctum est.
+LEV 10:13	Ideoque vobis in loco sacro comedendum. Hoc enim tibi tuisque filiis de Iovae re divina decretum est; etenim ita mihi praeceptum est.
+LEV 10:14	Pectus autem porrectitium armumque excepticium comeditote in loco mundo, tu et tui filii atque filiae una tecum; nam ea tibi tuisque liberis decreta et assignata sunt de sacrificiis Israelitarum pro salute.
+LEV 10:15	Armum recepticium pectusque porrectitium super adipum incensionem afferent, ad porriciendum ante Iovam, quod tibi tuisque filiis institutum sempiternum sit, quemadmodum praecepit Iova.”
+LEV 10:16	Deinde caprum piacularem requirebat Moses, et ecce deflagraverat; quare Eleazaro et Ithamaro, reliquis Aharonis filiis, succensens inquit:
+LEV 10:17	“Cur non comedistis piaculum in loco sacro, cum sit sacrosanctum vobisque assignatum ad ferendum culpam rei publicae proque ipsa re publica in Iovae conspectu supplicandum?
+LEV 10:18	En non est eius sanguis illatus in interius sanctuarium, cum illud debeatis in sanctuario comedere, sicuti praeceptum mihi est.”
+LEV 10:19	Cui Aharon: “En,” inquit, “hodie suum piaculum et solidum sacrificium Iovae obmoverunt, et tamen haec mihi acciderunt. Quid si piaculum hodie comedissem, an hoc Iovae placuisset?”
+LEV 10:20	Haec responsio Mosi satisfecit.
+LEV 11:1	Deinde Iova ad Mosem et Aharonem ita verba fecit:
+LEV 11:2	“Alloquimini Israelitas ad hunc modum: ‘Haec sunt animalia quibus vobis vesci fas erit.
+LEV 11:3	De omni quadrupedum genere, quae quidem versantur in terris, quaecumque divisas ungulas habent et bisulca sunt, si ruminant, eis vescemini.
+LEV 11:4	Sed sunt quaedam quae vel ruminant vel bisulca sunt, quibus vesci nefas, ut camelus; nam cum ruminet, bisulcus non est; hic vobis immundus esto.
+LEV 11:5	Et cuniculus; nam ruminalis cum sit, bisulcus non est; hic vobis immundus esto.
+LEV 11:6	Et lepus; ruminat enim, sed bisulcus non est; hic vobis immundus esto.
+LEV 11:7	Et sus; nam cum et ungulam divisam habeat et sit bisulcus, non ruminat; hic vobis immundus esto.
+LEV 11:8	Horum carne ne vescimini neve cadavera attingitote, sed immunda habetote.
+LEV 11:9	“‘Item de omnibus aquatilibus haec sunt quibus vescemini. Quaecumque aquatilium pinnas habent et squamas, sive in aqua stagnante degentia sive fluvialia sint, eis vesci vobis licebit.
+LEV 11:10	Quae autem vel in aqua stagnante degentia vel fluvialia sunt, quae modo in aquis natent, et omnino animantia in aquis versantia, quae pinnas non habent et squamas, ea pro immundis habetote;
+LEV 11:11	et ita pro immundis habetote ut non solum carne eorum non vescamini, sed etiam a cadaveribus abhorreatis.
+LEV 11:12	Omnia, inquam, non pinnata et squamosa aquatilia abhorretote.
+LEV 11:13	“‘De volucribus item haec abhorretote et in abominandis habentes ne gustatote: aquilam, anatariam, haliaeetum,
+LEV 11:14	milvum et vulturum genera,
+LEV 11:15	omniaque corvorum genera,
+LEV 11:16	struthionem, harpam, larum et accipitrum genera,
+LEV 11:17	cuculum, mergulum, bubonem,
+LEV 11:18	noctuam, ibim, pelecanum,
+LEV 11:19	ciconiam, ardeolarum genera, picum et vespertilionem.
+LEV 11:20	Omnia moventia volucria quadrupeda abhorretote.
+LEV 11:21	“‘Tantum de toto moventium alatorum quadrupedum genere eis vescimini quae supra pedes crura non habent ad saliendum humi,
+LEV 11:22	quae quidem sunt haec: locustarum, attelaborum, ophiomachorum et cicadarum genera.
+LEV 11:23	At omnia humi serpentia volucria quadrupeda abhorretote, et ab his polluemini.
+LEV 11:24	Quisquis eorum cadavera attigerit, pollutus esto ad vesperum.
+LEV 11:25	Quisquis item cadavera eorum tulerit, vestimenta perluito et ad vesperum pollutus esto.
+LEV 11:26	Ac quaecumque bestiae pedes habent multifidos neque bisulcae sunt neque ruminant, vobis immundae sunto; eas qui attigerit, immundus erit.
+LEV 11:27	Omnia palmipeda ex omnibus quadrupedibus animalibus immunda habetote; eorum cadavera quisquis attigerit, pollutus esto ad vesperum;
+LEV 11:28	et qui cadavera tulerit, vestimenta lavato et ad vesperum immundus esto; haec vobis immunda sunto.
+LEV 11:29	“‘Atque haec de eis quae humi gradiuntur immunda habetote: mustelam, murem,
+LEV 11:30	testaceorum genera, fibrum, chamaeleontem, stellionem, lacertam et bufonem.
+LEV 11:31	Haec ex omni gradientium genere immunda habetote; haec quisquis mortua attigerit, immundus esto ad vesperum;
+LEV 11:32	ex his mortuis in quamcumque rem aliquid illapsum fuerit, ea res immunda esto, quodcumque utensile ligneum fuerit aut vestis aut pellis aut saccus; quodcumque fuerit idoneum ad aliquod opus, id in aquam immittitor et ad vesperum immundum esto atque ita mundum fiat.
+LEV 11:33	Ac in quodcumque fictile vas aliquid de iis intro inciderit, quidquid in illo vase erit, immundum esto; ipsum autem vas frangunto.
+LEV 11:34	“‘Quidquid esculentum esui est quod huiusmodi aqua pertigerit, immundum esto; et quicumque liquor potui est, quocumque in vase fuerit, immundus esto;
+LEV 11:35	et quamcumque in rem inciderit aliquid de eorum cadaveribus, immunda esto; clibani et solia diruuntor; nam immunda sunt et vobis in immundis habenda
+LEV 11:36	(nam fontes quidem et putei, quae sunt aquae affluentiae, munda sunt). Qui illorum cadavera attigerit, immundus esto.
+LEV 11:37	Et si de eorum cadaveribus deciderit aliquid in quamlibet sativam frugem, earum quae seri solent, ea munda esto.
+LEV 11:38	Sed si in frugem aqua conspersam aliquid de illorum cadaveribus deciderit, immunda esto.
+LEV 11:39	Quod si aliqua bestia earum quae vobis esui sunt emortua fuerit, qui eius cadaver attigerit, pollutus esto ad vesperum;
+LEV 11:40	et qui de cadavere comederit, vestimenta lavato et ad vesperum pollutus esto; et qui cadaver tulerit, vestimenta lavato et ad vesperum pollutus esto.
+LEV 11:41	“‘Quidquid humi repit, abhorrendum esto, vesci ne liceto.
+LEV 11:42	Quidquid in ventrem ambulat, quidquid quadrupes aut multipes humi repit, eo ne vescimini; spurcum est.
+LEV 11:43	Vos ipsos ullo reptilium ne spurcatote aut polluitote, sed vos illis pollui existimatote.
+LEV 11:44	Debetis enim, quemadmodum ego Iova Deus vester sanctus sum, vos quoque sanctitati studere sanctique esse neque ullo humi serpentium reptilium coinquinari.
+LEV 11:45	Debetis, inquam, sicut ego Iova, qui vos ex Aegypto, ut vobis Deus essem, eduxi, sanctus sum, vos etiam sancti esse.
+LEV 11:46	Et haec quidem lex est pecorum, volucrum et omnium in aquis natantium animalium omniumque humi repentium,
+LEV 11:47	ad discernendum purum ab impuro animaliaque quibus vesci licet ab eis quibus vesci nefas.’”
+LEV 12:1	Haec item Mosi Iova effatus est:
+LEV 12:2	“Haec Israelitis exponito: ‘Mulier quae concepto semine marem pepererit, polluta esto septem dies, videlicet pro ratione spatii quo in menstruis esse solent.
+LEV 12:3	Octavo die circumcidatur fetus membri praeputium.
+LEV 12:4	Ipsa triginta tres dies in cruore purificationis suae esto, neu quid sacrum tangito neu in sacrarium intrato, nisi confecto eius purificationis spatio.
+LEV 12:5	Sin autem feminam ediderit, bis septem dies polluta esto, hoc est bis tamdiu quamdiu durant menstrua, ac sex et sexaginta dies in cruore suae purificationis esto.
+LEV 12:6	“‘Confecto purificationis spatio, tam ob filium quam ob filiam adducito agnum anniculum ad solidum sacrificium, columbaque natum aut turturem ad expiationem, ad ostium oracularis tabernaculi ad sacerdotem
+LEV 12:7	qui id Iovae obmoveat proque ea supplicet et eam a sui cruoris fluxione purificet. Haec lex est puerperae tum ob marem tum ob feminam.
+LEV 12:8	Quod si eius facultas minor erit quam ut agnum possit consequi, adhibeto duos turtures aut duos columba natos, unum ad solidum sacrificium, alterum ad expiandum; proque ea sacerdos supplicato atque ita pura esto.’”
+LEV 13:1	Tum haec Mosi et Aharoni effatus est Iova ad hunc modum:
+LEV 13:2	“Homo cuius in corporis cute erit tumor aut papula aut labes, ita ut in eius corporis cute leprae morbus inesse videatur, is ad Aharonem pontificem adducitor aut ad aliquem eius filiorum sacerdotum.
+LEV 13:3	Tum sacerdos affectionem illam in corporis cute aspicito. Quod si pili in affectu mutati fuerint in album et affectus facies cute corporis depressior, leprae morbus est; eo viso sacerdos pollutum iudicato.
+LEV 13:4	Sin labes alba erit in cute corporis, non depressiore superficie quam cutis est neque ulla in album facta mutatione, morbidum sacerdos concludito in septem dies.
+LEV 13:5	Septimo die eum aspicito. Quod si eadem morbi species manserit neque per cutem creverit, eum in septem alteros dies concludito.
+LEV 13:6	Septimo die iterum aspicito. Quod si obscurior affectus erit neque per cutem increverit, purum pronuntiato; scabies est. Lotis vestimentis purus esto.
+LEV 13:7	Sin autem per cutem scabies excreverit, postquam ille sacerdoti ostensus ad purgandum fuerit, iterum sacerdoti ostenditor.
+LEV 13:8	Quod si sacerdos viderit scabiem crevisse per cutem, immundum pronuntiato; lepra est.
+LEV 13:9	“Leprae affectus si quo in homine erit, is ad sacerdotem adducitor.
+LEV 13:10	Qui si animadverterit tumorem album in cute factamque pilorum in album mutationem carnemque vivam inesse in tumore,
+LEV 13:11	lepra est in corporis cute inveterata. Impurum iudicato neque concludito; impurus est.
+LEV 13:12	Sin autem lepra effloruerit in cute et totam morbidi cutem a capite ad pedes occupaverit, per quidquid erit sacerdotis oculis subiectum,
+LEV 13:13	ubi animadverterit sacerdos totum corpus lepra esse occupatum, tum morbidum purum iudicato; totus in album mutatus est, purus est.
+LEV 13:14	Sed cum in eo apparebit caro viva, impurus erit;
+LEV 13:15	visaque sacerdos carne viva impurum pronuntiato; caro viva impura est, lepra est.
+LEV 13:16	Aut si redierit caro viva et in album mutata fuerit, ad sacerdotem adito.
+LEV 13:17	Sacerdos eum aspicito. Qui si animadverterit affectum in album emutasse, morbidum purum pronuntiato; purus est.
+LEV 13:18	“Si quo in corpore fuerit ulcus in cute et eo sanato
+LEV 13:19	in eius loco tumor albus exstiterit aut albo rubicans macula, sacerdoti ostenditor.
+LEV 13:20	Qui si animadverterit eius superficiem infra cutem subsedisse pilosque in album mutatos, pollutum pronuntiato; leprae morbus est in ulcere efflorescens.
+LEV 13:21	Sin animadverterit pilos non esse in album mutatos neque affectum infra cutem subsedisse, sed obscurum esse, eum in septem dies concludito.
+LEV 13:22	Quod si per cutem serpserit, pollutum iudicato; morbus est.
+LEV 13:23	Sin eadem permanserit macula neque creverit, cicatrix ulceris est; mundum iudicato.
+LEV 13:24	Si cuius corporis cutis ambusta fuerit igni et adustionis viva caro maculam albo rubicantem aut albam habebit,
+LEV 13:25	si animadverterit sacerdos in macula pilos in album mutatos eiusque superficiem cute esse depressiorem, lepra est in ambusto efflorescens. Pollutum iudicato; leprae morbus est.
+LEV 13:26	Sin viderit in macula pilos non albere nec eam infra cutem subsedisse, sed obscuram esse, eum in septem dies concludito.
+LEV 13:27	Quod si septimo die animadverterit per cutem crevisse, pollutum iudicato; leprae morbus est.
+LEV 13:28	Sin macula eadem manserit neque per cutem creverit, sed obscurior facta fuerit, adustionis tumor est. Mundum iudicato; nam ambusti cicatrix est.
+LEV 13:29	“Si cuius in viri aut feminae capite mentove affectus erit,
+LEV 13:30	si animadverterit sacerdos eius affectus superficiem infra cutem esse pilosque flavos et exiles habere, pollutum iudicato; porrigo est, lepra capitis aut menti est.
+LEV 13:31	Quod si viderit sacerdos illum porriginis affectum non esse depressiore superficie quam cutis est neque tamen pilos inesse nigros, porriginosum in dies septem concludito.
+LEV 13:32	Septimo die si viderit porriginem non crevisse neque flavos inesse pilos neque porriginis superficiem esse depressiorem cute,
+LEV 13:33	tondeatur, intonsa tamen porrigine, eumque sacerdos iterum in septem dies concludito.
+LEV 13:34	Die septimo si compererit porriginem per cutem non excrevisse neque esse cute profundiorem, purum iudicato. Ille vestimenta lavato purusque esto.
+LEV 13:35	Quod si per cutem excreverit porrigo post eum purificatum, idque animadverterit sacerdos,
+LEV 13:36	iam de flavo pilo nihil inquirito; pollutus est.
+LEV 13:37	Sin autem manente eadem porriginis specie pili nigri innati fuerint, sanata porrigo est, purus est, purumque sacerdos iudicato.
+LEV 13:38	“Si quis vir aut femina frequentes in corporis cute maculas albentes habebit,
+LEV 13:39	si animadverterit sacerdos obscuras in cute albentes maculas, vitiligo est in cute efflorescens; purus est.
+LEV 13:40	“Si cuius viri caput glabrum factum fuerit, calvus est, purus est.
+LEV 13:41	Sin sinciput glabruerit, recalvus et purus est.
+LEV 13:42	Quod si calvo aut recalvo inerit affectus in album rubescens, lepra est, ea parte efflorescens qua calvus aut recalvaster est;
+LEV 13:43	quod si animadverterit sacerdos morbi tumorem albo rubescentem, qua parte calvus est aut recalvus, qualis est leprae in corporis cute species,
+LEV 13:44	leprosus homo est et pollutus; eum sacerdos pollutum pronuntiato, in capite morbum habentem.
+LEV 13:45	“Leprosus autem et eo morbo affectus vestimentis dissolutis esto, capite tonso, ore velato, et pollutum etiam atque etiam clamato.
+LEV 13:46	Quamdiu in eo morbo erit, pollutus esto, solitarius habitato, extra castra sedem habens.
+LEV 13:47	“Vestis in qua inerit leprae morbus, seu lanea seu linea sit,
+LEV 13:48	sive in exteriore parte sive in interiore, tum lineae tum laneae, sive in pelle,
+LEV 13:49	sive in quovis utensili pellicio, si in ea veste aut pelle, vel exteriore vel interiore in parte, aut utensili pellicio inerit morbus viridis aut rufus, leprae morbus est; sacerdoti ostenditor.
+LEV 13:50	Sacerdos viso morbo morbidum concludito in septem dies.
+LEV 13:51	Die septimo si animadverterit morbum crevisse in veste, in exteriore aut interiore facie, aut in pelle, quacumque in re pellis ad opus adhibetur, corrodens leprae morbus est, pollutum est.
+LEV 13:52	Igni cremator id quodcumque est; nam rodens lepra est.
+LEV 13:53	Quod si viderit morbum non crevisse, iubebit id lavari in quo morbus inerit
+LEV 13:54	atque id in septem dies iterum concludet.
+LEV 13:55	Quod si post lotionem viderit non esse mutatum morbi colorem neque crevisse morbum, pollutum est, igni cremator; iam penitus insedit in interiore aut exteriore glabreto.
+LEV 13:56	Sin autem viderit sacerdos obscuratam esse affectionem post lotionem, eradet eam ex veste.
+LEV 13:57	Quod si sic quoque efflorescere in veste conspiciatur, id igni cremato in quo affectus inerit.
+LEV 13:58	Quod autem ex lotione morbum amiserit, iterum lavator et mundum esto.
+LEV 13:59	Et haec quidem lex est morbi leprae vestis laneae aut lineae, aut exterioris aut interioris partis, aut cuiuscumque utensilis pellicii, ut vel purum vel pollutum iudicetur.”
+LEV 14:1	Deinde haec Mosi Iova locutus est:
+LEV 14:2	“Haec erit leprosi lex cum erit purificandus. Is ad sacerdotem adducitor.
+LEV 14:3	Sacerdos extra castra exito, ac si animadverterit leprosum morbo leprae esse sanatum,
+LEV 14:4	iubeto sumi pro eo purificando duas aviculas vivas, mundas, lignumque cedrinum et coccum iteratum atque hyssopum;
+LEV 14:5	iubetoque alteram aviculam mactari in vas fictile super aquam vivam.
+LEV 14:6	Aviculam autem vivam sumito, lignumque cedrinum et coccum iteratum atque hyssopum, eaque et aviculam vivam immergito in sanguinem aviculae mactatae in aqua viva
+LEV 14:7	et purificandum a lepra septies conspergito atque purificato; at vivam aviculam liberam sub dio dimittito.
+LEV 14:8	Purificandus autem vestimenta sua lavato omnesque pilos suos radito et aqua lavator et purificator; atque ita demum in castra ingressus, extra suum tabernaculum septem dies maneto.
+LEV 14:9	Die septimo omnes pilos suos radito: caput, mentum, supercilia, omnes denique pilos radito; vestimenta lavato, corpus aqua abluito atque purificator.
+LEV 14:10	Octavo die sumito duos agnos integros et agnam unam anniculam integram et tres decimas similaginis ferti oleo permixtae et olei sextarium.
+LEV 14:11	Sacerdos autem purificans statuito hominem purificandum et has res ante Iovam ad portam oracularis tabernaculi.
+LEV 14:12	Deinde agnum unum sumito eumque libato pro noxa, oleique sextarium, et ea Iovae porricito
+LEV 14:13	et agnum immolato quo loco immolatur piaculum et solidi sacrificii victima, in loco sacro; nam ut piaculum, sic noxa sacerdotis est et est sacrosancta.
+LEV 14:14	Deinde sumito sacerdos de sanguine noxae et eo auriculam infimam dextram pollicemque dextrum tum manus tum pedis purificandi notato;
+LEV 14:15	tum de sextario olei in suam volam sinistram infundito
+LEV 14:16	suumque dextrum digitum eo oleo suae sinistrae volae intingito et oleum suo digito septies coram Iova spargito.
+LEV 14:17	Ex reliquo autem oleo suae volae intingito purificandi auriculam infimam dextram pollicemque tum manus tum pedis dextrum super sanguine noxae.
+LEV 14:18	Reliquum oleum volae suae imponito capiti purificandi et pro eo coram Iova supplicato;
+LEV 14:19	tum piaculum facito et pro purificando a sua impuritate supplicato, atque ita demum victimam immolato solidumque sacrificium facito
+LEV 14:20	et fertum ad aram obmoveto et pro eo supplicato, atque ita ille purificator.
+LEV 14:21	“Quod si hoc tenuis hominis condicio non feret, adhibeto agnum unum noxalem ad porriciendum quo pro eo supplicetur, et unam decimam similae in oleo subactae ad fertum, et olei sextarium,
+LEV 14:22	duosque turtures aut duos columba natos pro sua facultate, quorum unus piacularis, alter solido sacrificio fiat.
+LEV 14:23	Haec die octavo ad sui purificationem sacerdoti afferto ad portam tabernaculi oracularis ante Iovam.
+LEV 14:24	Sacerdos agnum noxalem et olei sextarium sumito eaque Iovae porricito.
+LEV 14:25	Agnum autem noxalem immolato, ac de sanguine noxali sacerdos sumito et eo purificandi auriculam infimam dextram pollicemque tum manus tum pedis dextrum intingito.
+LEV 14:26	De oleo autem in volam suam sinistram infundito
+LEV 14:27	suumque dextrum digitum eo oleo suae sinistrae volae intingito et oleum suo digito septies coram Iova spargito.
+LEV 14:28	Reliquo oleo suae volae intingito purificandi auriculam infimam dextram pollicemque tum manus tum pedis dextrum super locum sanguinis noxae.
+LEV 14:29	Reliquum porro oleum volae suae indito in caput purificandi et pro eo coram Iova supplicato.
+LEV 14:30	Tum sacerdos unum de turturibus aut de columba natis facito, prout feret eius facultas, utrumcumque consequi potuerit,
+LEV 14:31	unum piacularem, alterum ad solidum sacrificium, una cum ferto, ac pro illo purificando apud Iovam supplicato.
+LEV 14:32	Haec lex est morbo leprae affecti cuius facultas ad iustam purificationem non pertinget.”
+LEV 14:33	Deinde ad Mosem et Aharonem Iova inquit:
+LEV 14:34	“Cum perveneritis in terram Chananaeam, cuius ego vobis possessionem daturus sum, atque ego domum aliquam vestri patrimonii leprae morbo affecero,
+LEV 14:35	is cuia domus erit, ito indicatum sacerdoti quiddam in domo sua leprae simile conspici.
+LEV 14:36	Tum sacerdos iubeto domum expediri, antequam intret ipse ad inspiciendum morbum, ne omnia quae erunt in illa domo polluantur; atque ita demum ad inspectionem domus intrato.
+LEV 14:37	Qui si morbum in domus parietibus animadvertit, scrobes virides aut rufos intra parietis superficiem depressos,
+LEV 14:38	exito ad portam domus, domumque in septem dies claudito;
+LEV 14:39	die septimo redito, ac si conspexerit morbum in parietibus domus crevisse,
+LEV 14:40	iubeto lapides morbo infectos erui et extra oppidum in locum impurum abici.
+LEV 14:41	Domum autem intus circumradunto ramentumque erasum foras extra oppidum in locum immundum abiciunto
+LEV 14:42	ac lapides alios in illorum locum substituunto alioque intrito domum trullissanto.
+LEV 14:43	Quod si post erutos lapides erasamque et trullissatam domum redierit morbus atque in domo effloruerit,
+LEV 14:44	ito sacerdos et inspicito. Qui si viderit morbum in domo crevisse, pertinax domus lepra est, polluta est;
+LEV 14:45	domum cum suis lapidibus et lignis et omni pulvere diruunto et extra oppidum in locum immundum exportanto.
+LEV 14:46	Qui in domum intraverit quamdiu clausa fuerit, pollutus esto ad vesperum.
+LEV 14:47	Qui in domo illa cubuerit, vestimenta lavato; quive ibi cibum ceperit, vestimenta lavato.
+LEV 14:48	“Sin autem eam visens sacerdos deprehenderit non crevisse morbum domus illius post eam trullissatam, mundam iudicato; nam sanatus est morbus.
+LEV 14:49	Tum sumito ad eam expiandam duas aviculas lignumque cedrinum et coccum iteratum atque hyssopum.
+LEV 14:50	Alteramque aviculam immolato in vas fictile super aquam vivam.
+LEV 14:51	Lignumque cedrinum et hyssopum et coccum iteratum aviculamque vivam sumito et in sanguinem aviculae mactatae immergito et in aquam vivam; domumque septies conspergito
+LEV 14:52	eamque expiato sanguine aviculae et aqua viva et avicula viva et ligno cedrino et hyssopo et cocco iterato.
+LEV 14:53	Deinde aviculam vivam extra oppidum sub dio laxato et pro domo supplicato, ut ita purificetur.
+LEV 14:54	“Haec lex est de omni lepra atque porrigine,
+LEV 14:55	de lepra vestis atque domus,
+LEV 14:56	de tumore et papula et macula, ad docendum cum quid pollutum aut mundum sit.
+LEV 14:57	Et haec quidem leprae lex esto.”
+LEV 15:1	“Haec item,” inquit Iova Mosi et Aharoni,
+LEV 15:2	“Israelitis exponitote ad hunc modum: ‘De cuius viri natura liquor defluet, is pollutus esto.
+LEV 15:3	Atque huiusmodi eius fluxionis pollutio erit: eius membrum liquorem expumabit vel eo praeclusum erit; talis erit eius pollutio.
+LEV 15:4	Quocumque in lecto cubuerit, is lectus pollutus esto; quocumque in utensili sederit, pollutum esto.
+LEV 15:5	Qui eius cubile tetigerit, vestimenta sua eluito et aqua lavator atque ad vesperum pollutus esto.
+LEV 15:6	Qui super eodem utensili sederit super quo is qui fluit, vestimenta sua eluito et aqua lavator atque ad vesperum pollutus esto.
+LEV 15:7	Qui eius corpus tetigerit, vestimenta sua eluito et aqua lavator atque ad vesperum pollutus esto.
+LEV 15:8	Qui mundus ab illo consputus fuerit, vestimenta sua eluito et aqua lavator atque ad vesperum pollutus esto.
+LEV 15:9	Quidquid erit super quo equitaverit, pollutum esto.
+LEV 15:10	Quisquis rem ullam tetigerit quae sub eo fuerit, pollutus esto ad vesperum.
+LEV 15:11	Qui ea tulerit, vestimenta sua eluito et aqua lavator atque ad vesperum pollutus esto.
+LEV 15:12	Quemcumque fluxus tetigerit non lotis aqua manibus, vestimenta sua eluito et aqua lavator atque ad vesperum pollutus esto.
+LEV 15:13	Vas fictile quod tetigerit frangitor, et omne vas ligneum aqua lavator.
+LEV 15:14	“‘Quod si fluxus a sua fluxione purgatus fuerit, agat dies numero septem ad sui purificationem suaque vestimenta lavato et corpus aqua viva perluito atque purificator.
+LEV 15:15	Octavo die sumito duos turtures aut duos columba natos et in Iovae conspectum venito ad portam oracularis tabernaculi eosque sacerdoti dato;
+LEV 15:16	quos faciat sacerdos, unum piacularem, alterum solido sacrificio, et pro eo supplicet apud Iovam ob eius geniturae fluxum.
+LEV 15:17	Vir ex quo genitale semen effluxerit, totum corpus suum aqua perluito et ad vesperum pollutus esto.
+LEV 15:18	Quacumque in veste, quacumque in pelle genitale semen fuerit, aqua lavator et ad vesperum polluta esto.
+LEV 15:19	Si cum muliere vir cubuerit et cum ea rem habuerit, aqua lavanto et ad vesperum polluti sunto.
+LEV 15:20	“‘Mulier quae patietur menstrua, fluente ex eius corpore cruore, septem dies seorsum degito; eam quisquis tetigerit, pollutus esto ad vesperum.
+LEV 15:21	Quacumque in re decubuerit, donec in menstruis erit, ea res polluta esto; cuicumque rei insederit, ea res polluta esto.
+LEV 15:22	Quisquis eius lectum tetigerit, vestimenta sua lavato aquaque perluitor et ad vesperum pollutus esto.
+LEV 15:23	Quisquis ullum utensile attigerit in quo illa sederit, vestimenta sua lavato aquaque perluitor et ad vesperum pollutus esto.
+LEV 15:24	Aut si super lecto aut super utensili fuerit in quo illa sederit, ex eius attactu pollutus esto ad vesperum.
+LEV 15:25	Si vir cum menstruali cubuerit et eius menstruis contactus fuerit, septem dies pollutus erit; omnisque lectus in quo is cubuerit pollutus erit.
+LEV 15:26	“‘Mulier cui cruor defluet complures dies alieno a menstruis tempore aut cui ultra menstrua defluet, toto illius immundi fluxus spatio, perinde ac menstruorum tempore, polluta esto.
+LEV 15:27	Omne cubile super quo decubuerit, quamdiu fluxum patietur, eadem condicione habetor ac cubile mensium.
+LEV 15:28	Omne utensile super quo sederit pollutum esto, perinde atque in mensibus.
+LEV 15:29	Quisquis ea attigerit, polluetur, vestimenta lavato aquaque perfunditor et ad vesperum pollutus esto.
+LEV 15:30	“‘Quod si fluxu purgata fuerit, agat dies numero septem, et ita demum pura esto.
+LEV 15:31	Die octavo sumito duos turtures aut duos columba natos eosque ad sacerdotem afferto ad portam oracularis tabernaculi; quorum unum sacerdos ad piaculum faciat, alterum solido sacrificio, et pro ea apud Iovam supplicet ob eius immundum fluxum.’
+LEV 15:32	Atque ita Israelitas a suis inquinamentis vindicatote, ne in suis sordibus intereant meum tabernaculum, quod apud eos est, polluendo.
+LEV 15:33	Et haec quidem lex est: tum viri defluentis, qui genituram non continet, quive emisso genitali semine polluitur, aut qui cum polluta cubuerit, tum feminae ob menstrua semovendae.”
+LEV 16:1	Post interitum autem duorum Aharonis filiorum, qui Iovae libando interierunt,
+LEV 16:2	locutus est Iova cum Mose ad hunc modum: “Admone Aharonem fratrem tuum ne quovis tempore in sacrum intra siparium ante arcae propitiatorium introeat, ne me in nube supra operculum apparente moriatur,
+LEV 16:3	sed sibi introitum piaculari tauro et arietis solido sacrificio paret.
+LEV 16:4	Lineam sacram tunicam induat lineisque feminalibus vestitum corpus habeat et lineo cingulo cingatur infulaque linea redimiatur; quas sacras vestes induturus, suum corpus aqua abluat.
+LEV 16:5	Tum ab Israelitarum re publica duos capros ad piaculum et unum arietem ad solidum sacrificium sumat;
+LEV 16:6	deinde suum piacularem taurum obmoveat et pro se proque domo sua supplicet.
+LEV 16:7	Tum duos capros caprinos ante Iovam in oracularis tabernaculi introitu constituat
+LEV 16:8	et super eis sortes, alteram Iovae, alteram emissicii nomine, iaciat.
+LEV 16:9	Deinde caprum cui Iovae sors evenerit adducat et piaculum faciat.
+LEV 16:10	Eum autem quem emissicii sors designaverit ante Iovam vivum statuet, ad supplicandum super eo et eum liberum in deserta dimittendum.
+LEV 16:11	Tum suum piacularem taurum adducat eoque tum pro se tum pro domo sua supplicet et eum immolet.
+LEV 16:12	Deinde candentes carbones ex ara quae est ante Iovam acerra plena sumat pugillumque suffimenti odorati friati; eaque intra siparium inferat
+LEV 16:13	et suffimentum in ignem ante Iovam ingerat, ut, operiente suffiminis nube oraculi propitiatorium, a morte vindicetur.
+LEV 16:14	“Item de tauri sanguine sumat, quod ante propitiatorium orientem versus digito suo spargat, et ante propitiatorium de eo sanguine digito suo septies spargat.
+LEV 16:15	Tum populi piacularem caprum immolet eiusque sanguinem intra siparium inferat et eo faciat ut tauri sanguine fecerit, id est et propitiatorium aspergat et ante propitiatorium spargat,
+LEV 16:16	ac sanctuarium ab Israelitarum inquinamentis et omnium peccatorum noxis expiet; idemque faciat oraculari tabernaculo, quod apud eos habitat, in mediis eorum inquinamentis.
+LEV 16:17	Atque in oraculari quidem tabernaculo nemo hominum esto, ex quo in sacrarium ad supplicandum introibit, donec exeat. “Ubi autem pro se proque domo sua et universa Israelitarum re publica supplicaverit,
+LEV 16:18	exito ad aram ante Iovam positam et eam expiato; eiusque cornua sanguine tauri et capri circum intingito
+LEV 16:19	et eam sanguine digito suo septies aspersam purificato atque lustrato ab Israelitarum inquinamentis.
+LEV 16:20	“Postquam sacrarium et oraculare tabernaculum et aram expiandi finem fecerit, caprum viventem adducito;
+LEV 16:21	applicatisque eius capiti ambabus manibus omnes Israelitarum culpas omnesque peccatorum noxas super eo confessus, in eius caput congerito eumque per certum quempiam in deserta dimittito,
+LEV 16:22	a quo in desertis dimittatur secumque illorum culpas omnes in terram inaccessam auferat.
+LEV 16:23	Deinde veniat Aharon in oraculare tabernaculum et linea vestimenta quae in sacrum ingressurus induerat exuito eaque ibi relinquito
+LEV 16:24	corpusque suum aqua in loco sacro abluito et vestimenta sua indutus exito suumque et populi solidum sacrificium facito et pro se proque populo supplicato
+LEV 16:25	et piaculi adipem in ara adoleto.
+LEV 16:26	Qui autem caprum liberum laxaverit, indumenta sua perluito corpusque suum aqua lavato, et ita demum in castra intrato.
+LEV 16:27	Taurum autem caprumque piaculares, quorum sanguis ad supplicandum illatus fuerit in sacrarium, extra castra exportanto eorumque corium et carnem et excrementum igni cremanto;
+LEV 16:28	quique cremaverit, indumenta sua perluito corpusque suum aqua abluito, et ita demum in castra intrato.
+LEV 16:29	Hoc instituto sempiterno tenetote. “Mensis septimi die decimo ieiunatote neve vestrum quisquam vel indigena vel peregrinus inter vos degens ullum opus faciat.
+LEV 16:30	Nam eo die supplicabitur pro vobis ad vestri purificationem, ab omnibusque vestris delictis apud Iovam purificabimini.
+LEV 16:31	Eas sabbati ferias agitote et sempiterno instituto ieiunatote.
+LEV 16:32	“Pontifex autem qui ungetur et cuius manus ad sacerdotium obeundum pro eius patre inaugurabuntur, vestimenta linea sacra induito;
+LEV 16:33	sanctius sanctuarium et oraculare tabernaculum et aram expiato et pro sacerdotibus proque universa re publica supplicato.
+LEV 16:34	Hoc vobis institutum perpetuum esto: ut pro omnibus Israelitarum peccatis semel quotannis supplicetur.” Atque haec ut Mosi Iova praecepit, sic facta sunt.
+LEV 17:1	Item cum Mose verba fecit Iova in hunc modum:
+LEV 17:2	“Haec ad Aharonem eiusque natos et omnes Israelitas exponito his verbis:
+LEV 17:3	‘Haec praecipit Iova. Quicumque de Israelis familia bovem ovemve aut capram in castris extrave castra immolaverit
+LEV 17:4	neque ad oracularis tabernaculi introitum stiterit ad obmovendum Iovae munus ante Iovae tabernaculum, is perinde ac si caedem fecerit habetor et de suorum numero tollitor.
+LEV 17:5	Quocirca adducunto Israelitae victimas suas, quas sunt sub dio sacrificaturi, ad Iovam, ad ingressum oracularis tabernaculi ad sacerdotem, et Iovae ex eis pro salute sacrificanto.
+LEV 17:6	Sacerdos autem sanguinem in aram Iovae in ingressu oracularis tabernaculi effundito adipemque Iovae ad odoris suavitatem adoleto.
+LEV 17:7	Neve deinceps sacra faciunto satyris, cum quibus meretricentur. Atque hoc perpetuum institutum per eos posteritati traditor.
+LEV 17:8	Quicumque, inquam, tum de Israelis stirpe tum de peregrinis apud eos degentibus, solidum sacrificium aut sacrificium fecerit
+LEV 17:9	neque victimam ad ingressum oracularis tabernaculi stiterit, ut eam Iovae faceret, is de suorum numero exstirpator.
+LEV 17:10	“‘Quisquis item vel stirpis Israelitarum vel inter eos degens peregrinus ullum sanguinem comederit, huic ego infensus, qui sanguinem comederit, eum de suorum numero tollam.
+LEV 17:11	Nam animantis anima in sanguine est, quem ego vobis in aram do ad supplicandum pro animabus vestris; nam sanguine ipso pro anima supplicabitur.
+LEV 17:12	Hac de causa Israelitis interdico ne quis omnino vel eorum vel inter eos degentium peregrinorum sanguine vescatur.
+LEV 17:13	Quod si quis vel Israelitarum vel cum eis versantium peregrinorum, feram aliquam aut volucrem quae sit edendo ceperit, eius sanguinem humi spargito et terra obruito.
+LEV 17:14	Nam animantium omnium anima sanguis est, qui pro ipsius anima est. Quam ob causam Israelitas veto ullius sanguine animalis vesci, quoniam sua cuiusque animalium anima sanguis est; quo quicumque vescitur, sit capite plectendus.
+LEV 17:15	“‘Quisquis item morticinum aut feris ereptum gustaverit, sive indigena sive peregrinus sit, vestimenta sua perluito
+LEV 17:16	et aqua lavator impurusque ad vesperam esto, et ita purgator.
+LEV 17:17	Quod si vestimenta non perluerit neque corpus abluerit, poenas dabit.’
+LEV 18:1	“Tum haec,” inquit, “Israelitis meo nomine exponito:
+LEV 18:2	‘Ego sum Iova Deus vester.
+LEV 18:3	Neque Aegypti facta, quam incoluistis, neque Chananaeae, quo vos introduco, imitamini neve eorum instituta tenetote.
+LEV 18:4	Sed mea (Iova sum Deus vester) iura exsequimini et instituta servatote et ex eis vivitote,
+LEV 18:5	quae quidem sunt eiusmodi, ut qui ea obiverit, is per ea victurus sit. Haec ego Iova.
+LEV 18:6	Ad consanguineum suum ne quis vestrum accedito, ut eius naturam detegat. Haec ego Iova.
+LEV 18:7	Patris aut matris tuae naturam ne detegito; mater tua est, eius naturam ne detegito.
+LEV 18:8	Novercae tuae naturam ne detegito; nam patris natura est.
+LEV 18:9	Sororis tuae, sive ex patre sive ex matre, sive domi sive foris natae, naturam ne detegito.
+LEV 18:10	Neptis tuae, tum ex filio tum ex filia, naturam ne detegito; nam natura tua est.
+LEV 18:11	Filiae novercae tuae, patre tuo natae, naturam ne detegito; soror tua est.
+LEV 18:12	Amitae tuae naturam ne detegito, nam paternae consanguinitatis est; eius naturam ne detegito.
+LEV 18:13	Materterae tuae naturam ne detegito, nam maternae consanguinitatis est.
+LEV 18:14	Tui ex patre avunculi naturam ne detegito, id est ad eius uxorem ne accedito; amita tua est.
+LEV 18:15	Nurus tuae naturam ne detegito; filii tui uxor est, eius naturam ne detegito.
+LEV 18:16	Uxoris fratris tui naturam ne detegito; fratris tui natura est.
+LEV 18:17	Cum muliere et cum eiusdem filia rem ne habeto. Tui privigni aut privignae filiam ne ducito, ut cum ea rem habeas; nam eius consanguineae sunt, incestus est.
+LEV 18:18	Uxoris sororem, ea vivente, ne ducito, ut cum ea rem habeas; quae res uxori dolorem faciat.
+LEV 18:19	Ad mulierem menstruis laborantem ne accedito, ut cum ea rem habeas.
+LEV 18:20	Alterius uxori stuprum et corruptelam ne inferto.
+LEV 18:21	Progeniem tuam ne dato traiciendam Molocho neve meum Iovae Dei tui nomen profanato.
+LEV 18:22	Marem ne femineo concubitu comprimito; nefas est.
+LEV 18:23	Ne te ullius bestiae concubitu contaminato, neve mulier bestiae prostato ad coeundum; flagitium est.
+LEV 18:24	Ne vos ullo horum scelerum contaminatote; nam his omnibus sese contaminarunt gentes quas ego vobis abigo.
+LEV 18:25	Itaque sic pollutae terrae scelera huiusmodi poenis persequor ut incolas terra suos evomat.
+LEV 18:26	Vos mea instituta et iura tenetote neve ullum flagitiorum istorum facitote, sive indigena quis sit sive apud vos degens peregrinus.
+LEV 18:27	Nam haec omnia nefaria perpetrarunt incolae qui vos antecesserunt, quibus conspurcata terra est.
+LEV 18:28	Ita fiet ut non vos evomat terra a vobis coinquinata, quemadmodum evomuerit gentem quae vos antecessit.
+LEV 18:29	Nam quicumque ullum horum flagitiorum fecerint, hi de suorum numero tollentur.
+LEV 18:30	Servatote igitur statutum meum,
+LEV 18:31	ne ullam illarum abominandarum consuetudinum, quae ante vos viguerunt, sequamini et ea vos polluatis.
+LEV 18:32	Haec ego Iova Deus vester.’
+LEV 19:1	“Tum haec,” inquit, “ad omnem Israelitarum multitudinem verba facito:
+LEV 19:2	‘Sancti estote; nam sanctus ego Iova Deus vester.
+LEV 19:3	Suam quisque matrem et patrem reveremini et sabbata servatote. Ego Iova Deus vester.
+LEV 19:4	Ad deastros ne convertimini neve vobis fusos deos facitote. Ego Iova Deus vester.
+LEV 19:5	Quod si Iovae sacrificium pro salute vestra facietis (id quod ad favorem vobis conciliandum facietis),
+LEV 19:6	quo die sacrificabitis comestor et postridie. In tertium diem reliquum quod erit, igni cremator.
+LEV 19:7	Quod si die tertio comedetur, taetrum erit, non litabitur;
+LEV 19:8	quique comederit, is sacri Iovae profanati poenas dato et ex suorum numero tollitor.
+LEV 19:9	Cum autem agri vestri messem facietis, fundi tui extremum ne permetito neve messis tuae spicilegium facito,
+LEV 19:10	neu vineam tuam racemato neu relictas uvas relegito; pauperi et peregrino ea relinquito. Ego Iova Deus vester.
+LEV 19:11	Ne furamini, ne fallitote, ne mentimini alius alii.
+LEV 19:12	Ne falso per nomen meum iuratote, nomine Iovae Dei vestri polluendo. Ego Iova.
+LEV 19:13	Ne alteri fraudem dolo malo aut vi facito. Mercenarii manupretium in diem posterum ne retineto.
+LEV 19:14	Surdo ne maledicito. Caeco impedimentum ne opponito meque Iovam Deum tuum metuito.
+LEV 19:15	Iniquum in iudicio ne facitote neve tenui indulgeto neve potenti assentator; severe alios iudicato.
+LEV 19:16	Ne inter duos calumniator esto. Ne alterius sanguini immineto. Ego Iova.
+LEV 19:17	Fratrem tuum animo ne oderis. Alios castigato, ne hinc peccatum luas.
+LEV 19:18	Populares tuos ne ulciscitor neve acceptae ab eis iniuriae memor esto, aliosque ut te ipsum diligito. Ego Iova.
+LEV 19:19	Instituta mea servatote. Pecus tuum dissimili generi ineundum ne supponito. Agrum tuum farragine ne conserito neve ex diversis consarcinata veste utitor.
+LEV 19:20	Si quis mulierem compresserit quae sit serva viro destinata neque redempta neque libertate donata, verberibus, non morte, in eos animadvertitor, quoniam liberata non erat.
+LEV 19:21	Tum ipse ad oracularis tabernaculi introitum noxalem arietem adducito,
+LEV 19:22	quo ariete sacerdos pro commisso ab eo peccato apud Iovam supplicet, ut ei commissi peccati venia detur.
+LEV 19:23	Cum autem in terram illam perveneritis et cuiuscumque generis vescas arbores severitis, earum fructum profanum per triennium habetote eoque ut profano vesci nefas esto.
+LEV 19:24	Quarto anno esto earum fructus omnis Iovae laudando consecratus.
+LEV 19:25	Quinto demum anno fructu vescemini, ut vobis amplius ex eis proveniat. Ego Iova Deus vester.
+LEV 19:26	Ne quid cum sanguine comeditote.
+LEV 19:27	Ne augurio neve divinatione utimini.
+LEV 19:28	Ne vobis in funere verticem deraditote neve barbam vellitote neve corpora vestra dilaniatote neu vobis notas inuritote. Ego Iova.
+LEV 19:29	Filiam tuam ad meretricandum ne prostituito, ne meretricatu inquinata terra flagitio repleatur.
+LEV 19:30	Sabbata mea servatote et sanctuarium meum reveremini. Iova sum.
+LEV 19:31	Ad ventriloquos ne convertimini neve magos consulitote, ab eis contaminandi. Iova sum Deus vester.
+LEV 19:32	Cano assurgito, seni honorem praestato Deumque tuum reveretor. Iova sum.
+LEV 19:33	Quod si quis peregrinus vobiscum in vestris finibus commoretur, ne ei molestiam facessitote,
+LEV 19:34	sed eodem loco peregrinos atque indigenas vestros habetote eosque ut vosmet ipsos diligitote; nam peregrini fuistis in Aegypto. Iova sum Deus vester.
+LEV 19:35	In iudicio, in dimensione, in pondere, in mensura nihil iniquum facitote:
+LEV 19:36	trutinam iustam, pondo iusta, ephi iustum, hinem iustum habetote. Iova sum Deus vester, qui vos ex Aegypto eduxi.
+LEV 19:37	Igitur omnia mea instituta iuraque servatote et eis paretote. Iova sum.’”
+LEV 20:1	Haec quoque Iova Mosi locutus est: “Atque haec Israelitis referto:
+LEV 20:2	‘Quisquis vel Israelitarum vel inter Israelitas degentium peregrinorum de sua progenie Molocho dederit, capite plectitor, lapidibus ab incolis obruitor.
+LEV 20:3	Eum ego hominem, ei infensus, de suorum numero tollam, ut qui de sua sobole Molocho dederit et ita sacrarium meum polluerit sacrumque nomen meum profanaverit.
+LEV 20:4	Quod si incolae, in eo homine qui prolem suam Molocho dederit coniventes, eum non interemerint,
+LEV 20:5	ipse ego tum ei tum eius cognationi infestum me praebebo, et eum et omnes qui eius exemplo Molocho prostiterint de suorum numero exstirpabo;
+LEV 20:6	quique vel ad ventriloquos vel ad magos defecerit, ut se eis prostituat, eum ego, infensus ei, de suorum numero auferam.
+LEV 20:7	Quare sanctitati operam datote sanctique estote; nam Iova sum Deus vester.
+LEV 20:8	Igitur instituta mea servatote eisque paretote. Iova sum, vestrae sanctitatis auctor.
+LEV 20:9	Quisquis parentum alterutri maledixerit, capitale esto; parenti maledixit, poenas luito.
+LEV 20:10	Qui cum cuiuscumque uxore moechatus fuerit, qui cum alterius uxore moechatus fuerit, capite plectitor, tum adulter tum adultera.
+LEV 20:11	Si quis cum noverca sua rem habuerit, patris verenda aperuit; ambo capite plectuntor poenasque danto.
+LEV 20:12	Si quis cum sua nuru coierit, capitale ambobus esto; incestum commiserunt, poenas luunto.
+LEV 20:13	Qui marem femineo concubitu compresserit, nefarium amborum facinus capitale esto, poenas danto.
+LEV 20:14	Si quis in matrimonium et filiam duxerit et eiusdem matrem, incestus est; et eum et eas igni cremanto, ne incestus in vobis haereat.
+LEV 20:15	Qui cum bestia rem habuerit, moriatur, bestiamque interficitote.
+LEV 20:16	Si quae mulier ulli bestiae se prostituerit, et mulierem et bestiam interficitote; moriuntor et poenas danto.
+LEV 20:17	Si quis suam vel ex patre vel ex matre sororem duxerit et alter alterius verendis fuerit potitus, probrum est, e medio tolluntor in oculis suorum; sororis suae verenda aperuit, poenas dato.
+LEV 20:18	Si quis cum menstruali muliere concubuerit cumque ea rem habuerit eiusque fluxum aperuerit, cum ipsa ei sui sanguinis fluxum indicavisset, ambo de suorum numero tolluntor.
+LEV 20:19	Cum amita aut cum matertera tua rem ne habueris; nam hoc est cum consanguinitate sua coire et supplicio coercendum est.
+LEV 20:20	Si quis cum patrui sui uxore concubuerit, patrui sui verenda detexit; poenas danto, orbi moriuntor.
+LEV 20:21	Si quis fratris sui uxorem duxerit, obscenitas est; fratris sui verenda detexit, orbi sunto.
+LEV 20:22	Igitur omnia instituta et iura mea servatote eisque paretote; ita fiet ut non vos evomat terra, in cuius habitationem ego vos introduco.
+LEV 20:23	Neve eorum instituta imitamini quos ego vobis abigo; nam quia illa omnia fecerunt, eos ego abhorreo,
+LEV 20:24	vobisque promisi eorum terrae possessionem, eam vobis daturus possidendam, terram lacte melleque abundantem.
+LEV 20:25	Iova sum Deus vester, qui vos a ceteris populis discrevi. Vos quoque et quadrupedum et volucrum munda ab immundis discernitote neu vos aut quadrupedibus aut volucribus coinquinatote aut ullo eorum serpentium quae terra procreat, quod vobis ut impurum secreverim.
+LEV 20:26	Estote igitur mihi sancti; nam ego Iova sum sanctus, qui vos a ceteris nationibus secrevi, ut mei essetis.
+LEV 20:27	Quod si quis in eis aut ventriloquus aut magus exsistet, sive vir sive mulier sit, capite plectitor, lapidator, poenas dato.’”
+LEV 21:1	Item sic Iova Mosem allocutus est: “Sacerdotes autem Aharonis natos admoneto ne in suorum funeribus contaminentur,
+LEV 21:2	nisi consanguinitate proximorum, ut parentum, ut liberorum, ut fratrum, ut sororum.
+LEV 21:3	Si quae virgo erit proxima quae virum non habuerit, in eius funere contaminari licebit.
+LEV 21:4	Ne in principis quidem popularium suorum funere contaminantor, ut profanentur.
+LEV 21:5	Capita sua ne radunto. Barbam sibi ne tondento. Corpora sua ne notis compungunto.
+LEV 21:6	Sacri Deo suo sunto neve Dei sui nomen profananto. Cum enim Iovae rem divinam, cum Deo suo dapem faciant, debent esse sacri.
+LEV 21:7	“Uxorem meretricem et profanam ne ducunto neve a viro repudiatam; sunt enim suo Deo consecrati.
+LEV 21:8	Quare eos sacros habere debetis, quippe qui Deo vestro dapem faciant. Sacri vobis sunto; nam sacer ego Iova sum, qui vos sacros facio.
+LEV 21:9	“Si quae hominis sacerdotis filia scortari ausa fuerit, patrem suum profanavit, igni cremator.
+LEV 21:10	Pontifex autem fratrum suorum maximus, cuius caput unctorio oleo conspersum fuerit et manus initiatae ad vestimenta induenda, caput ne tondeto neu vestimenta dissoluta habeto
+LEV 21:11	neve ulli funeri interesto, ne in parentibus quidem funestator,
+LEV 21:12	neve de sacrario exito, ne Dei sui sacrarium profanet, quippe qui unctorio Dei sui oleo coronatus sit. Iova sum.
+LEV 21:13	“Idem uxorem quae virgo sit ducito.
+LEV 21:14	Viduam aut repudiatam aut impudicitia pollutam ne ducito, sed tantum virginem suam popularem ducito,
+LEV 21:15	ne progeniem suam in populo suo profanet. Nam Iova sum, qui eum sacravi.
+LEV 21:16	“Tum haec Aharoni,” inquit, “dicito:
+LEV 21:17	‘Si quis erit de tua in posterum stirpe in quo insit vitium, is ad dapem Deo suo faciendam ne accedito.
+LEV 21:18	Nam vitiosus nemo libare debet,
+LEV 21:19	ut caecus, ut claudus, ut mutilus, ut redundans, pedemve aut manum fractam habens,
+LEV 21:20	aut gibbus aut lusciosus aut argemam habens aut scabiosus aut impetiginosus aut herniosus;
+LEV 21:21	denique quisquis erit ex Aharonis pontificis semine vitiosus, is Iovae rem divinam ne administrato; vitiosus est, ad dapem Deo suo libandam ne accedito.
+LEV 21:22	Ac Dei quidem sui dapibus tum de sanctiore sacrario tum de sacrario vescitor,
+LEV 21:23	sed ad siparium ne ito neve ad aram propinquato, ne, cum sit vitiosus, sacrarium meum profanet, qui Iova sum, qui eos sacros facio.’”
+LEV 21:24	Tum Moses cum Aharone eiusque natis et omnibus Israelitis verba fecit.
+LEV 22:1	Item Iova cum Mose collocutus est ad hunc modum:
+LEV 22:2	“Dicito Aharoni et eius natis ut a rebus sacris, quae mihi Israelitae consecraverint, se contineant, ne meum sacrum nomen profanent, qui Iova sum.
+LEV 22:3	Igitur his verbis dicito: ‘In posterum quisquis vestri generis ad sacra pollutus accesserit, Iovae ab Israelitis consecrata, is de meo conspectu tollitor. Iova sum.
+LEV 22:4	Quisquis de semine Aharonis aut leprosus erit aut geniturae substillo laborabit, is sacris ne vescitor, donec purificatus fuerit;
+LEV 22:5	quive ullum funebre inquinamentum attigerit, aut ex quo genitura defluxerit, aut qui cuiusvis vel bestiae vel hominis tactu quocumque inquinamento pollutus fuerit,
+LEV 22:6	is ad vesperum pollutus esto neve prius sacra gustato quam corpus suum aqua abluerit.
+LEV 22:7	Post solis autem occasum purus esto, et ita demum sacris vescitor; nam is ei victus est.
+LEV 22:8	Morticini aut feris erepti esu ne se inquinanto.
+LEV 22:9	“‘Iova sum; ergo meis praeceptis parento, ne hinc peccatum luant et in eo ob profanationem moriantur. Iova sum, qui eos sacros facio.
+LEV 22:10	“‘Alienus nemo sacrum gustato; sacerdotis inquilinus aut mercenarius sacrum ne gustanto.
+LEV 22:11	Quem autem sacerdos pecunia emerit aut qui verna erit, eius victu utetur.
+LEV 22:12	Sacerdotis filia homini peregrino nupta sacra donaria ne gustato.
+LEV 22:13	Sacerdotis filia vidua aut repudiata et liberorum expers, quae in domum paternam remigraverit, sicut ibi a teneris fuerat, haec patris victu utitor; alienus autem nullus utitor.
+LEV 22:14	“‘Qui sacrum inscienter gustaverit, is addita quinta sacrum sacerdoti reddito.
+LEV 22:15	Ita fiet ut Israelitarum dedicata Iovae ab illis excepta non polluant;
+LEV 22:16	quibus dedicatis si vescerentur, in causa essent ut illi noxae poenas luerent. Nam Iova sum, qui eos consecro.’
+LEV 22:17	“Tum haec,” inquit, “Aharoni eiusque natis et omnibus Israelitis his verbis exponito:
+LEV 22:18	‘Qui vel Israelita vel apud Israelitas peregrinus rem divinam faciet, sive id votivum erit sive voluntarium:
+LEV 22:19	qualecumque Iovae solidum sacrificium fiet, ad favorem vobis conciliandum, mas esto, integer bovillus aut ovillus aut caprinus.
+LEV 22:20	Vitiosum nihil ad rem divinam adhibetote, alioquin non litabitis.
+LEV 22:21	Si quis Iovae sacra faciet pro salute, sive nuncupato voto sive sua sponte, seu bove seu balante fiet, integrum esto ad propitiationem, sine ullo vitio.
+LEV 22:22	Caecum aut fractum aut mutilatum aut verrucosum aut scabiosum aut mentiginosum, haec, inquam, Iovae ne obmovetote neve ex his Iovae rem divinam in ara facitote.
+LEV 22:23	“‘Bovem ovemve aut capram cui aliquid vel supererit vel deerit voluntarium faciatis licet; nam in voto quidem non litabit.
+LEV 22:24	Suppressis aut contusis aut abruptis aut effossis testibus pecus Iovae ne obmovetote neve in finibus vestris facitote
+LEV 22:25	neve ex ullo horum nomine alienigenarum Deo vestro dapem facitote; his enim, utpote corruptis et vitiosis, vobis non litabitur.’
+LEV 22:26	“Bos autem,” inquit, “et ovis et capra cum nata fuerit, septem diebus matri subrumetur; ab octavo die deinceps ad Iovae rem divinam adhibita litabit.
+LEV 22:27	Vaccam autem ovemve aut capram et eius pullum eodem die ne immolatote.
+LEV 22:28	Quod si Iovae gratias agendi ergo sacrificabitis (id quod ad favorem vobis conciliandum facietis),
+LEV 22:29	id eo ipso die comeditor, neu quid ex eo in posterum diem reliquum facitote. Iova sum.
+LEV 22:30	Igitur praecepta mea servatote eaque obitote (Iova sum),
+LEV 22:31	ut, vobis sacrum nomen meum non profanantibus, sanctus habear inter Israelitas.
+LEV 22:32	Iova vestrae sanctitatis auctor,
+LEV 22:33	qui vos ex Aegypto eduxi, ut vobis essem Deus. Iova sum.
+LEV 23:1	“Tum haec,” inquit, “Israelitis dicito:
+LEV 23:2	‘Iovae sollemnitates, hoc est meae sollemnitates, in quibus sacrum conventum agetis, hae sunto.
+LEV 23:3	Sex diebus fiet opus; septimo autem die, quae sabbati feriae erunt, sacer conventus fiet, nullum opus facitote. Sabbatum esto Iovae, ubicumque degetis.
+LEV 23:4	Haec sunto Iovae sollemnia sacrorum conventuum, quos suo tempore agetis.
+LEV 23:5	Mensis primi die quarto decimo sub crepusculum Iovae Pascha est.
+LEV 23:6	Eiusdem mensis decimo quinto die Iovae Azymalia sunto; septem dies azymis vivitote.
+LEV 23:7	Quorum dierum primo die sacrum conventum habetote, nullum operarium opus facitote.
+LEV 23:8	Iovae rem divinam septem dies facitote; septimo die, quo sacer erit conventus, nullum operarium opus facitote.’”
+LEV 23:9	Atque haec item Mosi Iova dixit:
+LEV 23:10	“Haec ita Israelitis exponito: ‘Cum in terram, quam ego vobis daturus sum, introducti eius messem feceritis, vestrae messis primitiarum manipulum ad sacerdotem affertote,
+LEV 23:11	qui eum ante Iovam ad favorem vobis conciliandum porriciat idque sabbati postridie faciat.
+LEV 23:12	Quo die autem manipulum porricietis, agnum integrum hornum Iovae solido sacrificio facitote,
+LEV 23:13	una cum eius ferto, videlicet duabus siliginis in oleo subactae decimis, Iovae rem divinam ad odoris suavitatem, tum vini libamine, videlicet quadrante hinis.
+LEV 23:14	Neve panem neve tostas fruges neve polentam gustatote ad hunc ipsum diem, hoc est donec Deo vestro libaveritis; qui mos perpetuus esto vobis in posterum, ubicumque degetis.
+LEV 23:15	“‘Numeratote autem a postero die illius sabbati, quo porriciendum manipulum obtuleritis, septem tota sabbata,
+LEV 23:16	ita ut ad posterum diem septimi sabbati numeretis quinquaginta dies, et ita novum Iovae fertum libatote.
+LEV 23:17	De vestris patriis affertote duos porriciendos panes ex duabus siliginis decimis in fermento coctos, Iovae primitias.
+LEV 23:18	Tum libatote praeter panem agnos septem integros hornos unumque taurum et arietes duos, quibus Iovae solide sacrificetur, eorumque fertum et vini libamina, quibus Iovae suavis odoris sacrum fiat.
+LEV 23:19	Item facitote caprum unum ad expiationem et agnos duos hornos ad sacrificium pro salute,
+LEV 23:20	quae sacerdos cum primitiarum panibus Iovae porriciat, cum duobus agnis, quae Iovae sacra sacerdoti cedant.
+LEV 23:21	Eodem die sacrum conventum indicitote, nullum operarium opus facitote; quod institutum vobis, ubicumque degetis, in posteros aeternum prodatur.
+LEV 23:22	“‘Cum autem terrae vestrae messem facietis, fundi tui crepidinem ne prorsus metito neve spicilegium facito, sed ea pauperi et peregrino relinquito. Iova sum Deus vester.’
+LEV 23:23	“Tum haec Israelitis,” inquit Iova Mosi, “effator:
+LEV 23:24	‘Die primo septimi mensis erit vobis sabbatum monetum clangoris, quo sacer habebitur conventus.
+LEV 23:25	Nullum operarium opus facitote et Iovae rem divinam facitote.’
+LEV 23:26	“Decimus autem dies mensis septimi,” inquit, “dies erit propitiatorius;
+LEV 23:27	conventum sacrum habetote et ieiunatote Iovaeque rem divinam facitote.
+LEV 23:28	Eo die nullum opus facitote; nam dies propitiatorius est, ad Iovam Deum vestrum vobis propitiandum.
+LEV 23:29	Nam quisquis eo die non ieiunabit, is de suorum numero tolletur;
+LEV 23:30	quique eo die ullum opus fecerit, eum ego de suorum numero delebo.
+LEV 23:31	Nullum opus facitote, instituto perpetuo ad posteros vestros, ubicumque degetis, prodendo.
+LEV 23:32	Eum diem sabbati feriatum habetote et ieiunatote.
+LEV 23:33	Vespere noni diei a vespere ad vesperum sabbati vestri ferias agitote.
+LEV 23:34	“Item sic Israelitas alloquere,” inquit Iova Mosi: “‘Die decimo quinto eiusdem mensis septimi inibit Iovae festum umbraculorum septemdiale.
+LEV 23:35	Primo die, quo sacer erit conventus, nullum operarium opus facitote.
+LEV 23:36	Septem diebus Iovae rem divinam facitote, octavo die sacrum conventum habetote et Iovae rem divinam facitote; feriae erunt, et nullum operarium opus facitote.
+LEV 23:37	Hae sunt Iovae sollemnitates, quibus sacros conventus cogetis, ad sacrum Iovae faciendum solido sacrificio, ferto sacrificio et prolibando vino, pro cuiusque diei ratione,
+LEV 23:38	praeter Iovae sabbata et praeter donaria vestra et praeter omnia quae vel ex voto vel sponte Iovae dabitis.
+LEV 23:39	“‘Igitur decimo quinto die mensis septimi, terrae frugibus perceptis, id festum Iovae septemdiale agitote: primo die sabbatum itemque octavo die sabbatum.
+LEV 23:40	Primo autem die sumitote perseae fructum, palmarum spadices et myrti ramos salicumque fluvialium, et apud Iovam Deum vestrum per septem dies laetitiam agitote.
+LEV 23:41	Eique Iovanum festum septemdiale quotannis agitote, aeterno ritu posteritati vestrae tradendum, idque agitote mense septimo.
+LEV 23:42	In umbraculis degitote; septem dies omnes Israelitae indigenae in umbraculis degunto,
+LEV 23:43	ut sciant posteri vestri me Israelitas in umbraculis collocasse, ubi eos ex Aegypto eduxi. Iova sum Deus vester.’”
+LEV 23:44	Has igitur Iovae sollemnitates Moses Israelitis elocutus est.
+LEV 24:1	Item Iova cum Mose locutus est in hunc modum:
+LEV 24:2	“Praecipito Israelitis ut tibi afferant olivum purissimum, expressum ad illucendum, quo perpetuo lucernae ardescant,
+LEV 24:3	quas Aharon extra siparium oraculi in oraculari tabernaculo statuet a vespero ad mane, ante Iovam perpetuo, aeterno ritu vestrae posteritati tradendo.
+LEV 24:4	Statuet, inquam, in puro candelabro lucernas ante Iovam perpetuo.
+LEV 24:5	“Tum sumito siliginem et ex ea duodecim placentas, singulas ex binis decimis, coquito
+LEV 24:6	easque versu duplici senas Iovae in ara pura apponito
+LEV 24:7	et versibus purum tus imponito, ut ea res apud Iovam panis vicem habeat, ad rei divinae monumentum.
+LEV 24:8	Haec ille per singula sabbata perpetuo ante Iovam statuito nomine Israelitarum, foedere perenni;
+LEV 24:9	Aharonisque et eius filiorum sunto, qui eis vescantur in loco sacro; quod enim sacrosanctum est, ei ex Iovae re divina sempiterno ritu cedit.”
+LEV 24:10	Interea accidit ut, exorta inter quendam Israelitide matre et Aegyptio patre natum, inter Israelitas degentem, et Israelitam contentione in castris,
+LEV 24:11	is qui erat Israelitide natus, in Iovae nomen convicia iaceret eique malediceret.
+LEV 24:12	Hic cum esset ad Mosem perductus (erat autem eius mater nomine Solomitha Dibris filia, ex tribu Danis), in custodiam datus est ad explorandum Iovae super eo negotio responsum,
+LEV 24:13	quod Mosi datum est huiusmodi: “Educito conviciatorem istum extra castra, eiusque capiti manus imponunto omnes qui audiverunt, et eum universa multitudo lapidato.
+LEV 24:14	“Tum haec Israelitis edicito:
+LEV 24:15	‘Qui Deo suo maledixerit, poenas dato;
+LEV 24:16	quique Iovae nomini contumeliam dixerit, capitale esto, eum universa multitudo lapidato, tam peregrinum quam indigenam; conviciis proscissi nominis poenas capite dato.
+LEV 24:17	Quique ullum hominem vita privaverit, capitale esto.
+LEV 24:18	Qui autem bestiam vita privaverit, reddito animal pro animali.
+LEV 24:19	Qui alterum vitiaverit, talione cum eo agitor:
+LEV 24:20	fractura pro fractura, oculus pro oculo, dens pro dente; quo vitio alterum affecerit, eodem ipse multator.
+LEV 24:21	Qui bestiam occiderit, multa esto. At qui hominem occiderit, capitale esto.
+LEV 24:22	Idem vobis peregrini et indigenae ius esto; nam Iova sum Deus vester.’”
+LEV 24:23	Haec Mose ad Israelitas elocuto, eduxerunt maledicum illum ex castris
+LEV 24:24	eumque lapidibus obruerunt et Iovae ad Mosem praecepto paruerunt.
+LEV 25:1	Praeterea Mosi mandavit Iova in monte Sina ut haec Israelitis referret in hunc modum:
+LEV 25:2	“Cum perveneritis in terram quam vobis do, terra ipsa Iovae sabbatum feriator.
+LEV 25:3	Sex annis fundum tuum serito et sex annis vineam tuam putato eiusque reditum percipito.
+LEV 25:4	Septimo autem anno terra sabbati ferias Iovae agito: fundum tuum ne conserito neve vineam putato.
+LEV 25:5	“Tuam restibilem segetem ne metito. Vindemiae tuae uvas ne colligito. Sabbatarium annum terra agito,
+LEV 25:6	et vobis terrae sabbatum victui esto: vobis, servo, ancillae, mercenario, advenae peregrinisque apud vos degentibus,
+LEV 25:7	tum pecori vestro et vestrorum finium bestiis, omnesque eius fruges victui sunto.
+LEV 25:8	“Porro ubi annorum sabbata septem numero confeceritis, id est annos septies septem, qui anni efficiuntur novem et quadraginta,
+LEV 25:9	tum mensis septimi die decima, quae dies erit propitiatoria,
+LEV 25:10	annum quinquagesimum in omnibus finibus vestris edito tubae clangore consecratote libertatemque per regionem omnibus incolis edicitote. Hoc Iubile vobis esto, et suam quisque in possessionem atque gentilitatem revenitote.
+LEV 25:11	Eo, inquam, anno, qui erit quinquagesimus, Iubile habebitis: sementim ne facitote neu sua sponte restibilia demetitote neu vindemiam facitote,
+LEV 25:12	sed sacrum hoc Iubile habentes, ruris frugibus vivitote.
+LEV 25:13	Huius, inquam, Iubilis anno in suam cuique possessionem postliminium esto.
+LEV 25:14	“Quod si quid aut aliis vendetis aut ipsi ab aliis emetis, ne alius alii damnum datote.
+LEV 25:15	Pro numero annorum Iubile sequentium emito ab altero; pro numero annorum proventus alter tibi vendito.
+LEV 25:16	Pretium pro annorum vel multitudine augeto vel paucitate minuito; nam proventuum numerum tibi vendit.
+LEV 25:17	Igitur ne inter vos damnum datote, sed Deum vestrum timetote; nam Iova sum Deus vester.
+LEV 25:18	Quod si meis institutis parebitis meaque iura conservabitis et obibitis, terram tuti incoletis,
+LEV 25:19	eaque vobis fruges suas suggerente, ad satietatem comedetis et in ea tuto habitabitis.
+LEV 25:20	“Quod si quaeritis quid sitis esuri anno septimo, si neque sementim facietis neque fruges vestras percipietis,
+LEV 25:21	ego vobis annum sextum tantae fertilitatis esse iubebo ut proventum in triennium edat.
+LEV 25:22	Ita anno octavo seretis et interim veteribus frugibus utemini ad annum nonum, donec terrae proventus venerit.
+LEV 25:23	“Terra autem ne venditor in perpetuum; nam mea terra est, et vos mihi peregrini estis et convenae.
+LEV 25:24	Quare in omni possessionum vestrarum solo redimendi soli ius conceditote.
+LEV 25:25	“Si consanguineus tuus prae egestate de possessionibus suis vendiderit, si quis exsistet eius vindex propinquus, huic rem a consanguineo suo venditam redimendi ius esto.
+LEV 25:26	Quod si cui vindicem non habenti tantum facultatis suppetet ut sit redimendo,
+LEV 25:27	is, subducta annorum venditionis ratione, emptori reliquum reddito et in possessionem suam redito.
+LEV 25:28	Sin autem solvendo non sit, esto vendita possessio in potestate emptoris ad annum Iubilaeum, quo anno ille, transacto spatio, in suam possessionem redeat.
+LEV 25:29	“Si quis domum habitationis oppidi murati vendiderit, redimendae ius esto ad exitum anni venditionis, id est ad annuam diem.
+LEV 25:30	Quod si non redimetur ante elapsum totum annum, ea domus quae in oppido murato erit, in perpetuum ius emptoris transito, ad eius posteros duraturum, ita ut ne in Iubili quidem finem habeat.
+LEV 25:31	At pagorum domus muris non circumdatorum pro rure habentur; redimendarum ius esto, eaeque in Iubili redhibentor.
+LEV 25:32	“Sed quod ad Levitica oppida attinet, Levitae oppidanarum suae possessionis domorum redimendi sempiternum ius habento;
+LEV 25:33	quique a Levita emerit, venditio domus et oppidi eius possessionis finem habeto in Iubili. Nam oppidanae Levitarum domus eorum est possessio inter Israelitas.
+LEV 25:34	Eorum autem suburbanus ager ne venditor; hanc enim possessionem habent aeternam.
+LEV 25:35	“Si quis vestri generis, urgente egestate, ad vos se receperit, eum vos peregrinum et inquilinum iuvatote et ad convivendum admittitote;
+LEV 25:36	ab eo faenus aut usuram ne capito, sed Deum tuum metuito et sinito ut apud te vivat tuus consanguineus,
+LEV 25:37	neve argentum ei aut victum faenerato.
+LEV 25:38	Iova sum Deus vester, qui vos ex Aegypto eduxi, ut vobis dem Chananaeam terram vobisque sim Deus.
+LEV 25:39	“Si quis tuorum consanguineorum prae tenuitate tibi venierit, ne ei servilem in morem imperato,
+LEV 25:40	sed eum perinde ac mercenarium advenamque habeto. Cumque apud te serviverit ad annum Iubilaeum, a te discedito una cum suis liberis et in suam cognationem patriamque possessionem revenito.
+LEV 25:41	Cum enim servi mei sint, ut quos ex Aegypto eduxerim, non licet eos servili more vendi.
+LEV 25:42	Quare ne eis durius imperatote Deumque vestrum timetote.
+LEV 25:43	“Ex servis autem et ancillis quos ex finitimis gentibus habebitis, servos vobis et ancillas comparatote,
+LEV 25:44	tum ex advenis apud vos peregrinantibus; ex his, inquam, et ex conterraneorum vestrorum natione, qui in finibus vestris progenuerint, comparatote
+LEV 25:45	eosque mancipi habetote et possidetote,
+LEV 25:46	quam possessionem vestris natis post vos futuris sempiternam relinquatis. His, inquam, dominamini. At in vestri generis hominibus Israelitis ne alii aliis asperius imperatote.
+LEV 25:47	“Quod si, auctis facultatibus alicuius peregrini et incolae vestratis, quispiam vestri generis, prae rerum inopia, illi aut omnino peregrinae nationis stirpi venierit,
+LEV 25:48	postquam venierit, redimendi ius esto: aliquis ex eius consanguineis eum redimito,
+LEV 25:49	patruus, patruelis aut aliquis eiusdem cum eo propinquitatis et gentilitatis; aut ipse denique facultatem nactus se ipsum redimat
+LEV 25:50	cumque suo emptore rationem subducat ab anno venditionis ad Iubilaeum, ut eius pretii pecunia numero conveniat annorum, perinde ac si mercenarius apud eum per id tempus fuisset.
+LEV 25:51	Si multi supererunt anni, pro eorum ratione pecuniam referet ex sui venditionis pretio.
+LEV 25:52	Sin pauci ad Iubilaeum anni superabunt, habita annorum ratione pretium reddet suae redemptionis.
+LEV 25:53	Mercenarii condicione apud illum quotannis esto, neve committite ut ille ei durius imperet.
+LEV 25:54	Quod si his rebus redemptus non fuerit, exito anno Iubilaeo una cum suis liberis.
+LEV 25:55	Nam mihi servi sunt Israelitae, servi mei sunt, inquam,
+LEV 25:56	utpote quos ex Aegypto eduxerim. Iova sum Deus vester.
+LEV 26:1	“Deastros vobis ne facitote neve signa aut statuas erigitote neve saxa figurata in finibus vestris ponitote ad venerationem; nam ego Iova sum Deus vester.
+LEV 26:2	Sabbata mea servatote meumque sanctuarium reveremini. Iova sum.
+LEV 26:3	Si ex institutis meis vivetis meaque praecepta conservabitis et exsequemini,
+LEV 26:4	eam ego vobis imbrium tempestivitatem dabo ut et terra fruges et terrestres arbores fructus suos edant,
+LEV 26:5	et vobis tritura vindemiam et vindemia sementem consequatur, et cibum ad satietatem capietis et vestros fines quiete incoletis;
+LEV 26:6	tantamque pacem in regionem vestram immittam ut nihil sit quod vos cubantes exterreat; feras quoque ex finibus vestris exterminabo, neque ibi ullum bellum versabitur.
+LEV 26:7	Hostes vestros fugabitis et ferro deicietis,
+LEV 26:8	et ita deicietis ut quini centenos et centeni decies millenos in fugam vertatis,
+LEV 26:9	me vos respiciente et augente atque multiplicante et quae pactus sum vobis praestante.
+LEV 26:10	Veteribus frugibus vescemini et veteres prae novarum copia efferetis.
+LEV 26:11	Ego meum tabernaculum apud vos collocabo neque a vobis animo abalienabor;
+LEV 26:12	interque vos versans vobis ero Deus, et vos mihi populus.
+LEV 26:13	Ego Iova Deus vester, qui vos eduxi ex Aegyptiis, quibus servi eratis, abruptisque cervicum vestrarum subiugiis erectos deduxi.
+LEV 26:14	“Quod si mihi non obtemperantes, non exsequemini omnia haec iussa,
+LEV 26:15	si meis institutis repudiatis, si mea iura despicati, violato foedere quod mihi vobiscum intercedit, praeceptis meis omnibus non parueritis,
+LEV 26:16	ego vicissim faciam ut vos et tabis et febrium et oculos consumentium et animos discruciantium pernicie persequar; frustraque sementim facietis, quam consument hostes vestri,
+LEV 26:17	a quibus (me vobis infenso) vincemini, et osorum vestrorum imperio subiecti, nullo persequente fugietis.
+LEV 26:18	Quod si ne sic quidem mihi obtemperabitis, ego vestrorum scelerum poenas in septuplum augebo
+LEV 26:19	vestraeque pervicaciae superbiam frangam; nam vobis et caelum ferreum et terram aeream efficiam,
+LEV 26:20	ita ut, vobis nequiquam vires consumentibus, neque terra fruges neque terrestres arbores fructus ferant.
+LEV 26:21	Quod si tum quoque mihi contravenientes parere renuetis, ego septupla clade vestra scelera persequar
+LEV 26:22	immittamque in vos feras agrestes, quae vos depopulentur vestraque pecora disperdant et vos ita diminuant ut vestrae viae in solitudinem redigantur.
+LEV 26:23	Quod si ne sic quidem a me ad sanitatem revocati, mihi adversari pergetis,
+LEV 26:24	ego quoque vobis adversans, scelera vestra in vos septupla clade vindicabo
+LEV 26:25	conflatoque in vos bello, violatum foedus ulciscar. Quod si vos in oppida vestra receperitis, ego, immissa in vos peste, efficiam ut in hostis potestatem veniatis,
+LEV 26:26	dum ita panis praesidium vobis frangam ut decem mulieres in uno clibano panem vobis coquant eumque vobis ad pondus referant, cuius esu vos non satiabimini.
+LEV 26:27	Quod si neque tum mihi morigerantes, mihi contravenietis,
+LEV 26:28	ego vobis vicissim contra iracunde veniens, supplicium ob scelera vestra septuplum irrogabo,
+LEV 26:29	eo usque ut et filiorum et filiarum vestrarum carnem comedatis,
+LEV 26:30	et vestra sacella devastabo et simulacra diruam et cadavera vestra vestrorum istorum stercoreorum deorum cadaveribus superingeram vosque repudiabo,
+LEV 26:31	et oppida vestra delebo et sacraria vastabo neque vestrorum sacrificiorum odore delectabor;
+LEV 26:32	adeoque terram vastabo ut ipsi hostes vestri eius incolae obstipescant;
+LEV 26:33	vosque in exteras nationes dispergam et in vos gladium stringam, eritque et terra vestra deserta et oppida vasta.
+LEV 26:34	Tunc fruetur terra sabbatis suis, quamdiu et ipsa inculta et vos in hostium vestrorum finibus eritis; tunc feriabitur terra et sabbatis suis fruetur;
+LEV 26:35	feriabitur, inquam, toto vastitatis tempore, pro eo quod vobis incolis in vestris sabbatis non fuerit feriata.
+LEV 26:36	Reliquis autem vestrum tantam animi mollitiem in hostili terra iniciam ut folii volitantis strepitu fugentur et tamquam hostile ferrum fugiant cadantque nullo persequente
+LEV 26:37	ac se inter se praepediant, quasi urgente gladio, nullo tamen persequente; neque poteritis adversus hostes vestros consistere
+LEV 26:38	interque ceteras gentes peribitis, et vos hostilis humus consumet.
+LEV 26:39	“Reliqui ex vobis in hostili terra non solum ob sua, verum etiam ob maiorum suorum crimina contabescent.
+LEV 26:40	Ita fiet ut tum suam tum maiorum suorum culpam confiteantur, quorum scelere, dum mihi repugnant, factum fuerit
+LEV 26:41	ut ego vicissim eis adversans, eos in hostilem terram deportaverim. “Tum demum perdomitis eorum impuris animis eisque culpae veniam petentibus,
+LEV 26:42	recordabor foedus quod mihi cum Iacobo, quod cum Isaaco, quod cum Abrahamo intercedit.
+LEV 26:43	Recordabor et terrae; nam et terra ipsa ab eis derelicta et inculta sabbatis suis erit defuncta, et ipsi culpae suae veniam petent, qui iura mea repudiaverint et instituta reiecerint;
+LEV 26:44	ipsi tamen a me in hostili terra agentes, non ita repudiati aut reiecti ut, rupto foedere quod mihi cum eis intercedit, consumpti fuerint, ut qui Iova sim Deus eorum;
+LEV 26:45	recordaborque foederis quod mihi cum eorum maioribus intercedit,
+LEV 26:46	ut qui eos ex Aegyptiis in oculis gentium eduxerim, ut eis essem Deus. Ego Iova.”
+LEV 26:47	Haec sunt instituta et iura et leges quae tradidit Iova inter se et Israelitas in monte Sina per Mosem.
+LEV 27:1	Praeterea cum Mose verba fecit Iova ad hunc modum: “Haec Israelitis edissere:
+LEV 27:2	‘Si qui Iovae vota nuncupabunt, si vovebuntur homines, tantum solvetur quanti aestimabuntur.
+LEV 27:3	Et maris quidem a vicenario ad sexagenarium pretium esto quinquaginta argenti sicli sacri,
+LEV 27:4	feminae autem triginta.
+LEV 27:5	Sin aetas erit a quinque annis ad viginti, pretium esto maris viginti siclorum, feminae decem.
+LEV 27:6	Ab aetate autem unius mensis ad quinque annorum pretium esto maris quinque, feminae trium argenti siclorum.
+LEV 27:7	Supra sexagesimum annum pretium esto maris quindecim siclorum, feminae decem.
+LEV 27:8	Quod si tenuior erit qui voverit quam pro pretio, sistitor ad sacerdotem, qui eum pro eius facultate censeat.
+LEV 27:9	“‘Quod si pecus erit, ex eorum genere ex quibus Iovae munera libantur, quidquid eiusmodi Iovae dabitur, id ipsum sacrum esto;
+LEV 27:10	ne aliud summittitor neve malum bono neve bonum malo commutator. Sin pecus pecore mutatum fuerit, et id quod mutatum erit et id cum quo permutatum erit sacratum esto.
+LEV 27:11	Sin autem quodpiam immundum pecus erit ex quo Iovae rem divinam fieri non liceat, id pecus ad sacerdotem sistito,
+LEV 27:12	qui id bona fide aestimet cuiusque aestimatione stetur.
+LEV 27:13	Quod si ille redimet, addito quintam partem ad aestimationem.
+LEV 27:14	“‘Si quis domum suam Iovae consecraverit, eam sacerdos bona fide aestimato, eiusque aestimatione stator.
+LEV 27:15	Quod si consecrator domum suam redimet, aestimationis argenti quintam addito et ita domum habeto.
+LEV 27:16	“‘Sin de fundo suae possessionis consecraverit aliquis Iovae, aestimatio pro ratione seminis fiat, ita ut cori hordei semen efficiat quinquaginta siclos argenti.
+LEV 27:17	Si statim ab anno Iubilaeo fundum suum consecraverit, ista aestimatione stator.
+LEV 27:18	Sin aliquanto post Iubile consecraverit, sacerdos argentum ei putato ad rationem annorum qui supererunt ad Iubilaeum annum, ut de ista aestimatione detrahatur.
+LEV 27:19	Et si quidem fundum idem qui consecraverit redimet, adiecta ad istam aestimationem parte quinta habeto.
+LEV 27:20	Sin non redemerit, isque fundus alteri venditus fuerit, ne iam redimi liceto;
+LEV 27:21	estoque fundus, finita eius die in Iubili, Iovae sacer et in ius sacerdotis ut devotus ager transito.
+LEV 27:22	“‘Sin autem non sui patrimonii, sed emptum fundum Iovae consecraverit,
+LEV 27:23	putato ei sacerdos aestimationis summam ad annum Iubilaeum; atque ille tum quod erit aestimatum, sacrum Iovae dato.
+LEV 27:24	Anno Iubilaeo fundus ad venditorem redito, cuius terrae possessio est.
+LEV 27:25	Omnis autem ista aestimatio esto sicli sacri, videlicet viginti obolos valentis.
+LEV 27:26	“‘Ceterum primogenita, quae Iovae ex pecore nata erunt, ne quis sacrato, sive bovilla sive ovilla aut caprina; Iovae sunt.
+LEV 27:27	Quae si de pecore immundo erunt, redimuntor ad aestimationem, addita ad eam parte quinta. Sin autem non redimentur, venduntor pro rata aestimatione.
+LEV 27:28	“‘Verum nihil devotum quod quis Iovae devoverit ex omnibus suis facultatibus, sive homo sive bestia sive praedatorius ager sit, venditor redimitorve; omne devotum est Iovae sacrosanctum.
+LEV 27:29	Quidquid devotum sacrosanctum fuerit, si homo est, ne redimitor, moritor.
+LEV 27:30	Omnes decumae terrae, sive frugum sive bacarum, Iovae sunto. Iovae sacrae sunt.
+LEV 27:31	“‘Quod si quis de decumis suis redimet, earum quintam addito.
+LEV 27:32	Omnes autem decumae boum balantumve, quidquid sub pedum mittitur, Iovae sacrae decumae sunto.
+LEV 27:33	Bonum malumve sit, ne curetur neve permutetur; si permutatum fuerit, et id quod erit permutatum et id cum quo erit permutatum sacrum esto, non redimendum.’”
+LEV 27:34	Haec sunt praecepta quae Iova Mosi ad Israelitas in monte Sina tradidit.

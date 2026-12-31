@@ -1,0 +1,1219 @@
+NUM 1:1	Anno autem secundo ab eorum exitu ex Aegypto, die prima secundi mensis, Iova ad Mosem in solitudine Sinae in oraculari tabernaculo verba fecit ad hunc modum:
+NUM 1:2	“Subducite summam totius Israelitarum multitudinis, a familiis generatim inito per singula capita omnium marium numero, et censum per classes habete, tu et Aharon,
+NUM 1:3	omnium qui annum vicesimum excedentes arma ferre possunt.
+NUM 1:4	Vobis autem assistant singuli viri de singulis tribubus, iique suarum familiarum primarii,
+NUM 1:5	quorum quidem nomina haec sunt.
+NUM 1:6	“De Rubenina Elisur Sedeuris filius.
+NUM 1:7	“De Simeonia Salumiel Surisaddaei.
+NUM 1:8	“De Iudaea Nahason Amminadabi.
+NUM 1:9	“De Issachariana Nathanael Suaris.
+NUM 1:10	“De Zabulonia Eliabus Helonis.
+NUM 1:11	“De Iosephi natorum: de Ephraimensi Elisama Ammiudi. “De Manassensi Gamaliel Phadassuris.
+NUM 1:12	“De Beniaminensi Abidan Gedeonis.
+NUM 1:13	“De Dania Achiezer Ammisaddaei.
+NUM 1:14	“De Aseriana Phegiel Ochranis.
+NUM 1:15	“De Gadina Eliasaphus Duelis.
+NUM 1:16	“De Nephthaliana Achira Enanis.”
+NUM 1:17	Hi sunt ex multitudine delecti suarum tribuum principes, copiarum Israeliticarum duces.
+NUM 1:18	Adhibuerunt igitur Moses et Aharon homines hos, qui sunt suis nominibus appellati;
+NUM 1:19	convocataque omni multitudine prima die mensis secundi,
+NUM 1:20	eos qui vicesimum annum excesserant generatim per familias suo quemque nomine censuerunt; habuitque Moses censum in solitudine Sina, sicut Iova ei praeceperat.
+NUM 1:21	Fuerunt ergo a Rubene, Israelis natu maximo, orti generatim, et per familias nominatim et viritim recensiti, omnes mares viginti annis maiores, quicumque arma ferre possent:
+NUM 1:22	Rubenis, inquam, tribus summa fuit quadraginta sex milia quingenti.
+NUM 1:23	Simeonis quinquaginta novem milia trecenti.
+NUM 1:24	Gadi quadraginta quinque milia sescenti quinquaginta.
+NUM 1:25	Iudae septuaginta quattuor milia sescenti.
+NUM 1:26	Issacharis quinquaginta quattuor milia quadringenti.
+NUM 1:27	Zabulonis quinquaginta septem milia quadringenti.
+NUM 1:28	Iosephi:
+NUM 1:29	Ephraimitarum quadraginta milia quingenti.
+NUM 1:30	Manassensium triginta duo milia ducenti.
+NUM 1:31	Beniaminensium triginta quinque milia quadringenti.
+NUM 1:32	Danis sexaginta duo milia septingenti.
+NUM 1:33	Aseris unum et quadraginta milia quingenti.
+NUM 1:34	Nephthalis quinquaginta tria milia quadringenti.
+NUM 1:35	Horum omnium censu habito per Mosem et Aharonem perque Israelitarum primarios duodecim,
+NUM 1:36	singularum familiarum singulos, summa, inquam, Israelitarum per familias recensitorum qui annum vicesimum excesserant, hoc est
+NUM 1:37	omnium Israelitarum qui arma ferre possent,
+NUM 1:38	fuit sescenta tria milia quingenti quinquaginta.
+NUM 1:39	Leviticae tribus familiis inter eos non censitis.
+NUM 1:40	Nam ita Mosi Iova dixerat:
+NUM 1:41	“Verum Leviticam tribum ne censeto neve eorum summam inter Israelitas facito,
+NUM 1:42	sed eos oraculari tabernaculo omnibusque eius utensilibus et instrumento praeficito,
+NUM 1:43	ut tabernaculum et eius instrumentum omne ferant
+NUM 1:44	eique ministrent et circum tabernaculum tendant.
+NUM 1:45	Iidem profecturum tabernaculum demittant;
+NUM 1:46	iidem consistens erigant.
+NUM 1:47	Alienus qui accesserit, capitale esto.
+NUM 1:48	Ita fiet ut, dum et Israelitae in suis quique castris et ad suarum classium vexilla,
+NUM 1:49	et Levitae circum oraculi tabernaculum tendent,
+NUM 1:50	in Israelitarum civitatem non saeviatur, Levitis oracularis tabernaculi curam gerentibus.”
+NUM 1:51	Igitur Israelitae omnia, quemadmodum Mosi Iova praeceperat, fecerunt.
+NUM 2:1	Item cum Mose et Aharone Iova locutus est ad hunc modum:
+NUM 2:2	“Israelitae ad suum quisque vexillum sub insignibus patriis castra faciunto, eaque undique oraculari tabernaculo obversa.
+NUM 2:3	“Ab oriente castra facito vexillum copiarum Iudae in agmina distinctarum, quorum dux Nahason Amminadabi filius.
+NUM 2:4	Militum autem numerus recensitorum 74600.
+NUM 2:5	“Apud eam castra facito tribus Issacharis, duce Nathanaele Suaris filio, militum numerus 54400.
+NUM 2:6	“Et item tribus Zabulonis, duce Eliabo Helonis filio, militum numerus 57400.
+NUM 2:7	Ita ut omnium in Iudae castris recensendorum militum numerus efficiatur 186400.
+NUM 2:8	Hi primi castra movento.
+NUM 2:9	“Ad meridiem Rubenis vexillum, duce Elisure Sedeuris filio, milites 46500.
+NUM 2:10	“Ad eam castra facito tribus Simeonis, duce Salumiele Surisaddaei filio, militibus 59300.
+NUM 2:11	“Itemque tribus Gadi, duce Eliasapho Duelis filio, militibus 45650.
+NUM 2:12	Omnium Rubenensium copiarum summa efficitur 151450.
+NUM 2:13	Atque hi secundi castra movento.
+NUM 2:14	“Tum oraculare tabernaculum (quod agmen est Levitarum) in mediis agminibus proficiscatur,
+NUM 2:15	eodem in profectione servato ordine quo in castrametatione, sua quibusque vexilla sequentibus.
+NUM 2:16	“Ephraimitarum vexillum a mari tendito, duce Elisama Ammiudi filio, militibus 40500.
+NUM 2:17	“Apud eos Manassensis tribus, duce Gamaliele Phadassuris filio, militibus 32200.
+NUM 2:18	“Itemque Beniaminensis, duce Abidane Gedeonis filio, militibus 35400.
+NUM 2:19	Summa omnium Ephraimiticarum copiarum 108100.
+NUM 2:20	Atque hi tertio loco proficiscuntor.
+NUM 2:21	“A septentrione vexillum Daniarum copiarum in agmine distributarum, duce Achiezere Ammisaddaei filio, militibus 62700.
+NUM 2:22	“Apud hos tendito tribus Aseriana, duce Phegiele Ochranis filio, cuius milites sunt 41500.
+NUM 2:23	“Et item Nephthaliensis, duce Achira Enanis filio, quae milites habet 53400.
+NUM 2:24	Summa omnium Danis copiarum efficitur 157600.
+NUM 2:25	Atque horum quidem vexilla postremo castra movento.”
+NUM 2:26	Summa totius Israelitici exercitus per familias recensiti est 603550.
+NUM 2:27	Levitis inter Israelitas non recensitis, quemadmodum Mosi Iova praeceperat.
+NUM 2:28	Igitur Israelitae, sicut Mosi praeceperat Iova,
+NUM 2:29	ita plane ad sua quique vexilla castra et ponebant et movebant, generatim per familias ordinati.
+NUM 3:1	Aharonis autem et Mosis genus, quo tempore cum Mose locutus Iova est in monte Sina, sic se habet:
+NUM 3:2	Aharon filios habuit Nadabum primogenitum et Abium, Eleazarum et Ithamarum.
+NUM 3:3	Hi fuerunt Aharonis filii sacerdotes uncti, quorum manus ille sacerdotio sacravit.
+NUM 3:4	Sed Nadabus et Abius mortui sunt ante Iovam, dum apud eum alienum ignem libant in solitudine Sina, neque filios habuerunt.
+NUM 3:5	Itaque sacerdotium capesserunt Eleazarus et Ithamarus coram Aharone patre suo.
+NUM 3:6	Et Iova cum Mose verba fecit in hunc modum:
+NUM 3:7	“Adducito Leviticam tribum eamque statuito ante Aharonem pontificem, ut ei ministrent
+NUM 3:8	et, tum eius tum totius rei publicae ante oraculare tabernaculum curam agentes,
+NUM 3:9	tabernaculi opus exsequantur eoque exsequendo omnem oracularis tabernaculi supellectilem curent,
+NUM 3:10	tum etiam Israelitarum curam agant. Igitur Levitas ex Israelitis Aharoni eiusque filiis addictos tradito.
+NUM 3:11	Aharonem autem eiusque filios tuendo eorum sacerdotio praeficito, ita ut qui alienus accesserit, moriatur.
+NUM 3:12	“Scito enim me desumere Levitas ex Israelitis,” inquit, “pro omnibus Israelitarum primogenitis qui vulvam recluserint.
+NUM 3:13	Itaque mei sunt Levitae, quatenus mea sunt omnia primogenita; ex quo interfeci omnia primogenita in Aegypto, consecravi mihi omnia in Israelitis primogenita, tum hominum tum pecorum; mea erunt. Iova sum.”
+NUM 3:14	Tum iussit Iova Mosi in solitudine Sina
+NUM 3:15	ut recenseret Levitas per familias generatim et recenseret omnes mares qui mensem excessissent;
+NUM 3:16	id quod fecit Moses ad Iovae mandatum, sicuti iussus est.
+NUM 3:17	Atque hi quidem fuerunt nominatim recensiti Levis filii: Gerson, Cahathus et Meraris.
+NUM 3:18	Gersonis autem filii totidem gentilitatum auctores, Lebnis et Semeis.
+NUM 3:19	Cahathi Amramus, Isaar, Hebron et Oziel.
+NUM 3:20	Meraris autem Moholis et Musis. Hae sunt gentilitates in familias distributae,
+NUM 3:21	Gersoniae videlicet Lebniana et Semeiana;
+NUM 3:22	quorum omnes mares qui mensem excesserant censu habito fuerunt septem milia quingenti.
+NUM 3:23	Atque hae quidem Gersoniorum gentilitates post tabernaculum ab occidente tendebant.
+NUM 3:24	Quorum familiae dux erat Eliasaphus Laelis filius.
+NUM 3:25	Ad Gersoniorum curam haec in oraculari tabernaculo pertinebant: tabernaculum et tentorium eiusque tegmen et aulaeum introitus oracularis tabernaculi;
+NUM 3:26	tum atrii lintea et eiusdem introitus aulaeum, quod erat apud tabernaculum et apud aram undique, et totius eius ministerii funes.
+NUM 3:27	Cahathinae autem gentilitates fuerunt hae: Amramina, Isaariana, Hebronia et Ozielina;
+NUM 3:28	quorum omnium marium mensem excedentium numerus fuit 8600, qui sacri curam gererent.
+NUM 3:29	Atque hi Cahathini ab aedis latere meridionali tendebant, duce familiae gentilitatum Elisaphane Ozielis filio.
+NUM 3:30	Horum procurationis erat arca, mensa, candelabrum, altaria et sacri ministerialis supellex, aulaeumque una cum toto eius apparatu.
+NUM 3:31	Ducum autem Leviticorum dux Eleazarus Aharonis filius sacerdos, eorum praefectus qui sanctuarii curam gererent.
+NUM 3:32	Merarianae gentilitates fuerunt Moholiana et Musiana,
+NUM 3:33	numero omnium marium mensem excedentium sex milium ducentorum,
+NUM 3:34	duce Suriele Abichailis filio.
+NUM 3:35	Atque hi ad latus tabernaculi septentrionale tendebant,
+NUM 3:36	curam gerentes asserum tabernaculi et repagulorum et columnarum et basium omniumque eius utensilium et instrumenti,
+NUM 3:37	tum columnarum circum atrium disponendarum earumque basium et paxillorum et funium.
+NUM 3:38	Ante tabernaculum autem ab oriente ante oraculare tabernaculum tendebant Moses et Aharon eiusque filii, curam habentes sanctuarii ad procurationem Israelitarum, ita ut qui alienus accederet, moreretur.
+NUM 3:39	Omnium igitur Levitarum censu per Mosem et Aharonem ad Iovae praescriptum habito generatim, omnium marium qui mensem excesserant numerus fuit viginti duo milia.
+NUM 3:40	Mandavit etiam Iova Mosi ut censeret omnes Israelitarum primogenitos mares mensem excedentes eorumque numerum nominatim subduceret
+NUM 3:41	ipsique Iovae Levitas pro omnibus Israelitarum primogenitis reciperet et Levitica pecora pro omnibus Israeliticorum pecorum primogenitis.
+NUM 3:42	Moses igitur, sicut erat a Iova iussus, omnium Israelitarum primogenitorum censum habuit;
+NUM 3:43	quorum omnium qui mensem excederent, suo cuiusque nomine relatorum, summa fuit viginti duo milia ducenti septuaginta tres.
+NUM 3:44	Tum mandavit Iova Mosi ut Levitas pro omnibus Israelitarum primogenitis eorumque pecus pro illorum pecore reciperet, essentque Levitae ipsius Iovae.
+NUM 3:45	Pro illis autem ducentis septuaginta tribus, qui ex Israelitarum primogenitis supra Levitarum numerum excurrerent,
+NUM 3:46	sumeret quinos siclos, videlicet sacros, vicenis obolis valentes
+NUM 3:47	idque argentum Aharoni et eius filiis daret, pretium redemptionis illorum qui exuperabant.
+NUM 3:48	Sumpsit igitur Moses argentum redemptionis ab eis qui extra redemptos a Levitis exuperabant ex primogenitis Israelitis,
+NUM 3:49	videlicet mille trecentos sexaginta quinque siclos sacros;
+NUM 3:50	idque Aharoni et eius filiis dedit, sicut Iova ei praeceperat.
+NUM 4:1	Et Iova Mosi et Aharoni mandavit
+NUM 4:2	ut Cahathinorum summam de Levitis generatim per familias subducerent,
+NUM 4:3	a tricenariis ad quinquagenarios, quicumque ad militiam idonei essent ad munere fungendum in oraculi tabernaculo.
+NUM 4:4	“Atque hoc Cahathinorum,” inquit, “in oraculari tabernaculo, hoc est in sanctiore sanctuario, munus esto.
+NUM 4:5	Proficiscentibus castris, Aharon et eius filii introeunto et obtensum siparium deponunto; eo oraculi arcam tegunto
+NUM 4:6	et super eo tegimen de pellibus melium ponunto et id insuper stragula tota hyacinthina sternunto vectesque admovento.
+NUM 4:7	“Mensam autem apposititiorum hyacinthina stragula sternunto; scutellas, capedines, phialas et pateras quibus libatur imponunto; insuper panis perpetuus esto.
+NUM 4:8	Haec stragulo coccineo iterato consternunto idque tegimine ex pellibus melium tegunto vectesque admovento.
+NUM 4:9	“Tum stragulo hyacinthino tegunto candelabrum funale, eiusque lucernas, forcipes, foculos, omne denique olei ministratorium instrumentum.
+NUM 4:10	Idque tegimine ex melium pellibus tectum palo imponunto.
+NUM 4:11	“Aram autem auratam hyacinthina stragula sternunto et tegmine ex melium pellibus tegunto vectesque admovento.
+NUM 4:12	“Tum omne sacrarii ministratorium instrumentum hyacinthino stragulo impositum, tegimine ex melium pellibus tegunto paloque imponunto.
+NUM 4:13	“Aram autem cinere mundatam purpurea stragula sternunto eique omne ministratorium instrumentum imponunto:
+NUM 4:14	batilla, fuscinas, scopas, pollubra, omne arae instrumentum, eaque tegumento ex melium pellibus constrata, vectes admovento.
+NUM 4:15	“Ubi plane texerit Aharon et eius filii sacrum sacrique instrumentum omne, inter castrorum profectionem, tum demum accedunto Cahathini ad portandum neve sacrarium attingunto, ne moriantur. Atque hoc esto Cahathinorum munus in oraculari tabernaculo.
+NUM 4:16	“Eleazari autem Aharonis filii sacerdotis procurationis sunto oleum lucernarium, suffimen odoratum, fertum perpetuum et unctionis oleum, denique procuratio totius tabernaculi et omnium quae in eo sunt, tum sacrarii tum eius supellectilis.
+NUM 4:17	“Igitur ne Cahathinarum gentilitatum stirpem de Levitis exstirpetis,” inquit Mosi et Aharoni, “ut eorum vitae consulatur,
+NUM 4:18	facitote ut, cum ad sanctius sanctuarium accedent, veniat Aharon et eius filii qui suum cuique illorum munus et onus imponant,
+NUM 4:19	ne, si forte ad aspiciendum sacrum temere accesserint, moriantur.
+NUM 4:20	“Gersoniorum quoque summam generatim per familias subducito,” inquit Iova Mosi,
+NUM 4:21	“eosque a tricenariis ad quinquagenarios recenseto, quicumque ad militiam apti sunt,
+NUM 4:22	ut munere fungantur in oraculari tabernaculo.
+NUM 4:23	“Hoc autem esto munus onusque familiae Gersoniorum:
+NUM 4:24	portanto lintea tabernaculi, et oraculare tabernaculum, eius tegimen, et tegimen melium, quod insuper ei imponitur,
+NUM 4:25	et aulaeum ostii oracularis tabernaculi, et atrii lintea, et aulaeum ostii portae atrii, quod est circum tabernaculum et circum aram,
+NUM 4:26	et eorum funes, et omne eorum muneris instrumentum, atque omnia quibus utentur in functione.
+NUM 4:27	Eorum autem officii munus omne ad praescriptum Aharonis eiusque natorum esto, eisque totius eorum muneris curam mandatote.
+NUM 4:28	Hoc est munus familiarum Gersoniorum in oraculari tabernaculo, quorum procuratio erit penes Ithamarum Aharonis filium sacerdotem.
+NUM 4:29	“Merarenses quoque generatim per familias recenseto, a tricenariis ad quinquagenarios,
+NUM 4:30	quicumque militiae apti sunt, ut munia procurent oracularis tabernaculi.
+NUM 4:31	Totius autem eorum muneris et procurationis in oraculari tabernaculo haec erunt: asseres tabernaculi eiusque repagula et columnae et bases,
+NUM 4:32	et columnae circum atrium earumque bases, paxilli, funes, cum omni eorum muneris instrumento. Et instrumentum quidem quod erit eorum procurationis et muneris recensetote nominatim.
+NUM 4:33	Hoc omnino munus est familiarum Merarensium in oraculari tabernaculo, curatore Ithamaro Aharonis filio sacerdote.”
+NUM 4:34	Recensuerunt igitur Moses et Aharon primoresque civitatis Cahathinos generatim per familias,
+NUM 4:35	omnes qui triginta annis maiores, infra quinquaginta, essent ad militiam idonei ut munus obirent in oraculari tabernaculo.
+NUM 4:36	Quorum generatim recensitorum summa fuit duo milia septingenti quinquaginta.
+NUM 4:37	Hic est numerus omnium ex familiis Cahathinorum qui munus facerent in oraculari tabernaculo, quos recensuerunt Moses et Aharon ex praescripto Iovae ad Mosem.
+NUM 4:38	Gersoniorum eadem ratione recensitorum summa fuit duo milia sescenti triginta.
+NUM 4:39	Merarensium item tria milia ducenti.
+NUM 4:40	Haec summa est stirpis Merarensium, a Mose et Aharone ex Iovae praecepto Mosi dato recensitorum.
+NUM 4:41	Universorum Levitarum a Mose et Aharone et Israelitis principibus generatim per familias recensitorum qui annum tricesimum excedentes,
+NUM 4:42	usque ad quinquagesimum, apti essent muneri obeundo et oneri in tabernaculo oraculari ferendo, summa fuit octo milia quingenti octoginta;
+NUM 4:43	qui ex Iovae mandato per Mosem recensiti et suo quisque muneri et oneri praepositi sunt, ut Iova Mosi praeceperat.
+NUM 5:1	Tum autem Mosi mandavit Iova
+NUM 5:2	ut praeciperet Israelitis ut exigerent e castris leprosos omnes et quibus genitura flueret et funere pollutos tum mares tum feminas;
+NUM 5:3	eos, inquam, extra castra emitterent, ne castra sua polluerent, cum in eis habitaret ipse Iova.
+NUM 5:4	Id quod fecerunt Israelitae, eosque ex castris emiserunt, sicuti Mosi mandaverat Iova.
+NUM 5:5	Tum Iova ad Mosem: “Haec,” inquit, “Israelitis exponito:
+NUM 5:6	‘Si quis, si quave humanum aliquod peccatum fecerit et contra Iovam committendo multam commiserit,
+NUM 5:7	peccatum suum confitetor multaeque summam reddito et insuper quintam addito eique dato in quem multam commisit.
+NUM 5:8	Quod si homo propinquum non habet cui multa solvatur, ea multa Iovae solvatur sitque sacerdotis, praeter arietem propitiatorium quo pro eo supplicetur.
+NUM 5:9	Atque omnia ex Israelitarum consecratis donaria quae sacerdoti dederint, eius sunto;
+NUM 5:10	et cuiusque consecrata eius sunto; quod quisque sacerdoti dederit, eius esto.’
+NUM 5:11	“Tum autem haec Israelitis,” inquit Iova Mosi, “dicito:
+NUM 5:12	‘Si cuius uxor deliquerit et in virum suum commiserit cumque ea vir alius rem habuerit
+NUM 5:13	idque vir eius ignoret, ea clam stuprata, cum neque testis sit contra eam neque deprehensa fuerit,
+NUM 5:14	eiusque vir obtrectatione contra eam affletur quae stuprata fuerit, aut si etiam obtrectatione contra uxorem affletur quae corrupta non fuerit,
+NUM 5:15	adducito vir ille uxorem suam ad sacerdotem et praeter eam eiusdem libamentum, decimam partem ephi farinae ordeaceae, cui neque oleum neque tus indat, quoniam obtrectationis fertum est, fertum indicativum, ad crimen coarguendum.
+NUM 5:16	“‘Id sacerdos libato et ante Iovam ponito aquamque sacram in vase fictili sumito;
+NUM 5:17	tum de pulvere quod erit in tabernaculi solo sumito et in aquam indito.
+NUM 5:18	Mulieremque apud Iovam sistito eiusque caput tondeto et ei in manus tradito fertum indicativum, quod est fertum obtrectationis.
+NUM 5:19	Ipse in manu habens aquam amaram diram, mulierem iureiurando adigito in haec verba:
+NUM 5:20	“Si nemo tecum concubuit et si stupro non deliquisti in virum tuum, illaesa esto ab hac aqua amara dira.
+NUM 5:21	Sin autem in virum tuum commisisti stuprataque es et tecum rem habuit vir alius quam tuus, Iova,” inquiet sacerdos, mulierem diro iureiurando obstringens, “exemplum in te statuat dirarum et periurii apud tuos, femur tibi decutiendo et ventrem distendendo,
+NUM 5:22	veniatque haec dira aqua in tua viscera ad ventrem distendendum et femur decutiendum.” “‘Mulier autem respondeto: “Amen, amen.”
+NUM 5:23	“‘Scribitoque sacerdos has diras in scida et aqua amara deleto
+NUM 5:24	eamque aquam amaram diram mulieri bibendam dato, ut veniat in eam aqua dira in amaritudinem.
+NUM 5:25	Sumito autem sacerdos de manu mulieris fertum obtrectationis idque fertum porricito apud Iovam et ad aram libato
+NUM 5:26	comprehenditoque de ferto monumentum mulieris et aram suffito, deinde aquam mulieri bibendam dato;
+NUM 5:27	qua aqua pota, si quidem stuprata fuerit inque virum suum commiserit, veniet in ea aqua dira in amaritudinem, distendeturque ei venter, et femur decidet, eritque mulier periurii exemplum apud suos.
+NUM 5:28	Quod si fuerit a stupro munda, illaesa erit et prolem gignet.
+NUM 5:29	“‘Haec obtrectationis lex esto, si cui uxor fidem fregerit stuprataque fuerit.
+NUM 5:30	Sin autem quis, obtrectatione afflatus in suam coniugem, eam ad Iovam stiterit et ei sacerdos fecerit, ut habet haec tota lex,
+NUM 5:31	tum vir a culpa aberit et mulier poenas dabit.’”
+NUM 6:1	Tum haec Mosi Iova effatus est: “Haec Israelitis in hunc modum dicito:
+NUM 6:2	‘Si quis, seu vir seu femina, nuncupato Nazaraei voto sese Iovae devoverit,
+NUM 6:3	a vino et temeto abstineto; vini aut temeti acetum ne bibito; uvarum liquorem nullum bibito; uvas neque recentes neque passas gustato.
+NUM 6:4	Quamdiu ita devotus erit, nihil quod ex vite vinaria fiat, sive acini sint sive vinacea, gustato.
+NUM 6:5	“‘Quamdiu eius devotionis votum durabit, novacula eius capiti ne admovetor; usque ad peractum spatium quo Iovae devotus erit, sacer esto, capitis sui capilli comam alendo.
+NUM 6:6	“‘Quamdiu Iovae devotus erit, funeri ne interesto;
+NUM 6:7	ne in parentum quidem aut fratris aut sororis morte funestetur, quoniam eius capiti inest eius Deo devota caesaries.
+NUM 6:8	Cuius devotionis toto tempore Iovae sacer est.
+NUM 6:9	“‘Quod si, aliquo repente et ex improviso mortuo apud eum, eius devotum caput pollutum fuerit, radito caput die purificationis suae, id est die septimo.
+NUM 6:10	Octavo autem afferto duos turtures aut duos columba natos ad sacerdotem, ad portam oracularis tabernaculi,
+NUM 6:11	quorum unum sacerdos piaculum, alterum solido sacrificio faciat eumque a commisso in funere delicto expiet et eius caput eodem die lustret,
+NUM 6:12	atque Iovae ita devotionis suae spatium destinato et agnum anniculum ob noxiam adducito; superiores autem dies irriti sunto, quod polluta fuerit eius devotio.
+NUM 6:13	“‘Completo autem devotionis tempore, haec Nazaraei lex est. Ad portam oracularis tabernaculi adesto
+NUM 6:14	et munus suum Iovae afferto, agnum anniculum vitii expertem unum ad solidum sacrificium, et agnam unam anniculam vitii expertem ad piaculum, et arietem unum vitii expertem pro salute.
+NUM 6:15	Tum azymorum similagineorum canistrum, placentas ex oleo subactas crustulaque azyma oleo delibuta; eorumque fertum et vinum libandum.
+NUM 6:16	“‘Sacerdos autem Iovae libato illiusque piaculum et solidum sacrificium facito.
+NUM 6:17	Arietem autem Iovae facito sacrificio pro salute, praeter azymorum canistrum, illiusque ferto et vino facito.
+NUM 6:18	“‘Tum Nazaraeus devotum caput suum in ostio oracularis tabernaculi radito suique devoti capitis caesariem capito et igni victimae pro salute supposito inicito.
+NUM 6:19	“‘Tum ille arietis armum anteriorem coctum capito et placentam azymam unam de canistro unumque crustulum azymum; eaque palmis Nazaraei, postquam devotam caesariem suam raserit, indito et Iovae porricito.
+NUM 6:20	Hoc sacerdoti sacrum esto, praeter porrectitium pectusculum praeterque armum excepticium. Postea Nazaraeus vinum bibito.
+NUM 6:21	“‘Haec Nazaraei lex est qui Iovae libamen super devotione sua voverit, praeter ea quae feret eius facultas, ut pro voti a se nuncupati ratione super devotionis suae lege agat.’”
+NUM 6:22	Hoc quoque dixit Iova Mosi:
+NUM 6:23	“Dicito Aharoni eiusque filiis in hunc modum:
+NUM 6:24	“‘Israelitis bene precamini in haec verba:
+NUM 6:25	“‘“Felicitet vos Iova conservetque; illustret vos Iova suo vultu vestrique misereatur;
+NUM 6:26	coniciat in vos Iova vultum suum vobisque pacem conciliet.”’
+NUM 6:27	“Ita fiet ut, cum meum nomen super Israelitis nuncupaverint, ego eos fortunem.”
+NUM 7:1	Quo autem die finem fecit Moses tabernaculum erigendi, idque et universum eius instrumentum et aram cum suo item omni instrumento ungendi atque consecrandi,
+NUM 7:2	obtulerunt Israelitarum principes, familiarum primarii, id est tribuum principes censorii, sua munera apud Iovam:
+NUM 7:3	sex vehicula tecta et boves duodecim, videlicet bini singula vehicula et singuli boves singulos, eaque ante tabernaculum adduxerunt.
+NUM 7:4	Et Iova Mosi praecepit
+NUM 7:5	ut ea ab illis acciperet, ut ad oracularis tabernaculi munus adhiberentur, eaque Levitis pro sui cuique muneris ratione distribueret.
+NUM 7:6	Itaque cepit Moses vehicula atque boves eaque Levitis tradidit:
+NUM 7:7	videlicet Gersoniis duo vehicula et quattuor boves, pro ratione muneris eorum;
+NUM 7:8	Merarensibus vehicula quattuor et boves octo, item pro ratione muneris eorum, cui praeerat Ithamarus Aharonis filius sacerdos.
+NUM 7:9	Cahathinis nihil tradidit, quoniam sacra administrantes umeris portabant.
+NUM 7:10	Obtulerunt item principes ad arae dedicationem, tum cum inuncta est, sua munera ante aram.
+NUM 7:11	Et Iova Mosem admonuit ut singuli principes singulis diebus sua munera ad arae dedicationem offerrent.
+NUM 7:12	Obtulerunt autem singuli scutellam unam argenteam centum triginta siclorum,
+NUM 7:13	phialam unam argenteam septuaginta siclorum, videlicet sacrorum, utramque plenam simila in oleo subacta ad fertum;
+NUM 7:14	lancem unam denariam auream suffimenti plenam;
+NUM 7:15	iuvencum unum bovillum, arietem unum, agnum unum anniculum ad solidum sacrificium;
+NUM 7:16	caprum caprinum unum ad piaculum;
+NUM 7:17	ad sacrificium autem pro salute boves duos, arietes quinque, hircos quinque, agnos anniculos quinque.
+NUM 7:18	Haec, inquam, singuli obtulerunt;
+NUM 7:19	quorum primo die obtulit Nahason Amminadabi filius, de tribu Iudae.
+NUM 7:20	Secundo autem die Nathanael Suaris filius, princeps Issacharianorum.
+NUM 7:21	Tertio Zabuloniorum Eliabus Helonis filius.
+NUM 7:22	Quarto Rubenensium Elisur Sedeuris.
+NUM 7:23	Quinto Simeoniorum Salumiel Surisaddaei.
+NUM 7:24	Sexto Gadinorum Eliasaphus Duelis.
+NUM 7:25	Septimo Ephraimitarum Elisama Ammiudi.
+NUM 7:26	Octavo Manassensium Gamaliel Phadassuris.
+NUM 7:27	Nono Beniamitarum Abidan Gedeonis.
+NUM 7:28	Decimo Daniorum Achiezer Ammisaddaei.
+NUM 7:29	Undecimo Aserianorum Phegiel Ochranis.
+NUM 7:30	Duodecimo Nephthaliensium Achira Enanis.
+NUM 7:31	Haec sunt arae dedicandae, tum cum uncta fuit, oblata ab Israelitarum principibus munera:
+NUM 7:32	scutellae argenteae duodecim, phialae argenteae totidem, lances aureae totidem, scutellae quidem centenariae tricenariae, phialae autem septuagenariae,
+NUM 7:33	quorum omnium vasorum argenteorum summa efficitur duo milia quadringenti sicli ponderis sacri.
+NUM 7:34	Lances aureae duodecim suffimento plenae, denariae, pondere sacro, quarum summa est sicli centum et viginti.
+NUM 7:35	Boves ad solidum sacrificium fuerunt omnino tauri duodecim,
+NUM 7:36	arietes totidem, agni anniculi totidem cum suo ferto; capri caprini duodecim ad piaculum.
+NUM 7:37	Ad sacrificium autem pro salute fuerunt omnino tauri viginti quattuor, arietes sexaginta, capri sexaginta, agni anniculi sexaginta.
+NUM 7:38	Haec fuit altaris iam inuncti dedicatio. Cum autem intrabat Moses in oraculi tabernaculum ad colloquendum cum illo,
+NUM 7:39	audiebat vocem colloquentis secum ex propitiatorio arcae oraculi imposito inter duos cherubos, et ita cum eo colloquebatur.
+NUM 8:1	Mandavit item Iova Mosi ut Aharonem admoneret
+NUM 8:2	ut, cum lucernas accenderet, efficeret ut versus candelabri conspectum lucerent septem lucernae.
+NUM 8:3	Id quod fecit Aharon, et in frontem candelabri eius lucernas accendit, sicuti Mosi Iova praeceperat.
+NUM 8:4	Erat autem opus candelabri ex auro solido, tum crus tum lilia, solidum a Mose factum ad exemplar quod ei Iova monstrarat.
+NUM 8:5	Tum Iova Mosem sic allocutus est:
+NUM 8:6	“Secerne Levitas ex Israelitis eosque purificato.
+NUM 8:7	Sic autem eis purificandis facito: aqua piaculari eos conspergito, et novacula totum corpus radunto vestimentaque lavanto, et ita purificantor.
+NUM 8:8	Tum taurum bovillum adhibento eiusque fertum, similam in oleo subactam; tum taurum alterum bovillum ad piaculum adhibeto.
+NUM 8:9	Adductisque ante oraculi tabernaculum Levitis, universos Israelitas ad contionem convocato.
+NUM 8:10	Deinde Levitas Iovae obmoveto, eosque, cum eis Israelitae manus suas imposuerint,
+NUM 8:11	Aharon Iovae porricito ab Israelitis, ut ita Iovanae operationi destinentur.
+NUM 8:12	“Deinde ipsi Levitae manus suas taurorum capiti imponunto, et tu unum eorum ad piaculum, alterum solido sacrificio facito Iovae ad supplicandum pro Levitis;
+NUM 8:13	ac Levitas coram Aharone eiusque filiis statuito et Iovae porricito
+NUM 8:14	atque ab Israelitis, ut mei sint Levitae, secernito.
+NUM 8:15	“Postea veniunto Levitae ad operandum in oraculi tabernaculo, a te purificati ac porrecti.
+NUM 8:16	Sunt enim mihi ex Israelitis addicti, a me mihi desumpti, pro omnibus qui locos aperuerint, pro omnibus, inquam, Israelitarum primogenitis.
+NUM 8:17	Etenim mea sunt omnia Israelitica tum hominum tum pecudum primogenita; ac quo die omnia in Aegyptiorum finibus primogenita occidi, ea mihi consecravi.
+NUM 8:18	Sed Levitas pro omnibus Israelitarum primogenitis desumpsi,
+NUM 8:19	quos Aharoni eiusque filiis ex Israelitis attribui, qui Israelitarum munere in oraculi tabernaculo fungantur proque eis supplicent et ab eis cladem avertant quae esset, si Israelitae ad sacrarium accederent.”
+NUM 8:20	Fecit ergo Moses et Aharon et universa Israelitarum multitudo Levitis, quemadmodum plane Mosi Iova super eis praeceperat; expiatique sunt Levitae et vestimenta laverunt;
+NUM 8:21	eosque Iovae porrexit Aharon et pro eis purificandis supplicavit.
+NUM 8:22	Tum demum ingressi sunt Levitae suo munere fungi in oraculi tabernaculo, coram Aharone et eius filiis; factumque eis est sicuti Iova Mosi super eis praeceperat.
+NUM 8:23	Itemque Mosi Iova dixit: “De Levitis sic habeto: qui annum vicesimum quintum excesserint, ii in oraculi tabernaculum operationis munere functuri intranto;
+NUM 8:24	quinquagenarii autem ab operationis munere cessanto emeritique deinceps sunto,
+NUM 8:25	sed agnatis suis ad curam in oraculi tabernaculo gerendam ministranto, at operatione ne funguntor.
+NUM 8:26	Ad hunc modum suas Levitis provincias assignato.”
+NUM 9:1	Item Mosi praecepit Iova in solitudine Sinae, anni secundi exitus eorum ex Aegypto, mense primo,
+NUM 9:2	ut agerent Israelitae Pascha suo tempore,
+NUM 9:3	id est quarto decimo die mensis eius sub crepusculum, idque ex omnibus eius institutis atque ritibus.
+NUM 9:4	Ergo Moses cum Israelitis egit de agendo Pascha.
+NUM 9:5	Itaque egerunt Israelitae Pascha die quarto decimo mensis primi, sub crepusculum, in solitudine Sinae, et omnia quae Mosi Iova praeceperat exsecuti sunt.
+NUM 9:6	Fuerunt autem quidam qui, cum Pascha eo die propterea agere non possent quod erant ex funere polluti,
+NUM 9:7	Mosem et Aharonem eodem die convenerunt eique demonstraverunt se funere pollutos prohiberi munus suo tempore Iovae inter Israelitas libare.
+NUM 9:8	Quibus Moses iussit ut exspectarent, dum ipse Iovam super eis consuleret. Cui sic Iova retulit:
+NUM 9:9	“Haec Israelitis dicito:
+NUM 9:10	‘Si qui vestrum aut vestrorum posterorum erunt ex funere polluti aut in itinere procul aberunt,
+NUM 9:11	ii, cum Iovae Pascha agent, secundi mensis die decimo quarto sub crepusculum agunto idque cum azymis et cichoreis comedunto.
+NUM 9:12	Nihil ex eo ad posterum diem reliqui faciunto neque eius os ullum frangunto, ac plane ex instituto Paschae id faciunto.
+NUM 9:13	Qui autem et mundus erit neque in itinere erit, si Paschae agendo supersederit, is de suorum numero exscinditor; qui Iovae munus suo tempore non obtulerit, is poenas dato.
+NUM 9:14	“‘Quod si quis peregrinus apud vos degens Pascha aget Iovae, ex Paschae instituto atque ritu facito. Idem peregrinorum ac indigenarum ius habetote.’”
+NUM 9:15	Ceterum quo die erectum est tabernaculum, operuit nubes aedem oracularis tabernaculi; vespere autem exstitit super tabernaculo quaedam ignis species usque ad mane.
+NUM 9:16	Atque ita fiebat continenter ut nubes interdiu et ignis species eam noctu operiret.
+NUM 9:17	Ac tum demum proficiscebantur Israelitae cum se nubes ex tabernaculo efferebat; et quo loco nubes consederat, ibi castra faciebant,
+NUM 9:18	atque ad Iovae praescriptum castra vel movebant vel habebant.
+NUM 9:19	Quamdiu considebat nubes super tabernaculo, castra habebant; quod si multos dies considebat, Iovae mandato parebant neque proficiscebantur.
+NUM 9:20	Quod si quando accidebat ut nubes aliquam multos dies super tabernaculo resideret, ad Iovae nutum castra vel habebant vel movebant.
+NUM 9:21	Et si fiebat ut a vespera ad mane morata nubes, mane attolleretur, proficiscebantur; et sive interdiu sive noctu sese efferebat, proficiscebantur;
+NUM 9:22	ac sive unum atque alterum diem sive mensem sive annum totum super tabernaculo permanebat nubes, stativa habebant neque proficiscebantur; rursum ea sese attollente, proficiscebantur.
+NUM 9:23	Ad Iovae nutum castra vel ponebant vel movebant, curabantque ut quod eis Iova per Mosem praeceperat exsequerentur.
+NUM 10:1	Tum Iova cum Mose locutus est in hunc modum:
+NUM 10:2	“Facito duas tubas argenteas, easque solidas, quibus ad cogendam contionem et ad castra movenda uteris,
+NUM 10:3	quarumque ad clangorem conveniet ad te omnis multitudo, ad portam oracularis tabernaculi.
+NUM 10:4	Quod si una tuba clangetur, conveniunto ad te principes, copiarum Israeliticarum duces.
+NUM 10:5	Cum autem cum ovatu clangetis, qui ad orientem tetenderint, proficiscuntor.
+NUM 10:6	Cum item secundum cum ovatu clangetis, qui ad austrum tetenderint, movento. Cum tertium, qui ad occidentem; cum quartum, qui ad septentriones; eisque solventibus cum ovatu clangunto.
+NUM 10:7	In contione autem cogenda clangitote neque ovatote.
+NUM 10:8	“Clangunto autem tubis istis Aharonis filii, isque mos ad posteros vestros in aeternum proditor.
+NUM 10:9	Cumque in finibus vestris proelium cum hoste vobis infesto committetis, clangitote tubis istis. Ita fiet ut, vestro Deo Iova vestri memore, ab hostibus defendamini.
+NUM 10:10	Tum in gaudiis vestris, in sollemnitatibus, in mensium initiis clangitote tubis super vestris solidis sacrificiis superque sacrificiis pro salute, ut ea vestri recordationem apud Iovam Deum vestrum, id est apud me, commoveant.”
+NUM 10:11	Accidit autem anno secundo, die secundi mensis vicesima, ut ex oraculi tabernaculo efferretur nubes.
+NUM 10:12	Itaque profecti sunt Israelitae agminis ordine servato a deserto Sina, conseditque nubes in deserto Pharane,
+NUM 10:13	ac tum primum castra moverunt, sicuti Iova per Mosem praeceperat.
+NUM 10:14	Primum autem profectum est signum agminis copiarum Iudaearum, quibus praeerat Nahason Amminadabi filius;
+NUM 10:15	Issacharianae autem tribus copiis praeerat Nathanael Suaris filius;
+NUM 10:16	Zabuloniae Eliabus Helonis.
+NUM 10:17	Interea detenso tabernaculo profecti sunt Gersonii et Merarenses tabernaculum gestantes.
+NUM 10:18	Deinde profectum est signum agminis Rubenensis cum suis copiis, quibus praeerat Elisur Sedeuris filius.
+NUM 10:19	Copiis autem tribus Simeoniae praeerat Salumiel Surisaddaei filius;
+NUM 10:20	Gadinae Eliasaphus Duelis.
+NUM 10:21	Tum profecti sunt sanctuarium portantes Cahathini, in quorum adventum illi tabernaculum erexerunt.
+NUM 10:22	Deinde profectum est signum agminis Ephraimitarum cum suis copiis, quibus Elisama praeerat, Ammiudi filius.
+NUM 10:23	Copiis autem tribus Manassensis praeerat Gamaliel Phadassuris filius;
+NUM 10:24	Beniaminensis Abidan Gedeonis.
+NUM 10:25	Postremo profectum est signum agminis Daniorum cum suis copiis, totum exercitus agmen claudens, quorum copiis praeerat Achiezer Ammisaddaei filius.
+NUM 10:26	Aserianae autem tribus copiis praeerat Phegiel Ochranis;
+NUM 10:27	Nephthaliensis Achira Enanis.
+NUM 10:28	Tali ordine in itineribus pergebant Israelitae in agmina distributi.
+NUM 10:29	Moses autem cum Hobabo, Raguelis Madianitae soceri sui filio, sic locutus est: “Nos in locum proficiscimur quem se nobis daturum Iova promisit. Veni nobiscum, et tibi bene faciemus. Nam statuit Iova beneficiis Israelitas afficere.”
+NUM 10:30	Cumque ille iturum se negaret, sed suam terram patriam repetiturum, Moses sic eum alloquitur:
+NUM 10:31	“Noli, quaeso, deserere nos. Scis enim mansiones nostras in desertis, et nobis oculorum vicem praebebis.
+NUM 10:32	Quod si nos comitabere, quibus nos a Iova beneficiis affici contigerit, iisdem te afficiemus.”
+NUM 10:33	Igitur ex Iovae monte profecti triduum iter fecerunt, arca foederis Iovae eo triduo eos ad explorandam stationem praecedente,
+NUM 10:34	cum interim Iovae nubes interdiu iter facientibus incumberet.
+NUM 10:35	Proficiscente autem arca, praefabatur Moses: “Exsurge, Iova, et dissipentur hostes tui, fugiantque ante te osores tui.”
+NUM 10:36	Ea autem consistente, dicebat: “Converte te, Iova, ad legiones exercitus Israelitarum.”
+NUM 11:1	Sed accidit populum improbe in auribus Iovae quiritari; quibus auditis irato Iova, exarsit eius ignis in illos
+NUM 11:2	iamque extrema castrorum consumebat, cum populus ad Mosem clamavit;
+NUM 11:3	quo Iovam precato, consedit ignis. Estque locus Tabera vocatus, quod illic Iovae ignis in eos exarsisset.
+NUM 11:4	Tum autem promiscuum vulgus, quod erat inter eos, necnon Israelitae cupiditate ducti, rursum fleverunt, ita dicentes:
+NUM 11:5	“Quis nos carne pascet? Venit in mentem piscium quibus in Aegypto placide vescebamur, cucumerum, peponum, porrorum, ceparum, alliorum.
+NUM 11:6	Nunc animis contabescimus, dum nihil aliud nisi manna ista oculis nostris obversatur.”
+NUM 11:7	Erat autem manna coriandri grano similis, specie bdellii.
+NUM 11:8	Quam illi passim colligebant molaque contusam aut in mortario distritam coquebant in ollis, et hinc panes depsititios faciebant, sapore libi oleo confecti.
+NUM 11:9	Haec manna cum rore in castra delato noctu deferebatur.
+NUM 11:10	Audiebat autem Moses populum generatim ante sua quosque tabernacula flentes; quae res et Iovae magnam iram et Mosi dolorem fecit.
+NUM 11:11	Ac Moses Iovae ita dixit: “Cur me tuum hoc malo afficis et ita invisum habes ut mihi totius huius populi onus imponas?
+NUM 11:12	Numquid ego hunc tantum populum concepi? Numquid peperi, ut tu mihi iubeas eum in sinu ferre, in terram quam eius maioribus iurasti, quomodo gestat nutritor alumnum?
+NUM 11:13	Unde mihi carnem quam his tot hominibus dem, qui apud me flentes postulant ut sibi dem carnem quam comedant?
+NUM 11:14	Non possum solus ego totum hunc populum ferre; est enim quam pro me gravior.
+NUM 11:15	“Quod si ita mecum agis, interfice me, si quid apud te auctoritatis habeo, ne mihi ferendum sit hoc malum.”
+NUM 11:16	Cui Iova: “Convoca mihi septuaginta viros de senatoribus Israelitarum quos senatores populi et magistratus scis esse, eosque ad oraculi tabernaculum arcessitos ibi tecum habeto.
+NUM 11:17	Et ego ad colloquendum tecum eo descendam detrahamque de spiritu quo tu praeditus es, quod eis immittam; ita tecum populi onus sustinebunt, ne tu solus sustineas.
+NUM 11:18	“Populum autem admoneto uti lustrentur in crastinum, carnem comessuri; quoniam audiente Iova fleverunt, carnem sibi ad cibum dari postulantes, praestare sibi esse in Aegypto,
+NUM 11:19	igitur Iovam eis daturum carnem quam comedant,
+NUM 11:20	et quidem non uno die comedant, non biduo, non quinque diebus, non decem, non viginti; ad menstruam diem, ita ut eis per nares respuatur et nauseam pariat, quoniam, repudiato inter eos versante Iova, apud eum plorantes conquesti sunt sese ex Aegypto emigrasse.”
+NUM 11:21	Tum Moses: “Sescentorum,” inquit, “peditum milium est hic, in quo ego versor, populus; et tu dicis te tantum carnis daturum esse quantum eis in menstruam diem comedendo satis sit?
+NUM 11:22	Ovesne et caprae et boves eis qui sufficiant mactabuntur, an omnes maris pisces eis qui sint satis congregabuntur?”
+NUM 11:23	At Iova: “Iovaene manus,” inquit, “contracta est? Iam videbis meane tibi promissa praestentur necne.”
+NUM 11:24	Tum Moses egressus populo Iovae dicta renuntiavit convocatosque septuaginta viros de populi senatoribus circum tabernaculum collocavit.
+NUM 11:25	Et Iova in nube descendit, cumque eo locutus, detraxit de spiritu quo erat ipse Moses praeditus et septuaginta senatoribus viris immisit; qui spiritus ubi in illis insedit, tum sine intermissione vaticinabantur.
+NUM 11:26	Restabant autem duo in castris, quorum alteri Eldadus, alteri Medadus nomen erat; qui cum essent in numero conscriptorum neque ad tabernaculum concessissent, coeperunt et ipsi spiritu afflati in castris vaticinari.
+NUM 11:27	Quod cum puer quidam Mosi nuntiatum cucurrisset ostendissetque Eldadum et Medadum in castris vaticinari,
+NUM 11:28	respondit Iosua Nunis filius, Mosis de eius iuvenibus administer: “Domine Moses, prohibe eos.”
+NUM 11:29	Cui Moses: “Num tu pro me invides?” inquit. “Utinam totus Iovae populus, eius Spiritu afflatus, vates sint!”
+NUM 11:30	Deinde cum se Moses cum Israelitarum senatu in castra recepisset,
+NUM 11:31	profectus a Iova ventus coturnices ex mari correptas in castra dispersit, quae undique circum castra unius fere diei itinere circiter duos cubitos super terra essent.
+NUM 11:32	Ergo populus toto illo die et nocte, totoque die sequenti tantum coturnicum congerere institit ut qui minimum congessit, decem modios congesserit; quas passim circum castra exponebant.
+NUM 11:33	Erat adhuc eis caro inter dentes, necdum conscissa, cum incandescens in populum Iova permagna eum clade affecit.
+NUM 11:34	Estque ille locus nominatus Busta cupiditatis, quod illic homines cupidi sepulti sunt.
+NUM 11:35	Ex Bustis cupiditatis profectus est populus Haserotha.
+NUM 12:1	Atque interea dum sunt Haserothis, oblocuti sunt Maria et Aharon contra Mosem propter ductam ab eo uxorem Aethiopissam (nam uxorem Aethiopissam duxerat):
+NUM 12:2	“Solumne Mosem affatus est Iova? Annon nos quoque affatus est?”
+NUM 12:3	Erat autem Moses vir omnium quos terra ferebat mitissimus.
+NUM 12:4	Eo audito Iova subito Mosi, Aharoni et Mariae iussit ut ipsi tres ad oraculi tabernaculum exirent.
+NUM 12:5	Quod cum fecissent, descendit Iova in columna nubis et pro tabernaculo astans Aharonem et Mariam evocavit, eisque ambobus egressis ita fatur:
+NUM 12:6	“Agite, audite verba mea. “Si quis erit vestrum Iovae vates, ego ei per visa notus fiam et in somnis cum eo loquar.
+NUM 12:7	At cum Mose meo non item, cui totius meae domus fides habetur;
+NUM 12:8	quin eum praesens praesentem affabor, coramque ac sine aenigmatis aut simulacro Iovam aspiciet. Contra hunc meum Mosem loqui cur non metuitis?”
+NUM 12:9	Sic iratus in eos Iova abiit, et nubes a tabernaculo discessit;
+NUM 12:10	et ecce Maria leprosa erat et nivi similis; quam cum respiciens Aharon leprosam animadvertisset, dixit Mosi:
+NUM 12:11	“Quaeso te, domine, ne hoc tam inconsiderate commissum a nobis peccatum in nos animadvertas,
+NUM 12:12	neve sit haec abortivo similis, qui ex utero matris dimidio corpore consumpto exit.”
+NUM 12:13	Tum Moses Iovam invocans: “O Deus,” inquit, “sana eam, quaeso.”
+NUM 12:14	Cui Iova inquit: “Si pater eius faciem ei conspuisset, annon septem diebus verecundaretur? Excludatur ex castris in septem dies; postea admittetur.”
+NUM 12:15	Ita exclusa est castris Maria per septem dies, neque populus ante Mariam admissam castra movit.
+NUM 12:16	Postea ex Haserothis profecti castra fecerunt in solitudine Pharane.
+NUM 13:1	Tum Iova Mosi mandavit ut viros mitteret qui Chananaeam, quam ipse Israelitis daret, explorarent,
+NUM 13:2	eosque ex singulis patriis tribubus singulos, et eos omnes primores.
+NUM 13:3	Itaque eos ex Pharane solitudine ex Iovae mandato misit,
+NUM 13:4	viros scilicet omnes inter Israelitas primarios, quorum nomina sunt haec:
+NUM 13:5	ex tribu Rubenina Samua Zaccuris filius,
+NUM 13:6	ex Simeonia Saphatus Horis,
+NUM 13:7	ex Iudaea Calebus Iephonis,
+NUM 13:8	ex Issachariana Igal Iosephi,
+NUM 13:9	ex Ephraimina Hosea Nunis,
+NUM 13:10	ex Beniaminea Phaltis Raphuis,
+NUM 13:11	ex Zabulonia Gadiel Sodis,
+NUM 13:12	ex Iosephica, ex Manassensi Gaddis Susis,
+NUM 13:13	ex Dania Ammiel Camallis,
+NUM 13:14	ex Aseriana Sathur Michaelis,
+NUM 13:15	ex Nephthaliana Nahbis Vopsis,
+NUM 13:16	ex Gadina Guel Machis.
+NUM 13:17	Haec sunt hominum nomina quos misit Moses exploratum terram, quorum Hoseam Nunis filium Iosuam vocavit.
+NUM 13:18	Hos igitur misit Moses ad explorandam Chananaeam terram eisque mandavit ut ad meridiem conscenderent
+NUM 13:19	superatisque montanis specularentur qualis esset terra, quae gens in ea habitaret, potensne an debilis, pauca an multa.
+NUM 13:20	Tum qualis esset terra quam gens illa incoleret, bona an mala; tum cuiusmodi urbes incoleret, in castrisne an in munitis locis degeret;
+NUM 13:21	quale item solum, pingue an macrum; arbores haberet an contra; viros se praestarent et de terrae fructibus afferrent. Erat autem tempus quo maturescunt uvae.
+NUM 13:22	Igitur ascenderunt et terram explorarunt a deserto Sine ad Rohob, versus Hematham;
+NUM 13:23	et meridiem versus progressi pervenerunt ad Hebronem, ubi erant Achiman, Sesaeus et Thalmaeus, Enaquo prognati (fuit autem Hebron exstructa septem annis ante Soanem Aegypti);
+NUM 13:24	progressisque ad fluvium Escolem, ibi termitem et uvarum palmitem unum absciderunt, eumque duo palo impositum tulerunt, necnon de malogranatis et ficubus.
+NUM 13:25	Hinc vocatus est is fluvius Escol propter palmitem quem illinc absciderunt Israelitae.
+NUM 13:26	Deinde ab exploranda terra post quadraginta dies reversi
+NUM 13:27	Mosem adeunt Aharonemque et omnem Israelitarum multitudinem in solitudinem Pharanem, in Cadem; eisque rem omnem retulerunt atque demonstrarunt et illius terrae fructus ostenderunt, atque ita Mosi narrarunt:
+NUM 13:28	“Venimus in terram in quam tu nos misisti, quae terra abundat illa quidem lacte et melle, atque ecce fructus eius.
+NUM 13:29	Sed incolas habet fortes et maximas atque munitissimas urbes; quin etiam Enaquinos ibi vidimus.
+NUM 13:30	Amalechita ad meridiem habitat; Hettaeus autem et Iebusaeus et Amorraeus in montanis. Chananaeus maritima et Iordani finitima incolit.”
+NUM 13:31	Calebus autem populum Mosi compescebat, cohortans ut proficiscerentur modo eamque invaderent; superaturos enim.
+NUM 13:32	Sed qui cum eo iverant, negabant se posse illum populum adoriri, utpote ipsis fortiorem;
+NUM 13:33	deque ea terra ad quam explorandam iverant sinistre apud Israelitas loquebantur: terram esse suorum incolarum consumptricem, omnesque quos ibi vidissent, homines esse immani statura.
+NUM 13:34	Vidisse etiam ibidem gigantes, hoc est Enaquinos, qui essent de genere gigantum; cum quibus collati ipsi, sibi locustae esse viderentur.
+NUM 14:1	Tum universa multitudo sublato clamore quiritari et eam noctem in ploratu ducere.
+NUM 14:2	Omnesque Israelitae contra Mosem et Aharonem fremere et apud eos expostulare universa multitudo: utinam se aut in Aegypto aut in solitudine illa mortuos esse;
+NUM 14:3	cur tandem a Iova in terram illam adductos esse, ferro trucidandos, suis feminis et impuberibus praedae futuris? Nonne satius sibi esse in Aegyptum reverti?
+NUM 14:4	Tum inter se cohortabantur ut ducem crearent in Aegyptumque remearent.
+NUM 14:5	Hic Moses et Aharon ante universum Israelitarum multitudinis coetum procidere;
+NUM 14:6	et Iosua Nunis et Calebus Iephonis filius, qui de terrae exploratoribus erant, vestes suas abrumpere
+NUM 14:7	totique Israelitarum multitudini demonstrare terram ad quam explorandam ivissent, terram esse perquam bonam,
+NUM 14:8	in quam Iova eos (si modo faveret) esset introducturus eamque eis daturus terram quae lacte melleque afflueret;
+NUM 14:9	tantum ne contra Iovam rebelles essent neve illius terrae incolas timerent; illos enim praesidio nudatos ab ipsis facile confectum iri, quibus adesset Iova; proinde ne pertimescerent.
+NUM 14:10	Sed cum illos omnis multitudo lapidandos diceret, Iova, eius splendore in oraculi tabernaculo omnibus Israelitis apparente, dixit Mosi:
+NUM 14:11	“Quousque in me contumeliosus erit iste populus? Quousque mihi fidem non habebunt, tot ostentis a me apud eos editis?
+NUM 14:12	Afficiam eos peste atque evertam, et te in gentem istam maiorem et potentiorem propagabo.”
+NUM 14:13	Cui Moses: “Ergo ubi hoc audiverint Aegyptii,” inquit, “e medio quorum tu hunc populum tua vi deportasti,
+NUM 14:14	cumque hoc illius terrae incolis renuntiatum fuerit, audiverintque te, Iova, qui in medio hoc populo versatus, qui horum oculis coram visus fueris, te, Iova, cuius nubes eis incubuerit, qui eos interdiu in columna nubis, noctu in columna ignis antecesseris,
+NUM 14:15	cum, inquam, audiverint gentes, ad quas tua fama perveniet, te populum hunc ad unum delevisse,
+NUM 14:16	dictitabunt Iovam, quia hunc populum nequiverit in terram quam ei iuravisset introducere, eum in desertis mactavisse.
+NUM 14:17	“Quare exhibeatur, quaeso, magna illa Domini potentia, qualem praedicabas his verbis:
+NUM 14:18	‘Iova ad iram tardus, ad clementiam propensus, culpas et peccata condonans; in poena autem irroganda parentum culpam in natos ad tertiam et quartam stirpem persequens.’
+NUM 14:19	Remitte, quaeso, culpam huic populo pro tuae clementiae magnitudine et quemadmodum ei ab Aegypto hucusque ignovisti.”
+NUM 14:20	Cui Iova: “Remitto, ut postulas.
+NUM 14:21	Verumtamen ita vivam ut Iovae gloria totus terrarum orbis replebitur;
+NUM 14:22	nec ullus hominum qui gloriam meam et ostenta, quae tum in Aegypto tum in solitudine feci, viderunt
+NUM 14:23	et tamen iam vel decies me temptaverunt neque mihi morigerati sunt, terram videbit quam eorum maioribus iuravi; eam, inquam, nullus in me contumeliosorum videbit.
+NUM 14:24	At servum meum Calebum, qui alio animo praeditus suum mihi praestitit officium, introducam in terram in quam ivit; eamque eius progenies,
+NUM 14:25	necnon Amalechitas et Chananaeos vallis incolas, occupabit.
+NUM 14:26	Cras revertimini et in solitudinem versus mare Rubrum contenditote.”
+NUM 14:27	Deinde cum Mose et Aharone locutus est Iova his verbis:
+NUM 14:28	“Quousque istius sceleratae Israelitarum multitudinis fremitus contra me audiam? Dicito eis: ‘Ita vivam,’ inquit Iova, ‘ut vobis, sicuti audiente me dixistis, faciam.
+NUM 14:29	In solitudine ista cadent corpora vestra, neque quisquam ex omni vestrum numero, qui viginti annis maiores censi estis, qui contra me fremuistis, in terram perveniet in qua me vos collocaturum esse promisi,
+NUM 14:30	exceptis Calebo Iephonis et Iosua Nunis filio.
+NUM 14:31	At parvulos vestros, quos dixistis praedae futuros, introducam, terramque a vobis repudiatam videbunt ipsi,
+NUM 14:32	cum interim corpora vestra in ista solitudine cadent.
+NUM 14:33	Porro vestri nati per solitudinem quadraginta annos ductabuntur et tamdiu vestri meretricii poenas luent dum vestra corpora in desertis consumantur.
+NUM 14:34	Quot diebus terram explorastis, per totidem annos ad totidem dies relatos, id est per quadraginta annos, culpas vestras luetis discetisque quid sit in me esse contumacem.’
+NUM 14:35	Ego Iova et dico et faciam ut haec universa scelerata in me conspirantium multitudo in ista solitudine confecta moriatur.”
+NUM 14:36	Homines autem qui a Mose ad explorandam terram missi fuerant reversique universae multitudinis seditionem in eum de terra illa detrectando concitaverant, qui, inquam, terram illam maligne vituperaverant, ii clade coram Iova affecti interierunt.
+NUM 14:37	Iosua autem Nunis filius et Calebus Iephonis erant ex illis qui terram exploratum iverant.
+NUM 14:38	Haec omnia cum Moses universis Israelitis renuntiasset, magnopere luxit populus;
+NUM 14:39	et mane, ut surrexerunt, in montis cacumen ascendunt, sese paratos esse locum a Iova promissum invadere dicentes suumque peccatum confitentes.
+NUM 14:40	Quibus Moses ostendere non esse iniussu Iovae faciendum, neque enim successurum.
+NUM 14:41	Ne proficiscerentur absente Iova, ne ab hostibus caederentur.
+NUM 14:42	Illic enim in Amalechitam et Chananaeum incursuros esse et ferro casuros,
+NUM 14:43	utpote quibus Iova, a quo defecissent, adfuturus non esset.
+NUM 14:44	Sed illi pertinaciter montem superare contenderunt, cum interim arca foederis Iovae et Moses a castris non moveret.
+NUM 14:45	Ergo montis illius incolae Amalechitae et Chananaei descenderunt eosque superatos ad Hormam usque conciderunt.
+NUM 15:1	Item cum Mose egit Iova ut apud Israelitas verba faceret in hunc modum:
+NUM 15:2	“Ubi perveneritis in terram vestrae habitationis, vobis a me datam,
+NUM 15:3	cum Iovae vel solido sacrificio vel sacrificio rem divinam facietis, sive ob nuncupatum votum sive voluntarie sive in sollemnitatibus vestris, ut odoris suavitate Iovam deleniatis, sive id bubus sive balantibus facietis,
+NUM 15:4	qui munus offeret, is Iovae fertum obmoveto, similae decimam partem subactae in olei quarta parte hinis;
+NUM 15:5	itemque vini ad libandum quarta parte hinis facito in solido sacrificio aut in sacrificio, ex agno uno.
+NUM 15:6	“Aut ex ariete facito fertum duarum decimarum similae in olei triente hinis subactae,
+NUM 15:7	tum vini libandi hinis trientem obmoveto Iovae ad odoris suavitatem.
+NUM 15:8	“Quod si iuvencum aut solido sacrificio aut sacrificio Iovae facietis, sive ob nuncupatum votum sive pro salute,
+NUM 15:9	praeter iuvencum libato fertum, similae tres decimas in olei hinis dimidio subactae,
+NUM 15:10	prolibandique vini hinis dimidium Iovae ad odoris suavitatem.
+NUM 15:11	Idem fiat in singulis bubus aut arietibus aut agnis aut haedis,
+NUM 15:12	ut quot hostiis facietis, toties idem faciatis.
+NUM 15:13	“Omnis indigena haec ita facito ut suavi rei divinae odore libando Iovam deleniat.
+NUM 15:14	Quod si quis apud vos peregrinans aut inter vos in posterum versans rem divinam faciet ad Iovam odore suavi deleniendum, sicuti vos facietis, sic ille facito.
+NUM 15:15	Idem et vobis civibus et commorantibus apud vos peregrinis institutum esto;
+NUM 15:16	eodem ritu semper et vos et peregrini in posterum apud Iovam utimini;
+NUM 15:17	eadem lex atque ius et vobis et degentibus apud vos peregrinis esto.”
+NUM 15:18	Item mandavit Iova Mosi ut apud Israelitas huiusmodi verba faceret:
+NUM 15:19	“Cum in terram in quam ego vos introduco perveneritis, cum terrae illius victu vescemini,
+NUM 15:20	Iovae seposita excipitote, videlicet ex primis frugibus vestris placentam, quam sic excipietis ut fit in areae excepticiis.
+NUM 15:21	Ex primis frugibus vestris Iovae excepticium datote in posterum.
+NUM 15:22	“Quod si per imprudentiam non fueritis exsecuti haec omnia praecepta quae Mosi Iova elocutus est,
+NUM 15:23	videlicet omnia quae vobis Iova per Mosem praecepit, ex quo primum praecepit, deinceps apud posteros vestros,
+NUM 15:24	si quid, inquam, caeco multitudinis errore per imprudentiam commissum fuerit, facito omnis multitudo iuvencum bovillum unum solido sacrificio, ad Iovam suavi odore deleniendum, una cum eius ferto et libando vino de more, et caprum caprinum unum piacularem.
+NUM 15:25	Sacerdos autem pro omni Israelitarum multitudine supplicato eisque veniam exorato, quoniam imprudentia est; et ipsi munus suum Iovae cremandum et piaculum propter suam imprudentiam Iovae obmovento,
+NUM 15:26	ut ita tam omni Israelitarum multitudini quam inter eos versantibus peregrinis ignoscatur, cum universus populus in errore fuerit.
+NUM 15:27	“Sin autem unus aliquis per imprudentiam peccaverit, capellam anniculam piaculum ducito,
+NUM 15:28	et sacerdos pro homine illo qui errore peccaverit apud Iovam supplicato, ut ea supplicatione ei veniam exoret.
+NUM 15:29	Atque Israelitarum indigenarum et degentium inter eos peregrinorum eandem legem habetote, qui per errorem fecerit.
+NUM 15:30	“Qui vero volens fecerit, sive sit is indigena sive peregrinus, Iovam despicatus est; de suorum numero exscinditor,
+NUM 15:31	quoniam Iovae dictum contempsit eiusque praeceptum violavit; is de medio tollitor et culpam suam luito.”
+NUM 15:32	Ceterum interea dum sunt Israelitae in solitudine, deprehensus est quidam die sabbati lignans;
+NUM 15:33	quem qui deprehenderunt, adduxerunt ad Mosem et Aharonem omnemque multitudinem.
+NUM 15:34	Atque illi eum in custodiam dederunt, propterea quod non constabat quid esset eo faciendum.
+NUM 15:35	Et Iova iussit Mosi ut ille moreretur et ab universa multitudine extra castra lapidaretur.
+NUM 15:36	Itaque eductum extra castra, universa multitudo lapidibus obruit necavitque, sicuti Mosi Iova praeceperat.
+NUM 15:37	Tum Iova cum Mose sic locutus est:
+NUM 15:38	“Admone Israelitas ut in posterum fimbrias in vestimentorum suorum limbis faciant et limborum fimbriis vittas hyacinthinas addant,
+NUM 15:39	quae in fimbriis vestris haereant, ut eis videndis omnium Iovae praeceptorum recordemini iisque pareatis neque animis aut oculis vestris (quorum ad libidinem meretricari soletis) obsequamini,
+NUM 15:40	ut omnibus meis praeceptis memores pareatis Deoque vestro sacri sitis.
+NUM 15:41	Haec ego Iova Deus vester, qui vos ex Aegypto eduxi, ut sim vobis Deus. Ego Iova Deus vester.”
+NUM 16:1	Coierunt autem Cora filius Isaaris, a Cahatho Levis filio prognati, et Dathan et Abiramus Eliabi filii, et On Phelethi filius, Rubenitae, et contra Mosem coniurarunt,
+NUM 16:2	necnon ducenti quinquaginta Israelitae, homines civitatis primarii, contionales et celebres.
+NUM 16:3	Hi ad Mosem et Aharonem congregati dicebant quod universa multitudo ex sacris hominibus constaret interque eos Iova versaretur, id eis satis esse debere; cur etiam sese supra Iovae rem publicam efferrent?
+NUM 16:4	His auditis, Moses pronus procidit,
+NUM 16:5	Coramque et omnes eius gregales alloquens sic loquitur: “Cras mane ostendet Iova quisnam sit suus, quis sacer, et cuius sit ipsi libare, et quemnam ad sibi libandum elegerit.
+NUM 16:6	Sic agite: capitote acerras, tu, Cora, cum omni tua caterva,
+NUM 16:7	ignemque eis et suffimenta cras apud Iovam inicitote; tum quem Iova elegerit, is sacer esto. Facite modum, Levitae.”
+NUM 16:8	Tum Coram alloquens: “Audite, Levitae,” inquit.
+NUM 16:9	“Parumne habetis quod vos Israelitarum Deus a multitudine secrevit Israelitarum, ut vos sibi destinaret qui tabernaculi munus gereretis et multitudini apparentes ministraretis,
+NUM 16:10	quodque te omnesque simul agnatos tuos Levitas cooptavit, nisi etiam sacerdotium affectetis?
+NUM 16:11	Idcircone tu et totus iste grex coivistis contra Iovam? Nam Aharon quidem quis est, ut in eum seditionem facere videamini?”
+NUM 16:12	Misit autem Moses arcessitum Dathanem et Abiramum Eliabi filios. Enimvero illi venturos se negarunt.
+NUM 16:13	Parumne ei esse quod eos ex terra lacte melleque abundante eduxisset, in solitudine necandos, nisi etiam imperium in eos exerceret?
+NUM 16:14	At quam praeclare eos in terram lacte melleque scatentem eduxisse inque agri et vinearum possessionem immisisse? Oculosne hominibus illis effossurus esset? Se quidem minime ituros.
+NUM 16:15	Hac re valde iratus Moses Iovam precatus est ne illorum munus respiceret; se ne asinum quidem ullum ab eis abstulisse neque eorum quemquam laesisse.
+NUM 16:16	Deinde Coram admonuit ut postridie ipse cum omni suo grege apud Iovam adessent, Aharone simul adfuturo,
+NUM 16:17	et suam quisque acerram haberent iniectoque suffimento iis apud Iovam libarent, videlicet ducentis quinquaginta acerris, ipso Cora et Aharone suam utroque acerram habente.
+NUM 16:18	Ergo illi suam quisque acerram ceperunt iniectoque igne et suffimento pro oraculari tabernaculo praesto adfuerunt, cum quidem eo Cora omnem multitudinem ad Mosem et Aharonem convocasset.
+NUM 16:19	Tum Iova, eius splendore toti multitudini apparente, dixit Mosi et Aharoni:
+NUM 16:20	“Facessite ab ista multitudine, et ego eos repente conficiam.”
+NUM 16:21	At illi in faciem prolapsi dicere:
+NUM 16:22	“O Deus, Deus omnium animalium animator, unusne peccaverit, et tu in omnem multitudinem saevies?”
+NUM 16:23	Tum Iova Mosi iussit ut moneret multitudinem ut a tentorio Corae, Dathanis et Abirami undique recederent.
+NUM 16:24	Et Moses ad Dathanem et Abiramum ire contendit,
+NUM 16:25	sequente eum Israelitarum senatu.
+NUM 16:26	Multitudinemque admonuit ut ab impiorum illorum tabernaculis absisterent neve quidquam eorum attingerent, ne ad tantum illorum scelus aggregarentur.
+NUM 16:27	Ergo illi a Corae, Dathanis et Abirami tentorio undique discesserunt.
+NUM 16:28	Dathan autem et Abiramus egressi stabant pro tabernaculis suis, eorumque feminae et filii atque parvuli.
+NUM 16:29	Tum Moses: “Hinc,” inquit, “scietis me a Iova ad edenda illa tot facinora missum fuisse neque ea mea sponte fecisse:
+NUM 16:30	si ullo humano more morientur isti, si ullo humano supplicio afficientur, tum me Iova non miserit.
+NUM 16:31	Sin novum quiddam fecerit Deus, tellusque dehiscens et eos et quae habent omnia absorpserit, vivique in tartara descenderint, scitote homines istos impie in Iovam locutos esse.”
+NUM 16:32	Haec ubi fatus omnia finem fecit, tum illis subiecta tellus desedit hiatuque patefacta et ipsos et ipsorum domos et omnes Corae homines cum suis rebus devoravit;
+NUM 16:33	eisque cum omnibus quae habebant vivis in orcum delatis, eos operuit, atque ita ex re publica sublati perierunt.
+NUM 16:34	Omnes autem Israelitae qui undique circum illos erant ad illorum vocem diffugerunt, veriti ne et ipsi a terra haurirentur.
+NUM 16:35	Et ignis a Iova profectus illos ducentos quinquaginta homines suffitum libantes absumpsit.
+NUM 16:36	Et Iova Mosi praecepit ut Eleazaro Aharonis filio sacerdoti mandaret ut acerras e medio incendio auferret, igne disiecto, quoniam essent consecratae;
+NUM 16:37	ut illorum acerrae qui suae vitae iactura scelerati fuissent in laminas diducerentur quibus ara incrustaretur (eas enim, quoniam in eis apud Iovam esset libatum, sacratas esse) quaeque Israelitis essent exemplo.
+NUM 16:38	Itaque cepit Eleazarus sacerdos aereas illas acerras in quibus libaverant illi ustulati, easque ad altaris incrustationem diducendas curavit, quemadmodum Iova ei per Mosem mandaverat,
+NUM 16:39	ut ea res Israelitas admoneret ne quis alienus et alterius seminis quam Aharonis, Iovae suffitum facere auderet, ne ei accideret ut Corae et eius gregalibus.
+NUM 16:40	Postridie autem conspiravit omnis Israelitarum multitudo in Mosem et Aharonem, obicientes ab eis occisos esse Iovae homines.
+NUM 16:41	Iamque multitudine ad eos confluente, respicientes oraculi tabernaculum animadverterunt id opertum nube et Iovae splendorem apparentem.
+NUM 16:42	Cumque Moses et Aharon ante oraculi tabernaculum venissent,
+NUM 16:43	Iova sic Mosi dixit:
+NUM 16:44	“Amovete vos ab ista multitudine, ut ego eos subito conficiam.” Tum illi prociderunt.
+NUM 16:45	Et Moses Aharoni dixit: “Cape turibulum igneque in id ex ara indito, et suffimine iniecto propera ad multitudinem et pro eis supplica; nam a Iova emanavit ira, iamque clades incipit.”
+NUM 16:46	Tum Aharon quod iubebat Moses capere et in mediam populi turbam, in quo iam clades coeperat, procurrere impositoque suffimento pro populo supplicare, stans inter mortuos et viventes.
+NUM 16:47	Ita cohibita clades est; qua in clade mortui sunt quattuordecim milia septingenti,
+NUM 16:48	praeter illos qui in Corae causa mortui erant.
+NUM 16:49	Deinde rediit Aharon ad Mosem ad introitum oracularis tabernaculi, sedata clade.
+NUM 17:1	Tum Iova cum Mose ita locutus est:
+NUM 17:2	“Alloquere Israelitas et accipe a singulis eorum familiarum principibus singulas virgas, id est duodecim, et sua cuiusque in virga nomen eius scribito.
+NUM 17:3	Aharonis autem nomen in Levitica, singulis virgis ad singula familiarum capita relatis.
+NUM 17:4	Has in oraculari tabernaculo ante oraculum, unde ego vobis reddo oracula, reponito;
+NUM 17:5	fiet autem ut quem ego virum elegero, eius virga fruticet. Ita me expediam istis seditionibus quibus in vos Israelitae conspirant.”
+NUM 17:6	Haec cum Moses exposuisset Israelitis, tradiderunt ei singuli suarum familiarum principes singulas virgas, videlicet duodecim, quas inter erat et virga Aharonis;
+NUM 17:7	quas Moses ante Iovam in oraculi tabernaculo reposuit.
+NUM 17:8	Postridie cum venisset Moses in oraculi tabernaculum, videt fruticavisse Aharonicam Leviticae familiae virgam et germine pullulasse floresque edidisse et amygdala peperisse.
+NUM 17:9	Tum Moses virgas omnes a Iovae conspectu apud omnes Israelitas protulit; qua re illi visa, acceperunt suam quisque virgam.
+NUM 17:10	Et Iova Mosi praecepit ut Aharonis virgam ante oraculum referret servandam et rebellibus exemplo futuram, ut compressis eorum contra ipsum Iovam seditionibus non morerentur;
+NUM 17:11	id quod fecit Moses. Apud Mosem deinde Israelitae conquesti sunt, demonstrantes se interire, se perire, se universos perire;
+NUM 17:12	ut quisque ad Iovae tabernaculum accedat, emori;
+NUM 17:13	ergone sibi prorsus intereundum esse?
+NUM 18:1	Tum Iova cum Aharone sic est locutus: “Tu una cum tuis filiis et domo tua patria sacrarii culpam sustinebitis; tu autem una cum tuis filiis sacerdotii vestri culpam sustinebitis.
+NUM 18:2	Tuos quoque agnatos et tribules Levitas, qui sunt ex eadem tecum stirpe paterna, tibi asciscito, qui tibi cooptati administrent, teque et tuis filiis apud oraculi tabernaculum operantibus, tuam et totius tabernaculi curam gerant;
+NUM 18:3	tantum ne ad vasa sacra aut ad altare accedant, ne et ipsi et vos moriamini;
+NUM 18:4	sed tibi cooptati curam gerant oracularis tabernaculi in toto tabernaculi munere, neve alienus ad vos accedat.
+NUM 18:5	“Ita vobis sacrarii et arae curam gerentibus, in Israelitas deinceps non saevietur.
+NUM 18:6	Iam vero ego vestros agnatos Levitas de mediis Israelitis sumptos Iovaeque addictos vobis attribuo, oracularis tabernaculi munus obituros.
+NUM 18:7	Tu autem cum tuis filiis vestrum procurate sacerdotium in omnibus quae ad aram pertinent quaeque sunt intra siparium, et operamini; nam vobis sacerdotii munus assigno, ad quod qui alienus accesserit, moriatur.
+NUM 18:8	“Tibi autem,” inquit Aharoni, “curam trado meorum exceptorum ex omnibus Israelitarum sacris. Haec tibi, ut uncto, tuisque filiis in aeternum institutum do.
+NUM 18:9	Haec tu quae ex igne sacrosancta erunt habeto. Quidquid afferent, sive fertum sive piaculum sive noxiam mihi afferent, id sacrosanctum tu tuique filii habetote;
+NUM 18:10	id in sanctiore sanctuario epulamini, idque omnes mares, sacrumque habetote.
+NUM 18:11	“Hoc quoque habetote: exceptum omnium donariorum ab omnibus Israelitis porriciendorum tibi una cum tuis filiis et filiabus aeterno instituto do, omnibus tuis domesticis, dum mundi sint, epulandum.
+NUM 18:12	“Omnem olei, omnem musti frumentique adipem, quas Iovae primitias dabunt, tibi do.
+NUM 18:13	Omnes primores eorum terrae fruges ab ipsis Iovae afferendae tuae sunto; eisque omnes tui domestici, dummodo mundi, vescuntor.
+NUM 18:14	“Omne in Israelitis devotum tuum esto.
+NUM 18:15	Omnia quae vulvam aperuerint animalia, ab eis Iovae obmota, sive homo fuerit sive bestia, tua sunto; sed et hominum et immundarum bestiarum primogenita redhibeto.
+NUM 18:16	Haec est autem redhibitionis ratio, ut mense maiorem statuto vobis pretio redhibeas, videlicet quinque argenti siclis sacri ponderis, id est vicenorum obolorum.
+NUM 18:17	“Verumtamen bovis aut ovis aut caprae primogenitum ne redhibeto; sacra sunt. Horum et sanguinem in aram fundito et adipem Iovae ad odoris suavitatem adoleto;
+NUM 18:18	carnem autem tibi habeto, ut etiam porrectitium pectusculum et armum dextrum.
+NUM 18:19	Omnia sacrorum excepta Iovae ab Israelitis excipienda tibi tuisque simul filiis et filiabus aeterno instituto do; atque hoc foedus salitum semper apud Iovam tibi tuaeque soboli pariter esto.
+NUM 18:20	“Praeterea,” inquit, “in eorum terra hereditatem inter eos aut fundum ne habeto; ego tibi fundus et hereditas inter Israelitas ero.
+NUM 18:21	“Levitis autem omnes Israelitarum decumas in hereditatem do pro famulatu quem in oraculi tabernaculo exsequuntur,
+NUM 18:22	ne deinceps Israelitae ad oraculi tabernaculum accedant et morte poenas luant,
+NUM 18:23	sed Levitae oracularis tabernaculi munere fungantur illorumque culpam sustineant (quod institutum ad posteros vestros perpetuum sit) neque ullam inter Israelitas hereditatem possideant.
+NUM 18:24	Nam quia Israelitarum decumas, quas Iovae excipient, Levitis in hereditatem do, ideo eos veto inter Israelitas habere hereditatem.”
+NUM 18:25	Tum Mosem ita affatus Iova est:
+NUM 18:26	“Levitis in hunc modum dicito:
+NUM 18:27	‘Cum ab Israelitis decumas, vobis a me hereditatis vestrae loco ex illis assignatas, accipietis, ex eis Iovae excepticium excipitote, decumas ex decumis.
+NUM 18:28	“‘Quod excepticium perinde vobis erit ac si frumentum ex area aut ex torculari latex esset.
+NUM 18:29	Ita excipietis vos quoque Iovae excepticium ex omnibus decumis vestris ab Israelitis acceptis, exque eo Iovae excepticium Aharoni pontifici dabitis, atque ex omnibus donariis vestris omne excepticium Iovae excipietis,
+NUM 18:30	ex eorum maxime opimis sacrum. “‘Quae maxime opima,’ inquies, ‘inde a vobis excepta Levitis erunt vice proventus areae aut torcularis, eaque quovis in loco vos vestrique domestici epulamini;
+NUM 18:31	nam haec vobis merces est pro vestro in oraculi tabernaculo famulatu.
+NUM 18:32	Ita fiet ut ob ea non plectamini, cum inde maxime opima exceperitis, neque Israelitarum sacra profanetis, itaque moriamini.’”
+NUM 19:1	Tum Mosi et Aharoni locutus est Iova in hunc modum:
+NUM 19:2	“Hoc legis institutum Iova praecipit in haec verba: admone Israelitas ut tibi adducant vaccam rufam, integram, vitii expertem, quae iugum non subierit;
+NUM 19:3	quam Eleazaro sacerdoti tradetis, qui eam extra castra ductam praesentem immolet digitumque suum eius sanguine intingat et ex eo sanguine contra oraculi tabernaculum septies aspergat;
+NUM 19:4	vaccam autem in oculis suis cremet;
+NUM 19:5	eius corium, carnem, sanguinem, una cum excremento cremet;
+NUM 19:6	lignumque cedrinum et hyssopum et coccum iteratum sumat et in medium vaccae rogum iniciat;
+NUM 19:7	deinde vestimenta sua lavet corpusque suum aqua abluat; postea in castra intrabit, cum ad vesperum pollutus fuerit.
+NUM 19:8	Is quoque qui eam cremaverit, vestimenta sua corpusque aqua lavabit et perluet et ad vesperum pollutus erit.
+NUM 19:9	“Tum aliquis purus vaccae cinerem colligito et extra castra in loco puro ponito. Hoc servabit Israelitarum civitas ad aquam lustralem, quae sit expiatio.
+NUM 19:10	Deinde qui vaccae cinerem collegerit, vestimenta sua lavato et ad vesperum pollutus esto. Atque hoc et Israelitae et inter eos degentes peregrini institutum aeternum habento.
+NUM 19:11	“Qui mortuum ullius animantis hominis tetigerit, unde septem dies pollutus erit,
+NUM 19:12	is tertio die hac aqua expiator et septimo die mundus esto; quod nisi tertio die expiatus fuerit, septimo die purus non erit.
+NUM 19:13	Quicumque hominis vita defuncti mortuum tetigerit neque expiatus fuerit, Iovae tabernaculum polluit; is ex Israelitis exscinditor, quoniam aqua lustrali aspersus non est; pollutus erit, adhuc eius in eo haerente pollutione.
+NUM 19:14	“Sequitur lex hominis qui in tabernaculo mortuus fuerit. Quisquis in tabernaculum intraverit et quisquis in tabernaculo erit, esto pollutus septem dies.
+NUM 19:15	Omne vas apertum, nullo annexo operculo, pollutum esto.
+NUM 19:16	“Quisquis sub dio telo occisum aut mortuum aut ossa humana aut sepulcrum tetigerit, pollutus esto septem dies;
+NUM 19:17	ac in huiusmodi polluto sumatur de pulvere cremati piaculi, cum quo aqua viva ponatur in vase.
+NUM 19:18	In quam aquam purus aliquis sumptum hyssopum immergat et tabernaculum omniaque vasa et omnes qui illic fuerint homines et eum qui ossa aut occisum aut mortuum aut sepulcrum tetigerit, conspergat.
+NUM 19:19	Pollutumque tertio et septimo die purus aspergat et septimo die expiet; isque vestimenta sua lavet corpusque aqua perluat et vespere mundus sit.
+NUM 19:20	Qui autem pollutus neque expiatus fuerit, is de numero civitatis exscinditor; qui cum non fuerit aqua lustrali conspersus, Iovae sanctuarium polluit pollutusque est.
+NUM 19:21	Atque hoc institutum aeternum habento. “Quique aquam lustralem insperserit, vestimenta lavato; quique aquam lustralem tetigerit, pollutus esto ad vesperum;
+NUM 19:22	et quidquid immundus tetigerit, immundum esto; et qui id tetigerit, esto immundus ad vesperum.”
+NUM 20:1	Venit autem omnis Israelitarum multitudo in solitudinem Sinem mense primo, et in Cade consederunt, ibique mortua sepultaque est Maria.
+NUM 20:2	Cum autem careret aqua populi multitudo, coierunt ad Mosem et Aharonem et cum Mose in haec verba iurgare coeperunt:
+NUM 20:3	“Utinam tum interiissemus, cum nostri consanguinei ante Iovam interierunt!
+NUM 20:4	Curnam Iovae coetum in hanc solitudinem adduxistis, ubi et nos et pecora nostra moriamur?
+NUM 20:5	Cur nos ex Aegypto eductos in haec tam tristia loca adduxistis, in quibus non fruges, non ficus, non vineae, non malogranata, nulla denique ad bibendum aqua est?”
+NUM 20:6	Tum Moses et Aharon a conspectu coetus digressi ad ingressum oracularis tabernaculi sese ad terram abiecerunt, eisque Iovae splendor apparuit.
+NUM 20:7	Et Iova Mosi dixit: “Sume virgam, convocataque multitudine tu et Aharon frater, petrae in illorum oculis iubetote ut suam profundat aquam,
+NUM 20:8	atque ita aquam illis ex petra elicito multitudinemque et eorum pecora adaquato.”
+NUM 20:9	Igitur Moses virgam de Iovae conspectu sumpsit, ut iussus est;
+NUM 20:10	conventuque a se et ab Aharone ante petram coacto, sic eis inquit: “Attendite sane, rebelles, num nos vobis aquam ex hac petra eliciamus.”
+NUM 20:11	Tum sublata manu petram virga semel atque iterum percussit, unde magna aquae copia emanavit, ex qua et multitudo et eorum pecora biberunt.
+NUM 20:12	At Iova Mosi et Aharoni ita dixit: “Quoniam vos mihi non credidistis, ut me in oculis Israelitarum sancte honoraretis, ideo coetum istum in terram ei a me datam non introducetis.”
+NUM 20:13	Et haec quidem est aqua iurgii, ubi Iova in Israelitis secum iurgantibus augustum se praebuit.
+NUM 20:14	Deinde misit Moses legatos ex Cade ad Idumaeorum regem cum huiusmodi mandatis: “Sic dicunt tui fratres Israelitae.
+NUM 20:15	Tu nosti quot nobis rerum difficultates acciderint, ut maiores nostri in Aegyptum descenderint ibique diu habitaverimus; deinde cum nos et maiores nostros Aegyptii male haberent, Iovam invocaverimus,
+NUM 20:16	qui exaudita voce nostra, misso angelo nos ex Aegypto eduxerit. “Nunc scito nos ad Cadem, extremum tuorum finium oppidum, esse.
+NUM 20:17	Petimus igitur ut nobis per terram tuam iter des, neque per agros aut vineas ituris neque puteales aquas bibituris, sed via regia ita perrecturis ut neque ad dextram neque ad sinistram ante deflectamus quam tuos fines transiverimus.”
+NUM 20:18	Sed eis Idumaeus iter per suos fines denegavit, alioqui se eos bello excepturum;
+NUM 20:19	dicentibusque Israelitis se via trita iter habituros et, si de illius aqua aut ipsi aut pecora biberent, pretium esse soluturos ac sine ullo plane negotio pedibus iter facturos,
+NUM 20:20	denegavit transitum eisque multis cum copiis et valida manu exivit in occursum.
+NUM 20:21	Ita Israelitae, Idumaeis iter eis per fines suos dare recusantibus, ab illis deflexerunt
+NUM 20:22	et a Cade profecti ad montem Horem cum omnibus copiis pervenerunt.
+NUM 20:23	Ad eum montem in confinio terrae Idumaeorum positum Iova Mosi et Aharoni ita locutus est:
+NUM 20:24	“Aggregabitur Aharon ad suos populares; neque enim in terram Israelitis a me datam perveniet, quoniam in me contumaces fuistis apud aquam iurgii.
+NUM 20:25	Assume Aharonem eiusque filium Eleazarum; iisque in Horem montem subductis,
+NUM 20:26	Aharonem vestimentis suis exuito et ea Eleazaro eius filio induito, Aharone illic defuncturo atque morituro.”
+NUM 20:27	Haec Moses, sicuti iusserat Iova, fecit; ascenderuntque in Horem montem in oculis totius multitudinis.
+NUM 20:28	Cumque Moses, Aharone suis vestimentis spoliato, iis eius filium Eleazarum vestivisset, mortuus est illic Aharon in montis cacumine, et Moses Eleazarusque de monte descenderunt.
+NUM 20:29	Atque universa stirpis Israeliticae multitudo, ubi viderunt e vita emigrasse Aharonem, eum per triginta dies deplorarunt.
+NUM 21:1	Cum autem audivisset Chananaeus rex Aradus, qui ad meridiem incolebat, Israelitas exploratorum via venire, eos proelio adortus captivos ex eis abduxit.
+NUM 21:2	Tum Israelitae Iovae votum fecerunt, si illos homines ipsis subiecisset, sese illorum urbes esse funditus eversuros.
+NUM 21:3	Quibus a Iova exauditis Chananaeisque eis per ipsum subactis, et ipsos et ipsorum urbes funditus everterunt atque hinc locum Hormam nominarunt.
+NUM 21:4	Sed cum ab Hore monte profecti versus mare Rubrum vaderent, ut Idumaeorum fines circuirent, coepit populus, itineris pertaesus, de Deo deque Mose expostulare,
+NUM 21:5	qui se ex Aegypto eduxissent, in desertis morituros, ut in quibus nec panis nec aqua esset; nam illum quidem panem tam vilem fastidire.
+NUM 21:6	Quapropter immisit in populum Iova presteres serpentes, quibus homines mordentibus multi de Israelitis moriebantur.
+NUM 21:7	Itaque Mosem adeunt seque peccasse confitentur, qui cum contra ipsum tum contra Iovam locuti sint; Iovam precetur ut ipsos illis serpentibus liberet.
+NUM 21:8	Igitur Mosi pro populo precanti respondit Iova ut presterem faceret eumque perticae imponeret; ita fore ut omnes morsi qui eum aspicerent sanarentur.
+NUM 21:9	Ergo Moses serpentem aeneum fecit eumque in perticam extulit. Ita si quem forte serpens momorderat, is in aeneum serpentem intuebatur et ita sanabatur.
+NUM 21:10	Inde profecti Israelitae castra posuerunt in Obothis.
+NUM 21:11	Ab Obothis profecti castra fecerunt in cumulis Abarium, in solitudine quae est e regione Moabitarum, ab ortu solis.
+NUM 21:12	Hinc profecti castrametati sunt ad fluvium Zaredum.
+NUM 21:13	Hinc profecti castra posuerunt cis Arnonem, qui est in desertis, oriens ex Amorraeorum finibus.
+NUM 21:14	Est enim Arnon Moabitarum terminus, eos ab Amorraeis dividens; propterea in libro Bellorum Iovae dicitur:
+NUM 21:15	“Res gestas in mari Rubro et ad flumina Arnonis et amnem fluminum qui ad sedem Aris deflectit et ad Moabitarum fines vergit.”
+NUM 21:16	Inde venerunt ad puteum. Hic est puteus apud quem Iova Mosi praecepit ut populum congregaret; se enim ei aquam daturum esse.
+NUM 21:17	Tunc cecinerunt Israelitae carmen hoc: “Ascende, putee; recinite eum,
+NUM 21:18	quem puteum fodere principes, cavavere populi duces, una cum imperatore, suis sceptris.”
+NUM 21:19	Ex desertis autem in Mattanam; ex Mattana in Nahaliel; ex Nahaliele in Bamotha;
+NUM 21:20	ex Bamothis in vallem quae est in agro Moabitico, ad caput Phasgae, spectatque ad Iesimonem.
+NUM 21:21	Tum miserunt Israelitae legatos ad Sehonem Amorraeorum regem,
+NUM 21:22	oratum ut sibi liceret per illius fines iter facere; se neque in agros aut vineas esse declinaturos neque puteorum aquas bibituros, sed via regia incessuros, donec illius fines superavissent.
+NUM 21:23	Sed Sehon non modo Israelitis iter per fines suos non dedit, verum etiam coactis suis omnibus copiis occurrit illis in deserta; atque ubi ad Iasam pervenit, proelium cum Israelitis commisit.
+NUM 21:24	Sed eo in pugna occiso, Israelitae eius terram occuparunt ab Arnone ad Iabbocum, id est usque ad Ammonitas; nam Ar terminus est Ammonitarum.
+NUM 21:25	His omnibus oppidis captis, Israelitae in omnibus Amorraeorum oppidis consederunt, scilicet Hesebone et in omnibus eius coloniis.
+NUM 21:26	Nam Hesebon urbs erat Sehonis Amorraeorum regis, qui olim bellum cum rege Moabitarum gesserat eique eius omnem terram ad Arnonem usque eripuerat.
+NUM 21:27	Unde illa est trita sermone sententia: “Ite Hesebonem, aedificetur et condatur urbs Sehonis;
+NUM 21:28	nam ignis ab Hesebone, flamma a Sehonis urbe profecta, Ar Moabitarum, et Arnonis sacellorum dominos consumpsit.
+NUM 21:29	“Hei tibi, Moabita! Periisti, Chamosi gens, cuius et mares fusi et feminae Sehoni Amorraeorum regi in captivitatem traditae sunt.
+NUM 21:30	“Atqui lux eorum Hesebon periit usque ad Dibonem, et vastavimus usque ad Nophan, quae ad Medabam pertingit.”
+NUM 21:31	Cum igitur Israelitae in Amorraeorum terra consedissent,
+NUM 21:32	misit Moses qui Iazer explorarent, eiusque colonias ceperunt et Amorraeos incolas pessundederunt.
+NUM 21:33	Hinc reversi Basanam versus contenderunt, quibus Basanae rex Ogus cum omnibus suis copiis proelio occurrit in Edrei.
+NUM 21:34	Hic Mosem Iova hortatus est ne illum timeret: “Nam ego eum tibi,” inquit, “omnesque eius copias atque terram in manum trado, ut eo utare quomodo usus es Sehone Amorraeorum rege, qui Hesebonem incolebat.”
+NUM 21:35	Igitur eum eiusque filios et omnem populum nullo relicto occiderunt eiusque terram occuparunt.
+NUM 22:1	Hinc profecti Israelitae castra habuerunt in campo Moabitico, cis Iordanem Hierichuntium.
+NUM 22:2	Cum autem videret Balacus Sephoris filius quanta designassent Israelitae in Amorraeos,
+NUM 22:3	Moabitis Israeliticarum copiarum multitudine (quae sane ingentes erant) ita expavefactis ut prae terrore dicerent Madianitarum senatoribus
+NUM 22:4	iamiam fore ut illa multitudo omnia ipsis finitima non aliter attonderet quam boves ruris attondent gramina: is, inquam, Balacus Sephoris filius, qui eo tempore Moabitarum rex erat,
+NUM 22:5	legatos ad Balaamum Beoris filium arcessendum misit Pethoram, quae est apud flumen in terra eius conterraneorum, qui legati ei demonstrarent tantam hominum multitudinem ex Aegypto emigravisse ut terrae solum operirent, qui quidem nunc contra ipsum consedissent.
+NUM 22:6	Orare ut ad se veniret, nationi illi ipso potentiori diras imprecatum, si qua eam posset superare et finibus illis expellere. Sese enim scire, cui ille bene precatus esset, eum esse fortunatum; cui autem imprecatus, eum esse infortunatum.
+NUM 22:7	Igitur Moabitarum Madianitarumque senatores, divinationis praemium secum ferentes, ad Balaamum profecti ei Balaci mandata exposuerunt.
+NUM 22:8	Quibus ille respondit ut illic ea nocte essent, se rem eis ita relaturum ut ipsi Iova mandavisset. Ita manserunt Moabitae principes apud Balaamum;
+NUM 22:9	ad quem Deus venit et eum sic alloquitur: “Qui sunt isti homines?”
+NUM 22:10	Cui Balaamus ita respondet: “Balacus Sephoris filius, Moabitarum rex, ad me misit, tantum ex Aegypto emigravisse populum ut terrae solum operiat.
+NUM 22:11	Quare orare ut eum sibi exsecratum vadam, si qua eum debellare possit et expellere.”
+NUM 22:12	Et Deus: “Ne iveris cum istis, ne illi populo imprecatus fueris; est enim fortunatus.”
+NUM 22:13	Igitur mane ubi surrexit Balaamus, Balaci proceres domum remittit; Iovam enim nolle sibi permittere ut cum illis iret.
+NUM 22:14	Ita profecti Moabitarum proceres ad Balacum redeunt renuntiantque Balaamum secum venire noluisse.
+NUM 22:15	At Balacus iterum mittit proceres, illis et plures et graviores, qui ad Balaamum profecti sic verba fecerunt:
+NUM 22:16	Balacum Sephoris filium ei significare ne ad se venire renueret;
+NUM 22:17	se enim magnos ei honores esse tributurum et quaecumque mandavisset facturum; veniret modo et sibi populum illum diris ageret.
+NUM 22:18	At Balaamus Balaci servis respondit: etiamsi sibi Balacus suam domum argento auroque plenam daret, non posse tamen se contra Iovae Dei sui mandatum ullam rem tantam tantulamve facere.
+NUM 22:19	Sed tamen illic ipsi quoque ea nocte manerent; se autem sciscitaturum ecquid sibi iterum Iova diceret.
+NUM 22:20	Atque ea nocte Deus ad Balaamum venit eique ita dixit: “Si homines isti ad te arcessendum venerunt, i sane cum eis; sed quod tibi dixero, id demum facito.”
+NUM 22:21	Itaque mane Balaamus ubi surrexit, instrata asina sua, cum Moabitarum proceribus ibat.
+NUM 22:22	Quo eius itinere irato Deo, constitit Iovae angelus in via, ut ei obstaret. Equitabat autem ipse in asina, duobus famulis comitantibus.
+NUM 22:23	Hic asina, conspicata Iovae angelum in via stantem et strictum gladium manu tenentem, declinavit de via et in agrum digressa est.
+NUM 22:24	Cumque eam Balaamus caederet, ut in viam redigeret, et Iovae angelus in vinearum semita, maceria utrinque saepiente, obstaret,
+NUM 22:25	asina viso angelo sese muro appressit et eodem Balaamo pedem attrivit.
+NUM 22:26	Hic eam Balaamo iterum feriente, Iovae angelus porro processit et in loco angusto restitit, ubi via nulla ad declinandum in alterutram partem erat;
+NUM 22:27	quo viso asina Balaamo succubuit. Tum vero Balaamus irasci et asinam baculo contundere.
+NUM 22:28	At asina (eius ore a Iova aperto) sic ad Balaamum locuta est: “Quid tibi feci, ut me iam tertium caedas?”
+NUM 22:29	Cui Balaamus: “Ludificaris me,” inquit, “atque utinam gladium haberem, nam te nunc interficerem!”
+NUM 22:30	Et asina: “Nonne asina tua sum,” inquit, “in qua tu semper hactenus equitasti? Numquid tale sum tibi facere solita?” “Nihil,” inquit.
+NUM 22:31	Tum Balaamus (apertis ei a Iova oculis) Iovae angelum animadvertit in via stantem strictumque gladium manu tenentem, et ei honorem summisso vultu praebuit.
+NUM 22:32	Et angelus: “Cur tandem,” inquit, “asinam tuam iam ter verberasti? En ipse ad impediendum veni, quoniam istud iter susceptum est contra meam sententiam.
+NUM 22:33	Asina vero me conspicata iam ter declinavit; quod si non declinasset, iam te profecto ea conservata peremissem.”
+NUM 22:34	Tum Balaamus Iovae angelo dixit: “Peccavi, quamquam te mihi obvium in via nesciebam. Itaque si tibi hoc iter displicet, revertar.”
+NUM 22:35	Cui angelus: “Perge cum istis,” inquit, “sed quod tibi dixero, id demum dicito.” Ita Balaamus cum Balaci proceribus perrexit.
+NUM 22:36	Quem ubi advenire audivit Balacus, obviam ei processit ad quoddam Moabitarum oppidum, Arnoni in extremis finibus finitimum; cumque eo locutus est in hunc modum:
+NUM 22:37	“Cum ego miserim qui te arcesserent, cur tu ad me non venisti? An te videlicet honorare non potero?”
+NUM 22:38	Cui Balaamus: “Quasi vero,” inquit, “nunc etiam, cum ad te veni, possim aliud dicere quam quod Deus ori meo suggesserit eloquendum.”
+NUM 22:39	Deinde digressi Balaamus cum Balaco venerunt ad oppidum vicorum.
+NUM 22:40	Ubi Balacus boves balantesque mactavit et hinc partem ad Balaamum et ad proceres eius comites misit.
+NUM 23:1	Postridie vero Balaamum deduxit Balacus in Baalis fastigia, unde aliquam populi partem videret.
+NUM 23:2	Tum Balaamus ei mandavit ut sibi ibidem septem aras exstrueret septemque tauros et totidem arietes praepararet.
+NUM 23:3	Quod cum ille ad eius praescriptum fecisset, Balacus et Balaamus singulos tauros et arietes in singulis aris immolarunt.
+NUM 23:4	Deinde Balaco mandat Balaamus ut suo sacrificio assistat, dum ipse secedit, si forte in Iovam incurrat, ut quod ille sibi aperuerit, Balaco indicet.
+NUM 23:5	Deinde secessit. Cumque in Deum incidisset, dicit ei sese aras septem instituisse et in eis singulos tauros et arietes immolasse.
+NUM 23:6	Tum Iova Balaamum dicendis instructum ad Balacum remittit et quid ab eo dici velit ostendit.
+NUM 23:7	Ad quem ille reversus (astabat autem Balacus suo sacrificio una cum omnibus Moabitarum principibus) sententiam suam exorditur in haec verba:
+NUM 23:8	“Ab usque Syria a montibus orientalibus evocavit me Moabitarum rex Balacus: ‘Ades, diris age mihi Iacobeos; ades, detestare Israelitas.’
+NUM 23:9	Quomodo exsecrabor, non exsecrante Deo? Quomodo detestabor, non detestante Iova?
+NUM 23:10	Equidem cum eos de rupium vertice despecto, cum de collibus contemplor, en populum seorsum habitaturum neque inter ceteras gentes habendum.
+NUM 23:11	Quis Iacobeorum pulveris, quis vel quartae Israelitarum partis numerum subducat? Utinam ipse eadem morte moriar qua probi, sitque meus idem qui eorum exitus!”
+NUM 23:12	Hic Balacus Balaamum sic alloquitur: “Quid mihi facis? Ego te ad imprecandum meis hostibus advocavi, et tu eos faustis ominibus prosequeris?”
+NUM 23:13	Cui respondens ille: “Scilicet non curem ut quod mihi Iova suggeret, id eloquar?” Et Balacus: “Veni,” inquit, “mecum in locum alium, unde eorum partem, non omnes, videas, ut inde eos mihi diris agas.”
+NUM 23:14	Eumque in agrum speculatorum in Phasgae iugum subducit septemque aras exstruxit et in singulis taurum arietemque immolavit.
+NUM 23:15	Tum ei Balaamus mandavit ut ibi apud suum sacrificium maneret, dum ipse secederet.
+NUM 23:16	Atque ei Iova occurrit eumque dicendis instructum iubet ad Balacum redire et ita eloqui.
+NUM 23:17	Ad quem ut venit, offendit eum apud sacrificium suum, una cum Moabitarum principibus, stantem. Et Balacus: “Quid locutus est Iova?” inquit.
+NUM 23:18	Tum ille sic orditur sententiam: “Age, Balace, audi; attende me, Sephoris fili.
+NUM 23:19	Deus non est homo, ut mentiatur; non homine natus, ut eum paeniteat. Illene ut dicat neque faciat, ut promittat neque praestet?
+NUM 23:20	Scilicet fausta omina acceperim et fausta omina non reddam?
+NUM 23:21	“Nulla culpa visitur in Iacobeis; nullum facinus in Israelitis exstat; Iova eorum Deus adest eis, clangore comitante regio,
+NUM 23:22	Deus qui eos ex Aegypto eduxit, robore praeditus monocerotio.
+NUM 23:23	Neque vero ulla est in Iacobeis divinatio; non est in Israelitis hariolatio; suo tempore praedicabitur circa Iacobeos, circa Israelitas quid fecerit Deus.
+NUM 23:24	En populus leaenae similis insurgenti, leoni similis commoto, non prius recubituro quam praedam voraverit, quam occisorum sanguinem hauserit.”
+NUM 23:25	Tum Balacus inquit Balaamo: “Saltem neque diris eos neque faustis ominibus prosequare.”
+NUM 23:26	Cui respondens Balaamus: “Nonne tibi praedixi,” inquit, “quidquid Iova mandavisset, id me esse facturum?”
+NUM 23:27	Et Balacus: “Age,” inquit, “deducam te in locum alium, si forte Iovae placebit ut eos illinc mihi exsecreris.”
+NUM 23:28	Tum eum deduxit in verticem Phegoris, qui spectat ad Iesimonem.
+NUM 23:29	Et Balaamus ei mandavit ut sibi septem illic aras exstrueret septemque tauros et totidem arietes pararet.
+NUM 23:30	Id quod fecit Balacus taurosque et arietes in aris immolavit.
+NUM 24:1	Cum autem videret Balaamus Iovae placere ut Israelitas faustis ominibus prosequeretur, non iam concessit, sicut ante semel atque iterum fecerat, ad oraculum aucupandum,
+NUM 24:2	sed composito versus deserta aspectu, intentis oculis Israelitas intuitus tributim considentes, divinitus afflatus, sententiam suam auspicatus est in haec verba:
+NUM 24:3	“Dicit Balaamus Beoris filius, dicit homo clausis oculis, dicit divinorum verborum auditor,
+NUM 24:4	qui ab Omnipotente praesignificata vidit, cui lapso patefacti sunt oculi.
+NUM 24:5	“Tam pulchra sunt tabernacula tua, o Iacobee, contubernia tua, o Israelita,
+NUM 24:6	quam valles patentes, quam positi apud fluvium horti, quam tensa a Iova tabernacula, quam sitae propter undam cedri;
+NUM 24:7	cuius de situla stillabit aqua, cuius semen erit in umore abundanti, cuiusque rex supra Agagum evehetur, eiusque regnum extolletur.
+NUM 24:8	“Deus eum eduxit ex Aegypto, robore praeditus monocerotio. Conficiet sibi adversantes gentes earumque et membra exossabit et missilia perrumpet.
+NUM 24:9	Quem leonis aut leaenae modo sidentem cubantemque quis excitet? “Qui tibi fausta optabit, felix; qui infausta, infelix.”
+NUM 24:10	Hic Balaamo irascens Balacus complosis manibus sic inquit: “Ad imprecandum hostibus meis te evocavi, et tu eis iam tertium bene ominaris?
+NUM 24:11	Itaque fuge hinc, eo unde venisti. Equidem statueram te honorare; sed scito te a Iova honore privari.”
+NUM 24:12	Cui Balaamus: “Quasi vero,” inquit, “non etiam legatis quos tu ad me misisti dixerim,
+NUM 24:13	etiamsi mihi Balacus domum suam argento auroque plenam dedisset, non posse me tamen Iovae iniussu quidquam boni malive mea sponte facere, sed quae mihi mandasset Iova, ea me elocuturum esse.
+NUM 24:14	Atque equidem iam ad meos concedam; sed volo explanare tibi quid sit olim hic populus tuo populo facturus.”
+NUM 24:15	Tum sententiam exordiens sic fatur: “Dicit Balaamus Beoris filius, dicit homo clausis oculis,
+NUM 24:16	dicit divinorum verborum auditor et Supremi conscius scientiae, qui Omnipotentis praesignificata vidit, cui lapso patefacti sunt oculi.
+NUM 24:17	“Videbo eum, sed non iam; aspiciam eum, sed non mox: proficiscetur stella ex Iacobo, exsistetque sceptrum ex Israele, quod et Moabitarum optimates franget et omnes a Setho prognatos perdomabit,
+NUM 24:18	subactaque Idumaea Seir ab hostibus suis occupabitur, Israelitis fortia patrantibus;
+NUM 24:19	dominabiturque Iacobides qui perdat reliquias civium.”
+NUM 24:20	Deinde Amalechitas intuitus sic orsus est sententiam: “Gentium primus Amalechita, ad extremum perpetuo peribit.”
+NUM 24:21	Deinde Cenaeos intuitus sic orsus est sententiam: “Quamvis fortem sedem habeas tibique nidum in rupe posueris,
+NUM 24:22	erit tamen populationi Cenaeus, eo usque ut te Assyrius captivum abducat.”
+NUM 24:23	Tum sic effari sententiam exorditur: “Heu, quis tum vivet, cum hoc efficiet Deus,
+NUM 24:24	cum classis ex Cittimorum finibus Assyrium subiget et Hebrem, qui et ipse perpetuo peribit?”
+NUM 24:25	Tum illinc digressus Balaamus eo unde venerat redire contendit; et Balacus quoque sua via discessit.
+NUM 25:1	Israelitis autem in Sittimo commorantibus, coeperunt vulgo cum Moabitarum puellis scortari.
+NUM 25:2	A quibus ad deorum ipsarum sacrificia invitati iisdem earum diis epulabantur et potabant;
+NUM 25:3	atque ita consuetudinem habuerunt Israelitae cum Baalphegore. Quare iratus in Israelitas Iova
+NUM 25:4	Mosi iussit ut omnes rei publicae primates comprehenderet et Iovae contra solem suspenderet, eius in Israelitas irae placandae gratia.
+NUM 25:5	Tum Moses Israelitarum iudicibus negotium dedit ut eos suorum interficerent qui cum Baalphegore consueti essent.
+NUM 25:6	Ecce autem quidam Israelitarum supervenit, qui Madianitidem ad suos cognatos adduxit in oculis Mosis et universae Israelitarum multitudinis pro oraculi tabernaculo flentium.
+NUM 25:7	Quod cum vidisset Phinees Eleazari filius, Aharonis pontificis nepos, surrexit ex media turba, correptoque iaculo, Israelitam illum in prostibulum consecutus,
+NUM 25:8	ambos transverberavit, tam Israelitam quam mulierem, per ventrem ipsius mulieris; quo facto cohibita est clades Israelitarum,
+NUM 25:9	mortuis in ea clade 24000 hominum.
+NUM 25:10	Tum Iova Mosem sic est allocutus: “Phinees Eleazari filius, Aharonis pontificis nepos, suo illo erga me studio quod in Israelitis praestitit, meam ab eis incandescentiam avertit in causaque fuit ut ego eos meo impetu non omnino conficerem.
+NUM 25:11	Quamobrem dic me cum eo pacis inire foedus, quod sit et ipsi et eius posteritati foedus perpetui sacerdotii,
+NUM 25:12	quoniam sui Dei studiosus numen Israelitis propitiavit.”
+NUM 25:13	Fuit autem ille Israelita qui cum Madianitide occisus est, nomine Zambris Salu filius, unius Simeoniae familiae primarius.
+NUM 25:14	Mulieris autem Madianitidis quae occisa est, nomen erat Cozbis, Suris filiae, qui apud Madianitas principem locum suae gentis obtinebat.
+NUM 25:15	Tum Mosi Iova praecepit ut Madianitas hostiliter infestarent atque occiderent,
+NUM 25:16	quoniam essent ab eis hostili fraude circumventi in re Phegoris et in re Cozbis Madianitae principis filiae, eorum consanguineae, occisae quo die clades fuit propter Phegorem concitata.
+NUM 26:1	Post hanc cladem mandavit Iova Mosi et Eleazaro Aharonis filio pontifici
+NUM 26:2	ut summam subducerent omnis Israelitarum multitudinis, eorum qui vicesimum annum excederent, per familias, quicumque Israelitarum arma ferre possent.
+NUM 26:3	Itaque eos recensuerunt Moses et Eleazarus pontifex in campo Moabitico ad Iordanem Hierichuntium,
+NUM 26:4	qui quidem annum vicesimum excesserant, quemadmodum Mosi Iova praeceperat.
+NUM 26:5	Ac Israelitarum quidem, qui ex Aegypto emigrarunt, Rubenis, Israelis primogeniti, filii fuerunt: Henochus auctor gentilitatis Henochiorum, Phallus Phalluiorum,
+NUM 26:6	Hesron Hesroniorum, Charmis Charmiorum.
+NUM 26:7	Hae sunt Rubenensium gentilitates, quorum recensiti sunt quadraginta tria milia septingenti triginta.
+NUM 26:8	Phalli autem filius fuit Eliabus.
+NUM 26:9	Eliabi porro Namuel, Dathan et Abiramus; qui Dathan et Abiramus fuerunt ex contionalibus in seditione qua grex ille Corae in Mosem et Aharonem, et porro in Iovam conspiravit, terraque hiatu patefacta hausti sunt,
+NUM 26:10	cum quidem Cora in illorum coetu mortuus est, quos ducentos quinquaginta ignis absumpsit, ut essent exemplo,
+NUM 26:11	cum tamen Corae filii non sunt mortui.
+NUM 26:12	A Simeonis filiis gentilitates sunt: a Namuele Namuelina, a Iamine Iaminia, a Iachine Iachinia,
+NUM 26:13	a Zara Zarana, a Saulo Saulina;
+NUM 26:14	quarum Simeoniarum gentilitatum fuerunt viginti duo milia ducenti.
+NUM 26:15	A Gadi filiis gentilitates sunt: a Sephone Sephonia, ab Haggi Haggia, a Suni Sunia,
+NUM 26:16	ab Ozni Oznia, ab Eri Eria,
+NUM 26:17	ab Arodo Arodonia, ab Arieli Arielia.
+NUM 26:18	Harum ex Gado gentilitatum in censum venerunt quadraginta milia quingenti.
+NUM 26:19	Iudae filii fuerunt Er et Onan; sed hi quidem in Chananaea mortui sunt.
+NUM 26:20	A quibus autem Iudae filiis ortae sunt gentilitates, hi sunt: Sela, a quo Selana; Phares, a quo Pharesia; Zara, a quo Zarana.
+NUM 26:21	Pharis porro filii fuerunt: Hesron, a quo Hesronia; Hamul, a quo Hamulia.
+NUM 26:22	Harum Iudae gentilitatum recensiti sunt septuaginta sex milia quingenti.
+NUM 26:23	Ab Issacharis filiis gentilitates sunt: a Thola Tholana, a Phua Phuana,
+NUM 26:24	a Iasubo Iasubina, a Simbrone Simbronia;
+NUM 26:25	quarum Issacharis gentilitatum recensiti sunt sexaginta quattuor milia trecenti.
+NUM 26:26	A Zabulonis filiis gentilitates sunt: a Saredo Saredina, ab Elone Elonia, a Ialele Ialelina.
+NUM 26:27	Harum ex Zabulone gentilitatum recensiti sunt sexaginta milia quingenti.
+NUM 26:28	Iosephi filii, a quibus ductae sunt gentilitates, fuerunt Manasses et Ephraimus.
+NUM 26:29	Manassis filii: Machir, a quo Machiriana. Porro Machir genuit Galaadum, a quo Galaadina.
+NUM 26:30	Galaadi filii fuerunt: Ieser, a quo Ieserina; Helecus, a quo Helecia;
+NUM 26:31	Asriel, a quo Asrielina; Sechemus, a quo Sechemia;
+NUM 26:32	Semida, a quo Semidana; Hepher, a quo Hepheriana.
+NUM 26:33	Salphaadus autem Hephris filius non habuit filios, sed filias, quarum nomina sunt Maala, Noa, Hegla, Melca et Thersa.
+NUM 26:34	Harum Manassis gentilitatum recensiti sunt quinquaginta duo milia septingenti.
+NUM 26:35	Ab Ephraimi filiis sunt gentilitates: a Suthala Suthalana, a Bechre Becheriana, a Thaane Thaania.
+NUM 26:36	Suthalae porro filius fuit Eran, a quo Erania.
+NUM 26:37	Harum ex Ephraimi filiis gentilitatum recensiti sunt triginta duo milia quingenti. Et hi quidem fuerunt Iosephi filii, a quibus ductae sunt gentilitates.
+NUM 26:38	A Beniaminis filiis gentilitates sunt: a Bala Balana, ab Asbele Asbelina, ab Achiramo Achiramina,
+NUM 26:39	a Suphamo Suphamina, ab Huphamo Huphamina.
+NUM 26:40	Porro Balae filii fuerunt Ardes et Naaman; ab illo Ardiana, ab hoc Naamania.
+NUM 26:41	Harum a Beniaminis filiis gentilitatum recensiti sunt quadraginta quinque milia sescenti.
+NUM 26:42	A Danis filiis gentilitates sunt: a Suhamo Suhamina.
+NUM 26:43	Hae sunt Daniae gentilitates in familias distinctae.
+NUM 26:44	Omnium a Suhamo gentilitatum recensiti sunt sexaginta quattuor milia quadringenti.
+NUM 26:45	Ab Aseris filiis gentilitates sunt: a Iemna Iemnana, a Iessui Iessuiana, a Bria Briana.
+NUM 26:46	A Briae filiis: ab Hebre Heberiana, a Malciele Malcielina. Habuit autem filiam Aser nomine Saram.
+NUM 26:47	Harum ab Aseris filiis gentilitatum recensiti sunt quinquaginta tria milia quadringenti.
+NUM 26:48	A Nephthalis filiis gentilitates sunt: a Iaseele Iaseelina, a Guni Guniana,
+NUM 26:49	a Iesere Ieseriana, a Sellemo Sellemina.
+NUM 26:50	Harum Nephthaliensium gentilitatum recensiti sunt quadraginta quinque milia quadringenti.
+NUM 26:51	Summa recensitorum Israelitarum est sescenta milia mille septingenti triginta.
+NUM 26:52	His praecepit Iova Mosi ut terrae possessio pro capitum numero ita divideretur
+NUM 26:53	ut quanto quique vel plures essent vel pauciores, tanto vel plus vel minus possiderent, pro ratione recensitorum distributis possessionibus,
+NUM 26:54	ita tamen ut sorte terra divideretur, ex qua sorte tribules, prout vel magno vel parvo numero essent, possessiones sortirentur.
+NUM 26:55	Levitarum autem gentilitates recensitae sunt:
+NUM 26:56	a Gersone Gersonia, a Cahatho Cahathina, a Merari Merarina.
+NUM 26:57	Hae sunt Leviticae gentilitates: Libnia, Hebronia, Moholia, Musia, Coreia. Cahathus autem genuit Amramum.
+NUM 26:58	Is Amramus uxorem habuit nomine Iochabedam Levis filiam, ei in Aegypto natam; a qua Iochabeda Mosem, Aharonem et eorum sororem Mariam sustulit.
+NUM 26:59	Aharoni nati sunt Nadabus, Abius, Eleazarus et Ithamarus;
+NUM 26:60	sed mortui sunt Nadabus et Abius, cum Iovae alieno igne libarent.
+NUM 26:61	Horum censa sunt viginti tria milia, omnium marium qui mensem excessissent; neque enim censi sunt inter Israelitas, utpote inter quos possessiones non sunt sortiti.
+NUM 26:62	Atque hic quidem est Israelitarum census a Mose et Eleazaro pontifice habitus in campo Moabitico apud Iordanem Hierichuntium.
+NUM 26:63	In quibus nemo fuit eorum qui a Mose et Aharone sacerdote censi fuerant, cum in desertis Sinae Israelitas censuerunt,
+NUM 26:64	quoniam decreverat Iova illos esse in solitudine morituros neque eorum quemquam superfuturum, exceptis Calebo Iephonis et Iosua Nunis filio.
+NUM 27:1	Tum filiae Salphaadi filii Hephris, filii Galaadi, filii Machiris, filii Manassis, de Manassis Iosephi filii gentilitate, quarum filiarum nomina sunt Maala, Noa, Hegla, Melcha et Thersa:
+NUM 27:2	hae, inquam, Mosem et Eleazarum pontificem principesque et omnem multitudinem pro oraculi tabernaculo convenerunt
+NUM 27:3	ostenderuntque patrem suum mortuum esse in solitudine, neque tamen in eorum numero fuisse qui in Corae grege contra Iovam coivissent, sed ob suum peccatum mortuum esse neque filios habuisse.
+NUM 27:4	Quapropter ne sui illius patris nomen de sua gente tolleretur, quoniam filium nullum haberet, petere ut sibi inter consanguineos sui patris daretur possessio.
+NUM 27:5	Harum causam cum ad Iovam retulisset Moses, sic Iova retulit:
+NUM 27:6	“Recte dicunt Salphaadi filiae.
+NUM 27:7	Dato eis hereditatis possessionem inter patris sui consanguineos et ad eas hereditatem paternam transferto.
+NUM 27:8	“Tum Israelitas admoneto ut, si quis sine filio moriatur, eius hereditatem ad filiam traducant.
+NUM 27:9	Quod si filiam non habeat, hereditatem dent eius fratribus.
+NUM 27:10	Si neque fratres habeat, eius patris fratribus dent hereditatem.
+NUM 27:11	Quod si ne patris quidem fratres sint, dent hereditatem ei qui de eius gente ad eum propinquitate proxime accedet, isque eam adito. Atque hoc iuris institutum Israelitae tenento, sicut Mosi Iova praecepit.”
+NUM 27:12	Item Mosi Iova dixit: “Ascende in montem istum Abarim, terram aspecturus quam Israelitis dono;
+NUM 27:13	eaque aspecta ad tuos tu quoque concessurus, ut concessit Aharon frater tuus,
+NUM 27:14	quatenus mihi non morigeri fuistis in solitudine Sinae, in multitudinis iurgio, cum quidem me non satis auguste in aqua decorastis in eorum oculis: aquam dico iurgii in Cade, in deserto Sinae.”
+NUM 27:15	Tum Moses ita Iovae dixit:
+NUM 27:16	“Praefice, o Iova, omnium animalium animator, hominem aliquem rei publicae,
+NUM 27:17	qui et proficiscentibus et redeuntibus praeeat, qui et educat et reducat, ne sit Iovae multitudo similis ovium pastore carentium.”
+NUM 27:18	Cui Iova: “Adhibe Iosuam,” inquit, “Nunis filium, hominem cordatum, eique manum tuam imponito
+NUM 27:19	et eum coram Eleazaro pontifice coramque omni multitudine sistito eique in eorum oculis praecipito
+NUM 27:20	et de tua auctoritate impertito, ut ei oboediat omnis Israelitarum civitas.
+NUM 27:21	Atque ipse apud Eleazarum pontificem adesto, qui pro eo ritu Claritatis a Iova oraculum sciscitetur, ex cuius praescripto ipse una cum omnibus Israelitis omnique multitudine et vadat et redeat.”
+NUM 27:22	Ergo Moses fecit sicut Iova ei iussit, Iosuamque adhibuit et coram Eleazaro pontifice omnique multitudine stitit.
+NUM 27:23	Eique manibus impositis praecepta dedit, quemadmodum Iova per Mosem praeceperat.
+NUM 28:1	Item Mosem Iova affatus est in haec verba:
+NUM 28:2	“Praecipe Israelitis ut mihi rei divinae dapale munus suo tempore curent offerendum, ad me odore deleniendum; atque apud eos ita dissere:
+NUM 28:3	‘Huiusmodi rem divinam Iovae facietis: agnos anniculos integros binos cottidie iugi solido sacrificio;
+NUM 28:4	quorum alterum mane, alterum vespere facitote,
+NUM 28:5	cum similae ephi decima parte ad fertum, subactae in quarta parte hinis olei expressi,
+NUM 28:6	perpetuo, inquam, solido sacrificio, quale factum est in monte Sina, cuius rei divinae odore Iova delectetur,
+NUM 28:7	cumque libandi vini quarta hinis in singulos agnos, ut in sacro temetum Iovae libetur.
+NUM 28:8	Alter autem agnus fiat in vespera, cum eodem et ferto et libando vino quo mane, cuius rei divinae odore Iova deleniatur.
+NUM 28:9	“‘At die sabbati duo agni anniculi integri, cum ferto duarum decimarum similae in oleo depsitae cumque eius vino libando,
+NUM 28:10	quod quidem solidum sacrificium sabbaticum singulis sabbatis fiat, praeter solidum sacrificium perpetuum eiusque libandum vinum.
+NUM 28:11	“‘Principiis autem mensium vestrorum solidum sacrificium Iovae obmovetote, tauros bovillos duos et arietem unum et agnos anniculos septem integros,
+NUM 28:12	et fertum trium similae decimarum in oleo depsitae in taurum unum, et fertum duarum decimarum similae in oleo subactae ad arietem unum,
+NUM 28:13	et fertum singularum decimarum similae in oleo depsitae ad singulos agnos, cuius solidi sacrificii rei divinae odore Iova delectetur.
+NUM 28:14	Eorum autem vini libatio esto in tauros singulos vini hinis dimidium, in arietem tertia pars hinis, in agnos singulos hinis quarta pars.
+NUM 28:15	Atque huiusmodi esto menstruale solidum sacrificium, singulis anni mensibus faciendum.
+NUM 28:16	Fiat item Iovae caper caprinus unus piacularis cum sua vini libatione, praeter solidum sacrificium perpetuum.
+NUM 28:17	“‘Primi autem mensis die decimo quarto Iovae Pascha est.
+NUM 28:18	Eiusdem mensis die decimo quinto festum est: septem diebus azymis vescuntor, quorum dierum primo die conventus sacer habetur; nullum opus operarium facitote.
+NUM 28:19	Ac Iovae solidi sacrificii rem divinam obmovetote, scilicet tauros bovillos duos, arietem unum, agnos anniculos integros septem, una cum eorum ferto similae in oleo subactae,
+NUM 28:20	cuius tres decimas ad tauros singulos, duas autem ad arietem adhibebitis, et ad singulos septem agnorum singulas.
+NUM 28:21	Tum caprum unum piacularem ad supplicandum pro vobis.
+NUM 28:22	Atque haec praeter solidum sacrificium matutinum, quod est perpetuum, facitote,
+NUM 28:23	idque singulis septem dierum (cuius dapalis rei divinae odore Iova delectetur) praeter solidum sacrificium perpetuum fiat, cum sua vini libatione.
+NUM 28:24	Septimo autem die sacrum conventum habetote; nullum laboris opus facitote.
+NUM 28:25	“‘Item die primitivorum, cum Iovae fertum novum libabitis, septimanis vestris conventum sacrum habetote; nullum laboris opus facitote.
+NUM 28:26	Ad solidum sacrificium ad Iovam odore suavi delectandum obmovetote tauros bovillos duos, arietem unum, agnos septem anniculos,
+NUM 28:27	tum eorum fertum, similam in oleo subactam,
+NUM 28:28	tres decimas in unum taurum, duas in arietem, singulas in septem agnos;
+NUM 28:29	caprum unum caprinum ad supplicandum pro vobis,
+NUM 28:30	quae quidem cum sua vini libatione integra facitote, praeter solidum sacrificium perpetuum eiusque fertum.
+NUM 29:1	“‘Mensis autem septimi die prima conventum sacrum habetote; nullum laboris opus facitote; diem clangoris habetote
+NUM 29:2	et solidum sacrificium ad Iovam odore suavi delectandum facitote, taurum bovillum unum, arietem unum, agnos anniculos septem integros,
+NUM 29:3	cum eorum ferto similae in oleo depsitae, tribus decimis in taurum, duabus in arietem, singulis in singulos septem agnos;
+NUM 29:4	tum caprum caprinum unum piacularem ad supplicandum pro vobis,
+NUM 29:5	praeter solidum sacrificium menstruale eiusque fertum, et solidum sacrificium perpetuum eiusque fertum et eorum vini libationem,
+NUM 29:6	quae ritu suo fiant, cuius rei divinae odore Iova deleniatur.
+NUM 29:7	“‘Decimo autem die istius mensis septimi conventum sacrum habetote et ieiunatote neque ullum opus facitote
+NUM 29:8	et Iovae solidum sacrificium ad odoris suavitatem obmovetote, taurum bovillum unum, arietem unum, agnos anniculos septem, eosque integros,
+NUM 29:9	cum eorum ferto similae in oleo subactae, tribus decimis in taurum, duabus in arietem, singulis in septem agnos;
+NUM 29:10	caprum caprinum unum piacularem, praeter propitiatorium piaculum
+NUM 29:11	et solidum sacrificium perpetuum eiusque fertum et eorum vini libationem.
+NUM 29:12	“‘Item decimo quinto die mensis septimi conventum sacrum agitote; nullum opus operarium facitote festumque Iovae septem dies agitote
+NUM 29:13	et rei divinae solidum sacrificium Iovae ad odoris suavitatem obmovetote, tauros bovillos tredecim, arietes duos, agnos anniculos quattuordecim, quae quidem integra sint,
+NUM 29:14	cum eorum ferto similae in oleo subactae, trinis decimis in tredecim tauros, binis in arietes, singulis in singulos agnorum quattuordecim.
+NUM 29:15	Tum caprum caprinum unum piacularem, praeter solidum sacrificium perpetuum cum suo ferto et vini libatione.
+NUM 29:16	“‘Secundo autem die tauros bovillos duodecim, arietes duos, agnos anniculos quattuordecim integros, cum eorum ferto
+NUM 29:17	et vini libatione in tauros, in arietes et in agnos pro eorum numero, ut fert eorum ritus.
+NUM 29:18	Tum caprum caprinum unum piacularem, praeter solidum sacrificium perpetuum eiusque fertum et eorum vini libationem.
+NUM 29:19	“‘Tertio die tauros undecim, arietes duos, agnos anniculos quattuordecim integros, cum eorum ferto et libando vino in tauros, in arietes et in agnos pro eorum numero, ut ritus postulat.
+NUM 29:20	Tum caprum piacularem unum, praeter solidum sacrificium perpetuum eiusque fertum et vini libationem.
+NUM 29:21	“‘Die quarto tauros decem, arietes duos, agnos anniculos quattuordecim integros,
+NUM 29:22	cum eorum ferto et vino libando in tauros, in arietes et in agnos pro eorum numero atque ritu.
+NUM 29:23	Tum caprum caprinum unum piacularem, praeter solidum sacrificium perpetuum eiusque fertum et libandum vinum.
+NUM 29:24	“‘Die quinto tauros novem, arietes duos, agnos anniculos quattuordecim integros, cum eorum ferto et libando vino
+NUM 29:25	in tauros, in arietes et in agnos pro eorum numero atque ritu.
+NUM 29:26	Tum caprum piacularem unum, praeter solidum sacrificium perpetuum eiusque fertum et vini libationem.
+NUM 29:27	“‘Die sexto tauros octo, arietes duos, agnos anniculos quattuordecim integros, cum eorum ferto
+NUM 29:28	et libando vino ad tauros, ad arietes et agnos pro eorum numero atque ritu.
+NUM 29:29	Tum caprum piacularem unum, praeter solidum sacrificium perpetuum cum eius ferto et vini libatione.
+NUM 29:30	“‘Septimo die tauros septem, arietes duos, agnos anniculos quattuordecim integros,
+NUM 29:31	cum eorum ferto et vini libamentis in tauros, in arietes et in agnos pro eorum numero atque ritu.
+NUM 29:32	Item caprum piacularem unum, praeter solidum sacrificium perpetuum eiusque fertum et vini libamen.
+NUM 29:33	“‘Octavo autem die ferias habetote; nullum opus laboris facitote
+NUM 29:34	ac rei divinae solidum sacrificium Iovae ad odoris suavitatem obmovetote,
+NUM 29:35	taurum unum, arietem unum, agnos anniculos septem integros, cum eorum ferto et vini libamentis in taurum, in arietem, in agnos pro eorum numero atque ritu.
+NUM 29:36	Tum caprum piacularem unum, praeter solidum sacrificium perpetuum eiusque fertum et vini libamentum.
+NUM 29:37	“‘Haec Iovae facitote in sollemnitatibus vestris,
+NUM 29:38	praeter vota vestra et voluntaria munera in vestris solidis sacrificiis, in fertis, in vini libamentis et in sacrificiis pro salute.’”
+NUM 29:39	Haec omnia Moses Israelitis exposuit, sicut ei Iova iusserat.
+NUM 30:1	Item apud Israelitarum tribuum primores locutus est Moses in hunc modum:
+NUM 30:2	“Hanc rem praecipit Iova.
+NUM 30:3	Vir si votum Iovae nuncupaverit aut se iureiurando obstrinxerit, fidem ne frangito, sed quidquid ore protulit praestato.
+NUM 30:4	“Mulier autem si votum Iovae nuncupaverit seque religione obstrinxerit in domo paterna, in pueritia,
+NUM 30:5	si pater, audito eius voto et religione qua se ipsa obstrinxit, nihil ei obstiterit, eius vota omnia et religio qua ipsa se obstrinxit rata sunto.
+NUM 30:6	Sin autem eo audito pater eam prohibuerit, omnia eius vota et religio qua se ipsa obstrinxit irrita sunto. Iova ei ignoscet, utpote a patre prohibitae.
+NUM 30:7	“Quod si virum habens vota susceperit aut aliquo temere prolato sese obstrinxerit,
+NUM 30:8	si vir eo audito nihil ei restiterit, eius vota et religio qua ipsa se obstrinxit rata sunto.
+NUM 30:9	Sin autem vir re audita prohibuerit, exsolvet votum ab illa susceptum et temere pronuntiatum quo illa se obstrinxit, illique Iova ignoscet.
+NUM 30:10	“At viduae aut repudiatae votum, quocumque ipsa se obstrinxerit, ratum esto.
+NUM 30:11	“Sin autem domi viri sui voverit aut se iurisiurandi religione obstrinxerit,
+NUM 30:12	si vir eius rem auditam silentio tulerit neque prohibuerit, tum omnia illius vota omnisque, qua sese obstrinxit, religio rata sunto.
+NUM 30:13	Sin vir rem auditam dissolverit, tum quidquid illa vovendo seque obstringendo pronuntiaverit, irritum esto, utpote a viro dissolutum et illi a Iova ignoscendum.
+NUM 30:14	Omne votum omnemque iurati ieiunii religionem vir eius vel ratam vel irritam faciet;
+NUM 30:15	qui si indies nihil contradixerit, omnia illius vota omnemque, qua illa obstricta est, religionem confirmabit ratamque faciet, quoniam rem auditam silentio tulerit.
+NUM 30:16	Sin ea postea dissolverit quam audiverit, illius culpam sustinebit.”
+NUM 30:17	Atque haec quidem sunt instituta quae Mosi Iova praecepit inter virum et uxorem interque patrem et filiam adhuc puellam, et contubernalem patris.
+NUM 31:1	Item Mosi Iova mandavit ut Madianitas Israelitarum nomine ulcisceretur,
+NUM 31:2	postea ad suos populares concessurus.
+NUM 31:3	Itaque praecepit Moses populo ut delectum haberent militum suorum qui Madianitas invaderent et ab eis Iovae poenas expeterent,
+NUM 31:4	utque ex omnibus Israelitarum tribubus millenos in eam expeditionem mitterent.
+NUM 31:5	Ita delecti sunt ex Israelitarum copiis, ex singulis tribubus mille, id est duodecim milia ad militiam instructi.
+NUM 31:6	Quos Moses in expeditionem misit una cum Phinee Eleazari pontificis filio, sacra tela tubasque ad clangendum secum ferente.
+NUM 31:7	Hi ergo Madianitas, ut Mosi Iova iusserat, adorti omnes mares interfecerunt.
+NUM 31:8	Madianitarum quoque reges in promiscua illorum caede peremerunt, videlicet Evim, Recemum, Surem, Hurem et Rebam, quinque Madianitarum reges. Balaamum etiam Beoris filium ferro trucidarunt
+NUM 31:9	et Madianitarum mulieres atque parvulos captivos ceperunt, omnibusque eorum pecoribus, facultatibus, copiis direptis,
+NUM 31:10	omnibus in quibus illi habitabant oppidis castellisque incensis, omnia spolia omnemque qua hominum qua pecoris praedam ceperunt.
+NUM 31:11	Captivosque et praedam illam atque spolia Mosi et Eleazaro pontifici et Israelitarum multitudini ad castra adduxerunt,
+NUM 31:12	in campum Moabiticum, qui est apud Iordanem Hierichuntium.
+NUM 31:13	Quibus cum Moses et Eleazarus pontifex omnesque rei publicae primores obviam extra castra processissent,
+NUM 31:14	succensuit Moses militum praefectis, tribunis et centurionibus ab expeditione venientibus.
+NUM 31:15	“Itane vero,” inquit, “conservastis omnes feminas?
+NUM 31:16	At istae ipsae Israelitas, auctore Balaamo, induxerunt ad offendendum Iovam in re Phegoris, unde clades in Iovae civitate nata est.
+NUM 31:17	Quamobrem interficite omnes mares impuberes omnesque mulieres quae viri notitiam concubitu habuerunt.
+NUM 31:18	Omnes autem feminas impuberes marium coniunctionis ignaras vobis conservate.
+NUM 31:19	“Vos autem extra castra septem dies manete; ac quicumque caedem fecistis aut occisum tetigistis, expiamini tertio die atque septimo, necnon captivae vestrae.
+NUM 31:20	Omnem etiam vestem, omnem pelliciam supellectilem, omnia ex caprinis pellibus facta omneque ligneum instrumentum expiate.”
+NUM 31:21	Tum Eleazarus pontifex ad milites qui ad bellum iverant ita locutus est: “Hoc est legis institutum, Mosi a Iova praeceptae.
+NUM 31:22	Aurum quidem et argentum et aes et ferrum et stannum et plumbum,
+NUM 31:23	quidquid denique fert ignem, igne adhibito purificate, idque aqua lustrali expietur.
+NUM 31:24	Quidquid autem non fert ignem, id in aquam immittite, lotisque vestris die septimo vestimentis, mundi estote, et tum demum in castra venitote.”
+NUM 31:25	Deinde Mosi Iova mandavit ut una cum Eleazaro pontifice et principibus familiarum civitatis summam captivorum subduceret, tum hominum tum pecorum,
+NUM 31:26	praedamque inter eos qui in militiam profecti bellum gesserant interque reliquam omnem multitudinem divideret
+NUM 31:27	et Iovae manubias a militibus in bellum profectis exciperet,
+NUM 31:28	videlicet animal unum de quingentis, sive homines essent sive boves sive asini sive oves aut caprae,
+NUM 31:29	deque eorum media parte desumeret quod Eleazaro pontifici Iovae recepticium daret.
+NUM 31:30	At mediae partis reliquorum Israelitarum partem quinquagesimam sumeret hominum, boum, asinorum, ovium, caprarum,
+NUM 31:31	omnium denique bestiarum, quam Levitis tabernaculi Iovae curam gerentibus daret.
+NUM 31:32	Idque fecit Moses et Eleazarus pontifex, sicut Mosi Iova praeceperat.
+NUM 31:33	Fuerunt autem capta, praeter ea quae diripuere milites, balantum sescenta septuaginta quinque milia, boum septuaginta duo milia, asinorum unum et sexaginta milia;
+NUM 31:34	hominum autem, mulieres virilis concubitus nesciae, fuerunt omnino triginta duo milia.
+NUM 31:35	Atque horum dimidium, id est eorum pars qui in expeditionem exierant, fuit balantum trecenta triginta septem milia quingentae;
+NUM 31:36	ex quibus Iovae manubiarum nomine cesserunt sescentae septuaginta quinque.
+NUM 31:37	Boum autem fuere sex et triginta milia, quorum Iovae cesserunt septuaginta duo.
+NUM 31:38	Asinorum fuerunt triginta milia quingenti, quorum Iovae cesserunt unus et sexaginta.
+NUM 31:39	Hominum autem milia sedecim, quorum Iovae cesserunt triginta duo.
+NUM 31:40	Ac partem quidem Iovae exceptam Moses Iovae iussu dedit Eleazaro pontifici.
+NUM 31:41	Itemque alterius dimidiae partis, id est partis multitudinis reliquorum Israelitarum,
+NUM 31:42	quam Moses a militibus diviserat, fuerunt balantum trecenta triginta septem milia quingentae,
+NUM 31:43	boum triginta sex milia, asinorum triginta milia quingenti,
+NUM 31:44	hominum sedecim milia.
+NUM 31:45	Atque huius dimidiae partis Israelitarum desumpsit Moses quinquagesimum quemque tum hominum tum pecorum.
+NUM 31:46	Quos Levitis dedit tabernaculi Iovae curam gerentibus, sicut ipsi Iova praeceperat.
+NUM 31:47	Tum copiarum exercitus praefecti, tribuni et centuriones Mosem convenerunt
+NUM 31:48	eique demonstrarunt sese commissos sibi milites recensuisse nullumque omnino desideratum esse;
+NUM 31:49	quamobrem velle se Iovae munera ex his quae cuique suppeterent libare,
+NUM 31:50	ornamenta aurea, periscelides, armillas, anulos, inaures et torques, ut ita Iovam sibi propitiarent.
+NUM 31:51	Itaque accepit Moses et Eleazarus pontifex ab illis aurum (quae omnia erant ornamenta auro facta);
+NUM 31:52	cuius excepticii auri ab illis tribunis et centurionibus Iovae excepti summa fuit siclorum sedecim milium septingentorum quinquaginta, quae milites sibi diripuerant;
+NUM 31:53	quod aurum Moses et Eleazarus pontifex a tribunis et centurionibus acceptum in oraculi tabernaculum intulerunt,
+NUM 31:54	Israelitarum monumentum apud Iovam futurum.
+NUM 32:1	Habebant autem Rubenitae et Gadini permagnum numerum pecorum; cumque animadverterent Iazeris et Galaaditicae terrae solum esse pecori accommodum,
+NUM 32:2	ad Mosem et Eleazarum pontificem et civitatis principes veniunt et apud eos ita loquuntur:
+NUM 32:3	Atarotha, Dibonem, Iazer, Nemram, Hesebonem, Eleale, Sabamam, Nabonem et Beonem,
+NUM 32:4	quas Iova terras Israelitarum civitati subegisset, terras esse pecori aptas; se autem habere pecus.
+NUM 32:5	Itaque petere se ut, si qua esset ipsorum apud eum gratia, illa terra sibi concederetur possidenda, ne ab eo Iordanem traducerentur.
+NUM 32:6	Quibus Moses respondit in hunc modum: “Scilicet consanguinei vestri militabunt, et vos hic desidebitis?
+NUM 32:7	Curnam Israelitarum animos ab adeunda terra eis a Iova data deterretis?
+NUM 32:8	Sic fecerunt patres vestri, cum ego eos a Gadesbarnea ad speculandam terram dimisi;
+NUM 32:9	qui cum ad fluvium Escolem ascendissent, exploratis illis finibus deinde animos Israelitarum ab adeunda terra eis a Iova data deterruerunt.
+NUM 32:10	Qua re tum iratus Iova iuravit homines illos ex Aegypto egressos qui modo vicesimum annum excessissent,
+NUM 32:11	non visuros esse terram quam Abrahamo, Isaaco et Iacobo iuravisset, quoniam suum ei officium non praestitissent,
+NUM 32:12	exceptis Calebo Iephonis filio Cenezaeo et Iosua Nunis filio, qui suo erga Iovam functi essent officio.
+NUM 32:13	Itaque iratus Iova in Israelitas, eos per solitudinem ultro citroque ductavit annis quadraginta, donec tandem consumptum est totum illud eorum genus a quibus erat offensus.
+NUM 32:14	“Et ecce vos exstitistis pro patribus vestris, additamentum hominum improborum, ut Iovae ira in Israelitas incremento augeatur.
+NUM 32:15	Nam si ab eo deficietis, remorabitur eos in solitudine diutius, atque ita vos totum hunc populum perdideritis.”
+NUM 32:16	Tum illi ad eum accedunt et sic loquuntur: “Nos hic et caulas pecoribus et oppida parvulis nostris aedificabimus;
+NUM 32:17	ipsi autem in armis erimus ante Israelitas expediti, donec suum eos in locum perduxerimus (parvulis nostris interea manentibus in oppidis munitis, ut tuti sint ab incolis),
+NUM 32:18	non prius domum redituri quam Israelitae in suam quisque hereditatem venerint;
+NUM 32:19	neque enim possessionem cum eis trans Iordanem adibimus, cum ea nobis obvenerit cis Iordanem ad orientem.”
+NUM 32:20	Quibus Moses: “Si istud facietis,” inquit, “si ad bellum parati eritis in Iovae conspectu,
+NUM 32:21	Iordanemque armati omnes in eiusdem Iovae conspectu traicietis, tum demum redituri cum ille hostibus suis a se eversis terram illam perdomuerit,
+NUM 32:22	eritis et apud Iovam et apud Israelitas innocentes atque huius terrae possessionem in Iovae conspectu habebitis.
+NUM 32:23	“Sin autem non ita feceritis, scitote vos in Iovam peccare vestrique peccati poenas daturos esse.
+NUM 32:24	Aedificate sane parvulis vestris oppida et pecudibus caulas, et state promissis.”
+NUM 32:25	Cui illi: “Nos tuis iussis obtemperabimus, domine.
+NUM 32:26	Parvuli nostri, mulieres, pecora et iumenta omnia hic erunt in oppidis Galaaditicis;
+NUM 32:27	nos autem omnes ad militiam parati, ad bellum coram Iova proficiscemur, quemadmodum tu dicis, domine.”
+NUM 32:28	Tum Moses Eleazaro pontifici et Iosuae Nunis filio et familiarum principibus Israeliticarum tribuum praecepit super illis in hunc modum:
+NUM 32:29	“Si vobiscum traiecerint Gadini et Rubenitae Iordanem, armati omnes ad bellum in Iovae conspectu, et vobis subacta fuerit terra illa, tum eis Galaaditicum agrum datote possidendum.
+NUM 32:30	Sin autem vobiscum armati non traiecerint, possessionem inter vos sortiantur in Chananaea.”
+NUM 32:31	Cui Gadini et Rubenitae ita responderunt: “Ut nobis Iova praecipit, ita faciemus;
+NUM 32:32	nos armati coram Iova in Chananaeam traiciemus et patrimonii nostri possessionem cis Iordanem retinebimus.”
+NUM 32:33	Ita dedit eis Moses, videlicet Gadinis, Rubenitis et dimidiae tribui Manassis Iosephi filii, regna Sehonis Amorraeorum et Ogi Basanae regum, scilicet terram cum suis oppidis, quam longe lateque eorum fines patebant.
+NUM 32:34	Igitur instaurarunt Gadini Dibonem, Atarotha, Aroer,
+NUM 32:35	Atrotha, Sophanem, Iazer, Iogbaam,
+NUM 32:36	Bethnemram et Betharanem, oppida munita, et pecudum caulas.
+NUM 32:37	Rubenitae autem Hesebonem, Eleale, Cariathaim,
+NUM 32:38	Nabonem, Baalmeonem mutato nomine, et Sabamam, quibus a se instauratis oppidis imposuere nomina.
+NUM 32:39	At Machiris filii a Manasse progeniti Galaadum adorti ceperunt Amorraeosque incolas expulerunt.
+NUM 32:40	Itaque Machiri Manasse prognato Galaaditidem Moses dedit habitandam.
+NUM 32:41	Iair item Manasse natus eorum vicos aggressus expugnavit et Iairi vicos nominavit.
+NUM 32:42	Noba etiam Canatham eiusque municipia expugnavit eamque Nobam a se denominavit.
+NUM 33:1	Sequitur iam de itineribus quae Israelitae ex Aegypto cum suis copiis egressi ductu Mosis et Aharonis fecerunt;
+NUM 33:2	quae quidem itinera et profectiones Moses ex Iovae mandato scripsit. Sunt autem haec:
+NUM 33:3	profecti sunt Israelitae ex Ramese decimo quinto die mensis primi, postridie Paschae, ingenti manu, in oculis omnium Aegyptiorum.
+NUM 33:4	Qui tum sepeliebant primogenitos, quos omnes in eis Iova, deos eorum ulciscens, occiderat.
+NUM 33:5	Igitur a Ramese profecti Israelitae castra fecerunt in Sochothis.
+NUM 33:6	A Sochothis in Ethamo, qui locus est in solitudinis extremo.
+NUM 33:7	Ab Ethamo reverterunt ad fauces Ahirotha, quae sunt e regione Baalsephonis, et castra fecerunt ante Magdol.
+NUM 33:8	Ab Ahirothis per medium mare transierunt in solitudinem Ethamum; per quam solitudinem tridui iter progressi castra habuerunt in Mara.
+NUM 33:9	Ex Mara profecti venerunt in Elimum, ubi erant duodecim aquae fontes et palmae septuaginta, ibique castra posuerunt.
+NUM 33:10	Ex Elimo profecti castra fecerunt ad mare Rubrum,
+NUM 33:11	inde in solitudine Sinae,
+NUM 33:12	inde in Dophca,
+NUM 33:13	inde in Aluso,
+NUM 33:14	inde in Raphidimo, ubi populus aquam ad bibendum non habebat.
+NUM 33:15	Inde profecti castra fecerunt in solitudine Sina,
+NUM 33:16	inde ad Busta cupiditatis,
+NUM 33:17	inde in Haserothis,
+NUM 33:18	inde in Rethma,
+NUM 33:19	inde in Remmonphare,
+NUM 33:20	inde in Lebna,
+NUM 33:21	inde in Rissa,
+NUM 33:22	inde in Ceelatha,
+NUM 33:23	inde in monte Saphere,
+NUM 33:24	inde in Harada,
+NUM 33:25	inde in Macelothis,
+NUM 33:26	inde in Thahatha,
+NUM 33:27	inde in Thara,
+NUM 33:28	inde in Methcha,
+NUM 33:29	inde in Hasmona,
+NUM 33:30	inde in Moserothis,
+NUM 33:31	inde in Beneiaacane,
+NUM 33:32	inde in Horgadgado,
+NUM 33:33	inde in Iotabatha,
+NUM 33:34	inde in Abrona,
+NUM 33:35	inde in Asiongabre,
+NUM 33:36	inde in solitudine Sinae, quae et Cades,
+NUM 33:37	inde in Hore, qui mons est in extremo Idumaeae,
+NUM 33:38	quem in montem Aharon pontifex ex Iovae mandato ascendit ibique mortuus est, anno quadragesimo post egressos ex Aegypto Israelitas, primo die mensis quinti,
+NUM 33:39	annos tum natus viginti tres supra centum;
+NUM 33:40	cum quidem Chananaeus rex Aradus, qui Chananaeam ad austrum incolebat, adventum audivit Israelitarum.
+NUM 33:41	Ex Hore monte profecti castra posuerunt in Salmona,
+NUM 33:42	inde in Phunone,
+NUM 33:43	inde in Obothis,
+NUM 33:44	inde in Ieabarimo, in Moabitarum finibus.
+NUM 33:45	A Ieabarimo profecti castra fecerunt in Dibongado,
+NUM 33:46	inde in Almondeblathaima,
+NUM 33:47	inde in montibus Abarium contra Nabonem,
+NUM 33:48	inde in campo Moabitico apud Iordanem Hierichuntium;
+NUM 33:49	atque apud Iordanem castra habuerunt a Bethiesimothis ad planitiem Sittimorum in campo Moabitico.
+NUM 33:50	Quo in campo Iova cum Mose apud Iordanem Hierichuntium locutus est in hunc modum:
+NUM 33:51	“Colloquere cum Israelitis eisque manda
+NUM 33:52	ut, cum traiecto Iordane in Chananaeam terram venerint, omnes incolas exterminent, omnia simulacra, omnia conflata signa disperdant, omnia sacella devastent terramque populati incolant
+NUM 33:53	(nam ego eam ipsis occupandam dedi) et sorte generatim ducta ita possessionem adeant,
+NUM 33:54	ut quo quique vel plures vel pauciores erunt, eo vel plus vel minus teneant possidendo;
+NUM 33:55	utque quem cuique sors locum assignaverit, eum habeat, possessionibus divisis in tribuum familias.
+NUM 33:56	“Quod si incolas non exterminaverint, quos eorum reliquos fecerint, eos fore ipsorum et oculis quasi aculeos et lateribus spinas, ipsisque futuros infestos in terra in qua consederint; futurumque ut quod illis ego facere decrevi, id ipsismet faciam.”
+NUM 34:1	“Tum eis,” inquit, “in hunc modum praecipe:
+NUM 34:2	‘Cum in Chananaeam veneritis, terram quam possidendam sortiemini, erit terra Chananaea, quacumque patet;
+NUM 34:3	cuius latus meridianum vobis erit a Sinae solitudine ad fines Idumaeae, idque latus meridianum ab extremo salsi lacus in orientem patebit.
+NUM 34:4	“‘Vesterque terminus a meridie ad ascensum scorpiorum circumductus ad Sinem porrigetur, et a meridie ad Gadesbarneam pertingens exibit ad Hazaradar et ad Asmonem extendetur.
+NUM 34:5	Ab Asmone circumagetur ad Aegyptium fluvium atque in mare desinet.
+NUM 34:6	“‘Occidentalem terminum habebitis mare et ipsum terminum; hic erit terminus occidentalis.
+NUM 34:7	“‘In septentrionalis autem termino a mari ad montem Horem pergetis,
+NUM 34:8	inde qua itur Hematham progrediemini, ita ut terminus in Sedadam exeat
+NUM 34:9	et ad Zephronam perductus in Hazarenanem desinat. Hunc septentrionalem terminum habebitis.
+NUM 34:10	“‘In orientali termino comprehendetis ab Hazarenane ad Sephamam.
+NUM 34:11	A Sephama descendet terminus ad Reblam, ab oriente Ainis; hinc delatus ad latus Cenerethi lacus, spectabit ad orientem,
+NUM 34:12	et in Iordanem devexus salso lacu terminabitur. “‘His finibus terram undique circumscriptam habebitis.’”
+NUM 34:13	Tum Moses Israelitis praecepit ut terram illam sorte occuparent quam Iova novem tribubus et dimidiae tribui dari iussisset.
+NUM 34:14	Nam duae quidem tribus et dimidia, videlicet Rubenina et Gadina tribus et Manasseae dimidia,
+NUM 34:15	possessionem per familias ceperant cis Iordanem, qua est Hiericho versus orientem solem.
+NUM 34:16	Tum Iova cum Mose locutus nomina monstravit eorum qui essent illis terrae possessionem divisuri.
+NUM 34:17	Sunt autem hi: Eleazarus pontifex et Iosua Nunis filius;
+NUM 34:18	tum ut singulos tribuum principes ad eam terrae distributionem deligerent, quorum haec sunt nomina.
+NUM 34:19	Ex Iudaea tribu Calebus Iephonis filius;
+NUM 34:20	ex Simeonia Samuel Ammiudi;
+NUM 34:21	ex Beniaminea Eliaddus Caselonis;
+NUM 34:22	ex Dania princeps Boccis Ioglis filius;
+NUM 34:23	ex Iosepho genitis: ex Manassensi princeps Haniel Ephodi;
+NUM 34:24	ex Ephraimina princeps Camuel Sephtanis;
+NUM 34:25	ex Zabulonia princeps Elisaphan Pharnaci;
+NUM 34:26	ex Issachariana princeps Phaltiel Azanis;
+NUM 34:27	ex Aseriana princeps Ahiudus Salomis;
+NUM 34:28	ex Nephthaliensi princeps Phadael Ammiudi.
+NUM 34:29	Hi sunt quibus Iova praecepit ut dividerent Israelitis in Chananaea possessiones.
+NUM 35:1	Item cum Mose locutus est Iova in campo Moabitico apud Iordanem Hierichuntium in hunc modum:
+NUM 35:2	“Praecipe Israelitis ut de suorum patrimoniorum possessione Levitis oppida dent ad habitandum,
+NUM 35:3	eaque cum suis undique pomeriis, ut et oppida ipsorum habitationi et pomeria eorum iumentis, rebus et omnibus animalibus serviant.
+NUM 35:4	“Ac quae Levitis pomeria dabitis, ea foras extra murum oppidi quoquo versus mille pateant cubitos,
+NUM 35:5	ut, cum extra murum orientali latere duo cubitorum milia mensi fueritis itemque meridiano totidem, occidentalique et septentrionali, oppidum sit in medio; atque haec oppidorum pomeria habento.
+NUM 35:6	“Ac quae Levitis oppida tribuetis, ea sunto sex oppida perfugii quo confugiant percussores; et praeterea quadraginta duo eis datote,
+NUM 35:7	ut quae Levitis dabitis oppida, ea sint omnino quadraginta octo, una cum suis pomeriis.
+NUM 35:8	Et quae oppida de Israelitarum possessione dabitis, quanto quique vel plus vel minus habebunt, tanto ex eis vel plura vel pauciora datote, ut quique pro modo occupatae a se possessionis Levitis de suis oppidis impertiant.
+NUM 35:9	“Tum haec Israelitis exponito,” inquit Iova Mosi.
+NUM 35:10	“‘Cum in Chananaeam traiecto Iordane perveneritis et oppida construxeritis,
+NUM 35:11	habetote oppida perfugii quo percussores qui hominem per imprudentiam occiderint confugiant;
+NUM 35:12	quibus oppidis utamini ad effugiendos vindices, ne homicida indicta causa moriatur.
+NUM 35:13	Atque ista quidem oppida quae in asyla tribuetis, sex sunto;
+NUM 35:14	quarum tria cis Iordanem, altera in Chananaea attribuetis,
+NUM 35:15	quibus sex oppidis tum Israelitae, tum peregrini, tum qui aderunt advenae, ad perfugium utantur, ut eo confugiat quisquis hominem imprudenter occiderit.
+NUM 35:16	“‘Qui si ferreo telo percusserit atque ille mortuus fuerit, homicida est; moriatur percussor.
+NUM 35:17	Item si saxo manuali letifero percusserit atque ille mortuus fuerit, homicida est; moriatur percussor.
+NUM 35:18	Item si ligneo telo manuali letali percusserit atque ille mortuus fuerit, homicida est; moriatur percussor.
+NUM 35:19	Homicidam sanguinis vindex interficito, et quidem ubi ei occurrerit, interficito.
+NUM 35:20	Quod si eum per odium pulsaverit aut ex insidiis petiverit atque ille mortuus fuerit, aut eum hostiliter manu percusserit atque ille mortuus fuerit, morte plectatur percussor;
+NUM 35:21	homicida est. Homicidam sanguinis vindex, ubi eum nactus fuerit, perimito.
+NUM 35:22	“‘Sin autem eum forte fortuna sine inimicitiis pulsaverit aut aliquod telum in eum imprudens aut quodvis saxum letale ex improviso iecerit,
+NUM 35:23	quod in illum inciderit, unde ille mortuus fuerit, cum hic illi neque hostis esset neque malum machinaretur,
+NUM 35:24	tum concilium inter percussorem et sanguinis vindicem ex hisce regulis iudicato
+NUM 35:25	et ab hoc illum vindicato et in oppidum perfugii quo confugerat reducito, in eo ad mortem pontificis sacro oleo uncti mansurum.
+NUM 35:26	“‘Quod si percussor egressus fuerit extra fines oppidi sui asyli quo perfugerit
+NUM 35:27	eumque extra illos fines sanguinis vindex inventum occiderit, impune esto.
+NUM 35:28	Nam debet in oppido sui perfugii manere ad mortem pontificis et post eam in terram suae possessionis reverti.
+NUM 35:29	“‘Atque haec iudicialia instituta in posterum ubicumque degetis habetote.
+NUM 35:30	“‘Quisquis hominem occiderit, ex ore testium occiditor homicida. Unus quidem testis contra hominem in re capitali ne auditor;
+NUM 35:31	neve ab homicida pretium ob vitam accipitote, qui crimen capitale commiserit, sed morte plectitor.
+NUM 35:32	“‘Neve ab eo qui in asyli sui oppidum confugerit pretium accipitote ob domum reditionem ante mortuum pontificem, ne terram in qua eritis impietis;
+NUM 35:33	nam sanguine impiatur terra,
+NUM 35:34	neque a sanguine in ea fuso expiatur, nisi eius sanguine qui fudit.
+NUM 35:35	Ne ergo terram quam incoletis polluitote, in qua ego habitabo; nam ego Iova inter Israelitas habito.’”
+NUM 36:1	Tum praecipui patresfamilias cognationis prognatorum Galaadi, Machire Manassis filio progeniti, gentiles natorum Iosephi, Mosem et Israeliticarum familiarum principes convenerunt atque ita verba fecerunt:
+NUM 36:2	“Tibi, domine, praecepit Iova ut Israelitis terrae possessionem sorte dares; praeterea ab eodem Iova tibi praeceptum est ut Salphaadi agnati nostri hereditatem eius filiabus dares.
+NUM 36:3	Nunc si hae aliis Israelitis quam suis tribulibus nupserint, auferetur earum hereditas a nostra paterna hereditate eique tribui accedet in quam nupserint, atque ita de nostra hereditatis sorte detrahetur.
+NUM 36:4	Cumque Iubile erit Israelitis, earum hereditas de nostro detracta patrimonio accedet ad eius tribus hereditatem in quam tribum concesserint.”
+NUM 36:5	Tum Moses Israelitis ex Iovae mandato praecepit in hunc modum: “Recte dicunt Iosephi natorum tribules.
+NUM 36:6	“Atque hoc est quod Iova circa Salphaadi filias praecipit: suo arbitratu nubunto, dum in tribus paternae gentem nubant.
+NUM 36:7	Ita non transferetur Israelitarum hereditas de tribu in tribum, dum quisque in suae patriae tribus hereditate haerebit.
+NUM 36:8	Atque omnis filia heres instituta, ex quacumque Israelitarum tribuum, alicui tribuli suo nuptum locetur, ut Israelitarum quique paternas hereditates possideant,
+NUM 36:9	ne hereditates ex aliis in alias tribus transeant, dum Israelitarum quisque in suae tribus hereditate haerebit.”
+NUM 36:10	Atque hoc, quemadmodum Mosi Iova praecepit, ita fecerunt Salphaadi filiae.
+NUM 36:11	Nupseruntque Maala, Thersa, Hegla, Melcha et Noa, Salphaadi filiae, patruelibus suis,
+NUM 36:12	in gentilitates filiorum Manassis Iosephi filii, mansitque earum hereditas in tribu earum paternae gentis.
+NUM 36:13	Haec sunt praecepta et iura quae per Mosem Iova praecepit Israelitis in campo Moabitico apud Iordanem Hierichuntium.

@@ -1,0 +1,926 @@
+PRO 1:1	Solomōnis Dāvīdis fīliī Isrāēlītārum rēgis sententiae,
+PRO 1:2	ad sapientiam disciplīnamque discendam, ad intellegenda scītē dicta,
+PRO 1:3	ad adipīscendam ingeniī disciplīnam, iūstitiam, aequitātem ac probitātem,
+PRO 1:4	ad conciliandam incautīs cautiōnem, iuvenibus doctrīnam ac sollertiam.
+PRO 1:5	Audiendō sapiēns ērudītiōne crēscit, et perītus industriam comparat,
+PRO 1:6	ad sententiās ac ōrātiōnem, ad dicta et obscūrās quaestiōnēs sapientum intellegendās.
+PRO 1:7	Iovae metus caput est scientiae; sapientiam disciplīnamque stultī contemnunt.
+PRO 1:8	Audī, mī fīlī, disciplīnam patris tuī, nēve mātris tuae doctrīnam dēsere;
+PRO 1:9	nam ea tuō capitī grātiam, collōque torquem praestābunt.
+PRO 1:10	Fīlī mī, sī tē allicient improbī, nē obsequere.
+PRO 1:11	Sī dīcent: “Comitāre nōs. Īnsidiābimur sanguinī; occultī observābimus īnsontēs sine causā.
+PRO 1:12	Eōs vīvōs integrōsque dēvorābimus, sīcut Orcus humātōs.
+PRO 1:13	Omne genus pretiōsās opēs nactī, replēbimus nostrās domōs spoliīs.
+PRO 1:14	Tū sortem tuam cōnferēs nōbīscum; ūnam crumēnam omnēs habēbimus,”
+PRO 1:15	fīlī mī, nē habētō cum eīs iter; continē tuum pedem ab eōrum trāmite,
+PRO 1:16	quōrum pedēs ad malum currant, et ad sanguinem fundendum properent.
+PRO 1:17	Frūstrā autem tenditur rēte ante oculōs cuiusquam ālātī.
+PRO 1:18	Illī quidem suō ipsōrum sanguinī īnsidiantur, suam ipsōrum vītam īnsidentēs.
+PRO 1:19	Eiusmodī est omnis avārī mōs, ut eī in quō est vītam adimat.
+PRO 1:20	Vōciferātur in forō sapientia vīcātim vōcem ēdēns apud frequentiōrēs turbās.
+PRO 1:21	Clāmat in portārum ingressibus per urbem, sīc verba faciēns:
+PRO 1:22	“Quousque, imperītī, amābitis imperītiam, et scurrae scurrīlitātis erunt cupidī, et stultī scientiam ōderint?
+PRO 1:23	Convertite vōs ad castīgātiōnem meam, quae vōs afflābō spīritū meō, vōbīs mea dicta dēmōnstrāns.
+PRO 1:24	Quandoquidem clāmantem mē respuitis, nec quisquam mē manum intendente attentus est,
+PRO 1:25	et omne meum cōnsilium rescinditis, castīgātiōnemque repudiātis, ego vicissim in vestrō exitiō rīdēbō, illūdēns, cum vēnerit pavor vester.
+PRO 1:26	“Cum vēnerit et aderit quasi quaedam vāstitās ac tempestās pavor, exitiumque vestrum,
+PRO 1:27	cum vōs invāserit angustia atque necessitās,
+PRO 1:28	tunc invocantēs mē nōn exaudiam, nec mihi invigilantēs mē invenient, quoniam exōsī scientiam,
+PRO 1:29	Iovae metum nōn ēlēgerint, et meum renuentēs cōnsilium, omnem castīgātiōnem meam fuerint aspernātī.
+PRO 1:30	Itaque suārum āctiōnum frūctū vēscentur, suīsque saturābuntur cōnsiliīs.
+PRO 1:31	Nam imperītōs sua occīdet perversitās, stultōsque sua perdet fēlīcitās.
+PRO 1:32	At quī mē audiet, is tūtus aget, quiētus ā pavōre malī.”
+PRO 2:1	Mī fīlī, sī mea dicta praeceptaque admittēs, ac apud tē condēs,
+PRO 2:2	praebēns aurem sapientiae, applicā animum ad prūdentiam.
+PRO 2:3	Nam sī intellegentiam vocābis, sī prūdentiam vōce tuā interpellābis,
+PRO 2:4	sī eam ut argentum atque pecūniam quaerēs ac vestīgābis,
+PRO 2:5	ita Iovae metum percipiēs, Deīque cognitiōnem inveniēs.
+PRO 2:6	Etenim Iova dat sapientiam, ex eius ōre scientia est atque prūdentia.
+PRO 2:7	Isque probīs prōfectum reservat, prōtegēns gerentēs sē sincērē,
+PRO 2:8	mōrēs aequōs piōrumque suōrum īnstitūtum tuēns atque cōnservāns.
+PRO 2:9	Ita iūstitiam, iūs, aequitātem, omnēs bonās artēs tenēbis.
+PRO 2:10	Sī tibi sapientia in mente īnsēderit, animōque tuō placuerit scientia,
+PRO 2:11	tē sollertia et prūdentia custōdiet ac tuēbitur,
+PRO 2:12	tē contrā malōs mōrēs dēfendēns, contrā perversē loquentēs hominēs,
+PRO 2:13	quī omissīs certīs sēmitīs, per tenebrōsās gradiuntur viās,
+PRO 2:14	quī malefacere gaudent, exsultantēs in perversitāte malā,
+PRO 2:15	quī prāvīs perditīsque sunt mōribus et īnstitūtīs.
+PRO 2:16	Tē ab aliēnā ac nōn tuā muliere dēfendet, quae verbīs ūtitur blandīs,
+PRO 2:17	quae iuventūtis suae ducem dēserit, foederis Deī suī oblīta,
+PRO 2:18	cuius domus atque mōrēs ad mortem et ad mānēs sunt prōclīvēs,
+PRO 2:19	ita ut eōrum quī eī congrediuntur nūllus redeat, aut vītae viās assequātur,
+PRO 2:20	ut bonōrum gradiāre viā, iūstōrumque sēmitās custōdiās.
+PRO 2:21	Nam probī integrīque terram incolent, in eā superstitēs.
+PRO 2:22	At impiī perfidiōsīque ex terrā funditus exterminābuntur.
+PRO 3:1	Fīlī mī, disciplīnam meam nē oblīvīscere, meaque praecepta mente retinē;
+PRO 3:2	nam tibi longum aevum vītaeque annōs et pācem conciliābunt.
+PRO 3:3	Nōlī benignitāte et fidē dēstituī; eās et collō tuō illigā, et tabulae mentis īnscrībe,
+PRO 3:4	et grātiam ingeniumque bonum inveniēs tum apud Deum, tum apud hominēs.
+PRO 3:5	Cōnfīde Iovae tōtō corde, nēve tuae prūdentiae innītere.
+PRO 3:6	Eum in omnibus tuīs āctiōnibus agnōsce, et is tua dīriget īnstitūta.
+PRO 3:7	Nē tibi videāre sapiēns, metue Iovam malumque dēclīnā.
+PRO 3:8	Erit hoc tibi prō umbilīcī medicīnā, prōque membrōrum aspersiōne.
+PRO 3:9	Honōrā Iovam tuīs facultātibus tōtīusque prōventūs prīmitiīs,
+PRO 3:10	et implēbuntur horrea tua cōpiā, mustōque tua torculāria circumfluent.
+PRO 3:11	Iovae disciplīnam aut castīgātiōnem, fīlī mī, nē respue, nēve fastīdī;
+PRO 3:12	nam quem amat Iova, et quō sīcut pater fīliō dēlectātur, eum castīgat.
+PRO 3:13	Ō fēlīcem hominem quī sapientiam prūdentiamque invēnit ac obtinuit!
+PRO 3:14	Nam melior est eius negōtiātiō ac prōventus quam argentum, aut obryzum.
+PRO 3:15	Ea est gemmīs pretiōsior, nec quidquam possīs expetere quod sit cum eā comparandum.
+PRO 3:16	Eī ad dextram est aevī longitūdō, ad sinistram dīvitiae et glōria.
+PRO 3:17	Eius viae sēmitaeque omnēs amoenae sunt atque pācātae.
+PRO 3:18	Ea vītālis arbor est ipsam tenentibus, quīque eam prehendērunt, beātī sunt.
+PRO 3:19	Sapientiā Iova terram fundāvit, prūdentiā caelum condidit.
+PRO 3:20	Eiusdem scientiā finduntur profunda, et rōre fluit aethra.
+PRO 3:21	Mī fīlī, nē recēdant ab oculīs tuīs, tenē ratiōnem ac industriam,
+PRO 3:22	et haec erunt animae tuae vīta, collōque grātia.
+PRO 3:23	Ita tūtus iter faciēs, neque pēs tuus impinget.
+PRO 3:24	Sī cubābis, nōn pavēbis, cubānsque suāviter dormiēs.
+PRO 3:25	Nōn tū repentīnum terrōrem, nōn veniēns ab impiīs damnum formīdābis.
+PRO 3:26	Nam Iova tibi ad latus aderit, tuumque pedem custōdiet, nē capiātur.
+PRO 3:27	Nē alterī suum bonum dēnegā, cum tibi sit in manū facere.
+PRO 3:28	Nē alterī dīcitō ut abeat, deinde redeat, tē eī crās datūrum esse, cum sit penes tē; nescīs enim quid crāstina pariet.
+PRO 3:29	Nē māchināre alterī malum, cum is apud tē sēcūrus agat.
+PRO 3:30	Nē contende cum quōquam sine causā, quī dē tē male meritus nōn sit.
+PRO 3:31	Nē aemulāre hominem inhūmānum, aut ūllam eius viam ēligitō;
+PRO 3:32	nam ab improbīs abhorret Iova, et cum probīs arcāna sua commūnicat.
+PRO 3:33	Īnfēlīcitat Iova domōs impiōrum, et iūstōrum sēdēs fortūnat.
+PRO 3:34	Dērīsōribus sē dērīsōrem praebet, et facit humilibus grātiam.
+PRO 3:35	Glōriam sapientēs obtinēbunt, at stultī auferent īnfāmiam.
+PRO 4:1	Audīte, fīliī, disciplīnam patris, et este ad discendam prūdentiam intentī.
+PRO 4:2	Nam bonam ērudītiōnem vōbīs trādō, nōlīte doctrīnam meam relinquere.
+PRO 4:3	Nam cum mē pater meus fīlium habēret dēlicātum, mātrī meae cārissimum, ērudiēbat mē huiusmodī verbīs:
+PRO 4:4	“Concipe mente dicta mea, cōnservā mea praecepta, et vīvēs.
+PRO 4:5	Comparā sapientiam, comparā prūdentiam, nōlī ōrātiōnem meam oblīvīscī, aut ab eā dēflectere.
+PRO 4:6	Nē eam relinque, et tē cōnservābit; amā eam, et tē tuēbitur.
+PRO 4:7	Prīncipiō sapiendī comparā sapientiam, et summā ope comparā prūdentiam.
+PRO 4:8	Eam extolle, et ipsa tē ēvehet; tē decorābit, sī eam fueris amplexātus.
+PRO 4:9	Addet tuō capitī additāmentum grātiae; tē decoris corōnā mūniet.”
+PRO 4:10	Audī, mī fīlī, et admitte mea dicta, et tibi vītae prōrogābuntur annī, ut multās habeās vīvendī viās.
+PRO 4:11	Nam per sapientiae viam dīrigō tē, per rēctōs dūcēns trāmitēs.
+PRO 4:12	Cum incēdēs, nōn prementur tua vestīgia; et sī currēs, nōn impingēs.
+PRO 4:13	Ita tenētō disciplīnam, nē remittās; retinē eam, nam ea est vīta tua.
+PRO 4:14	Per impiōrum sēmitam nē ītō, nēve tē in malōrum viā iactātō.
+PRO 4:15	Eam ēvītātō; per eam nē trānsītō; dēclīnā eam ac praeterī.
+PRO 4:16	Etenim nōn dormiunt, nisi malefēcerint; īnsomnēsque sunt, nisi damnum dederint;
+PRO 4:17	vēscuntur enim pāne impietātis, et iniūstitiae vīnum bibunt.
+PRO 4:18	At iūstōrum via lūcis modō splendet, magis magisque lūcentis usque ad conditum diem.
+PRO 4:19	Impiōrum via quasi cālīgō est, quī quō impingant nesciunt.
+PRO 4:20	Fīlī mī, attende verbīs meīs, praebē meīs dictīs aurem.
+PRO 4:21	Nē recēdant ab oculīs tuīs, ea penitus in mente tuā custōdī.
+PRO 4:22	Nam haec salūtāria sunt iīs ā quibus inventa sunt, et tōtī eōrum corporī salūbria.
+PRO 4:23	Omnī cūrā tuēre mentem tuam, nam ex eā vītae est orīgō.
+PRO 4:24	Aufer ā tē prāvitātem ōris, labrōrumque perversitātem procul ā tē removē.
+PRO 4:25	Oculōs habētō aequum intuentēs, et lūmina rēctē prōrsum dīrēcta.
+PRO 4:26	Lībrā pedum tuōrum callem, omnēsque viae tuae certae sint.
+PRO 4:27	Nec ad dextram dēflecte nec ad laevam, abstinē pedēs tuōs ā maleficiō.
+PRO 4:28	Dextrās enim viās nōvit Deus, sinistrae vērō sunt perversae.
+PRO 4:29	Ipse vērō dīriget tuās sēmitās, tuōsque gressūs fēlīciter prōmovēbit.
+PRO 5:1	Fīlī mī, attende sapientiae meae, accommodā aurem meae prūdentiae,
+PRO 5:2	ut industriam custōdiās, et tuīs labiīs tueāre scientiam.
+PRO 5:3	Nam favō fluunt aliēnae labra, eiusque faucēs oleō sunt molliōrēs,
+PRO 5:4	sed eius exitus tam est amārus quam absinthium, tamque acūtus quam gladius anceps.
+PRO 5:5	Eius pedēs ad mortem dēscendunt, eius vestīgia tendunt in Orcum.
+PRO 5:6	Vītae viam nōn lībrat, errantibus nesciō quō eius itineribus.
+PRO 5:7	Quārē, nātī, audīte mē, et ab ōris meī dictīs nē recēdite.
+PRO 5:8	Procul ab eā iter facitō, nēve ad eius aedium forēs accēditō,
+PRO 5:9	nē honōrem tuum aliīs, nē tuōs annōs addīcās crūdēlibus,
+PRO 5:10	nē tuīs facultātibus satientur aliēnī, sintque tuī labōrēs in peregrīnā domō,
+PRO 5:11	et tū postrēmō tuō corpore vīctūque cōnsūmptō gemās,
+PRO 5:12	atque ita dīcās: “Cūr ōdī disciplīnam, et castīgātiōnem animō fastīdīvī,
+PRO 5:13	nec magistrōrum meōrum dictīs obtemperāvī, nec praeceptōribus aurem praebuī?
+PRO 5:14	Propemodum sum in omnibus malīs, in mediō vulgō atque coetū.”
+PRO 5:15	Bibe ex tuīs cisternīs aquam et laticēs, et ex mediō tuō puteō.
+PRO 5:16	Scateant aquae rīvīs fontēs tuī forīs vīcātim,
+PRO 5:17	quōs tū sōlus habeās, nōn etiam aliēnī tēcum.
+PRO 5:18	Sit tuus fōns fēlīx, et fruere tuae iuventūtis uxōre,
+PRO 5:19	amābilī cervā lepidāque dammā, cuius tē omnī tempore irrigent ūbera, cuius amōre potiāre semper.
+PRO 5:20	Cūr autem potiāre, mī fīlī, aliēnā? Cūr in gremiō nōn tuae haereās,
+PRO 5:21	cum ob oculōs positās habeat Iova viās hominis, et eius gressūs lībret omnēs?
+PRO 5:22	Ipse suīs crīminibus capitur impius, suōrumque peccātōrum restibus implicātur,
+PRO 5:23	moritūrus sine corrēctiōne, et suam tantam luitūrus īnsāniam.
+PRO 6:1	Fīlī mī, sī alterī fidēiusseris, et aliī manum praebueris,
+PRO 6:2	irrētītus es ōris tuī verbīs, captus es ōris tuī verbīs.
+PRO 6:3	Hoc agedum, effice, mī fīlī, ut līberēris, quī vēnerīs in alterīus manum.
+PRO 6:4	Ī, īnstā, urgē alterum, nē concēde tuīs oculīs et palpebrīs somnum et sopōrem.
+PRO 6:5	Ēlābere velutī caprea dē manū, aut ut avis ē manū aucupis.
+PRO 6:6	Adī formīcam, piger, aspice eius mōrēs, ut sapiās.
+PRO 6:7	Quae cum rēctōrem, praefectum aut dominum nōn habeat,
+PRO 6:8	condit aestāte vīctum suum, congerit in messe alimentum.
+PRO 6:9	Aut apem adī, et disce quam operōsa sit quamque augustum opus exerceat.
+PRO 6:10	Cuius labōribus et rēgēs et prīvātī vēscuntur salūbriter.
+PRO 6:11	Eaque omnibus est et amābilis et illūstris;
+PRO 6:12	et quamvīs vīribus īnfirma sit, sīc tamen sapientiae studiō prōmōvit.
+PRO 6:13	Quousque, piger, cubābis? Quandō ex istō somnō surgēs?
+PRO 6:14	Paulisper dormiendō, paulisper dormītandō, paulisper manūs ad quiētem complicandō,
+PRO 6:15	veniet tibi mōre viātōris aut hominis scūtātī indigentia ac egestās.
+PRO 6:16	Sīn autem impiger fueris, veniet ut fōns messis tua, egestās autem procul aufugiet ut cursor.
+PRO 6:17	Homō improbus, vir nēquam, ōre perversō graditur,
+PRO 6:18	oculīs annuit, loquitur pedibus, docet digitīs suīs,
+PRO 6:19	perversitāte mentis māchinātur malum, serēns omnī tempore dissidia.
+PRO 6:20	Itaque dē imprōvīsō veniet eius exitium, repentīnā et irremediābilī clāde.
+PRO 6:21	Sex ac septem sunt quae perōsus Iova animō abōminātur:
+PRO 6:22	ēlātōs oculōs, linguam mendācem, et manūs īnsontem fundentēs sanguinem,
+PRO 6:23	mentem improbōs cōnātūs māchinantem, pedēs vēlōcēs ad currendum ad maleficium,
+PRO 6:24	falsiloquum testem, vānum et serentem inter frātrēs dissidia.
+PRO 6:25	Retinē, mī fīlī, patris tuī praeceptum, nēve omitte mātris tuae disciplīnam.
+PRO 6:26	Ea semper alligāta pectorī et collō annexa habētō.
+PRO 6:27	Haec tē ambulantem dūcant, haec cubantem custōdiant;
+PRO 6:28	in hāc meditātiōne experrēctus versāre (nam praeceptiō et disciplīna lucerna est atque lūx, et vītae via est disciplīnae castīgātiō),
+PRO 6:29	ut ā malā fēminā, ā blandā aliēnae linguā caveās,
+PRO 6:30	nēve eius pulchritūdinem animō concupīscās, aut eius capiāre palpebrīs.
+PRO 6:31	Nam meretrīx et libīdinōsa mulier, cum valeat ipsa ūnum pānem, pretiōsam vēnātur animam.
+PRO 6:32	Scīlicet fovēbit quisquam ignem in gremiō suō, ut nōn eius crementur vestīmenta?
+PRO 6:33	Aut ingrediētur per carbōnēs, nec eius pedēs adūrentur?
+PRO 6:34	Sīc est quī cum alterīus uxōre congreditur, ut nōn impūne ferat quisquis eam attigerit.
+PRO 6:35	Nōn tractātur contumēliōsē vir quī fūrātus est, ut appetītiōnī satisfaceret, cum ēsurīret.
+PRO 6:36	Dēprehēnsus quidem reddit septuplum, solvit vel omnēs suae domūs opēs.
+PRO 6:37	Quī cum muliere adulterat, mente captus est; perdit ipse sē quī id facit,
+PRO 6:38	plāgās et ignōminiam invenit, eius probrō numquam dēlendō.
+PRO 6:39	Nam obtrectātiōne furēns vir nihil parcit in ulcīscendō,
+PRO 6:40	nūllīus habet redēmptiōnis ratiōnem; et quamvīs multa dōnēs, renuit.
+PRO 7:1	Fīlī mī, audī mea dicta, meaque praecepta apud tē conde.
+PRO 7:2	Custōdī mea praecepta, ut vīvās, meamque disciplīnam tamquam oculōrum tuōrum pūpillam.
+PRO 7:3	Ea et digitīs alligāta, et in tabulā cordis īnscrīpta habētō.
+PRO 7:4	Appellā sapientiam sorōrem tuam, et prūdentiam vocā cognātam,
+PRO 7:5	cavendō aliēnam et nōn tuam mulierem, blandiloquam.
+PRO 7:6	Cum per fenestram aedium meārum, per trānsennam prōspicerem,
+PRO 7:7	vīdī inter imperītōs, animadvertī inter iuvenēs excordem adulēscentem,
+PRO 7:8	trānseuntem per angiportum apud angulum,
+PRO 7:9	et versus illīus aedēs gradientem sub vespertīnum diēī crepusculum, in noctis obscūritāte atque cālīgine.
+PRO 7:10	Et ecce eī obviam mulierem habitū meretrīciō, et mente astūtam.
+PRO 7:11	Garrula erat, prōflīgāta, cuius pedēs domī nōn habitārent:
+PRO 7:12	nunc in forō, nunc in vīcīs et passim in angulīs īnsidiārī.
+PRO 7:13	Haec illum prehēnsum suāviāta impudentī vultū sīc alloquitur:
+PRO 7:14	“Rem dīvīnam prō salūte fēcī, hodiē solvī vōta mea.
+PRO 7:15	Ideōque tibi obviam ēgressa sum, tuum vultum vidēre mātūrāns;
+PRO 7:16	itaque tē invēnī. Strāgulīs strāvī lectum meum pictūrātīs textīs Aegyptiacīs.
+PRO 7:17	Suffīvī cubīle meum murrā, aloē et cinnamōmō.
+PRO 7:18	Ades, circumfundāmur amplexibus usque in crāstinum, indulgeāmus amōribus.
+PRO 7:19	Nam vir abest domō, longum iter ingressus, ferēns sēcum fiscum pecūniae, reversūrus domum ad sollemnem diem.”
+PRO 7:20	Hāc ōrātiōnis suae cōpiā, verbōrumque blandīmentīs, illum pellexit ac impulit ut sē cōnfestim sequerētur,
+PRO 7:21	ut bōs ad caedem vādit, aut compede coercētur īnsānus,
+PRO 7:22	dōnec trānsfīgat eī sagitta iecur, quemadmodum properat avis ad laqueum, nesciēns hīc agī suam vītam.
+PRO 7:23	Quamobrem, nātī, audīte mē, et ōris meī verbīs attendite.
+PRO 7:24	Nōlī mentem ad illīus viās inclīnāre, aut in eius errāre sēmitīs.
+PRO 7:25	Nam multōs sauciātōs dēicit, et ingēns est tam multōrum ab eā caesōrum cōpia.
+PRO 7:26	Eius domus via est ad īnferōs, in lētī penetrālia dēferēns.
+PRO 8:1	Clāmat vidēlicet sapientia, et prūdentia vōcem ēmittit.
+PRO 8:2	In tumulōrum vertice, ad viam inter sēmitās, astāns apud portās,
+PRO 8:3	in urbis faucibus, in ōstiōrum aditū vōciferātur:
+PRO 8:4	“Ad vōs, hominēs, clāmō, hūmānum genus appellō.
+PRO 8:5	Discite, imperītī, calliditātem, et, stultī, discite cordātī esse.
+PRO 8:6	Audīte; nam nōbilia loquor, et dē virtūte verba faciō.
+PRO 8:7	Nam vēra faucibus sonō, impietātem labiīs abhorrēns.
+PRO 8:8	Inest in omnibus verbīs ōris meī iūstitia citrā prāvitātem aut perversitātem.
+PRO 8:9	Suntque omnia intellegentibus et scientiam assecūtīs certa atque rēcta.
+PRO 8:10	Accipite disciplīnam meam ac scientiam potius quam argentum aut aurum lēctissimum.
+PRO 8:11	Nam melior est sapientia gemmīs, cum hāc quaecumque expetuntur nōn sunt cōnferenda.
+PRO 8:12	“Ego sapientia callidē dēgō, et sollertiae cognitiōnem invēnī.
+PRO 8:13	Iovae metus est ōdisse malum; superbiam, arrogantiam, malōs mōrēs et ōs perversum ōdī.
+PRO 8:14	Meum est cōnsilium et ratiō; ego prūdentia sum; mea est fortitūdō.
+PRO 8:15	Per mē rēgēs rēgnant, et gubernātōrēs iūsta scīscunt.
+PRO 8:16	Per mē prīncipēs imperant, illūstrēsque sunt omnēs orbis praesidēs.
+PRO 8:17	Ego amātōrēs meōs amō, mēque quī dīligenter quaerunt, inveniunt.
+PRO 8:18	Mē penes sunt dīvitiae et glōria, firmae opēs et iūstitia.
+PRO 8:19	Melior est meus frūctus aurō atque obryzō, meusque prōventus argentō lēctissimō.
+PRO 8:20	Per iūstitiae viam, per mediōs iūris trāmitēs dūcō,
+PRO 8:21	ut rem meīs amātōribus dōnem possidendam, eōrumque cellās referciam.
+PRO 8:22	“Mē Iova prīncipiō suī īnstitūtī habuit, iam ōlim ante sua opera.
+PRO 8:23	Ab omnī aeternitāte cōnstitūta fuī prīncipiō ante ortum terrae.
+PRO 8:24	Cum profunda nōn essent, ego genita eram, cum aquā gravidī fontēs nōn essent.
+PRO 8:25	Priusquam dēfīxī montēs essent, ante collēs ego genita fuī.
+PRO 8:26	Cum nōndum terram et fora et humī mundānae caput fēcisset,
+PRO 8:27	cum caelum conderet, ego aderam, cum globum suprā profunda circināret,
+PRO 8:28	cum aethera supernē firmāret, cum profundī fontēs stabilīret,
+PRO 8:29	cum marī lēgem dīceret, ita ut aquae eius praescrīptum nōn trānsīrent, cum iaceret fundāmenta terrae,
+PRO 8:30	eī ego fidēlis aderam, cottīdiānā voluptāte fruēns, lūdēns cōram eō iūgiter, lūdēns in orbe eius terrae;
+PRO 8:31	et mihi voluptātī est esse cum hominum genere.
+PRO 8:32	“Quārē, nātī, audīte mē, cuius īnstitūta quī cōnservant, beātī sunt.
+PRO 8:33	Audīte disciplīnam et sapite, nēve neglegentēs este.
+PRO 8:34	Beātus homō quī mē audit, excubāns ad meās forēs cottīdiē, observandō ōstiōrum postēs meōrum.
+PRO 8:35	Nam quī mē invenit, vītam invēnit, et obtinet ā Iovā favōrem.
+PRO 8:36	At quī in mē peccat, is vītae suae facit iniūriam; quīcumque mē ōdērunt, mortem amant.”
+PRO 9:1	Sapientia domum suam exstrūxit, excīsīs septem eius columnīs.
+PRO 9:2	Victimam suam immolāvit, vīnum lībāvit, īnstrūxitque mēnsam,
+PRO 9:3	et dīmissīs pedisequīs suīs clāmat ex urbis arce summā:
+PRO 9:4	“Quī imperītus est, hūc dīvertat; āmentēs, adeste,” inquit eīs.
+PRO 9:5	“Vēsciminī meō pāne, meaeque lībātiōnis vīnum bibite.
+PRO 9:6	Dēsinite incautī esse, et vīvētis aeternumque rēgnābitis, et quaerite prūdentiam, ut vīvātis, et per prūdentiae viam ambulāte.”
+PRO 9:7	Quī scurram arguit, dēspectiōnem; quī castīgat impium, maculam sibi cōnflat.
+PRO 9:8	Nē castīgā scurram, nē tē ōderit; castīgā sapientem, et amābit tē.
+PRO 9:9	Dā sapientī, et sapiet magis; docē iūstum, et doctrīnam acquīret.
+PRO 9:10	Sapientiae prīncipium est Iovae metus, et scientia sānctōrum est prūdentia.
+PRO 9:11	Nam per mē tua aetās prōrogābitur, tibique vītae addentur annī.
+PRO 9:12	Sī sapiēs, sapiēs tibi; sīn scurrāberis, ipse sōlus luēs. Fīlius ērudītus sapiēns erit, et vēsānō ūtētur famulō.
+PRO 9:13	Quī mendāciīs nītitur, ventōs pāscit atque īdem volantēs sectātur avēs.
+PRO 9:14	Relīquit enim suae vīneae viās, et ā praediī suī orbitīs aberrat, ac per āridam sōlitūdinem sitīculōsamque terram graditur, et manibus congerit sterilitātem.
+PRO 9:15	Mulier vēsāna, garrula, pellāx, omnium ignāra, sedet prō foribus suae domūs in sellā in ēditō urbis locō,
+PRO 9:16	vocāns iter habentēs quī rēctā viam eunt (“Quī incautus est, dēflectat hūc”) et āmentem sīc alloquēns:
+PRO 9:17	“Fūrtīva aqua dulcior est, et clandestīnus pānis suāvior.”
+PRO 9:18	Ille vērō nescit ibi mānēs esse, et eius invītātōs in īmō Orcō. Vērum resilī, nēve cūnctātus fuerīs in eius locō, nēve ad eam oculum adiēcerīs.
+PRO 9:19	Sīc enim trānsībis in aliēnam aquam, et alium fluvium trāiciēs.
+PRO 9:20	Ab aquā vērō aliēnā abstinētō, nēve ex aliēnō fonte biberīs, ut longō vīvās tempore, multōrumque annōrum vītam cōnsequāre.
+PRO 10:1	Fīlius sapiēns patrem exhilarat; stultus fīlius mātris suae maeror est.
+PRO 10:2	Nihil prōsunt improbē parta, at iūstitia ā morte dēfendit.
+PRO 10:3	Nōn sinit famē labōrāre Iova hominem iūstum, at impiōrum noxās repellit.
+PRO 10:4	Egestātem parit remissa manus, strēnua manus dītat.
+PRO 10:5	Aestāte congerit fīlius industrius; in messe stertit fīlius pudendus.
+PRO 10:6	Fēlīcitās capitī iūstī, at impiōrum ōs tegit inhūmānitātem.
+PRO 10:7	Iūstī memoria fausta est, at impiōrum nōmen fētet.
+PRO 10:8	Cui cor sapit, is admittit praecepta; cui vērō labra dēsipiunt, vāpulābit.
+PRO 10:9	Quī bonā fidē graditur, tūtō graditur; quī vērō perversē sē gerit, dēprehendētur.
+PRO 10:10	Quī nictat oculō, negōtium facesset, et stultus labiīs vāpulābit.
+PRO 10:11	Vītae fōns est ōs iūstī; impiōrum ōs tegit inhūmānitātem.
+PRO 10:12	Odium contentiōnēs excitat; cāritās omnia peccāta tegit.
+PRO 10:13	In labiīs prūdentis invenītur sapientia, at dēmentis tergō virga.
+PRO 10:14	Sapientēs cēlant quod sciunt; stultī ōrī imminet contūsiō.
+PRO 10:15	Dīvitis opēs sunt eius urbs potentiae; tenuium verberātiō est ipsōrum egestās.
+PRO 10:16	Iūstī opus ad vītam, impiī fētus ad peccātum tendit.
+PRO 10:17	Ad vītam tendit quī disciplīnam custōdit, sed quī reprehēnsiōnem relinquit, errat.
+PRO 10:18	Tegunt odium labra mendācia, et quī prōfert īnfāmiam, is īnsānus est.
+PRO 10:19	In verbōrum multitūdine nōn abest peccātum; et quī labia sua cohibet, sapit.
+PRO 10:20	Lēctum argentum est lingua iūstī; cor impiōrum parvī est.
+PRO 10:21	Iūstī labra multōs pāscunt; stultī vēcordiā moriuntur.
+PRO 10:22	Iovae favor ipse locuplētat, nec ūllam sēcum affert molestiam.
+PRO 10:23	Īnsānō prō lūdō est scelus facere; hominī prūdentī rēs est sēria.
+PRO 10:24	Quod horret impius, id eī accidet; et quod spērant iūstī, dabitur.
+PRO 10:25	Praetereuntis rītū procellae perit impius, at iūstus aeternum fīxus est.
+PRO 10:26	Quod acētum dentibus, quod oculīs fūmus est, id est piger iīs ā quibus mittitur.
+PRO 10:27	Iovae metus aetātem conciliat, at impiōrum annī dēcurtantur.
+PRO 10:28	Iūstōrum exspectātiō gaudium est, at impiōrum spēs perit.
+PRO 10:29	Et integrīs firmāmentō, et maleficīs dētrīmentō est Iovae īnstitūtiō.
+PRO 10:30	Iūstus numquam commovēbitur, at impiī terram nōn incolent.
+PRO 10:31	Iūstī ōs sapientiam prōpāgat, at perversa lingua exscindētur.
+PRO 10:32	Iūstī labia favōrem, ōs impiōrum perversitātem scit.
+PRO 11:1	Fraudulentam trutinam abōminātur Iova; eīdem placet pondus perfectum.
+PRO 11:2	Ubi adest superbia, adest et dēspectiō, at modestiae comes est sapientia.
+PRO 11:3	Probōs sua dūcit integritās; perfidōs sua perdit malitia.
+PRO 11:4	Nihil prōsunt opēs tempore suppliciī, at iūstitia dēfendit ā morte.
+PRO 11:5	Integrī iūstitia eius viam dīrigit, at impietāte suā cadit impius.
+PRO 11:6	Sua probōs iūstitia dēfendit; perfidī improbitāte capiuntur.
+PRO 11:7	Moriente homine impiō perit spēs, interitque iniūstōrum exspectātiō.
+PRO 11:8	Iūstus ex perīculō līberātur, eīque succēdit impius.
+PRO 11:9	Ōre simulātor perdit aliōs, at iūstī scītē līberant.
+PRO 11:10	Iūstōrum bonō exsultat cīvitās, et impiōrum interitū triumphat.
+PRO 11:11	Probōrum benedictīs ēvehitur cīvitās, et impiōrum ōre ēvertitur.
+PRO 11:12	Aliōs spernit āmēns; prūdēns vērō tacet.
+PRO 11:13	Quī sē garrulum praebet, dētegit arcānum, sed quī fidēlis est animī, rem tegit.
+PRO 11:14	Industriae dēfectū cadit populus, at in cōnsultōrum multitūdine salūs est.
+PRO 11:15	Malō multātur quī prō alterō fidēiubet; quī vērō fidēiussōrēs ōdit, tūtus est.
+PRO 11:16	Mulier venusta glōriam, ferōcēs dīvitiās comparant.
+PRO 11:17	Bene dē sē ipsō merētur homō benignus; inclēmēns autem sēmet ipsum perturbat.
+PRO 11:18	Impius facit opus fallāx, sed serentis iūstitiam certa mercēs est.
+PRO 11:19	Ut iūstitia ad vītam, sīc malī sectātor ad mortem suam tendit.
+PRO 11:20	Abōminātur Iova mente perversōs, eīdemque placent bene mōrātī.
+PRO 11:21	Manus manum comitāns nōn immūnis erit malī, sed iūstōrum sēmen ēvādet.
+PRO 11:22	Monīle aureum in rōstrō suis, est mulier fōrmōsa eademque socors.
+PRO 11:23	Iūstōrum cupiditās est dumtaxat bonum; impiīs exspectandum est supplicium.
+PRO 11:24	Est quī largītur, et tamen fit cōpiōsior; est quī praeter aequum parcit, et tamen fit indigentior.
+PRO 11:25	Quī mūnificus est, reddētur ūnctior; et quī irrigat, ipse quoque irrigābitur.
+PRO 11:26	Quī far retinet, eum vulgō exsecrantur; quī vēndit, huius capitī fausta exoptant.
+PRO 11:27	Quī bonō invigilat, quaerit favōrem; quī malō studet, id eī continget.
+PRO 11:28	Quī suīs dīvitiīs cōnfīdit, cadet, at iūstī frondium mōre vernābunt.
+PRO 11:29	Quī fortūnās suās conturbat, possidēbit ventum, servietque stultus cordātō.
+PRO 11:30	Iūstī frūctus est vītālis arbor, animōsque capit sapiēns.
+PRO 11:31	Etiam iūstus in terrīs pūnītur, nēdum impius et improbus.
+PRO 12:1	Quī corrēctiōnem amat, scientiam amat; quī vērō reprehēnsiōnem ōdit, stolidus est.
+PRO 12:2	Bonus ā Iovā favōrem impetrābit, sed flāgitiōsus homō ab eō damnābitur.
+PRO 12:3	Nōn erit fīxus homō in impietāte, at iūstōrum stirps erit immōta.
+PRO 12:4	Strēnua mulier marītī suī ōrnāmentum est, at pudenda est quasi quoddam pūs in eius membrīs.
+PRO 12:5	Iūstōrum cōgitāta aequa, impiōrum commenta fraudulenta sunt.
+PRO 12:6	Impiōrum verba īnsidiantur sanguinī, at probōrum ōs eum dēfendit.
+PRO 12:7	Ēversī perībunt impiī, at iūstōrum domus stābit.
+PRO 12:8	Ob suam industriam laudātur homō, sed vēcors est dēspectuī.
+PRO 12:9	Praestat ignōbilis quī servum habet, quam nōbilis quī vīctū caret.
+PRO 12:10	Habet ratiōnem iūstus vel iūmentī suī; impiōrum affectiōnēs sunt inclēmentēs.
+PRO 12:11	Quī suam colit humum, saturābitur vīctū, sed quī ignāvōs imitātur, excors est.
+PRO 12:12	Cupit impius quod vēnantur malī; iūstōrum rādīx pullulābit.
+PRO 12:13	Labiōrum peccātō irrētītur malus; iūstus ex angustiīs ēmergit.
+PRO 12:14	Ex ōris suī frūctū bonīs satiābitur homō, et suārum cuique āctiōnum meritum rependētur.
+PRO 12:15	Stultō suī mōrēs probī videntur, sed sapiēns audit cōnsilium.
+PRO 12:16	Stultī īrācundia cognōscitur interim, sed cautus indignitātem tegit.
+PRO 12:17	Quī vērum ēloquitur, iūstitiam indicat, at falsus testis fraudem.
+PRO 12:18	Est quī effūtit quasi gladiī cuspidēs, at sapientum lingua medicāmentōsa est.
+PRO 12:19	Labium vērāx perpetuō fīxum est; lingua mendāx, mōmentānea.
+PRO 12:20	Fraus est in corde māchinantium malum, et salūbriter cōnsulentibus gaudium.
+PRO 12:21	Iūstōs nūllum laedit incommodum; impiī malō plēnī sunt.
+PRO 12:22	Abōminātur Iova labra mendācia, eīdemque placent quī vērum faciunt.
+PRO 12:23	Cautus homō tegit quod scit; īnsānōrum mēns stultitiam praedicat.
+PRO 12:24	Strēnua manus imperat; ignāva fit tribūtāria.
+PRO 12:25	In hominis mente sollicitūdō mentem afflīgit; ōrātiō laeta exhilarat.
+PRO 12:26	Excellit aliōs iūstus; impiōs suum sēdūcit īnstitūtum.
+PRO 12:27	Nōn torrēbit ignāvia ferīnam suam, hominis strēnuī pretiōsae sunt opēs.
+PRO 12:28	In sēmitā iūstitiae est vīta; via dēvia dūcit ad mortem.
+PRO 13:1	Fīlius sapiēns patris reprehēnsiōnem audit; dērīsor obiūrgātiōnem nōn audit.
+PRO 13:2	Ex suī quisque ōris frūctū vēscētur bonō, at perfidī hominēs inhūmānitāte.
+PRO 13:3	Quī ōs suum tuētur, sē ipsum servat; quī labiīs est fūtilibus, huic accidet īnfortūnium.
+PRO 13:4	Appetit et caret pigrōrum appetītus; strēnuī hominēs sagīnantur.
+PRO 13:5	Verbum mendāx ōdit iūstus; impius pūtidum sē turpemque praebet.
+PRO 13:6	Iūstitia bene mōrātōs tuētur; impietās pervertit improbōs.
+PRO 13:7	Sunt quī sē dīvitēs simulent, cum nihil habeant; sunt quī pauperēs, cum sint opulentī.
+PRO 13:8	Hominem suae redimunt dīvitiae; pauper nōn audit obiūrgātiōnem.
+PRO 13:9	Iūstōrum lūx exhilarat; impiōrum lucerna exstinguitur.
+PRO 13:10	Superbia nihil nisi iūrgia dat; cōnsultī sunt praeditī sapientiā.
+PRO 13:11	Opēs nēquitiae minuentur; manū congesta augēbuntur.
+PRO 13:12	Prōrogāta exspectātiō mentem cruciat; vītālis arbor est, cum adsunt optāta.
+PRO 13:13	Quī mandātum contemnit, dētrīmentum capiet; quī praeceptum verētur, praemiō afficiētur.
+PRO 13:14	Sapientis disciplīna est vītae fōns ad mortis dēclīnandōs laqueōs.
+PRO 13:15	Bonum ingenium grātiam conciliat; perfidōrum mōrēs sunt trucēs.
+PRO 13:16	Cautus omnis scītē agit; īnsānus stultitiam prōdit.
+PRO 13:17	Improbus nūntius incidet in malum; fidēlis lēgātus est salūtāris.
+PRO 13:18	Reprehēnsiōnem dēclīnantis comes est paupertās et dēspicātiō; castīgātiōnis custōs honōrābitur.
+PRO 13:19	Adeptum esse quod optāverīs recreat animum, īnsānī maleficiōrum dēclīnātiōnem abhorrent.
+PRO 13:20	Quī cum sapientibus versātur, fit sapiēns; īnsānōrum familiāris malō afficiētur.
+PRO 13:21	Nocentēs īnsequitur malum; īnsontibus reddētur bonum.
+PRO 13:22	Bonus nepōtēs relinquet hērēdēs, suntque innocentī repositae nocentis cōpiae.
+PRO 13:23	Abundant vīctū novālia pauperum, sed sunt quae inīquē percipiantur.
+PRO 13:24	Quī virgae suae parcit, fīlium suum ōdit; quī vērō eum amat, corrēctiōnem mātūrat.
+PRO 13:25	Iūstus ad appetītūs suī satietātem comedit; impiōrum venter indiget.
+PRO 14:1	Sapiēns mulier domum suam īnstruit; stulta manibus suīs ēvertit.
+PRO 14:2	Quī probē sē gerit, Iovam metuit; quī ab eius īnstitūtīs recēdit, eum contemnit.
+PRO 14:3	In ōre stultī baculus est superbiae; sapientēs suīs servantur labiīs.
+PRO 14:4	Absque būbus praesaepe mundum est, et in boum vīribus sita est prōventūs cōpia.
+PRO 14:5	Fīdus testis nōn mentītur; prōfert falsus testis mendācia.
+PRO 14:6	Quaerēns scurra sapientiam nōn adipīscitur; prūdentī scientia facilis est.
+PRO 14:7	Hominis īnsānī praesentiam ēvītā, sī quidem scītam ōrātiōnem ignōrās.
+PRO 14:8	Cautōrum sapientiae est suās āctiōnēs, īnsānōrum stultitiae fraudēs perpendere.
+PRO 14:9	Stultī crīmina loquuntur; inter probōs est benevolentia.
+PRO 14:10	Sua cuiusque mēns animī trīstitiam nōvit, nec eius laetitiae cōnsors est alius.
+PRO 14:11	Impiōrum domus ēvertētur; probōrum tabernāculum vernābit.
+PRO 14:12	Nōnnūlla īnstitūta hominibus rēcta videntur, quōrum exitus tendit ad mortem.
+PRO 14:13	Etiam in rīsū dolet mēns, gaudiīque exitus est angor.
+PRO 14:14	Suīs mōribus et vēcors satiābitur et vir bonus.
+PRO 14:15	Imperītus quibuslibet verbīs crēdit; cautus gressūs suōs perpendit.
+PRO 14:16	Sapiēns maleficium timet et dēclīnat; īnsānus pergit audācter.
+PRO 14:17	Īrācundus temere agit, et versūtus homō est odiōsus.
+PRO 14:18	Habent incautī stultitiam; cautī scientiā ōrnantur.
+PRO 14:19	Summittentur malī bonīs, et impiī ad iūstōrum forēs.
+PRO 14:20	Etiam familiārī suō invīsus est pauper; dīvitis amīcī multī sunt.
+PRO 14:21	Contemnit aliōs improbus; quī miserātur inopēs, is est beātus.
+PRO 14:22	Nīmīrum aberrābunt quī malum mōliuntur; bonum mōlientium comes est benignitās atque fidēs.
+PRO 14:23	Omnem labōrem comitātur abundantia; labiōrum verba tantum ad egestātem spectant.
+PRO 14:24	Suae sapientibus dīvitiae sunt ōrnāmentō; stultitia īnsānōrum stultitia est.
+PRO 14:25	Animās līberat vērāx testis; falsiloquus fraudulentus est.
+PRO 14:26	In Iovae metū tūta est potentia, eiusque fīliīs erit perfugium.
+PRO 14:27	Iovae metus fōns est vītae, ad mortis dēclīnandōs laqueōs.
+PRO 14:28	In hominum multitūdine sita est rēgis maiestās; in populī dēfectū occāsus imperiī.
+PRO 14:29	Ad īram tardus est multae prūdentiae; īrācundus stultitiam ēvehit.
+PRO 14:30	Vīta corporis est sāna mēns; membrōrum pūs est invidia.
+PRO 14:31	Quī tenuī facit iniūriam, dēdecorat eius conditōrem, eundemque honōrat quī miserētur pauperis.
+PRO 14:32	Suā prāvitāte prōflīgābitur impius; iūstus in morte suā spem habet.
+PRO 14:33	In mente prūdentis residet sapientia; in īnsānōrum pectoribus ignōrātur.
+PRO 14:34	Gentem extollit līberālitās, populōrumque benignitās est piāculum.
+PRO 14:35	Rēgis oblectāmentum est servus sollers, eīdemque stomachum facit turpis.
+PRO 15:1	Respōnsiō mollis bīlem compescit; ōrātiō molesta īram excitat.
+PRO 15:2	Sapientum lingua quod scit eō bene ūtitur; īnsānōrum ōs ēbullit stultitiam.
+PRO 15:3	Ubīque sunt oculī Iovae speculantēs malōs atque bonōs.
+PRO 15:4	Sāna lingua vītālis arbor est, at in quā improbitās inest, ea est animī calamitās.
+PRO 15:5	Stultus patris suī admonitiōnem respuit; quī castīgātiōnem servat, is cautus est.
+PRO 15:6	Domī iūstī multae sunt facultātēs; in impiī redditibus est conturbātiō.
+PRO 15:7	Sapientum labra spargunt scientiam, īnsānōrum mēns nōn item.
+PRO 15:8	Ab impiōrum sacrificiō abhorret Iova, īdemque probōrum precibus oblectātur.
+PRO 15:9	Abhorret ab impiī mōribus Iova, et iūstitiae sectātōrem amat.
+PRO 15:10	Male multābitur quī viam dēserit; reprehēnsiōnis ōsor moriētur.
+PRO 15:11	Orcus et interitus Iovae patent, nēdum hūmānī generis mentēs.
+PRO 15:12	Nōn amat eum scurra ā quō castīgātur; sapientēs nōn adit.
+PRO 15:13	Laeta mēns vultum exhilarat; in mentis dolōre cruciātur animus.
+PRO 15:14	Prūdentis mēns scientiae studet; īnsānōrum ōs stultitiam alit.
+PRO 15:15	Tōta inopum aetās mala est, sed laeta mēns perpetuum est convīvium.
+PRO 15:16	Praestat tenuitās cum Iovae metū, quam multae opēs turbulentae.
+PRO 15:17	Praestant olusculī epulae ubi adsit cāritās, quam bōs altilis cum odiō coniūnctus.
+PRO 15:18	Bīliōsus homō concertātiōnēs excitat; lentus sēdat lītēs.
+PRO 15:19	Pigrī via est quasi spīnōsa saepēs; probōrum iter est expedītum.
+PRO 15:20	Sapiēns fīlius patrem exhilarat; īnsānus homō mātrem suam dēspicātur.
+PRO 15:21	Stultitia dēmentibus gaudiō est; prūdēns vir rēctē graditur.
+PRO 15:22	Absque cōnsiliō irritī sunt cōnātūs, et iīdem in cōnsiliāriōrum multitūdine ratī.
+PRO 15:23	Gaudet homō ōris suī respōnsō, et tempestīvē dictum perbonum est.
+PRO 15:24	Tenet iter vītae sūrsum prūdēns, ut īnferum dēclīnet Orcum.
+PRO 15:25	Superbōrum domum dēmōliētur Iova, et viduārum fīnēs stabiliet.
+PRO 15:26	Abōminātur Iova cōgitātiōnēs malās, eīque iūcunda sunt pūra verba.
+PRO 15:27	Conturbat domum suam avārus, sed quī ōdit dōna, vīvet.
+PRO 15:28	Iūstī mēns meditātur quid respondendum sit; impiōrum ōs effūtit mala.
+PRO 15:29	Procul abest ab impiīs Iova, iūstōrumque precēs exaudit.
+PRO 15:30	Lūmen oculōrum mentem exhilarat; bona fāma corpus sagīnat.
+PRO 15:31	Auris quae salūtārem audit castīgātiōnem, inter sapientēs dēgit.
+PRO 15:32	Quī admonitiōnem vītat, vītam suam repudiat; quī castīgātiōnem audit, cordātus est.
+PRO 15:33	Iovae metus est sapientiae disciplīna, et glōriam praecēdit modestia.
+PRO 16:1	Hominis est mentis compositiō, sed ā Iovā est linguae respōnsiō.
+PRO 16:2	Suae hominibus āctiōnēs pūrae videntur, sed animōs compōnit Iova.
+PRO 16:3	Committe Iovae tuās rēs, et tua cōnāta perficientur.
+PRO 16:4	Omnia fēcit Iova propter sē ipsum, etiam impiōs ad poenārum diem.
+PRO 16:5	Abōminātur Iova omnēs mente superbōs; manus manuī iūncta nōn erit impūnīta.
+PRO 16:6	Clēmentiā et fidē venia culpae impetrātur, et Iovae metū dēclīnātur malum.
+PRO 16:7	Cum dēlectātur Iova cuiuspiam mōribus, etiam eius inimīcōs eī pācat.
+PRO 16:8	Praestat cum iūstitiā tenuitās, quam multī prōventūs absque aequitāte.
+PRO 16:9	Mēns hominis dē eius viā dēlīberat, sed eius gressum compōnit Iova.
+PRO 16:10	Ōrāculum habet in labiīs rēx, cuius ōs in iūre crīmen nōn committit.
+PRO 16:11	Statēra et trutina sunt iūris Iovae, eiusdemque opus sunt omnia pondera.
+PRO 16:12	Impiē agere rēgibus est invīsum; nam iūstitiā solium aptum est.
+PRO 16:13	Placent rēgibus iūsta labra, et probē loquentēs amant.
+PRO 16:14	Rēgia bīlis est mortis nūntius, et eam vir sapiēns dīluit.
+PRO 16:15	In serēnitāte vultūs rēgis vīta est, eiusque favor est quasi quaedam sērōtina nūbēs.
+PRO 16:16	Habēre sapientiam longē est praestantius quam aurum, et prūdentiam habēre excellentius est quam argentum.
+PRO 16:17	Probōrum iter est dēclīnāre malum; quī sē ipsum cūrat, is viam suam tuētur.
+PRO 16:18	Calamitātem superbia, ruīnam fastus animī praecēdit.
+PRO 16:19	Praestat animum summittere cum modestīs, quam spolia participāre cum superbīs.
+PRO 16:20	Quī rem callet, inveniet bonum; et quī Iovae cōnfīdit, fēlīx est.
+PRO 16:21	Cui mēns sapit, vocātur prūdēns; et labiōrum suāvitās acquīrit ērudītiōnem.
+PRO 16:22	Ingenium suīs est vītae fōns; stultōrum admonitiō stultitia est.
+PRO 16:23	Cor sapiēns ōs suum ērudit, labiīsque suīs perītiam conciliat.
+PRO 16:24	Favus mellis est amoena ōrātiō, et animō dulcis et corporī salūbris.
+PRO 16:25	Probantur interdum hominī mōrēs, quōrum exitus tendit ad mortem.
+PRO 16:26	Quī labōrat, sibi labōrat, quippe quem suum cōgit ōs.
+PRO 16:27	Improbus homō malum effodit, et habet in labiīs quasi accēnsum ignem.
+PRO 16:28	Homō perversus dissidium excitat, et sȳcophantae abaliēnant prīmātēs.
+PRO 16:29	Inhūmānus homō dēcipit alterum, et per improbam viam dūcit.
+PRO 16:30	Quī nictat oculīs, improba comminīscitur; agitāns labra maleficium patrat.
+PRO 16:31	Honestum ōrnāmentum est cānitiēs inventa in virtūtis viā.
+PRO 16:32	Praestantior est lentus quam fortis; et quī animō suō imperat, quam quī urbem capit.
+PRO 16:33	In gremium conicitur sors, sed ā Iovā est tōtum eius iūdicium.
+PRO 17:1	Melior est cum incolumitāte buccella sicca, quam domus iūrgiōsīs referta victimīs.
+PRO 17:2	Servus cordātus turpī fīliō familiae imperābit, et inter frātrēs hērēditātem participābit.
+PRO 17:3	Aurifex argentum, fornāx aurum, corda probat Iova.
+PRO 17:4	Malus ōrātiōnem nēquam attendit; mendāx improbae linguae obtemperat.
+PRO 17:5	Quī pauperem dērīdet, eius creātōrem vituperat; quī perniciē gaudet, nōn feret impūne.
+PRO 17:6	Senum ōrnāmentum sunt nepōtēs, et parentum decus sunt līberī.
+PRO 17:7	Nec stultum praestābilis, nec prīmārium falsa decet ōrātiō.
+PRO 17:8	Ēlegāns gemma est dōnum in oculīs suōrum; quōcumque sē vertit, prōficit.
+PRO 17:9	Quī peccātum cēlat, amōrem quaerit; et quī rem iterat, prīmātēs abaliēnat.
+PRO 17:10	Centiēs plūs absterret intellegentem obiūrgātiō, quam īnsānum plāgae.
+PRO 17:11	Nihil nisi malum quaerit contumāx, in eumque immittētur immītis nūntius.
+PRO 17:12	Occurrat homō potius orbae ursae, quam vēsānō in eius stultitiā.
+PRO 17:13	Quī bonum malō pēnsat, ab eius domō nōn facesset malum.
+PRO 17:14	Laxat aquam prīnceps sēditiōnis; antequam misceātur līs, dēserenda est.
+PRO 17:15	Et quī sontem absolvit et quī īnsontem damnat, utrumque aequē dētestātur Iova.
+PRO 17:16	Quōrsum habet in manū pretium īnsānus ad comparandam sapientiam, cum sit cordis expers?
+PRO 17:17	Quī altam facit domum suam, quaerit ruīnam; et quī disciplīnam dētrectat, incidet in mala.
+PRO 17:18	Semper dīligit amīcus, et frāter in adversīs nāscitur.
+PRO 17:19	Dēmēns homō manum porrigit, fidēiubēns apud alterum.
+PRO 17:20	Quī peccātum amat, rixam amat; quī suās forēs extollit, quaerit clādem.
+PRO 17:21	Quī perversae mentis est, nōn inveniet bonum; et quī prāvā linguā est, incidet in malum.
+PRO 17:22	Quī vēsānum gignit, sibi angōrem parit, nec fatuī pater gaudēbit.
+PRO 17:23	Mēns hilaris bonam reddit habitūdinem, at trīstis animus corpus exsiccat.
+PRO 17:24	Mūnus dē sinū impius accipit, ut iūris viās dēprāvet.
+PRO 17:25	In vultū prūdentis est sapientia; īnsānōrum oculī sunt in extrēmō terrārum.
+PRO 17:26	Et patrī suō molestiae, et genetrīcī acerbitātī est fīlius īnsipiēns.
+PRO 17:27	Nec iūstōs premere, nec prīncipēs ferīre ob aequitātem convenit.
+PRO 17:28	Quī verbīs parcit, sciēns est, et animī frīgidī homō prūdēns est.
+PRO 17:29	Quamvīs stultus, dum silet, sapiēns habētur; quī labra sua comprimit, prūdēns est.
+PRO 18:1	Quī cupidē dissociārī studet, quāvīs ratiōne ūtitur.
+PRO 18:2	Nōn dēlectātur īnsānus prūdentiā, sed iīs quae corde suō volūtat.
+PRO 18:3	Ubi adest impietās, adest et contemptus; et dēspicātiōnis comes est ignōminia.
+PRO 18:4	Profunda aqua sunt hominis verba; fluvius torrēns est sapientiae flūxiō.
+PRO 18:5	Habēre sontis ratiōnem nōn convenit, īnsontem in iūre opprimendō.
+PRO 18:6	Vēsānī labra veniunt in certāmen, eiusque ōs colaphōs prōvocat.
+PRO 18:7	Suum vēsānō ōs dētrīmentō est, ipsīusque labra sunt eius vītae tendicula.
+PRO 18:8	Calumniātōris verba sunt quasi sē ipsum ferientis, eaque in intima vīscera dēscendunt.
+PRO 18:9	Etiam quī in suō negōtiō sēgnis est, germānus est dēcoctōris.
+PRO 18:10	Firma turris est Iovae nōmen, in quam perfugiendō iūstus prōtegitur.
+PRO 18:11	Dīvitis opēs sunt eius firma urbs, et quasi alta moenia, eius quidem opīniōne.
+PRO 18:12	Ante calamitātem īnsolēscit mēns hominis, et glōriam anteit modestia.
+PRO 18:13	Quī respondet antequam audiat, id eī stultitiae et pudōrī est.
+PRO 18:14	Hominis mēns eius morbum sustentat, sed animum aegrum quis toleret?
+PRO 18:15	Mēns prūdēns scientiam comparat; sapientum auris studet scientiae.
+PRO 18:16	Hominem suum dōnum explicat, et reddit apud optimātēs quiētum.
+PRO 18:17	Innocēns est prīmus in suā causā, sed venit alius quī rīmētur eam.
+PRO 18:18	Contrōversiās sēdat sors, et vehementēs dirimit.
+PRO 18:19	Offēnsus frāter mūnītam urbem superat, et eiusmodī contentiōnēs sunt arcium claustrīs similēs.
+PRO 18:20	Suī cuiusque ōris frūctū suus satiābitur venter; prōventū suōrum labrōrum satiābitur.
+PRO 18:21	Mors et vīta in linguae potestāte sunt, et quī eam amat, eius frūctū vēscētur.
+PRO 18:22	Quī uxōrem invēnit, bonum invēnit, et Iovae favōrem obtinuit.
+PRO 18:23	Suppliciter loquitur pauper; dīves dūrē respondet.
+PRO 18:24	Necessārius necessitūdinī idōneus est, et haeret interdum magis amīcus quam frāter.
+PRO 19:1	Praestat pauper integrē sē gerēns improba labra habentī et vēsānō.
+PRO 19:2	Nē vīta quidem sine scientiā suāvis est, et quī pedibus festīnat, offendit.
+PRO 19:3	Sua hominis stultitia eius īnstitūtum ēvertit, et tamen is mente succēnset Iovae.
+PRO 19:4	Opēs multōs parant amīcōs; tenuis ab amīcō disiungitur.
+PRO 19:5	Testis falsus nōn impūne feret; quī falsa ēloquitur, nōn ēvādet.
+PRO 19:6	Multī illūstrium persōnās suspiciunt, suntque omnēs līberālibus amīcī.
+PRO 19:7	Pauperem omnēs suī frātrēs ōdērunt, nēdum familiārēs ab eō recēdunt, verba persequente quae nusquam sunt.
+PRO 19:8	Quī cordātus est, sē ipsum amat; quī prūdentiam servat, inventūrus est bonum.
+PRO 19:9	Testis falsus nōn impūne feret; et quī mendācia ēloquitur, perībit.
+PRO 19:10	Nec vēsānum dēliciae, nec servum decet imperāre prīncipibus.
+PRO 19:11	Intellegēns homō lentā est īrā, eiusque decus est ignōscere peccātō.
+PRO 19:12	Similis leōnīnī fremitūs est rēgis indignātiō; favor autem quasi rōs in herbās.
+PRO 19:13	Patris miseria est vēsānus fīlius; et rixōsa uxor, stīllicidium perfluēns.
+PRO 19:14	Domus et opēs sunt hērēditās patria, sed intellegēns uxor ā Iovā est.
+PRO 19:15	Pigritia sopōrem inicit, et ignāvus homō famēbit.
+PRO 19:16	Quī praeceptiōnem servat, vītam suam servat; quī suās āctiōnēs spernit, moriētur.
+PRO 19:17	Iovam faenerat quī miserātur tenuem, eīque meritum rependet ille.
+PRO 19:18	Castīgā fīlium tuum, dum spēs est, et eum necāre animum nē indūxerīs.
+PRO 19:19	Tardus ad bīlem damnum faciet; nam sī sīveris ēvādere, iterandum tibi erit.
+PRO 19:20	Audī cōnsilium et admonitiōnem admitte, ut ad extrēmum sapiās.
+PRO 19:21	Multae sunt in hominis mente cōgitātiōnēs, sed Iovae cōnsilium ratum est.
+PRO 19:22	Hominī cupienda est pietās, praestatque pauper hominī mendācī.
+PRO 19:23	Iovae metus salūtāris est, saturque dēget inexpertus malō.
+PRO 19:24	Abdit piger manum suam in sinū, nē ad ōs quidem suum eam referēns.
+PRO 19:25	Scurram ferī, cautus fīet ex incautō; prūdentem castīgā, scīre discet.
+PRO 19:26	Patrem perdit, mātrem fugat pudendus probrōsusque fīlius.
+PRO 19:27	Nōlī, mī fīlī, audīre disciplīnam ā scītīs dictīs āvocantem.
+PRO 19:28	Testis nēquam iūs dērīdet, et impiōrum ōs crīmen absorbet.
+PRO 19:29	Scurrīs parātae sunt poenae, et ictūs īnsānōrum tergō.
+PRO 20:1	Scurrīle vīnum, tumultuōsum tēmētum; et quisquis eō dēcipitur, dēsipit.
+PRO 20:2	Quasi leōnis rugītus est rēgis terror; eum quī irrītat, peccat in sē ipsum.
+PRO 20:3	Hominī honestum est vacāre līte, cum quā stultīs omnibus rēs est.
+PRO 20:4	Piger quī propter frīgus nōn arāverit, quod petet in messe nōn adipīscētur.
+PRO 20:5	Profunda aqua est in hominis mente cōnsilium, quod tamen vir prūdēns exhaurit.
+PRO 20:6	Multī hominēs virī piī vocantur, sed fidēlem virum quis inveniet?
+PRO 20:7	Quī sincērē sē gerit iūstus, beātōs habet successōrēs līberōs.
+PRO 20:8	Rēx in iūdiciālī soliō sedēns, discutit oculīs suīs omne maleficium.
+PRO 20:9	Quis sē mente pūrum, quis mundum ā peccātō dīcat?
+PRO 20:10	Et dispār pondus et dispār mēnsūra, utrumque iuxtā invīsum est Iovae.
+PRO 20:11	Ex ingeniō suō puer quoque cognōscitur, an pūra rēctaque futūra sint eius opera.
+PRO 20:12	Utrumque et aurem audientem et oculum cernentem Iova fēcit.
+PRO 20:13	Somnum nē amā, nē sīs egēns; aperī tuōs oculōs, ut satiēre vīctū.
+PRO 20:14	Etiam atque etiam vituperat ēmptor, sed dīgressus tum dēmum glōriātur.
+PRO 20:15	Sit aurum licet et gemmārum multitūdō, pretiōsa quidem supellex sunt perīta labra.
+PRO 20:16	Cape vestem eius quī prō alterō spopondit, et eum prō aliīs pignerā.
+PRO 20:17	Dulcis est hominī pānis inīquus, sed posteā eius ōs replet calculīs.
+PRO 20:18	Cōgitāta cōnsiliō compōne, et cōnsīderātē gere bellum.
+PRO 20:19	Ēnūntiat arcānum quī sē loquācem praebet; cum pellāce nōlī contrahere.
+PRO 20:20	Quī suō patrī mātrīve imprecātur, huius lūmen exstinguētur in mediīs tenebrīs.
+PRO 20:21	Patrimōnium prīncipiō properātum, ad extrēmum erit īnfortūnātum.
+PRO 20:22	Nē statue iniūriam rependere; exspectā Iovam, quī tē vindicet.
+PRO 20:23	Iovae invīsa sunt disparia pondera; fraudulenta trutina rēs est nōn bona.
+PRO 20:24	Ā Iovā pendent virī gressūs, et quis hominum viam suam perspiciat?
+PRO 20:25	Dētrīmentōsum est hominī vorāre sacrum, deinde vōta quaerere.
+PRO 20:26	Prōflīgat impiōs rēx sapiēns, et in eōs vertit equuleum.
+PRO 20:27	Iovae perspicuus est hominis spīritus, omnia intima vīscera perscrūtantī.
+PRO 20:28	Clēmentia fidēsque rēgem tuentur, eiusque solium nītitur clēmentiā.
+PRO 20:29	Iuvenum decus vīrēs sunt; senum maiestās, cānitiēs.
+PRO 20:30	Plāgārum vībīcēs, et in vīscera penetrantēs ictūs, ēmendant malōs.
+PRO 21:1	Aquae unda animus rēgis est in manū Iovae, eum quōcumque libet inclīnat.
+PRO 21:2	Suī cuique mōrēs probantur, sed Iova mentēs compōnit.
+PRO 21:3	Iūstum aequumque facere, Iovae acceptius est quam sacrificium.
+PRO 21:4	Supercilium animīque fastus, sunt impiōrum lūminis piāculum.
+PRO 21:5	Strēnuōrum cōnātūs dumtaxat ad abundantiam; omnēs autem temerāriī ad egestātem spectant.
+PRO 21:6	Rem facere linguā mendācī, frīvola vānitās est mortem quaerentium.
+PRO 21:7	Impiōs suum terret perīculum, quoniam aequum facere nōlunt.
+PRO 21:8	Quī homō negōtium invertit, is invīsus est; pūrī opus probum est.
+PRO 21:9	Praestat in angulō tēctī dēgere, quam uxōrem habēre rixōsam et domum commūnem.
+PRO 21:10	Animus impiī maleficium cupit, ergā aliōs immisericors.
+PRO 21:11	Dum multātur scurra, sapit incautus, et sapientis successū scientiam comparat.
+PRO 21:12	Moderātus ergā genus impium iūstus, impiōs dēturbat in malum.
+PRO 21:13	Quī aurem suam vōciferātiōnī pauperis obdūcit, ipse vicissim clāmābit, nec exaudiētur.
+PRO 21:14	Dōnum clandestīnum, īram; mūnus īnsinuātum impotentem bīlem restinguit.
+PRO 21:15	Aequum facere et iūstīs iūcundum, et maleficīs inamābile est.
+PRO 21:16	Homō quī ā viā moderātiōnis deerrat, in mānium coetū iacēbit.
+PRO 21:17	Egēns homō voluptātis amāns, vīnī unguentīque amāns, nōn dītēscet.
+PRO 21:18	Iūstōrum redēmptiō sunt impiī, probōrum permūtātiō sunt perfidī.
+PRO 21:19	Satius est in dēsertā terrā dēgere, quam cum uxōre contentiōsā ac irrītābilī.
+PRO 21:20	Ēlegantēs opēs et unguenta sunt in habitātiōne sapientis, ea vēsānus homō abligūrit.
+PRO 21:21	Quī līberālitātem clēmentiamque sequitur, is vītam, līberālitātem et glōriam inveniet.
+PRO 21:22	Fortium urbem scandit sapiēns, tūtamque mūnītiōnem dēicit.
+PRO 21:23	Quī suum ōs linguamque custōdit, is sē ipsum contrā perīcula custōdit.
+PRO 21:24	Superbus petulāns nōmine scurra agit saeviter et superbē.
+PRO 21:25	Sua pigrum cupiditās occīdit, quoniam nōlunt eius manūs operārī.
+PRO 21:26	Semper cupit cupidus, at iūstus largīrī nōn parcit.
+PRO 21:27	Impiōrum sacrificia nefāria sunt, praesertim sī flāgitiōsē fīant.
+PRO 21:28	Testis mendāx perībit, sed audītor homō semper loquētur.
+PRO 21:29	Frontem perfricuit impius homō; probus suōs mōrēs compōnit.
+PRO 21:30	Nōn est sapientia, nōn prūdentia, nōn cōnsilium contrā Iovam.
+PRO 21:31	Parātur ad pugnae diem equus, sed Iovae est victōria.
+PRO 22:1	Longē praeferenda est fāma dīvitiīs, estque argentō atque aurō grātia potior.
+PRO 22:2	Dīves et pauper contrāriī sunt, et utrīusque tamen conditor est Iova.
+PRO 22:3	Cautus malum videt et ēvītat; incautī pergunt et laeduntur.
+PRO 22:4	Praemium modestiae metuentis Iovam sunt dīvitiae, glōria atque vīta.
+PRO 22:5	Spīnae et laqueī sunt in prāvā vīvendī viā; quī suam vītam cūrat, ea dēclīnābit.
+PRO 22:6	Īnstituendus puer est in eā vīvendī ratiōne, ā quā etiam, cum senuerit, nōn recēdat.
+PRO 22:7	Dīves pauperibus imperat, servitque crēditōrī dēbitor.
+PRO 22:8	Quī serit inīquitātem, metet īnfortūnium, saevitiaeque suae verbere cōnficiētur.
+PRO 22:9	Bonus oculus fortūnābitur, quī vīctum suum tenuibus impertiat.
+PRO 22:10	Victōriam honōremque parit quī dōna dat, sed īdem animam aufert accipientium.
+PRO 22:11	Ēice scurram, et exībit dissidium, cessābitque līs et īnfāmia.
+PRO 22:12	Quī et mentis pūritātem amat et ēlegantis est ōrātiōnis, huic familiāris est rēx.
+PRO 22:13	Iova suīs oculīs scientiam tuētur, īdemque perfidōrum verba pervertit.
+PRO 22:14	Dīcit piger: “Leō forīs est, in mediīs vīcīs interficiar.”
+PRO 22:15	Gurges profundus est ōs aliēnārum, quō cadunt quibus īnfēnsus est Iova.
+PRO 22:16	Annexa est puerōrum pectorī stultitia, quam castīgātrīx ferula ab eō prōpellit.
+PRO 22:17	Quī tenuem fraudat, ut abundet ipse, is dīvitī dat, sed inde caritūrō.
+PRO 22:18	Praebē aurem et audī verba sapientum, et mentem adhibē meae disciplīnae.
+PRO 22:19	Sunt enim amoena, sī ea in pectore custōdiās, et simul in labrīs habeās composita.
+PRO 22:20	Quae quidem tibi quoque hodiē, ut in Iovā fīdūciam habeās, ostendō.
+PRO 22:21	Nīmīrum praescrībō tibi magnopere cōnsīderātē atque scītē,
+PRO 22:22	dēmōnstrandō tibi certa vērāciaque dicta, ut vērācia dicta referās iīs quī tibi negōtium mandāverint.
+PRO 22:23	Tenuem nē dīripe, quoniam sit tenuis, nēve inopem opprime in cūriā.
+PRO 22:24	Nam Iova eōrum causam aget, eōrumque spoliātōrēs vītā spoliābit.
+PRO 22:25	Nōlī amīcitiam contrahere cum homine īrācundō, aut cum bīliōsō versārī,
+PRO 22:26	nē eius mōrēs discās, atque ita animae tuae dētrīmentum patiāris.
+PRO 22:27	Nōlī eōrum esse quī manum praebent, quī dēbitōrum spōnsōrēs sunt, nē, sī solvendō nōn sīs, tibi lectus tuus subtrahātur.
+PRO 22:28	Nē summovē terminum antīquum, quem tuī fēcēre maiōrēs.
+PRO 22:29	Vidēs virum in negōtiō suō celerem, is rēgibus administrābit, nōn obscūrīs hominibus.
+PRO 23:1	Cum accumbēs convīva prīncipī, cōnsīderā quid tibi sit appositum.
+PRO 23:2	Et admovē gutturī tuō cultellum, sī tibi est appetentia.
+PRO 23:3	Nē concupīsce eius cūpēdiās, quī cibus sit fallāx.
+PRO 23:4	Nē labōrā dītēscere; istā prūdentiā supersedē.
+PRO 23:5	Scīlicet in id oculōs coniciēs quod nōn assequēris, quippe quod comparātīs aquilīnīs ālīs āvolat in caelum?
+PRO 23:6	Nē vēscere cibō hominis sordidī, nēve eius cūpēdiās concupīsce.
+PRO 23:7	Nam (ut sunt eius animī sordēs) tē ad edendum bibendumque invītābit ille quidem, sed animō ā tē aliēnō.
+PRO 23:8	Quam comēderis bucceam, ēvomēs, tuaque ēlegantia verba perdēs.
+PRO 23:9	Audiente vēsānō nē loquere; nam ōrātiōnis tuae ingenium contemnet.
+PRO 23:10	Antīquum līmitem nē summovē, nēve in pūpillōrum agrum invāde.
+PRO 23:11	Nam vindicem habent potentem, quī eōrum causam tēcum disceptābit.
+PRO 23:12	Adhibē mentem tuam disciplīnae, et aurēs verbīs perītīs.
+PRO 23:13	Puerum castīgātiōne prīvāre nōlī, quem sī ferulā verberābis, nōn moriētur.
+PRO 23:14	Tū ferulā verberātō, et eius animam ab Orcō dēfendēs.
+PRO 23:15	Fīlī mī, sī tibi mēns sapuerit, et mihi quoque mēns gaudēbit.
+PRO 23:16	Meīque rēnēs exsultābunt, tuīs labrīs rēctē loquentibus.
+PRO 23:17	Improbīs nē invidētō, sed semper in Iovae metū agitō.
+PRO 23:18	Etenim tandem fīnis erit, nec tua spēs incīdētur.
+PRO 23:19	Audī tū, fīlī mī, ut sapiās, tuamque mentem per viam dīrigās.
+PRO 23:20	Nē sīs ex vīnī pōtōribus, carnisque ligūrītōribus.
+PRO 23:21	Nam pōtātōrēs ligūrītōrēsque fīunt pauperēs, induitque pannōs sopor.
+PRO 23:22	Audī patrem tuum quī tē genuit, nēve mātrem quae senuerit vīlipenditō.
+PRO 23:23	Vēritātem eme, nōn vēnde; sapientiam, disciplīnam ac prūdentiam.
+PRO 23:24	Laetitiā gestit pater iūstī, quīque sapientem prōgenuit, gaudet eō.
+PRO 23:25	Gaudeat tuus pater atque māter, et exsultet tua genetrīx.
+PRO 23:26	Praebē mihi, mī fīlī, tuam mentem, oculīque tuī meīs dēlectentur īnstitūtīs.
+PRO 23:27	Nam profundus gurges est meretrīx, angustaque scrobs mulier aliēna.
+PRO 23:28	Ea sānē latrōnum mōre īnsidiātur, et hominum perfidōs cōnficit.
+PRO 23:29	Cui heu? Cui hei? Cui iūrgia? Cui sollicitūdō? Cui vulnera impūne? Cui oculōrum rubor?
+PRO 23:30	Vīnī sectātōribus, compōtātiōnēs rīmātum euntibus.
+PRO 23:31	Nōlīte vīnō inēbriārī, sed cum bonīs virīs et sē probē gerentibus cōnsuētūdinem habēte ac versāminī.
+PRO 23:32	Vīnum nē aspice, quia rubeat, quia in pōculō colōrem suum ostentet, et speciē suā blandiātur.
+PRO 23:33	Eius exitus mordet ut coluber, et vīperae modō pungit.
+PRO 23:34	Et oculī tuī absurdē vidēbunt, et animus ineptē loquētur.
+PRO 23:35	Erisque quasi quī in mediō marī, aut quasi quī in malī nāvis vertice cubet.
+PRO 23:36	Verberātus nōn doleō, ictus nōn sentiō, experrēctus idem iterum requīram.
+PRO 24:1	Malōs hominēs nē aemulāre, nēve eōrum comes esse concupīsce.
+PRO 24:2	Nam et corde perniciōsa comminīscuntur, et labrīs loquuntur facinorōsa.
+PRO 24:3	Sapientiā domus cōnstruitur, et prūdentiā compōnitur.
+PRO 24:4	Et scientiā referciuntur penetrālia omnī genere pretiōsārum et amoenārum opum.
+PRO 24:5	Vir sapiēns potentiā, perītus homō vīribus pollet.
+PRO 24:6	Nam industriā bellum gerēs, et in cōnsultōrum multitūdine sita victōria est.
+PRO 24:7	Adeō ardua est stultō sapientia, ut in senātū nōn hīscat.
+PRO 24:8	Quī maleficia excōgitat, scelerātus vocandus est.
+PRO 24:9	Stultī cōnātus peccātum est, et hominī abōminandus est scurra.
+PRO 24:10	Sī dēfetīsceris in rēbus angustīs, angustae virtūtis es.
+PRO 24:11	Līberā eōs quī ad mortem dūcuntur, quī ad necem aguntur.
+PRO 24:12	Quod sī praetermittēs, quippe quī negēs istud scīre tē, certē ipse mentium conditor perspiciet, ipse animī tuī fōrmātor cognōscet, et hominēs prō ipsōrum operibus remūnerābitur.
+PRO 24:13	Comede, mī fīlī, mel quod bonum est, et favum tuō palātō dulcem.
+PRO 24:14	Sīc sapientiae cognitiōnem animō tuō sī fueris adeptus, erit praemium, nec tua spēs incīdētur.
+PRO 24:15	Nē īnsidiāre impiē mānsiōnī iūstī, nē vāstā eius cubīle.
+PRO 24:16	Nam licet septiēs in diē cadat iūstus, resurgit, cum impiī corruant in malum.
+PRO 24:17	Inimīcī tuī cāsū nē gaudētō, nē eius lāpsū animō exsultātō,
+PRO 24:18	nē id vidēns Iova improbet, et ab illō īram suam āvertat.
+PRO 24:19	Nōlī ob malōs indignārī, aut impiīs invidēre.
+PRO 24:20	Nam nōn habēbit malus posteritātem; impiōrum lūx exstinguētur.
+PRO 24:21	Timē Iovam, mī fīlī, et rēgem; cum incōnstantibus nē habētō commercium.
+PRO 24:22	Nam īnspērātum venit ab eīs exitium, incognita omnibus utrīusque saevitia.
+PRO 24:23	Praecepta servāns fīlius erit extrā perniciem, quae ubi accēperit, nūllum rēgī mendācium dīcitō, nihilque falsum linguā suā prōmitō.
+PRO 24:24	Gladius est lingua rēgis, nōn carnea; eī quisquis trāditur, conteritur.
+PRO 24:25	Nam sī ea incanduit, cum nervīs hominēs cōnsūmit, hominumque ossa exēst, et quasi flamma combūrit, ita ut aquilārum pullīs nōn sint ēsuī.
+PRO 24:26	Mea dicta, fīlī, reverētor, iīsque admissīs mōrēs corrige.
+PRO 24:27	Habēre persōnārum ratiōnem in iūdiciō nefās.
+PRO 24:28	Quī nocentem dīcit īnsontem esse, hunc populī dētestantur, hunc exsecrantur hominēs.
+PRO 24:29	Quī vērō arguunt, iūcundī sunt, et faustīs afficiuntur ōminibus.
+PRO 24:30	Labra deōsculābitur quī sāna verba respondet.
+PRO 24:31	Compōne forīs rem tuam, et tibi rūrī prōspice, deinde tuam domum cōnstruēs.
+PRO 24:32	Nē sīs testis iniūrius in alterum, aut tuīs labiīs fallās.
+PRO 24:33	Nē cōgitā pār parī referre, et hominī digna eius factō reddere.
+PRO 24:34	Cum hominis ignāvī fundum, cum dēmentis vīneam praeterīrem,
+PRO 24:35	animadvertī ēnātās ubīque urtīcās, eiusque solum ruscīs obductum, dīruta eius lapidea māceria.
+PRO 24:36	Id quod ego contemplātus, in animum dēmīsī; eō vīsō documentum cēpī.
+PRO 24:37	Paulisper dormiendō, paulisper dormītandō, paulisper manūs ad quiētem complicandō, veniet tibi ambulāns paupertās, et egestās mōre hominis scūtātī.
+PRO 25:1	Haec quoque sunt Solomōnis sententiae, quās Ezechiae Iūdaeae rēgis hominēs composuērunt.
+PRO 25:2	Deō rem cēlāre glōriōsum est; rēgibus rem scrūtārī glōriōsum est.
+PRO 25:3	Quam sublīme caelum, quam profunda terra, tam est rēgum mēns inexplicābilis.
+PRO 25:4	Tolle ex argentō scōriam, et exībit fictōrī vās.
+PRO 25:5	Tolle ex cōnspectū rēgis impiōs, et aptābitur eius solium iūstitiā.
+PRO 25:6	Nē tē apud rēgem ostentā, nēve in optimātum locō steterīs.
+PRO 25:7	Nam satius est ut tibi dīcātur: “Hūc ascende,” quam ut tē apud prīncipem dēicī cernās ipse tuīs oculīs.
+PRO 25:8	Nē cito ad lītigandum prōcēde, nē tandem nesciās quō tē vertās, turpātus ab alterō.
+PRO 25:9	Ita dē causā tuā disceptātō cum alterō, ut arcānum aliī nōn patefaciās,
+PRO 25:10	nē tē dēdecoret quī audīverit, atque ita irrevocābilī inūrāris īnfāmiā.
+PRO 25:11	Grātia et amīcitia dēfendunt, quās tibi comparā, nē fīās īnfāmis.
+PRO 25:12	Aurea māla in caelātūrīs argenteīs est ōrātiō rotundē prōnūntiāta.
+PRO 25:13	Inauris aurea aut monīle aureum est reprehendēns sapiēns aurem audientem.
+PRO 25:14	Quāle nivis frīgus hōrā messis, tālis est fīdus nūntius eī ā quō missus est; adeō dominī suī animum reficit.
+PRO 25:15	Nūbēs et ventus est sine pluviā homō, quī sē iactat dē falsā dōnātiōne.
+PRO 25:16	Lentitūdine dēmulcētur prīnceps, linguaque mollis frangit ossa.
+PRO 25:17	Mel nactus comede tibi quod sit satis, nē eō satiātus revomās.
+PRO 25:18	Rārius īnfer pedem in tuī familiāris aedēs, nē tē satiātus invīsum habeat.
+PRO 25:19	Malleus, gladius, acūta sagitta est homō, quī in alterum dīcit falsum testimōnium.
+PRO 25:20	Dēns vitiātus et pēs luxātus est collocāta in perfidiōsō fīdūcia in rēbus adversīs.
+PRO 25:21	Quod est dētrahere vestem, dum frīgus est, et acētō nitrum perfundere, id est carmina canere maestō cordī.
+PRO 25:22	Sī ēsurit inimīcus tuus, praebē eī cibum; sī sitit, praebē pōtiōnem.
+PRO 25:23	Nam carbōnibus incendēs eius caput, et Iova tē remūnerābitur.
+PRO 25:24	Ut tinea pannum et terēdō lignum, sīc hominis trīstitia mentem laedit.
+PRO 25:25	Ut Aquilō pluviam, sīc sevērus vultus clandestīnam prōflīgat linguam.
+PRO 25:26	Praestat in angulō tēctī habitāre, quam contentiōsam habentem uxōrem in domō commūnī.
+PRO 25:27	Quod est aqua gelida hominī lassō, id est laetus nūntius ex longinquā terrā.
+PRO 25:28	Turbātus fōns et corrupta vēna est vir bonus quī dēlīquit cōram improbō.
+PRO 25:29	Neque multum comēsse mellis expedit, neque suam affectāre glōriam est glōriōsum.
+PRO 25:30	Urbs discīncta sine mūrō est homō animī suī incontinēns.
+PRO 26:1	Ut aestātem nix et messem pluvia, sīc īnsipientem glōria dēdecet.
+PRO 26:2	Ut mōbilitāte passer, ut hirundō volātū valet, sīc iniūstae dīrae nōn ēveniunt.
+PRO 26:3	Equō flagellum, asinō cāmus, stultōrum tergō virga.
+PRO 26:4	Nē respondē stultō secundum eius fatuitātem, nē tū quoque sīs eius similis.
+PRO 26:5	Respondē stultō secundum eius fatuitātem, nē sibi sapiēns esse videātur.
+PRO 26:6	Truncat pedēs imbūtus inhūmānitāte, quī mittit mandāta per stultum.
+PRO 26:7	Ut claudum crūra tollere est absurdum, sīc in stultōrum ōre sententia.
+PRO 26:8	Quāle fundae lapidem alligāre, tāle est tribuere stultō honōrem.
+PRO 26:9	Quālis spīna venit in manum tēmulentī, tālis est in ōre stultōrum sententia.
+PRO 26:10	Magister obit omnia; quī vērō stultum condūcit, īnfīdum condūcit.
+PRO 26:11	Ut canis ad vomitum suum redit, sīc stultus vēsāniam suam iterat.
+PRO 26:12	Sī videās hominem quī sibi sapiēns esse videātur, maior est dē stultō spēs quam dē illō.
+PRO 26:13	Dīcit piger: “Pardus in viā, leō in vīcīs est.”
+PRO 26:14	Ut foris in cardine, sīc piger in lectō suō vertitur.
+PRO 26:15	Abdit piger manum suam in sinū, eam aegrē ad ōs suum referēns.
+PRO 26:16	Septiēs sapientior sibi vidētur piger, quam quī scītē respondent.
+PRO 26:17	Prehendit auribus praetereuntem canem, quī sē in certāmen interpōnit aliēnum.
+PRO 26:18	Quālis est quī īnsāniam simulāns iaculātur ignēs, sagittās, necem, tālis est quī alterum fraudat et sē equidem lūdere dīcit.
+PRO 26:19	Ubi dēsunt ligna, exstinguitur ignis; itidem ubi calumniātor abest, cessant concertātiōnēs.
+PRO 26:20	Prūnam carbō, ignem ligna, iūrgiōsus homō certāmen accendit.
+PRO 26:21	Calumniātōris verba sunt quasi sē ipsum ferientis, et in vīscera penitus dēscendunt.
+PRO 26:22	Argentī scōria inducta fictilī, sunt īnfesta labra et mala mēns.
+PRO 26:23	Ex labrīs suīs agnōscitur inimīcus, et in pectore fraudēs repōnit.
+PRO 26:24	Quamvīs suppliciter verba faciat, nē crēde eī; nam septem habet in mente scelera.
+PRO 26:25	Cuius odium in sōlitūdine tegitur, eius malitia dētegētur in vulgus.
+PRO 26:26	Quī foveam cavat, in eam cadet, et quī saxum volvit, id in eum recidet.
+PRO 26:27	Lingua mendāx quōs premit ōdit, et ōs blandum efficit vexātiōnem.
+PRO 27:1	Nē glōriēris in diem crāstinum; nescīs enim quid paritūra sit diēs.
+PRO 27:2	Laudet alius tē, nōn tuum ōs; alter, nōn tua labia.
+PRO 27:3	Gravis lapis, harēna ponderōsa, sed utrōque gravior stultī vēsānia.
+PRO 27:4	Crūdēlis bīlis, impetuōsa īra, sed invidia est intolerābilis.
+PRO 27:5	Melior est manifesta reprehēnsiō, quam occultus amor.
+PRO 27:6	Amīcī plāgae fidēlēs, inimīcī ōscula proterva sunt.
+PRO 27:7	Satur favum fastīdit; ēsurientī quantumvīs amārum dulce est.
+PRO 27:8	Quālis avicula quae ex nīdō, tālis est homō quī ex locō suō migrat.
+PRO 27:9	Ut unguentum et suffītus animum exhilarant, sīc dulcis est cuiusque amīcus ex animō cōnsulēns.
+PRO 27:10	Tuum aut tuī patris amīcum nē dēsere, et tuī frātris domum nē adītō tuō perīculōsō tempore.
+PRO 27:11	Potior est propinquus vīcīnus, quam remōtus frāter.
+PRO 27:12	Sapiās, mī fīlī, et mihi mentem exhilarā, ut habeam quod convīciātōribus meīs respondeam.
+PRO 27:13	Cautus animadversum malum ēvādit; incautī pergentēs laeduntur.
+PRO 27:14	Cape vestem eius quī prō aliō spoponderit, eumque alterīus causā pignerāre.
+PRO 27:15	Quī alterī clārā vōce bene precātur, ubi prīmō māne surrēxit, id eī imprecātiōnis locō dūcendum est.
+PRO 27:16	Stīllicidium pluviō tempore perfluēns, et uxor rixōsa similia sunt.
+PRO 27:17	Eam quī recondit, ventum recondit, aut clāmātūrum in dextrā suā unguentum.
+PRO 27:18	Ut ferrum ferrō, sīc hominēs aliī aliīs coniunguntur.
+PRO 27:19	Quī fīcum custōdit, vēscitur eius frūctū; et quī dominum suum servat honōrātur.
+PRO 27:20	Ut aqua vultum vultuī, sīc mēns hominem hominī.
+PRO 27:21	Ut Orcus et interitus, sīc hominis oculī sunt īnsatiābilēs.
+PRO 27:22	Argentum cōte, aurum fornāce, homō suī laudātōris ōre.
+PRO 27:23	Improbī mēns sceleribus, proba mēns scientiae studet.
+PRO 27:24	Stultum etiamsī in pilā pistillō pīnsās inter grāneam, nōn recēdet ab eō eius stupiditās.
+PRO 27:25	Agnōsce bālantum tuārum faciem; applicā ad gregēs animum.
+PRO 27:26	Nōn enim semper opēs, nōn dūrat corōna perpetuīs saeculīs.
+PRO 27:27	Exsistunt grāmina, appārent stirpēs, montānaeque colliguntur herbae.
+PRO 27:28	Agnī vestītum tibi praebēbunt, rūsticumque pretium erunt caprī.
+PRO 27:29	Sufficiet tuae familiaeque tuae alimōniae caprīnum lac, et ancillārum tuārum vīctuī.
+PRO 28:1	Fugiunt impiī persequente nūllō, cum iūstī leōnis mōre tūtī sint.
+PRO 28:2	Quemadmodum propter regiōnis peccātum frequentēs sunt eius prīncipēs, ita propter intellegentēs et doctōs hominēs, dūrant.
+PRO 28:3	Vir pauper, et īdem tenuium oppressor, pluvia est quae pānificium noxia perimit.
+PRO 28:4	Lēgis dēsertōrēs laudant impiōs, at lēgis custōdēs in eōsdem indignantur.
+PRO 28:5	Hominēs malī aequitātem nōn perpendunt, at Iovae studiōsī omnia perpendunt.
+PRO 28:6	Praestantior est pauper sincērē sē gerēns, quam perversīs mōribus dīves.
+PRO 28:7	Quī lēgem tuētur, fīlius est prūdēns; quī vērō alit helluōnēs, patrī suō pudōrī est.
+PRO 28:8	Quī suās opēs faenore auget et ūsūrā, is eās congerit beneficō in pauperēs.
+PRO 28:9	Quī aurem suam ab audiendā lēge abdūcit, huius etiam precēs sunt nefāriae.
+PRO 28:10	Quī probōs in malam viam āvocat, ipse in suam cadet foveam, cum intereā integrī potientur bonīs.
+PRO 28:11	Dīves suō iūdiciō sapiēns est, sed pauper prūdēns eum explōrat.
+PRO 28:12	Exsultāre iūstōs perhonestum est, sed ēvectīs impiīs requīruntur hominēs.
+PRO 28:13	Quī sua peccāta tegit, nōn sospitābitur, sed quī fatētur et relinquit, huic venia dabitur.
+PRO 28:14	Beātus homō quī semper pavet, sed quī mentem suam obstinat, cadet in malum.
+PRO 28:15	Fremēns leō aut famēlicus ursus, est dominātor impius in tenuem plēbem.
+PRO 28:16	Expers prūdentiae rēctor multus est iniūriīs, inimīcus avāritiae diū dēget aetātem.
+PRO 28:17	Homō vītae et sanguinis oppressor vel ad barathrum fugiēns nōn retinēbitur.
+PRO 28:18	Quī sē praebet integrum, servābitur, sed quī perversīs est mōribus, semel cadet.
+PRO 28:19	Quī suam colit humum, vīctū satiābitur, sed quī ignāvōs imitātur, egestāte satiābitur.
+PRO 28:20	Fidēlis homō multae est opulentiae; quī vērō dītēscere properat, nōn feret impūne.
+PRO 28:21	Ratiōnem habēre persōnārum nefās, et ob frustum pānis peccat homō.
+PRO 28:22	Festīnat ad opēs homō sordidus, et ignōrat sibi ventūram indigentiam.
+PRO 28:23	Quī hominem reprehendit, maiōrem tandem grātiam inībit, quam quī linguā blandītur.
+PRO 28:24	Quī patrem mātremve dīripit et peccātum esse negat, is hominis perditī socius est.
+PRO 28:25	Quī animō īnsolēns est, dissidium excitat; quī vērō Iovae cōnfīdit, sagīnābitur.
+PRO 28:26	Quī animī fīdēns est, vēsānus est; quī sapienter sē gerit, ēvādet.
+PRO 28:27	Quī pauperī largītur, nōn egēbit; quī oculōs suōs subtrahit, erit plānē īnfortūnātus.
+PRO 28:28	Cum ēvehuntur impiī, latent hominēs; cum iīdem perduntur, multī sunt iūstī.
+PRO 29:1	Pertināx et dūrae cervīcis homō dē imprōvīsō frangētur īnsānābiliter.
+PRO 29:2	Pollentibus iūstīs gaudet populus; impiō imperante congemīscit.
+PRO 29:3	Homō sapientiae amātor patrem suum exhilarābit; quī vērō meretrīcēs alit, perdet opēs.
+PRO 29:4	Rēx aequitāte regiōnem stabilit, sed homō tribūtīs indulgēns eam ēvertit.
+PRO 29:5	Homō quī alterī assentātur, eius gressibus obtendit rēte.
+PRO 29:6	Peccātum virō malō damnōsum est; iūstus triumphat laetus.
+PRO 29:7	Cūrat iūstus tenuium causam; impius nihil habet pēnsī.
+PRO 29:8	Nūgātōrēs hominēs cīvitātem labefactant; sapientēs īram reprimunt.
+PRO 29:9	Vir sapiēns cum homine stultō lītigāns, stomachandō, rīdendō, nihil requiētis habet.
+PRO 29:10	Integrum virum ōdērunt sanguināriī; probī vērō eius vītae student.
+PRO 29:11	Tōtum animum suum prōmit stultus; sapiēns in posterum reprimit.
+PRO 29:12	Dominātōris falsa verba attendentis, ministrī omnēs sunt impiī.
+PRO 29:13	Pauper et crēditor contrāriī sunt, quōrum ambōrum oculōs Iova perlūstrat.
+PRO 29:14	Rēgis solium, quī tenuibus ex aequō iūs reddit, fīxum erit in perpetuum.
+PRO 29:15	Virga et castīgātiō sapientiam conciliat; laxātus puer pudōre mātrem suam afficit.
+PRO 29:16	Quō plūrēs sunt impiī, eō plūra sunt scelera, sed iūstī vidēbunt eōrum ruīnam.
+PRO 29:17	Corrige fīlium tuum, et tē recreābit, tibique conciliābit animī voluptātēs.
+PRO 29:18	Ubi absunt ōrācula, prōflīgātur populus; et quī lēgem servat, fēlīx est.
+PRO 29:19	Verbīs nōn ēmendātur servus, quī, tametsī percipiat, nōn obsequitur.
+PRO 29:20	Vidēs hominem ōrātiōne praecipitem; maior est dē stultō spēs quam dē istō.
+PRO 29:21	Dēlicātē nūtrītus ā pueritiā servus, ad extrēmum erit fīlius familiās.
+PRO 29:22	Īrācundus homō dissidium excitat, et bīliōsus multum peccat.
+PRO 29:23	Hominem sua dēprimit superbia, et animī modestia glōriam cōnsequitur.
+PRO 29:24	Quī cum fūre participat, sē ipsum ōdit; periūrium audit nec indicat.
+PRO 29:25	Hominēs formīdāre dētrīmentōsum est; quī vērō Iovae cōnfīdit, prōtegētur.
+PRO 29:26	Dominantis cōnspectum requīrunt multī, sed ā Iovā est hominum iūdicium.
+PRO 29:27	Et iūstīs hominēs nēquam, et impiīs bene mōrātī sunt invīsī.
+PRO 30:1	Dicta Aguris Iacae fīliī, ōrāculum.
+PRO 30:2	Ait vir Ithiēlī, Ithiēlī et Uchalī: “Equidem sum hominum stupidissimus, et hūmānae prūdentiae expers,
+PRO 30:3	neque sapientiam ēdoctus, aut scientiae sānctōrum perītus.
+PRO 30:4	Quis in caelum ascendit et dēscendit? Quis ventum pugnīs suīs comprehendit? Quis aquās veste cōnstrīnxit? Quis cōnstituit omnēs fīnēs terrae? Quod est eius nōmen, aut quod eius fīliī nōmen est, sī nōstī?
+PRO 30:5	“Omnis Deī sermō explōrātus est, clipeus eō frētīs.
+PRO 30:6	Nōlī eius verbīs addere, nē tē redarguat et falsitātis convincat.
+PRO 30:7	“Duo ā tē postulō, quae mihi dēnegāre nōlī, antequam morior.
+PRO 30:8	Vānitātem falsamque ōrātiōnem ā mē removē, neque pauperiem mihi neque dīvitiās dederīs; pāsce mē meō statō vīctū,
+PRO 30:9	nē aut satiātus ingrātus sim nec Iovam agnōscam, aut egēns fūrer Deīque meī nōmen peierem.
+PRO 30:10	“Nōlī servum apud dominum suum crīminārī, nē illō tē dētestante in crīmen incurrās.
+PRO 30:11	“Sunt quī patrēs exsecrantur suōs, neque mātribus benedīcunt.
+PRO 30:12	Sunt quī sibi videntur pūrī, cum nōn sint ā suō stercore ablūtī.
+PRO 30:13	Sunt quī admodum arrogantēs et ēlātō sunt superciliō.
+PRO 30:14	Sunt quōrum dentēs gladiī, quōrum genuīnī sunt ēnsēs, ad inopēs et pauperēs comedendōs, et ex terrīs et hominum genere tollendōs.
+PRO 30:15	“Sanguisūga duās habet fīliās, cedo, cedo.
+PRO 30:16	“Tria quattuorve sunt īnsatiābilia, quae numquam dīcunt esse satis: Orcus, contracta vulva, terra aquīs īnsatiābilis et ignis quī numquam dīcit esse satis.
+PRO 30:17	“Oculum quī patrem irrīdet mātrisque disciplīnam spernit, effodient fluviālēs corvī, et aquilīnī pullī comedent.
+PRO 30:18	“Tria quattuorve sunt suprā captum meum, et ignōta mihi: aquilae vestīgium in āere, serpentis vestīgium in saxō, nāvis vestīgium in marī et virī vestīgium in puellā.
+PRO 30:19	“Tālis adulterae fēminae mōs est: comēdit, et abstersō ōre suō negat sē admīsisse flāgitium.
+PRO 30:20	“Ob tria quattuorve horret terra, nec ea sustinēre potest:
+PRO 30:21	rēgnantem servum, fatuum cibō saturum, invīsam nūptam et ancillam erae suae hērēdem.
+PRO 30:22	“Quattuor sunt in terrīs minima, quae tamen sapientiā praedita sunt:
+PRO 30:23	formīcae, populus imbellis, quae tamen aestāte vīctum sibi comparant;
+PRO 30:24	cunīculī, populus imbēcillis, quī tamen in rūpibus domum suam collocant;
+PRO 30:25	lōcustae, quae, rēge carentēs, omnēs tamen gregātim proficīscuntur;
+PRO 30:26	arānea, quae manibus carpit, et in rēgiīs dēgit palātiīs.
+PRO 30:27	“Tria quattuorve sunt quae magnificō incēdunt gressū:
+PRO 30:28	leō bēstiārum fortissimus, quī nūllīus occursum vītat;
+PRO 30:29	gallus nōn ēlumbis, hircus et invictus rēx.
+PRO 30:30	“Sī quid per arrogantiam stultius aut flāgitiōsius fēcistī, ōs manū compesce.
+PRO 30:31	Quī lac premit, exprimit būtȳrum; quī nāsum, sanguinem; quī īrās, lītem.”
+PRO 31:1	Dicta Lamuelis rēgis, quō ōrāculō eum sua māter ērudīvit:
+PRO 31:2	“Quid, mī gnāte? Quid, uterī meī gnāte? Quid, exoptāte mihi gnāte?
+PRO 31:3	Nōlī tuās impendere facultātēs in mulierēs, aut tuum vītae īnstitūtum in rēgum perniciem.
+PRO 31:4	“Nōn est rēgis, Lamuel, nōn est rēgis vīnum, nōn est prīncipis tēmētum pōtāre,
+PRO 31:5	nē pōtus oblīvīscātur īnstitūtī, et alicuius inopis hominis causam ēvertat.
+PRO 31:6	Dētur pereuntī tēmētum, et vīnum maerentī animō, ut pōtus egestātem suam oblīvīscātur, suumque labōrem iam nōn recordētur.
+PRO 31:7	“Aperī ōs tuum mūtō in causā omnium quī pertunduntur.
+PRO 31:8	Aperī ōs tuum, iūstē iūdicā, et inopibus ac pauperibus patrōcināre.”
+PRO 31:9	Strēnuam mulierem quis inveniat, cuius pretium gemmās longē superat?
+PRO 31:10	Eī cōnfīdit ex animō marītus, nec cibāriōrum est indigus. Ipsa dē eō bene nōn male merētur per omnem vītam suam.
+PRO 31:11	Lānam quaerit et līna, et manibus libenter operātur.
+PRO 31:12	Similis est mercātōriae nāvis, vīctum suum procul advehēns.
+PRO 31:13	Surgitque dē nocte, et familiae suae cibum ancillīsque pēnsum distribuit.
+PRO 31:14	Cōgitat dē fundō eumque comparat, et suārum manuum quaestū pangit vīneam.
+PRO 31:15	Sua latera fortiter succingit, suaque bracchia cōnfirmat.
+PRO 31:16	Sentit quam bonum sit suum negōtium, inexstīnctā noctū eius lucernā.
+PRO 31:17	Admovet colō manūs, fūsumque manibus tenet.
+PRO 31:18	Manūs inopī pauperīque praebet ac porrigit.
+PRO 31:19	Nōn metuit suae familiae ā nive, quippe cum sit omnis eius familia vestīta coccō.
+PRO 31:20	Strāgulam vestem sibi facit; līneum purpureumque vestītum habet.
+PRO 31:21	Cōnspicuus est in cūriīs marītus eius, dum sedet in cīvium senātū.
+PRO 31:22	Lintea facit ac vēndit, et cingula mercātōribus suppeditat.
+PRO 31:23	Praeclārē et honestē vestīta futūrum tempus ēlūdit.
+PRO 31:24	Ōs suum sapienter aperit, pietātis disciplīnam habēns in linguā.
+PRO 31:25	Familiae suae statum cōnsīderat, nec pigritiae cibō vēscitur.
+PRO 31:26	Assurgunt līberī quī eam beātam ferant; eius quoque marītus eam laudat:
+PRO 31:27	“Multae fēminae rem fēcērunt, sed tū eās omnēs trānscendis.”
+PRO 31:28	Fallāx grātia, vāna pulchritūdō; mulier Iovae metuēns laudābilis est.
+PRO 31:29	Huic dētur manuum suārum frūctus, eamque in cūriīs sua laudent opera.

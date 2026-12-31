@@ -1,0 +1,256 @@
+/* castellio.css: the HTML pages of the Biblia Castellionis (work/scripts/export/htmlpages.py), after the PDFs'
+   page (work/typesetting/tex/castellio.sty) in one column. */
+
+/* Cardo (David Perry; github.com/google/fonts, ofl/cardo), close to the PDFs' Castellio Caption, with the text's Greek
+   and Hebrew; subsets of it (htmlpages.py --fonts). It has no bold italic: the browser slants the bold. */
+@font-face { font-family: "Cardo"; font-style: normal; font-weight: 400; font-display: swap;
+  src: url("fonts/Cardo-Regular.woff2") format("woff2"); }
+@font-face { font-family: "Cardo"; font-style: italic; font-weight: 400; font-display: swap;
+  src: url("fonts/Cardo-Italic.woff2") format("woff2"); }
+@font-face { font-family: "Cardo"; font-style: normal; font-weight: 700; font-display: swap;
+  src: url("fonts/Cardo-Bold.woff2") format("woff2"); }
+
+/* Light: the PDFs' colours (black on white, the words of Jesus and the chapter numbers in RGB 150,20,20). Dark: as
+   the system is set, unless the reader has chosen (the bar's Dark button: html[data-theme]). */
+:root {
+  color-scheme: light;
+  --fg: #000; --bg: #fff; --red: #961414; --muted: #555; --rule: #d4d4d4;
+  --note-bg: #f4f4f4; --note-edge: #961414; --link: #000; --mark: #f5e1e1; --ctl: #f0f0f0;
+  --measure: 33em; --side: 10.5rem; --gap: 1.6rem;
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --fg: #e9e4d9; --bg: #1b1a17; --red: #e48a78; --muted: #a59d8f; --rule: #3c3830;
+  --note-bg: #26241f; --note-edge: #a0675b; --link: #e9e4d9; --mark: #4a3f25; --ctl: #2c2a25;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --fg: #e9e4d9; --bg: #1b1a17; --red: #e48a78; --muted: #a59d8f; --rule: #3c3830;
+    --note-bg: #26241f; --note-edge: #a0675b; --link: #e9e4d9; --mark: #4a3f25; --ctl: #2c2a25;
+  }
+}
+
+html { font-size: 100%; -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--fg);
+  font-family: "Cardo", "EB Garamond", Georgia, serif;
+  font-size: 1.2rem; line-height: 1.5; font-kerning: normal;
+  font-variant-ligatures: common-ligatures; font-variant-numeric: oldstyle-nums;
+}
+a { color: var(--link); text-decoration-thickness: 0.06em; text-underline-offset: 0.15em; }
+a:not(:hover) { text-decoration-color: color-mix(in srgb, currentColor 35%, transparent); }
+a:hover { color: var(--red); }
+.heb { font-family: "Cardo", "Ezra SIL", "SBL Hebrew", serif; font-size: 1.05em; unicode-bidi: isolate; }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ---- The bar at the top -------------------------------------------------------------------------------------- */
+.bar {
+  font-size: 0.82rem; line-height: 1.4; border-bottom: 1px solid var(--rule);
+  padding: 0.45rem 1rem; display: flex; flex-wrap: wrap; gap: 0.45rem 1.2rem; align-items: center;
+  justify-content: space-between; font-variant-numeric: lining-nums;
+}
+.bar a { text-decoration: none; }
+.bar .top { display: flex; flex-wrap: wrap; gap: 0.3rem 0.9rem; align-items: baseline; }
+.bar .home { font-variant: small-caps; letter-spacing: 0.04em; font-size: 1.1em; color: var(--fg); }
+.bar .prev, .bar .next { font-size: 1.3em; line-height: 1; padding: 0 0.15em; }
+.bar .tools { display: flex; flex-wrap: wrap; gap: 0.3rem 0.7rem; align-items: baseline; }
+.bar button {
+  font: inherit; color: var(--link); background: none; border: 1px solid var(--rule); border-radius: 0.25em;
+  padding: 0.05em 0.5em; cursor: pointer;
+}
+.bar button[aria-pressed="true"] { background: var(--ctl); border-color: var(--muted); }
+.no-js .bar button { display: none; }
+.bar .xrefs { display: none; }
+/* The versions of the text: one control, the version shown filled in */
+.versions { display: inline-flex; border: 1px solid var(--rule); border-radius: 0.3em; overflow: hidden; }
+.versions a { padding: 0.12em 0.65em; color: var(--link); white-space: nowrap; }
+.versions a + a { border-left: 1px solid var(--rule); }
+.versions a:hover { background: var(--ctl); color: var(--fg); }
+.versions a[aria-current] { background: var(--fg); color: var(--bg); }
+.versions .short { display: none; }
+@media (max-width: 34em) {
+  .versions .long { display: none; }
+  .versions .short { display: inline; }
+}
+.toc summary { cursor: pointer; color: var(--link); }
+.toc nav { position: absolute; z-index: 5; margin-top: 0.3rem; background: var(--bg); border: 1px solid var(--rule);
+  padding: 0.5rem 0.6rem; max-height: 70vh; overflow: auto; box-shadow: 0 0.3rem 1rem rgba(0,0,0,0.12); }
+.toc nav.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(2.2em, 1fr)); gap: 0.15rem 0.3rem;
+  width: min(26rem, 85vw); text-align: center; }
+.toc nav.list { display: flex; flex-direction: column; gap: 0.2rem; width: min(30rem, 85vw); }
+
+/* ---- The page: ragged right, long words hyphenated where the PDFs' Latin patterns allow (soft hyphens) ---------- */
+main.book { max-width: var(--measure); margin: 0 auto; padding: 1.6rem 1.15rem 4rem; position: relative; }
+footer { max-width: var(--measure); margin: 0 auto; padding: 1rem 1.15rem 2.5rem; border-top: 1px solid var(--rule);
+  font-size: 0.75rem; color: var(--muted); }
+footer p { margin: 0; }
+p { margin: 0; text-align: left; hyphens: manual; -webkit-hyphens: manual; }
+h1, h2, h3, .d, .cl, .tr { font-weight: normal; margin: 0; hyphens: none; -webkit-hyphens: none; }  /* (titles unbroken) */
+
+/* Titles and the book's argument (one column under the title in the PDF, a size smaller and set in) */
+h1.title { text-align: center; margin: 0.6em 0 0.4em; line-height: 1.2; }
+h1.title span { display: block; }
+.mt1 { font-variant: small-caps; font-size: 1.85em; letter-spacing: 0.02em; }
+.mt2 { font-style: italic; font-size: 1.35em; margin: 0.1em 0; }
+.mt3 { font-size: 1.05em; margin: 0.1em 0; }
+h2.is { font-variant: small-caps; font-size: 1.08em; text-align: center; margin: 1.6em 0 0.6em; letter-spacing: 0.02em; }
+h3.is2 { font-style: italic; text-align: center; margin: 1em 0 0.4em; }
+.ip, .im, .ipi { font-size: 0.9em; line-height: 1.45; margin: 0 2.2em; }
+.ip, .ipi { text-indent: 1em; }
+.ip + h2.vh + .cd, .ip + .cd, .im + .cd, .ip + h2.vh + p.cd { margin-top: 1.4em; }
+
+/* Headings */
+h2.s1 { font-weight: bold; text-align: center; margin: 1em 0 0.35em; }
+h3.s2 { font-style: italic; text-align: center; margin: 0.8em 0 0.3em; }
+h2.ms1 { font-variant: small-caps; font-size: 1.2em; text-align: center; margin: 1.4em 0 0.4em; }
+h2.cl { font-variant: small-caps; font-size: 1.2em; text-align: center; margin: 1.2em 0 0.35em; }
+.sp { font-style: italic; margin-top: 0.4em; }
+
+/* Chapter summaries (and the long sidebars of the 1697): small italic, set in on both sides */
+.cd { font-style: italic; font-size: 0.833em; line-height: 1.4; margin: 1.3em 1.3em 0.55em; }
+/* Psalm titles (and the sidebars that are titles) */
+.d { font-style: italic; font-weight: normal; text-align: center; margin: 0.35em 0 0.35em; }
+
+/* Prose */
+.p { text-indent: 0.9em; }
+.m, .nb { text-indent: 0; }
+.pi, .pi2 { padding-left: 1em; text-indent: 0.9em; }
+.li1, .li2 { padding-left: 2em; text-indent: -1em; }
+.li3 { padding-left: 3em; text-indent: -1em; }
+.pm { padding: 0 1em; text-indent: 0.9em; }
+.pmo { padding: 0 1em; }
+.pmc { text-align: center; }
+.pmr { text-align: right; }
+.cls { font-style: italic; text-align: right; margin-top: 0.5em; padding-left: 2em; }
+.cls.clsw { text-align: center; font-size: 0.9em; padding: 0 2.5em; margin-top: 0.8em; }
+/* Verse: each line a paragraph; turned lines hang deeper */
+.q1 { padding-left: 3em; text-indent: -2.5em; }
+.q2 { padding-left: 3em; text-indent: -1.5em; }
+.q3 { padding-left: 3.5em; text-indent: -1em; }
+.q4 { padding-left: 4em; text-indent: -0.5em; }
+.qr { text-align: right; }
+.qc { text-align: center; }
+.qa { font-style: italic; text-align: center; margin-top: 0.35em; }
+.b { height: 0.75em; }
+figure { margin: 0.9em 0; text-align: center; }
+figure img, .fig img { max-width: 100%; height: auto; max-height: 70vh; }
+figcaption, .fig .cap { font-style: italic; font-size: 0.85em; display: block; }
+.fig { display: block; text-align: center; margin: 0.6em 0; text-indent: 0; }
+
+/* Chapter numbers: red, dropped two lines beside the chapter's first paragraph (or line of verse) */
+.dropcap {
+  float: left; color: var(--red); font-size: 2.75em; line-height: 0.88; margin: 0.06em 0.12em 0 0;
+  font-variant-numeric: lining-nums; text-indent: 0; font-style: normal;
+}
+p.drop { text-indent: 0; padding-left: 0; }
+
+/* Verse numbers and footnote letters: small, raised, in the text's colour */
+.v { font-size: 0.6em; line-height: 0; position: relative; top: -0.5em; vertical-align: baseline;
+  margin-right: 0.12em; font-variant-numeric: lining-nums; font-style: normal; font-weight: normal; color: var(--fg); }
+span.v { margin: 0; }
+.v:target { background: var(--mark); border-radius: 0.2em; padding: 0 0.15em; }
+
+/* Character styles */
+.wj { color: var(--red); }
+.qs, .bk, .it, .em, .add, .tl { font-style: italic; }
+.bd, .k, .qac { font-weight: bold; }
+.bdit { font-weight: bold; font-style: italic; }
+.sc, .nd { font-variant: small-caps; }
+
+/* ---- Footnotes: hidden until their letter is clicked; then set under the line the letter stands in -------------
+   (castellio.js moves an opened note to the end of its letter's line, so nothing before it moves) */
+a.fn {
+  font-size: 0.65em; line-height: 0; position: relative; top: -0.55em; vertical-align: baseline;
+  margin: 0 0.05em 0 0.04em; color: var(--fg); text-decoration: none; font-style: normal; font-weight: normal;
+  cursor: pointer; padding: 0 0.12em; border-radius: 0.2em; text-indent: 0;
+}
+a.fn:hover, a.fn:focus-visible { background: var(--note-bg); color: var(--red); outline: none; }
+a.fn[aria-expanded="true"] { background: var(--note-bg); color: var(--red); }
+.note {
+  display: none; position: relative; margin: 0.45em 0 0.65em; padding: 0.8em 2.6em 0.85em 1.15em;
+  background: var(--note-bg); border-left: 2px solid var(--note-edge); border-radius: 0 0.25em 0.25em 0;
+  font-size: 1rem; line-height: 1.45; text-align: left; text-indent: 0; font-style: normal; font-weight: normal;
+  color: var(--fg); font-variant: normal; letter-spacing: normal; white-space: normal; hyphens: manual;
+}
+.note.open { display: flow-root; }                    /* (a box of its own: clear of the dropped chapter number) */
+.no-js .note:target { display: block; }
+.note .nl { font-size: 0.75em; position: relative; top: -0.45em; line-height: 0; margin-right: 0.15em; }
+.note .fr, .note .xo { font-weight: bold; }
+.note .fq, .note .fqa, .note .xq { font-style: italic; }
+.note .fl, .note .fk { font-weight: bold; font-style: italic; }
+.note .nx {
+  position: absolute; top: 0.35em; right: 0.4em; width: 1.6em; height: 1.6em; padding: 0; border: 0;
+  border-radius: 0.2em; background: none; color: var(--muted); font: inherit; font-size: 1.15em; line-height: 1;
+  cursor: pointer;
+}
+.note .nx:hover, .note .nx:focus-visible { background: var(--bg); color: var(--red); outline: none; }
+
+/* ---- Margin notes: side headings (Castellio's margin topics) on the left, cross-references on the right -------- */
+.sn { font-size: 0.8rem; line-height: 1.3; text-indent: 0; font-weight: normal; color: var(--fg);
+  hyphens: manual; font-variant-numeric: lining-nums; }
+.sh { font-style: italic; }
+.sx .xo { font-weight: bold; }
+/* a screen too narrow for margins: side headings in the text, before their verse; cross-references on request */
+.sh { display: block; margin: 0.5em 0 0.15em; font-size: 0.83rem; text-align: left; }
+.q1 .sh, .q2 .sh, .q3 .sh, .q4 .sh, .li1 .sh, .li2 .sh { margin-left: -1em; }
+.sx { display: none; }
+.show-xrefs .sx { display: inline; font-style: normal; }
+.show-xrefs .sx::before { content: "["; }
+.show-xrefs .sx::after { content: "] "; }
+@media (max-width: 67.99em) {
+  .js .bar .xrefs { display: inline-block; }
+}
+@media (min-width: 68em) {
+  main.book { --measure: 33em; }
+  .sh {
+    position: absolute; left: calc(-1 * (var(--side) + var(--gap)) + 1.15rem); width: var(--side);
+    margin: 0.2em 0 0; text-align: right; display: inline; /* inline: placed on its own line (a block would drop
+    to the next) */
+  }
+  .q1 .sh, .q2 .sh, .q3 .sh, .q4 .sh, .li1 .sh, .li2 .sh { margin-left: 0; }
+  .sx {
+    display: block; float: right; clear: right; width: var(--side); margin: 0.2em calc(-1 * (var(--side) + var(--gap))) 0 0;
+    text-align: left; text-indent: 0;
+  }
+  .show-xrefs .sx::before, .show-xrefs .sx::after { content: none; }
+}
+
+/* ---- Outside Scripture: paragraphs indented, headings as the PDF's --------------------------------------------- */
+body.outside .p { text-indent: 1.2em; }
+body.outside .pi { padding-left: 1.2em; text-indent: 1.2em; }
+body.outside h2.s1 { font-weight: normal; font-variant: small-caps; font-size: 1.4em; line-height: 1.25; margin: 1.2em 0 0.6em; }
+section.division + section.division { margin-top: 3em; border-top: 1px solid var(--rule); padding-top: 1.5em; }
+section.titlepage { padding: 2em 0; }
+section.titlepage h1.title { line-height: 1.35; }
+/* The Ordo librorum: names, dotted leaders, the 1697's pages */
+.tr { display: flex; align-items: baseline; gap: 0.3em; margin: 0 1.5em; line-height: 1.55; }
+.tr .tn { flex: 0 1 auto; }
+.tr .ld { flex: 1 1 auto; border-bottom: 1px dotted var(--muted); min-width: 1.5em; transform: translateY(-0.3em); }
+.tr .pg { flex: 0 0 auto; font-variant-numeric: lining-nums; }
+.tr.group { font-style: italic; margin-top: 0.4em; }
+
+/* ---- The indexes ------------------------------------------------------------------------------------------- */
+body.index main.book { font-size: 0.95em; }
+body.index h2.ixtitle { font-weight: normal; font-variant: small-caps; font-size: 1.3em; line-height: 1.3; margin: 1.4em 0 0.6em; }
+nav.letters { text-align: center; margin: 0 0 1em; line-height: 1.8; word-spacing: 0.25em; }
+h3.ixl { text-align: center; font-size: 1.4em; margin: 1em 0 0.3em; }
+.ix, .ixs { padding-left: 1em; text-indent: -1em; }
+.ixs { padding-left: 2em; }
+.ixh { font-style: italic; text-align: center; margin-top: 0.5em; }
+.ixc { font-style: italic; text-align: center; margin: 0.2em 0 0.5em; }
+.ixorn { text-align: center; margin-top: 0.6em; }
+
+/* ---- Contents pages ------------------------------------------------------------------------------------------ */
+body.contents h2.s2 { font-style: normal; font-variant: small-caps; font-size: 1.15em; margin: 1.5em 0 0.4em; }
+ul.books { list-style: none; padding: 0; margin: 0; columns: 2 13em; column-gap: 2em; }
+ul.books li { break-inside: avoid; }
+ul.stages-list { font-size: 0.95em; }
+ul.stages-list li { margin: 0.3em 0; }
+body.contents .ip { margin: 1em 0; text-indent: 0; }
+
+@media print {
+  .bar, footer { display: none; }
+  .note.open { break-inside: avoid; }
+  .note .nx { display: none; }
+}

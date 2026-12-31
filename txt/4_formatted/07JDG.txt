@@ -1,0 +1,621 @@
+JDG 1:1	Post mortem Iosuae consuluerunt Israelitae Iovam quinam suorum primi bellum Chananaeis inferrent.
+JDG 1:2	Quibus cum Iova Iudaeos respondisset, his enim se terram illam dedere,
+JDG 1:3	asciverunt Iudaei in sortem suam Simeonios fratres suos ad bellum Chananaeis inferendum, sese illorum sorti vicissim adfuturos polliciti.
+JDG 1:4	Cumque eis profecti, Iova Chananaeos et Pherezaeos in eorum manum tradente, decem hominum milia apud Bezec occiderunt.
+JDG 1:5	Nactique Adonibezecum apud Bezec, commissa cum eo pugna, Chananaeos et Pherezaeos fuderunt.
+JDG 1:6	Fugientemque Adonibezecum persecuti comprehenderunt et ei manuum pedumque pollices amputarunt,
+JDG 1:7	cum quidem ille dixit septuaginta se regulos habuisse qui manuum pedumque pollicibus mutilati micas sub sua mensa colligerent; ergo ut fecerat ipse, ita sibi divinitus fieri. Deductusque ab eis Hierosolymam ibi mortuus est.
+JDG 1:8	Iudaei autem, illato Hierosolymis bello, ea ceperunt ferroque vastarunt et urbem igni incenderunt. Deinde descenderunt ad oppugnandum Chananaeos montanos et inferioris tractus incolas.
+JDG 1:9	Aggressique Chananaeos Hebronis incolas (quae Hebron olim Cariatharba dicta est)
+JDG 1:10	Sesaim, Ahimanem et Tholmaim occiderunt.
+JDG 1:11	Inde adorti sunt incolas Dabiris, quod olim Cariathsepher appellatum est,
+JDG 1:12	ubi Calebus Axam filiam suam in matrimonium spopondit ei qui Cariathsepher superasset atque cepisset.
+JDG 1:13	Idque cepit Othoniel Cenezi fratris Calebi natu minoris filius, itaque illius filiam Axam duxit uxorem.
+JDG 1:14	Haec in itinere cum viro persuasisset ut a patre suo agrum peteret, gemebat ex asino.
+JDG 1:15	Et Calebo quaerenti quid haberet ab eo in beneficii loco petivit ut, cum sibi siticulosam terram dedisset, etiam aquationem daret. Itaque Calebus ei et superiorem et inferiorem aquationem dedit.
+JDG 1:16	Cenis autem, soceri Mosis, filii ab oppido palmarum cum Iudaeis in Iudaeae solitudinem ab Aradi meridie positam profecti sunt ibique cum illis habitarunt.
+JDG 1:17	Igitur Iudaei cum Simeoniis fratribus suis Chananaeos Sephati incolas invaserunt, eisque superatis oppidum funditus everterunt Hormamque nominarunt.
+JDG 1:18	Ceperuntque Iudaei Gazam, Ascalonem et Accaronem, earumque fines.
+JDG 1:19	Et adiuvante Iova montana occuparunt; nam vallis quidem incolas, qui ferreis utebantur curribus, exturbare nequiverunt.
+JDG 1:20	Calebo autem ex Mosis mandato Hebronem dederunt, qui illinc tres Enaquinos expulit.
+JDG 1:21	At Hierosolymitanos Iebusaeos non eiecerunt Beniamitae.
+JDG 1:22	Itaque manent Iebusaei cum Beniamitis Hierosolymae usque in hunc diem.
+JDG 1:23	Iosephi quoque posteri Bethel favente Iova adorti sunt, cuius olim nomen fuerat Luza.
+JDG 1:24	In qua exploranda custodes, hominem quendam conspicati ex oppido egredientem,
+JDG 1:25	iusserunt ut sibi oppidi ingressum ostenderet, sese eius miserturos. Ostensoque ab illo introitu, oppidum ferro vastarunt, illo cum sua cuncta cognatione dimisso.
+JDG 1:26	Qui in terram Hettaeorum profectus oppidum exstruxit Luzamque nuncupavit, quod nomen adhuc manet.
+JDG 1:27	Sed Bethsanem, Thanachum, Dorios, Ieblamenses et Mageddonenses, eorumque municipia non occupaverunt Manassenses, ausique sunt Chananaei fines illos incolere.
+JDG 1:28	Quamquam superiores facti Israelitae illos tributarios fecerunt, sed non expulerunt.
+JDG 1:29	Ephraimitae quoque Gazerenses Chananaeos non eiecerunt; manentque inter eos Chananaei Gazerae, sed tributum pendentes.
+JDG 1:30	Neque Zabulonii Cetronenses et Nahalolenses; manentque apud eos Chananaei, quamquam sub tributo.
+JDG 1:31	Neque Aseriani Acconenses, neque Sidonios, neque Ahalabenses, neque Axibenses, neque Helbanos, neque Aphecenses, neque Rohobenses;
+JDG 1:32	habitantque Aseriani inter Chananaeos incolas, quippe quos non expulerint.
+JDG 1:33	Nephthalenses non exegerunt Bethsemenses neque Bethanathenses; habitantque inter Chananaeos incolas, tametsi Bethsemenses Bethanathensesque tributarios habent.
+JDG 1:34	Danios autem Amorraei compulsos in montana non siverunt in valles descendere.
+JDG 1:35	Ausique sunt tenere montem Harem, Aialonem et Salebim; quamquam Iosepheis praevalentibus facti sunt tributarii.
+JDG 1:36	Comprehenduntur autem Amorraeorum fines, qua regio patet a clivo scorpionum supra rupem.
+JDG 2:1	Ascendit autem Iovae nuntius a Galgalis ad Bochos atque ita locutus est: “Ego vos ex Aegypto eductos in terram introduxi quam maioribus vestris iuraveram.
+JDG 2:2	Et quidem statueram initum vobiscum foedus numquam rumpere, si modo vos quoque, nullo cum incolis icto foedere, eorum aras dirueretis.
+JDG 2:3	Sed vos mihi non obtemperastis. Itaque, quoniam istud fecistis, ego vicissim decrevi eos vobis non expellere, ut et ipsi vos extimulent et eorum dii vobis detrimento sint.”
+JDG 2:4	Haec ad omnes Israelitas eloquente Iovae nuntio, illi sublata voce in ploratum eruperunt,
+JDG 2:5	atque inde locum illum Bochos nomine vocarunt et illic Iovae sacrificarunt.
+JDG 2:6	Igitur dimissi a Iosua Israelitae, cum in sui quisque patrimonii possessionem venissent,
+JDG 2:7	Iovam coluerunt toto tempore Iosuae seniorumque qui Iosuae superstites tanta illa Iovae erga Israelitas facinora viderant.
+JDG 2:8	Sed mortuo Iosua Nunis filio, Iovae servo, annos nato decem supra centum, et in suae possessionis finibus sepulto,
+JDG 2:9	Thamnatare in monte Ephraimitico, ad septentrionem montis Gaassi,
+JDG 2:10	necnon toto illo genere vita defuncto, exstitit post illos aliud hominum saeculum quod et Iovam et Iovae erga Israelitas facta ignoraret.
+JDG 2:11	Itaque offenderunt Israelitae Iovam Baalesque coluerunt, et, omisso Iova maiorum suorum Deo, a quo fuerant educti ex Aegypto,
+JDG 2:12	deos alienos, videlicet finitimarum gentium, secuti adorarunt; atque ita, offenso relictoque Iova, Baalem et Astarothum coluerunt.
+JDG 2:13	Quare iratus in Israelitas Iova tyrannis eos diripiendos tradidit et finitimis hostibus ita addixit ut eis iam resistere non possent,
+JDG 2:14	ac quocumque exirent, Iovae manum infestam haberent, ut ipse Iova praedixerat futurumque iuraverat.
+JDG 2:15	Cumque eis ita pressis Iova praesides suscitaret qui eos a tyrannorum iniuria defenderent, ne praesidibus quidem obtemperabant,
+JDG 2:16	quin sese diis alienis prostituerent eosque adorarent, statim a maiorum moribus atque ab exsequendis Iovae praeceptis degenerantes.
+JDG 2:17	Quod si quo praeside suscitato, Iova eos, praesidem adiuvans, ab hostium iniuria toto praesidis tempore vindicaverat, flexus videlicet eorum gemitu, quem tyrannorum crudelitas exprimeret,
+JDG 2:18	tamen, praeside mortuo, patres suos iterum perversitate superabant, deorum alienorum servitium cultumque sequentes, neque a pertinacibus suis studiis moribusque desciscentes.
+JDG 2:19	Quamobrem iratus Israelitis Iova decrevit, quoniam homines illi, violato foedere quod sibi cum illorum maioribus intercedebat, sibi dicto audientes non fuissent,
+JDG 2:20	se quoque neminem eis expellere gentium illarum quas moriens Iosua reliquisset,
+JDG 2:21	ut ita Israelitarum periculum faceret an more maiorum ex Dei praescripto viverent an contra.
+JDG 2:22	Hanc ob causam gentes illas exturbare distulerat neque eas Iosuae subdiderat.
+JDG 3:1	Sunt autem hae gentes quas omiserat Iova Israelitarum per eas temptandorum gratia, quicumque illa tot Chananaica proelia nescirent,
+JDG 3:2	videlicet ut disceret Israelitarum soboles ignotum sibi antea bellum gerere:
+JDG 3:3	quinque Palaestinorum praefecturae omnesque Chananaei et Sidonii et Hevaei, Libani montis incolae, a monte Baalhermone ad Hematham usque.
+JDG 3:4	Hi ad explorandos Israelitas relicti fuerunt, ut sciretur an Iovae praeceptis, quae eorum maioribus per Mosem tradiderat, obtemperarent.
+JDG 3:5	At Israelitae inter Chananaeos, Hettaeos, Amorraeos, Pherezaeos, Hevaeos et Iebusaeos agentes
+JDG 3:6	illorum filias sibi uxores ducere, suas illorum filiis vicissim nuptum dare illorumque deos colere,
+JDG 3:7	et, Iova Deo suo suis flagitiis offenso et oblivioni tradito, Baalibus et Astarotho servire.
+JDG 3:8	Quibus rebus indignatus in Israelitas Iova eos Chusanrasathaimo Mesopotamiae regi addixit.
+JDG 3:9	Huic cum octo annos servivissent, Iovam invocarunt, qui eis defensore suscitato subvenit, Othoniele Cenezi fratris Calebi minoris filio.
+JDG 3:10	Is Iovae Spiritu praeditus Israelitis praefuit et ad bellum egressus Chusanrasathaimum Mesopotamiae regem, sibi a Iova in potestatem datum, superavit, atque ita otium fuit annos quadraginta.
+JDG 3:11	Sed mortuo Othoniele Cenezi filio, Israelitae denuo Iovam offenderunt.
+JDG 3:12	Qui eorum sceleribus motus Eglonem Moabitarum regem adversus eos confirmavit.
+JDG 3:13	Qui, ascitis Ammonitis et Amalechitis, Israelitas adortus vicit urbemque palmiferam occupavit.
+JDG 3:14	Huic Egloni cum annos octodecim servivissent, Iovam implorarunt,
+JDG 3:15	qui eis defensorem suscitavit Aodum Gerae filium, Ieminis nepotem, hominem scaevam.
+JDG 3:16	Hic, cum per eum munus ab Israelitis Egloni Moabitarum regi mitteretur, sicam sibi fecit ancipitem brevem, qua sub veste accinctus ad femur dextrum,
+JDG 3:17	munus Egloni, homini perquam obeso, obtulit.
+JDG 3:18	Eo oblato deducit eos qui munus attulerant. Ipse a simulacris, quae erant apud Galgala, reversus sic Egloni dicit:
+JDG 3:19	“Habeo ad te quiddam arcanum, rex.”
+JDG 3:20	Cumque ille solitudinem imperasset et omnes qui aderant ab eo exiissent, Aodus ad eum solum in aestivo cenaculo sedentem accedit seque ad eum divinum habere mandatum denuntiat.
+JDG 3:21	Cumque ille de solio surrexisset, Aodus capit sinistra manu sicam ex dextro femore et ventrem illius tanta vi transverberat
+JDG 3:22	ut, adacto post mucronem capulo et ferro adipe obstructo, cum Aodus sicam de ventre non extraxisset, stercus erumperet.
+JDG 3:23	Deinde, clauso atque obserato cenaculi ostio, per ambulacrum egreditur.
+JDG 3:24	Eo egresso accedunt regis asseclae et, animadverso cenaculi ostio obserato, arbitrabantur regem in cenaculi conclavi purgare alvum.
+JDG 3:25	Sed cum iam eos morae taederet neque ille ostium aperiret, clavem sumunt et, aperta ianua, dominum suum humi iacentem exanimum aspiciunt.
+JDG 3:26	At Aodus, cunctantibus illis, evadit; praeteritisque simulacris, ut ad Seiratham pervasit, tubam in monte Ephraimitico sonat.
+JDG 3:27	Devocatisque de monte Israelitis, ipse dux eorum, cohortatur ut se sequantur,
+JDG 3:28	hostes enim Moabitas eis a Iova in manum tradi.
+JDG 3:29	Ita eum secuti vada Iordanis occupant, qua traiectus est in Moabitas, neque quemquam transire sinunt; eoque tempore occiderunt Moabitarum circiter decem milia, praecipuos omnes et potentes, neque quisquam effugit.
+JDG 3:30	Ita subactis eo die sub Israelitarum potestatem Moabitis, fuit otium annos octoginta.
+JDG 3:31	Post hunc fuit Samgar Anathi filius, qui et ipse Israelitas defendit, caesis baculo, quo boves stimulantur, sescentis Palaestinis.
+JDG 4:1	Sed Aodo mortuo, Iova iterum Israelitarum facinoribus offensus
+JDG 4:2	eos addixit Iabini Chananaeo regi Hasore regnanti, cuius dux exercitus Sisara Harosethi Goiorum habitabat, sub quo Israelitae Iovam invocarunt.
+JDG 4:3	Is enim nongentos habens currus ferreos Israelitas viginti iam annorum tyrannide opprimebat.
+JDG 4:4	Ea tempestate Debora, mulier vates, Lapidothi coniunx, Israelitis praesidebat,
+JDG 4:5	habitans sub palma Deborae, inter Hormam et Bethel, in Ephraimitico monte, ab eaque ius petebant Israelitae.
+JDG 4:6	Haec Baraco Abinoami filio, a Cedesa Nephthalensium arcessito, cum eo sic egit: “Imperat tibi Iova Deus Israelitarum ut eas ad habendum delectum in Thabore monte deque Nephthalensibus et Zabuloniis decem hominum milia compares.
+JDG 4:7	Sese enim tibi Sisaram, Iabinis exercitus ducem, una cum suis curribus et copiis ad fluvium Cisonem pertracturum et in potestatem esse traditurum.”
+JDG 4:8	Cui Baracus: “Si tu me comitaberis,” inquit, “ibo; sin non comitaberis, non ibo.”
+JDG 4:9	Et illa: “Equidem te comitabor,” inquit, “verumtamen non tuum erit istius expeditionis decus; nam in feminae manum addicet Iova Sisaram.” Tum profecta est Debora cum Baraco Cedesam.
+JDG 4:10	Et Baracus, convocatis ad Cedesam Zabuloniis et Nephthalensibus, profectus est, decem hominum milia ipse dux agens, comitante Debora.
+JDG 4:11	Heber autem Cenaeus, a Cenaeis Hobabi soceri Mosis posteris cognatis suis divisus, tabernaculum tetenderat ad quercum in Sennimo apud Cedesam.
+JDG 4:12	Igitur ubi Sisarae nuntiatum est Baracum Abinoami filium in Thaborem montem ascendisse,
+JDG 4:13	omnes suos currus, videlicet nongentos ferreos, omnesque suas copias ab Harosetho Goiorum ad fluvium Cisonem cepit.
+JDG 4:14	Et Debora Baracum monuit ut proficisceretur; eum enim diem esse quo Iova Sisaram in eius potestatem redigeret et ei sine dubio praeiret.
+JDG 4:15	Tum Baracus de Thabore monte descendit, decem hominum milibus eum subsequentibus. Et Iova Sisaram omnesque eius currus et aciem armis ante Baracum ita conturbavit ut ipse Sisara de curru descenderet pedibusque fugeret.
+JDG 4:16	Baracus autem currus et agmen ad Harosethum Goiorum persecutus est, ferroque caesae sunt ad unum omnes Sisarae copiae.
+JDG 4:17	Ipse Sisara pedibus fugit ad tabernaculum Iaelis, uxoris Hebris Cenaei. Erat enim pax inter Iabinem Hasoris regem et Hebris Cenaei domum.
+JDG 4:18	Et Iael ei obviam egressa ita dixit: “Deflecte, domine, deflecte ad me, ne metue.” Cumque ille ad eam in tabernaculum deflexisset, illa eum lodice operuit.
+JDG 4:19	Poscentique aquam ad bibendum, quod se sitire diceret, illa, aperto lactis sinu, potum dedit eumque operuit.
+JDG 4:20	Atque ille ei praecepit ut pro tabernaculo astaret, ac, si quis veniret qui ab ea quaereret numquis illic esset, negaret.
+JDG 4:21	At Iael Hebris uxor tabernaculi clavum sumit, sumptoque manu malleo ad eum tacite accedit, eique tempus clavo transadigit et eum terrae affigit, oppressumque somno et lassitudine interficit.
+JDG 4:22	Deinde supervenit Baracus, qui Sisaram persequebatur, cui Iael in occursum egressa ita loquitur: “Ades huc; ostendam tibi quem tu quaeris hominem.”
+JDG 4:23	Atque ille ad eam ingressus animadvertit Sisaram prostratum exanimem, clavo in eius tempore defixo.
+JDG 4:24	Atque ita, depresso divinitus eo die Iabine Chananaeo rege, superiores facti Israelitae deinceps eum magis magisque urgebant, donec eum tandem everterunt.
+JDG 5:1	Atque eo die Debora et Baracus Abinoami filius in hunc modum cecinerunt:
+JDG 5:2	“Ob vindicatas Israelitarum iniurias, ob voluntarium exercitum gratias agite Iovae.
+JDG 5:3	“Audite, reges; attendite, principes: ego Iovam, ego canam, cantabo Iovam Deum Israelitarum.
+JDG 5:4	“Te, o Iova, prodeunte de Seire, te ex agro procedente Idumaeo, terra concutiebatur, caeli destillabant, nubes aquam effundebant,
+JDG 5:5	montes liquescebant in adventum Iovae, Sina ille in adventum Iovae Dei Israelitarum.
+JDG 5:6	“Tempore Samgaris Anathi filii, tempore Iaelis, desolatae erant viae, viatoribus per devia facientibus iter.
+JDG 5:7	Desolati erant apud Israelitas pagi, desolati erant, donec exstiti Debora, exstiti mater in Israelitis.
+JDG 5:8	Qui simulatque deos alienos elegerant, ita se portis continebant ut in quadraginta milibus Israelitarum neque clipeus exstaret neque iaculum.
+JDG 5:9	Mihi cordi sunt antistites Israelitarum. O voluntarii milites, agite Iovae gratias.
+JDG 5:10	“Qui nitidas equitatis asinas, qui in iudiciis praesidetis, qui iter facitis, disserite de sagittariorum inter aquaria strepitu.
+JDG 5:11	Ibi praedicentur virtutes Iovae, virtutes paganae apud Israelitas praestitae. “Iam tandem ad portas populi Iovae descendatur.
+JDG 5:12	Eia, eia, Debora, eia, eia, dic carmen; age, Barace, abige captivos tuos, Abinoami fili.
+JDG 5:13	“Iam tandem imperent reliqui nobiles homines; Iova nobis imperet per fortissimos, quorum radix est ex Ephraimitis.
+JDG 5:14	In valle posterior fuisti, o Beniamita, tuis popularibus; ex Machire descenderunt imperatores, et ex Zabulone qui litteraturae sceptrum teneant.
+JDG 5:15	Et quidem dux noster apud Issacharianos cum Debora, itemque cum Issacharianis, Baracus in vallem pedes missus est. Apud rivos, o Rubenitae magni, imperiosae mentis,
+JDG 5:16	quid sedistis inter sarcinas ad audiendum gregum balatum, apud rivos, o Rubenitae magni, mente sagaces?
+JDG 5:17	Cur Galaaditae trans Iordanem se tenuerunt? Et Danii cur in navibus morati sunt? Cur Aseriani ad litus maris sedentes apud suas se ruinas continuerunt?
+JDG 5:18	Zabulonii homines vitam suam morti obiecerunt, et Nephthalenses in editis camporum locis.
+JDG 5:19	“Ergo cum venissent reges pugnaturi, commisso a regibus Chananaeis proelio apud Thanachum, ad aquas Mageddonias,
+JDG 5:20	de caelis, nullo accepto pecuniae stipendio, pugnatum est; ipsa sidera suis ex curriculis cum Sisara dimicarunt.
+JDG 5:21	Illos Cison fluvius abripuit. Fluvium antiquum, fluvium Cisonem pervade, anime mi, fortiter.
+JDG 5:22	Ibi equorum obtusae sunt ungulae; tanta, tanta erat rectorum eorum incitatio.
+JDG 5:23	“‘Exsecramini Merozam,’ iubet Iovae nuntius, ‘exsecratione prosequimini Merozenses, qui non venerint in auxilium Iovae, in auxilium Iovae inter fortes.’
+JDG 5:24	“Tu laudabilissima mulierum es, Iael, Hebris uxor Cenaei, mulierum in tabernaculis degentium laudabilissima.
+JDG 5:25	“Aquam petenti lac dedit in phiala nobili; butyrum praebuit.
+JDG 5:26	Alteram manum clavo, dextram autem malleo admovit fabrili; tundensque caput Sisarae perculit et vulnere tempora perfodit.
+JDG 5:27	“Ille inter eius pedes labefactus est, cecidit, iacuit; inter eius pedes labefactus cecidit; ubi labefactus est, ibidem perditus cecidit.
+JDG 5:28	“Per fenestram prospiciens vociferatur mater Sisarae per transennam: ‘Cur adventum differt currus illius? Quid morantur progressus quadrigarum?’
+JDG 5:29	‘Nimirum praedam nacti dividunt,’ respondent eius sapientes mulieres primariae, aut etiam suos ipsa sermones alternans, ‘puellam puellarem in singula capita,
+JDG 5:30	praedam versicolorem Sisarae, praedam versicolorem intertextam, versicolorem intertextam, quae collo sit exuvium.’
+JDG 5:31	“Sic pereant omnes hostes tui, Iova; tui autem amantes similes sint exorientis cum sua virtute solis.”
+JDG 6:1	Ita otium fuit annis quadraginta. Deinde offensus ab Israelitis Iova eos Madianitarum potestati septennio subiunxit.
+JDG 6:2	Qui eis ita superiores fuerunt ut Israelitae Madianitarum metu speluncis sese montanis antrisque et munitis locis continerent.
+JDG 6:3	Atque ubi sementem fecerant Israelitae, invadebant eos Madianitae et Amalechitae atque orientales;
+JDG 6:4	factisque adversus eos castris, eius terrae fruges ad Gazam usque sic depopulabantur ut neque victum in Israelitarum finibus neque pecus neque boves neque asinos relinquerent.
+JDG 6:5	Etenim cum suis pecudibus et tabernaculis (quorum tantus erat, quantus est locustarum, numerus) veniebant et innumerabili hominum camelorumque multitudine terram vastando pervadebant.
+JDG 6:6	Ita vehementer attenuati a Madianitis Israelitae Iovam invocarunt.
+JDG 6:7	Quibus propter Madianitas invocantibus, ille hominem vatem misit
+JDG 6:8	qui eis demonstraret ut Iova Israelitarum Deus eos ex Aegypto eduxisset et ex domo servitutis eripuisset, ab iniuria Aegyptiorum omniumque qui in eos tyrannidem exercebant liberatos,
+JDG 6:9	illisque ipsorum causa exturbatis, eorum terram dedisset,
+JDG 6:10	seque Iovam Deum esse ipsorum confirmavisset, modo ne deos Amorraeorum revererentur, quorum in terra habitarent; sed eos sibi dicto audientes numquam fuisse.
+JDG 6:11	Deinde Iovae angelus venit seditque sub quercu Ioae Abiezeriani apud Ephram posita, et Gedeoni illius filio, triticum in torculari ad effugiendos Madianitas trituranti, apparuit et eum sic est allocutus:
+JDG 6:12	“Adest tibi Iova, miles fortissime.”
+JDG 6:13	Cui Gedeon: “Quaeso te, domine,” inquit, “si nobis adest Iova, cur haec omnia nobis accidunt? Aut ubi sunt tot eius miracula, nobis a maioribus nostris enarrata, dicentibus nos esse a Iova eductos ex Aegypto, cum nos nunc Iova deseruerit et Madianitis in potestatem tradiderit?”
+JDG 6:14	Tum Iova ad eum conversus: “Vade,” inquit, “cum tuo isto robore et Israelitas a Madianitarum iniuria defende; ego te mitto.”
+JDG 6:15	Et ille: “Quaeso, Domine,” inquit, “quonam pacto Israelitas defendam, homo non tantum tenuissimae Manassensium praefecturae, sed etiam domi paternae minimus?”
+JDG 6:16	Cui Iova: “Meo,” inquit, “praesidio Madianitas ad unum occides.”
+JDG 6:17	At ille: “Quaeso,” inquit, “si quid apud te valeo, ut mihi signo aliquo ostendas quisnam sis qui mecum loquare.
+JDG 6:18	Noli hinc discedere, donec ego ad te redeam munusque meum afferam et tibi apponam.” Et ille: “Praestolabor,” inquit, “reditum tuum.”
+JDG 6:19	Tum Gedeon ingressus haedum parat et ephi farinae non fermentatae; positaque in canistro carne et in olla iure, egreditur ad illum sub quercum eique offert.
+JDG 6:20	Et Dei angelus: “Pone,” inquit, “carnem et panes infermentatos in hoc saxo et ius effunde.”
+JDG 6:21	Quod cum ille fecisset, Iovae angelus, protenta quam manu gerebat virga, eius capite carnem tetigit et panes, et ignis de rupe exortus carnem panesque consumpsit, et angelus ab illius oculis evanuit.
+JDG 6:22	At Gedeon, animadvertens esse Iovae angelum, dixit: “Hei mihi, Domine Iova, qui Iovae angelum praesens praesentem viderim!”
+JDG 6:23	At Iova: “Salvus es,” inquit. “Depone metum, non moriere.”
+JDG 6:24	Tum Gedeon ibi aram Iovae exstruxit eamque Paciiovium denominavit, quae ad hunc diem exstat apud Ephram Abiezerianorum.
+JDG 6:25	Ea autem nocte Iova ei iussit ut, sumpto tauro de armento paterno et item altero tauro septenni, aram Baaliam patris sui dirueret et ad eam positum lucum succideret,
+JDG 6:26	aramque Iovae Deo suo in eiusdem arcis iugo rite construeret et alterum taurum succisi a se luci lignis solido sacrificio concremaret.
+JDG 6:27	Gedeon, assumptis decem hominibus de servis suis, Iovae monitis obtemperat; ac, paternae familiae oppidanorumque metu facere interdiu veritus, noctu facit.
+JDG 6:28	Mane oppidani ubi surrexerunt, animadvertunt eversam Baalis aram succisumque eius lucum et taurum alterum in exstructa ara immolatum.
+JDG 6:29	Tum inter sese sciscitantes et quis eam rem fecisset vestigantes, deprehendunt Gedeonem Ioae filium auctorem esse.
+JDG 6:30	Et a Ioa postulant ut filium suum dedat ad necem, quoniam Baalis aram everterit eiusque lucum succiderit.
+JDG 6:31	At Ioas omnibus qui aderant ita respondit: “Vosne Baalis iniuriam persequimini aut eum defenditis? Qui eum lacessivit, moriatur sane ante crastinum mane; si deus est, ulciscatur eum qui eius aram diruerit.”
+JDG 6:32	Atque ille tum Ierobaal vocatus est ex illis verbis: “Ulciscatur eum Baal, qui eius aram diruerit.”
+JDG 6:33	Cum autem Madianitae et Amalechitae orientalesque universi, collatis copiis, traiecto flumine, castra in valle Iezraelis fecissent,
+JDG 6:34	Gedeon Iovae Spiritu circumfusus tuba clangit; et, evocatis Abiezerianis, nuntios dimittit ad omnes Manassenses.
+JDG 6:35	Illisque etiam evocatis, mittit et ad Aserianos et Zabulonios et Nephthalenses, quibus obviam progressis, Deum ita alloquitur:
+JDG 6:36	“Si tibi per me Israelitas servare videtur, ut promisisti, en ego vellus in area ponam.
+JDG 6:37	Quod si in solo vellere ros erit et tota terra sicca, tum ego intellegam te per me conservaturum esse Israelitas, sicuti pollicitus es.”
+JDG 6:38	Atque ita evenit; postridieque ubi surrexit, presso vellere, roris inde plenam aquae lancem expressit.
+JDG 6:39	Deinde sic Deum alloquitur: “Noli succensere, si semel adhuc loquor. Experiar iterato in vellere. Sit igitur in solo vellere siccitas et in toto solo ros.”
+JDG 6:40	Atque ita fecit ea nocte Deus, soloque sicco vellere, terra tota madebat rore.
+JDG 7:1	Igitur mane Ierobaal, qui idem Gedeon, cum omnibus suis copiis castra ponit ad Enharod, Madianitarum castra habens a septentrione, posita in valle citra collem More.
+JDG 7:2	Tum Iova Gedeonem monuit plures eum copias habere quam ut ipse eis Madianitas dedere vellet, ne contra Iovam gloriantes Israelitae iactarent se suo marte victoriam adeptos.
+JDG 7:3	Proinde proclamaret in exercitu ut timidi qui essent et meticulosi reverterentur et ex monte Galaado discederent. Itaque reversi sunt viginti et duo milia, relictis decem milibus.
+JDG 7:4	Et Iova Gedeonem monuit ut, quoniam nimis multi tum quoque essent homines, deduceret eos ad aquas; sese ibi eos illi probaturum, ac quos eum comitari aut non comitari iussisset, eos cum eo aut ituros aut non ituros esse.
+JDG 7:5	Atque ubi ille homines ad aquas deduxit, Iova ei mandat ut, quicumque aquam lingua more canum lambissent, hos ab eis secerneret qui ad bibendum procubuissent in genua.
+JDG 7:6	Fuit autem ducta ad os manu lambentium numerus trecenti; reliqui omnes in genua ad aquam bibendam procubuerunt.
+JDG 7:7	Per illos trecentos qui lamberant promittit Iova Gedeoni sese eis esse victoriam daturum eique Madianitas dediturum; proinde revertantur omnes reliqui eo unde venerint.
+JDG 7:8	Itaque ille, reliquis omnibus Israelitis domum remissis, retento eorum commeatu et tubis, trecentos illos retinet.
+JDG 7:9	Atque ea nocte Iova ei iussit ut ad castra Madianitarum, posita infra eum in valle, descenderet; sese illa ei tradere.
+JDG 7:10	Quod si solus descendere vereretur, descenderet una cum Phara famulo suo, ut, auditis quae dicerentur, confirmatus castra invaderet.
+JDG 7:11	Igitur cum ille ad extremos armatorum comitante Phara famulo suo pervenisset
+JDG 7:12	(iacebant autem Madianitae Amalechitaeque et orientales omnes in valle, locustis crebriores, tam innumerabili camelorum numero quam est harenarum litorearum),
+JDG 7:13	offendit quendam alteri somnium narrantem huiusmodi verbis: “Visus sum mihi in somnis videre strepentem panem hordeaceum, qui sese per castra Madianitarum provolvens pervasit ad tabernaculum, quod impulsum et labefactatum a culmine deiecit.”
+JDG 7:14	Tum alter: “Nihil aliud istud est,” inquit respondens, “nisi Gedeonis Israelitae, Ioae filii, gladius, cui Deus victoriam tradit in Madianitas atque castra.”
+JDG 7:15	Hac somnii relatione atque interpretatione audita, Gedeon, veneratus Deum et in Israelitica castra reversus, hortatur ut surgant; nam Iovam eis victoriam de Madianitarum exercitu concedere.
+JDG 7:16	Tum trecentos illos partitus in classes tres, omnibus singulas in manum tubas dat amphorasque vacuas et in amphoris faces, eisque sic praecipit:
+JDG 7:17	“Observate me atque ita facite; cumque ad extrema castra venero, imitamini quod faciam ego;
+JDG 7:18	meque et omnibus meis comitibus tubis sonantibus, clangitote vos quoque tubis undique circum castra et dicitote: ‘Iovae et Gedeonis!’”
+JDG 7:19	Deinde ubi ille et eius centum comites ad extremum castrorum, ineunte media vigilia, pervenerunt, excitatis custodibus clangunt tubis et quas manibus ferebant amphoras collidunt.
+JDG 7:20	Tum sonantes tubis classes tres amphoras confringere et, sumptis manu sinistra facibus, dextra tubis ad clangendum, sic exclamare: “Iovae et Gedeonis gladius!” suo quisque loco castra circumstantes.
+JDG 7:21	At in castris omnes discursare, perstrepere, diffugere; denique, clangentibus trecentis illis, hostes (id efficiente Iova) alii in alios totis castris ense grassari.
+JDG 7:22	Atque ita fugit reliquus exercitus ad Bethsetam et ad Sereratham, ad confinium Abelmeholae, quod est apud Tabbathum.
+JDG 7:23	Tum exciti ex Nephthalensibus Aserianisque et omnibus Manassensibus Israelitae Madianitas persecuti sunt.
+JDG 7:24	Missisque nuntiis Gedeon in totum Ephraimitarum montem eos ad occurrendum Madianitis et ad occupandas contra illos aquas ad Bethbaram Iordanemque incitavit.
+JDG 7:25	Itaque exciti omnes Ephraimitae aquas ad Bethbaram atque Iordanem occuparunt.
+JDG 7:26	Captosque duos Madianitas principes, Orebum et Zebum, occiderunt, illum in rupe Orebi, hunc in torculari Zebi;
+JDG 7:27	eorumque capita, Madianitas persecuti, ad Gedeonem trans Iordanem retulerunt.
+JDG 8:1	Sed Ephraimitae de eius facto expostulant, quod bello Madianitas adorturus se non vocasset, et cum eo vehementer rixantur.
+JDG 8:2	Quibus ille ita respondit: “Quid vero ego tale feci quale vos? Quasi vero non sit Ephraimitarum racematio quam Abiezerianorum vindemia praestantior.
+JDG 8:3	Vobis in manum tradidit Deus Madianitarum principes, Orebum et Zebum. Ecquid feci ego quod possit cum isto facto conferri?” Hac eius oratione cohibitus est illorum contra eum impetus.
+JDG 8:4	Deinde cum venisset ad Iordanem Gedeon, traiecturus una cum trecentis comitibus in persequendo fatigatis,
+JDG 8:5	petit a Socothensibus ut panes dent suis militibus, utpote defatigatis, dum ipse Madianitarum reges Zebam et Salmanam persequitur.
+JDG 8:6	At Socothenses principes sic ei respondent: “Scilicet tu iam Zebam et Salmanam manu tenes, ut nos panes tuo praebeamus exercitui.”
+JDG 8:7	Et Gedeon: “Ergo cum mihi Zebam et Salmanam in manum Iova tradiderit, ego corpora vestra silvestribus spinis tribulisque teram.”
+JDG 8:8	Inde Phanuel profectus eadem ab eis postulat; cumque eadem responderent Phanuelenses quae responderant Socothenses,
+JDG 8:9	minatur etiam Phanuelensibus sese, cum salvus redierit, turrim illam diruturum esse.
+JDG 8:10	Zeba autem et Salmana erant Carcore, suas copias secum habentes circiter hominum quindecim milia, qui omnino ex omni orientalium exercitu superfuerant, cum centum viginti milia hominum arma ferentium cecidissent.
+JDG 8:11	Igitur Gedeon, illos scenitarum via ab oriente Nobae et Iegbaae persecutus, castra secura invadit.
+JDG 8:12	Fugientesque duos Madianiticos reges, Zebam Salmanamque, secutus comprehendit et universa castra perterret.
+JDG 8:13	Deinde a pugna sub ortum solis reversus iuvenem quendam Socothensem comprehendit,
+JDG 8:14	et ex eo percontatus Socothenses principes senatoresque numero septem et septuaginta sibi describendos curat.
+JDG 8:15	Et Socothenses aggressus sic alloquitur: “En Zebam et Salmanam, de quibus vos a me per probrum quaerebatis numquid mihi Zeba et Salmana in manu essent, ut vos fessis meis militibus panem praeberetis.”
+JDG 8:16	Tum, sumptis silvestribus spinis atque tribulis, Socothenses senatores eis contrivit.
+JDG 8:17	Et Phanuelensem turrim diruit oppidanosque interemit.
+JDG 8:18	Deinde Zebam et Salmanam sic alloquitur: “Quales erant homines quos vos in Thabore peremistis?” Cui illi: “Tui simillimi,” inquiunt, “sed alter forma plane regali.”
+JDG 8:19	Et ille: “Mei fratres erant,” inquit, “eadem mecum matre nati. Per Iovam immortalem, si eos conservassetis, ego vos non interficerem.”
+JDG 8:20	“Age,” inquit Iethri primogenito suo, “neca eos.” Cumque puer prae timore gladium non stringeret, quod erat adhuc puer,
+JDG 8:21	Zeba et Salmana Gedeoni ita dicunt: “Age tu ipse, invade nos; nam dignae homine vires.” Tum Gedeon Zebam Salmanamque aggressus interfecit et monilia camelorum illorum collis annexa cepit.
+JDG 8:22	Israelitae vero a Gedeone postularunt ut sibi imperaret tum ipse tum eius filius atque nepos, quoniam se a Madianitis tutatus esset.
+JDG 8:23	Quibus ille respondit neque se neque suum filium imperium in eos esse habiturum, sed Iovam.
+JDG 8:24	Verumtamen se ab eis postulare ut sibi de spoliis inaurem singuli darent. Habuerant enim hostes inaures aureas, quod erant Ismaelitae.
+JDG 8:25	Id quod illi concesserunt; expansaque veste eo singuli inaurem de suis spoliis coniecerunt.
+JDG 8:26	Quarum inaurium pondus fuit mille septingentorum aureorum, praeter monilia et bullas vestemque purpuream, quae fuerant regum Madianitarum, praeterque torques quibus ornata colla habuerant eorum cameli.
+JDG 8:27	Ex his fecit Gedeon ephodum, quem Ephrae in patria sua collocavit, propter quem postea omnes Israelitae impudicos illic exercuere cultus; quae res sane Gedeoni eiusque posteris detrimentum attulit.
+JDG 8:28	Interea subacti ab Israelitis Madianitae caput deinceps non extulerunt, fuitque otium annos quadraginta Gedeonis aetate.
+JDG 8:29	Is Gedeon, qui et Ierobaal, Ioae filius, illinc digressus domi suae habitavit.
+JDG 8:30	Habuitque filios septuaginta suo semine procreatos; nam multae ei uxores erant.
+JDG 8:31	Ex concubina quoque, quae Sichemae degebat, filium sustulit, cui Abimelecho nomen imposuit.
+JDG 8:32	Mortuus est Gedeon Ioae filius iusta senectute et in Ioae patris sui sepulcro Ephrae, quae erat Abiezerianorum, sepultus.
+JDG 8:33	Mortuo Gedeone Israelitae rursum Baales impudice secuti, Baalberithum sibi deum sanxerunt,
+JDG 8:34	et Iovae Dei sui (per quem fuerant ab omnium undique hostium iniuria defensi) immemores,
+JDG 8:35	nullam Ierobaalis Gedeonis posteris, pro tot illius exhibitis Israelitis beneficiis, gratiam rependerunt.
+JDG 9:1	Nam Abimelechus Ierobaalis filius Sichemam ad fratres suae matris venit, et cum eis cumque omni paternae matris suae domus cognatione egit
+JDG 9:2	ut omnes Sichemitas interrogarent utrum eis esset melius septuagintane hominum (quot erant Ierobaalis filii) an unius hominis imperio subesse, et simul meminissent se eorum consanguineum atque cognatum esse.
+JDG 9:3	Haec omnia cum matris eius fratres apud omnes Sichemitas eius nomine retulissent, illi ad Abimelechum animis inclinarunt,
+JDG 9:4	propterea quod esset eorum consanguineus; eique septuaginta argenteos ex aede Baalberithi dederunt, quibus ille conductos homines nequam et leves Ephram in domum patriam inducit.
+JDG 9:5	Suosque fratres, Ierobaalis filios, homines septuaginta, uno in saxo perimit, excepto Iothamo Ierobaalis filiorum natu minimo, qui latuit.
+JDG 9:6	Deinde omnes Sichemitae omnisque Mellonia stirps conveniunt et Abimelechum aggressi regem faciunt apud quercum aggeris sitam ad Sichemam.
+JDG 9:7	Quod cum esset Iothamo nuntiatum, petit montem Garizim et, in eius vertice stans, clara voce ad illos clamat in hunc modum:
+JDG 9:8	“Audite me, Sichemitae, et Deus vos audiet. “Cum coivissent aliquando arbores ad ungendum sibi regem, petebant ab olea ut regnum in arbores capesseret.
+JDG 9:9	Quibus illa respondit non se relicturam suam pinguedinem, cum per ipsam et dii honorarentur et homines, ut arborum negotia capesseret.
+JDG 9:10	“Tum illae ficum cohortari ut regnum in arbores caperet.
+JDG 9:11	Ficus enimvero negare commissuram esse ut, relicta tanta sua dulcedine tamque suavi fructu, arborum negotia capesseret.
+JDG 9:12	“Tum arbores a vite contendere ut regnum in arbores susciperet.
+JDG 9:13	Sed vitis negavit se relicturam mustum suum, quo et deos exhilararet et homines, ut arborum negotia capesseret.
+JDG 9:14	“Tum universae arbores a rhamno postularunt ut in se regnaret.
+JDG 9:15	Quibus rhamnus respondit ut, si se bona fide regem ipsis praefuturum ungere vellent, accederent et sua umbra considerent; sin minus, exiret ignis a rhamno, qui Libani cedros combureret.
+JDG 9:16	“Nunc igitur si vos bona fide et recte facitis, qui Abimelechum regem creetis, si ex bono cum Ierobaale meo patre et eius posteris egistis et eis digna factis rependistis,
+JDG 9:17	qui vobis bellum gesserit vosque cum summo vitae suae periculo a Madianitis liberaverit,
+JDG 9:18	cuius vos hodie domum adorti eius filios, homines septuaginta, uno in saxo necavistis et eius ancillae filium Abimelechum, quia consanguineus vester est, Sichemitis regem praefecistis;
+JDG 9:19	si, inquam, bona fide et recte egistis hodierno die cum Ierobaale eiusque domo, fruimini sane Abimelecho, et ipse vobis invicem fruatur.
+JDG 9:20	Sin autem secus, emanet ignis ab Abimelecho, qui Sichemitas Melloniamque domum comburat; rursumque emanet ignis a Sichemitis Melloniaque domo, qui Abimelechum comburat.”
+JDG 9:21	Haec locutus Iothamus Beram fuga petiit et ibi propter Abimelechum fratrem suum habitavit.
+JDG 9:22	Abimelechus Israelitis triennio imperavit.
+JDG 9:23	Sed Deus, iniecto inter Abimelechum et Sichemitas malo spiritu, effecit ut hi ab illo deficerent,
+JDG 9:24	videlicet ut exercitae in septuaginta Ierobaalis filios crudelitatis eorumque sanguinis poenas expeteret tum ab ipso Abimelecho, qui illos frater occiderat, tum a Sichemitis, qui ei ad fratrum caedem vires suas praebuerant.
+JDG 9:25	Igitur Sichemitae, dispositis contra eum per montium iuga insidiis, omnia illac praetereuntia diripere; id quod Abimelecho nuntiatum est.
+JDG 9:26	Praeterea confisi Gaale Obedi filio, qui Sichemam cum suis fratribus immigraverat,
+JDG 9:27	rus exire, vineas suas vindemiare, uvisque calcatis laetitiam agitare, et, dei sui aedem ingressi, epulari et Abimelecho maledicere.
+JDG 9:28	Ipse Gaal Obedi filius talia dictitare: “Quis est Abimelechus? Aut quis iste Sichemita, ut ei serviamus? Annon Ierobaalis filius est, praefectumque habet Zebulem? Servite vos hominibus Hemoris, patris Sichemi. Nos quidem cur ei serviamus?
+JDG 9:29	O si ego his hominibus praeficerer, ut vobis Abimelechum de medio tollerem! Adhibe sane quam voles copiosum exercitum,” inquit, ad Abimelechum sermonem dirigens, “et prodi.”
+JDG 9:30	His Gaalis verbis auditis, indignatus Zebul, urbis praefectus,
+JDG 9:31	nuntios callide mittit ad Abimelechum qui doceant Gaalem Obedi filium eiusque fratres, qui Sichemam venerint, civitatem contra eum incitare.
+JDG 9:32	Quocirca veniat noctu cum suis copiis et ruri sit in insidiis, ac mane sub ortum solis surgat oppidumque invadat;
+JDG 9:33	et si Gaal cum suis copiis egressus adversus eum fuerit, utatur occasione.
+JDG 9:34	Igitur Abimelechus cum omni militum manu nocte profectus ad Sichemam quadripartito insidias collocat;
+JDG 9:35	egressoque Gaale et ante oppidi portam statione agente, surgit ex insidiis cum suis.
+JDG 9:36	Eos Gaal conspicatus dicit Zebuli: “Ecce homines de montium cacuminibus descendentes.” Et Zebul: “Montium umbram vides,” inquit, “et homines opinaris.”
+JDG 9:37	“Immo enimvero,” subicit Gaal, “homines sunt qui ex illo terrae umbilico descendunt, et altera caterva a via quercus divinorum venit.”
+JDG 9:38	At Zebul: “Ubi nunc est tua ista,” inquit, “iactantia, qui dicebas: ‘Quis est Abimelechus, ut ei serviamus?’ Hi sunt nimirum quos tu despicabare. Prodi nunc et cum eis manus consere.”
+JDG 9:39	Tum Gaal Sichemitas educit et cum Abimelecho proelium committit, ab illoque victus fugit, et multi ad portam ceciderunt.
+JDG 9:40	Abimelechus vero Rumae consedit;
+JDG 9:41	Zebul Gaalem eiusque fratres de Sichemae habitatione deturbavit.
+JDG 9:42	Postero die Abimelechus, cum ei nuntiatum esset homines rus egredi, copias parat
+JDG 9:43	et in classes tres divisas per agros disponit in insidiis; atque ubi animadvertit homines ex oppido exire, invadit eos atque caedit.
+JDG 9:44	Et, dum reliqua duo agmina dispersos passim per agros invadunt atque caedunt, ipse cum suorum agmine in oppidum impetum facit ad portam.
+JDG 9:45	Idque toto illo die oppugnatum capit et interfectis oppidanis evertit et sale conspergit.
+JDG 9:46	Hoc audito, omnes qui in turri Sichimorum erant conferunt se in aedis dei Berithi castellum.
+JDG 9:47	Quod cum esset Abimelecho nuntiatum omnes qui Sichimorum turrim tenuerant coivisse,
+JDG 9:48	ascendit cum suis omnibus copiis in montem Selmonem, arreptisque securibus, arboris ramum succidit et, eo suis umeris imposito, ceteris mandat ut se confestim imitentur.
+JDG 9:49	Ita ceteri omnes suum quisque ramum secant et Abimelechum secuti ramos castello admovent, eisque incensis castellum igni comburunt; atque ita etiam omnes turris Sichimorum homines interierunt, circiter mille qua viri qua feminae.
+JDG 9:50	Inde Theben adoritur Abimelechus eamque positis castris expugnat.
+JDG 9:51	Erat in medio oppido egregie munita turris; eo omnes oppidani, viri feminaeque, confugiunt et, clausis a se portis, in tectum turris ascendunt.
+JDG 9:52	Abimelechus turrim oppugnare aggreditur et ad eam incendendam portae succedit.
+JDG 9:53	Tum mulier quaedam, deiecto in eum molae fragmine, calvam ei perrumpit.
+JDG 9:54	Ille protinus armigero suo imperat ut se districto ense perimat, ne a muliere dicatur interfectus. Armiger eum transverberat ac interficit.
+JDG 9:55	Israelitae, videntes mortuum esse Abimelechum, eo quisque discedunt unde erant profecti.
+JDG 9:56	Ita ultus est Deus Abimelechi facinus, quod ille contra patrem suum in septuaginta fratribus suis occidendis fecerat,
+JDG 9:57	et tanta Sichemitarum scelera in ipsorum caput convertit, illatis quae eis Iothamus Ierobaalis filius fuerat imprecatus.
+JDG 10:1	Post Abimelechum exstitit Israelitarum defensor, Thola Phuae filius, Dodonis nepos, Issacharianus, Samirianus, Ephraimitici montis incola,
+JDG 10:2	qui Israelitas rexit annos tres et viginti. Mortuus Samire sepultus est.
+JDG 10:3	Huic successit Iair Galaadita, qui Israelitas rexit annos viginti duos.
+JDG 10:4	Is triginta filios habuit in totidem equis equitantes totidemque oppida tenentes, qui Iairis vici vocantur ad hunc diem, in Galaaditide siti.
+JDG 10:5	Mortuo Iaire et Camone sepulto, Israelitae iterum contra Iovam commiserunt,
+JDG 10:6	eoque et eius cultu omisso, Baales et Astarothum et Syrorum, Sidoniorum, Moabitarum, Ammonitarum, Palaestinorum deos coluerunt.
+JDG 10:7	Qua re iratus Israelitis Iova eos Palaestinis et Ammonitis addixit, qui eos illo anno atrociter vexarunt.
+JDG 10:8	Nam per annos octodecim in omnes Israelitas qui Galaaditidem trans Iordanem in Amorraeorum finibus incolebant grassati,
+JDG 10:9	traiecerant Ammonitae Iordanem ad bellum Iudaeis etiam Beniamitisque et Ephraimi posteris inferendum.
+JDG 10:10	In hac tanta rerum angustia Israelitae Iovam invocarunt, sese in eum peccasse confitentes, qui Deo suo omisso Baales coluissent.
+JDG 10:11	At Iova illis obicere sese eos ab Aegyptiis, ab Amorraeis, ab Ammonitis, a Palaestinis,
+JDG 10:12	a Sidoniis, ab Amalechitis, a Maoniis oppressos, cum se implorassent, ab eis defendisse;
+JDG 10:13	ipsos vero, se relicto, diis aliis servivisse; itaque se non amplius eis subventurum esse.
+JDG 10:14	Irent et quos elegissent deos invocarent et ab illis in suis difficillimis temporibus defenderentur.
+JDG 10:15	Sed Israelitae peccatum confessi Iovamque precati ut ipsis suo arbitrio uteretur, dummodo se tum saltem liberaret, deos alienos de medio sui sustulerunt Iovamque coluerunt.
+JDG 10:16	Ita Iova eorum calamitate flexit animum.
+JDG 10:17	Itaque cum, congregatis Ammonitis et in Galaaditide castrametatis, coivissent Israelitae et apud Maspham castra haberent,
+JDG 10:18	coeperunt Galaaditici populi principes inter se colloqui ut, si quis pugnam contra Ammonitas incipere auderet, is in omnium Galaaditarum principatum assumeretur.
+JDG 11:1	Erat quidam Iephtha vir fortissimus, meretrice natus, a Galaado genitus, qui Iephtha a ceteris Galaadi filiis, iusta uxore natis, cum iam adolevissent, expulsus,
+JDG 11:2	quod eum paterna hereditate ut spurium prohibebant, aufugerat a fratribus et in terra Toba consederat.
+JDG 11:3	Ad eumque confluxerant perditi homines et cum eo excursiones faciebant.
+JDG 11:4	Accidit aliquanto tempore post ut Ammonitae bellum Israelitis inferrent.
+JDG 11:5	Quo illato, profecti Galaaditarum senatores ad Iephtham ex terra Toba arcessendum,
+JDG 11:6	postulant ab eo ut se eis ducem praebeat ad bellum contra Ammonitas gerendum.
+JDG 11:7	Quibus ille respondet sese ab ipsis per odium domo paterna exactum fuisse; cur nunc ad se rebus adversis veniant?
+JDG 11:8	Tum illi: “Ergo nunc ad te redimus,” inquiunt, “ut nobiscum profectus Ammonitas debelles et in nos omnes Galaaditidis incolas principatum teneas.”
+JDG 11:9	Et Iephtha: “Ergo si me ad debellandos Ammonitas,” inquit, “revocatis, et eos mihi Iova subegerit, principatum in vos obtinebo.”
+JDG 11:10	Cui illi: “Iovam contestamur,” inquiunt, “nos isto modo facturos esse.”
+JDG 11:11	Tum Iephtha cum Galaaditarum senatoribus profectus a populo dux atque imperator creatur et, de sua tota re coram Iova apud Maspham locutus,
+JDG 11:12	legatos mittit ad regem Ammonitarum qui quaerant ex eo quid ei sit rei cum Israelitis, ut eis in ipsorum fines bellum intulerint.
+JDG 11:13	Quibus Iephthae legatis respondit Ammonitarum rex Israelitas ex Aegypto egressos terram suam cepisse ab Arnone ad Iabbocum atque Iordanem. Nunc petere se eam sibi cum bona pace reddi.
+JDG 11:14	Iephtha iterum ad illum legatos mittit, qui ei Iephthae nomine ita referrent:
+JDG 11:15	“Non ceperunt Israelitae Moabitarum et Ammonitarum fines.
+JDG 11:16	Cum enim ex Aegypto digressi ad mare Rubrum per deserta et inde ad Cadem pervenissent,
+JDG 11:17	miserunt ad Idumaeae regem legatos qui transitum per illius fines orarent. Quo renuente, ut etiam Moabitarum rege (nam ad eum quoque miserunt), manserunt in Cade,
+JDG 11:18	et, Idumaeorum Moabitarumque circuitis per deserta finibus, ubi ab ortu solis ad Moabitarum terram ventum est, castra cis Arnonem fecerunt neque in Moabitarum fines venerunt; nam Moabitidis terminus est Arnon.
+JDG 11:19	“Deinde, missis ad Sehonem Amorraeorum regem Hesebonium legatis, petierunt ut sibi liceret per illius fines in suas transire sedes.
+JDG 11:20	Cumque Sehon Israelitis non modo iter per suos fines negasset, verum etiam, coactis omnibus copiis, castris apud Iasam positis, eos proelio peteret,
+JDG 11:21	tradidit Iova Israelitarum Deus et Sehonem et omnes eius copias Israelitis in potestatem, qui, caesis illis, omnem incolarum Amorraeorum agrum usurparunt
+JDG 11:22	omnesque eorum fines ab Arnone ad Iabbocum et a solitudine ad Iordanem occuparunt.
+JDG 11:23	“Ergo Iova Israelitarum Deus Amorraeos suis Israelitis expulerit, et tu eorum fines occupabis?
+JDG 11:24	Annon, si quos Chamosus deus tuus exterminaverit, eorum tu sis agrum occupaturus? Et nos quoque, quoscumque nobis fines Iova Deus noster vacantes fecerit, eos possidebimus.
+JDG 11:25	Iam vero num tu praestantior es Balaco Sephoris filio, Moabitarum rege, qui tamen numquid cum Israelitis contendit aut bello decertavit?
+JDG 11:26	Cum Hesebonem et Aroer et eorum municipia omniaque Arnoni contermina oppida trecentos iam annos incoluerint Israelitae, cur vos ea interea non vindicastis,
+JDG 11:27	et nos, nulla in re a nobis laesi, afficitis iniuria belloque infestatis? Diiudicet hodie Iova iudex inter Israelitas et Ammonitas.”
+JDG 11:28	Huiusmodi Iephthae verbis ad Ammonitarum regem missis, cum regi non persuaderetur,
+JDG 11:29	Iephtha a Iova afflatus Galaaditas Manassensesque petit et ad Maspham Galaaditarum progreditur.
+JDG 11:30	A Maspha ad Ammonitas transit votumque Iovae in haec verba nuncupat:
+JDG 11:31	“Si tu mihi victoriam in Ammonitas dederis, quod mihi extra fores domus meae, incolumi ab Ammonitis redeunti, obviam prodierit, id Iovae erit, idque immolabo.”
+JDG 11:32	Deinde proelio Ammonitas aggressus, Iova ei victoriam dante,
+JDG 11:33	ab Aroere ad Minnith usque, oppida viginti, et ad vineta, ingenti strage superavit, qua strage Ammonitae Israelitis subiecti sunt.
+JDG 11:34	Deinde ei Maspham domum redeunti ecce obviam procedit cum tympanis et choris unica filia, praeter quam neque filium ullum neque filiam habebat.
+JDG 11:35	Qua visa, ille scissis vestimentis dixit: “Heu, mea filia! Tu me deprimis et ea es quae me perturbes, qui verbis Iovae promisi quod revocare nefas.”
+JDG 11:36	Et filia: “Mi pater,” inquit, “si Iovae promisisti, mihi quidem facito ut tua fert promissio, postquam tibi Iova tuos hostes Ammonitas ultus est.
+JDG 11:37	Sed hoc mihi concedatur,” inquit, “ut tu mihi duos menses remittas, quibus descendam in montes et meam virginitatem una cum meis aequalibus deplorem.”
+JDG 11:38	Tum ille eam in duos menses dimittit; quibus illa cum suis aequalibus profecta suam virginitatem in montibus deflevit.
+JDG 11:39	Finitisque duobus mensibus ad patrem reversa est, qui ei fecit ut votum ferebat, cum quidem ea viri notitiam non habuisset.
+JDG 11:40	Ea res in consuetudinem abiit apud Israelitas, ut quotannis eant Israeliticae puellae ad lamentandam Iephthae Galaaditae filiam quattuor dies.
+JDG 12:1	Deinde congregati Ephraimitae traiecerunt ad septentriones et, Iephtham accusantes quod ad bellum cum Ammonitis gerendum, se in societatem non ascitis, traiecisset, minabantur se eius domum cum ipso crematuros.
+JDG 12:2	Quibus Iephtha respondit se, cum sibi suisque ingens certamen esset cum Ammonitis, ipsos vocavisse; a quibus cum videret nullum sibi adversus illos auxilium ferri,
+JDG 12:3	vitae suae periculum subiisse traiectoque flumine ex Ammonitis, Iovae munere, victoriam reportasse; eos sibi nunc bellum inferre non debere.
+JDG 12:4	Deinde, congregatis omnibus Galaaditis, proelium cum Ephraimitis commisit, victisque Ephraimitis, qui Galaaditis obiciebant Galaaditas esse ab Ephraimitis fugitivos, Ephraimitis et Manassensibus interpositos,
+JDG 12:5	occuparunt Galaaditae vada Iordanis, qua in Ephraimitas traiectus est; petentibusque Ephraimitis, si qui evaserant, ut transire liceret, quaerebant ex eis num Ephrataei forent.
+JDG 12:6	Negantibus iubebant ut pronuntiarent ‘Schibbolet’; cumque pronuntiarent ‘Sibbolet’, quod eis illo modo loqui in promptu non erat, comprehensos iugulabant ad vada Iordanis; cecideruntque eo tempore ex Ephraimitis quadraginta duo milia.
+JDG 12:7	Iephtha autem Galaadita, cum sex annos Israelitis imperasset, mortuus est et sepultus in oppidis Galaaditicis.
+JDG 12:8	Post eum gubernavit Israelitas Abesan ex Bethlehema, qui triginta filios habuit totidemque filias foras collocavit et totidem puellas filiis suis foris ascivit.
+JDG 12:9	Is cum Israelitas septem rexisset annos, mortuus est et sepultus Bethlehemae.
+JDG 12:10	Post hunc praefuit Israelitis Elon Zabulonius annos decem. Mortuus sepultus est Aialone in terra Zabulonia.
+JDG 12:11	Huic successit Abdon Hellelis filius, Pharathonita,
+JDG 12:12	qui filios quadraginta, nepotes triginta habuit in septuaginta equis equitantes.
+JDG 12:13	Hic postquam in Israelitas principatum annos octo tenuit,
+JDG 12:14	mortuus est et sepultus Pharathone in terra Ephraimitica, in monte Amalechitarum.
+JDG 13:1	Deinde offensus denuo ab Israelitis Iova eos Palaestinis quadraginta annis dedidit.
+JDG 13:2	Fuit autem vir quidam ex Saraa gentis Daniae, nomine Manoa.
+JDG 13:3	Cuius uxori (quae propter sterilitatem erat sobolis expers) apparuit Iovae angelus eamque sic allocutus est:
+JDG 13:4	“Scito te, quae sterilitatis vitio non paris, concepturam esse parituramque natum. Ceterum cave ne vel vinum aut temetum bibas vel ullo vescare polluto.
+JDG 13:5	Nam scito te conceptum edituram filium, cuius capiti novacula non sit admovenda; erit enim ab utero devotus Deo puer, incipietque Israelitas ab iniuria Palaestinorum defendere.”
+JDG 13:6	Tum mulier suum virum adit, nuntiat divinum quendam hominem ad se venisse, forma divino angelo similem, valde terribilem; se quidem ex illo non quaesivisse undenam esset, neque illum sibi nomen suum patefecisse,
+JDG 13:7	sed dixisse concepturam parituramque filium, ac vetuisse ne vinum temetumve biberet aut ulla re immunda vesceretur; puerum enim Deo devotum fore ab utero ad diem mortis suae.
+JDG 13:8	Et Manoa Iovam his verbis precatus est: “Quaeso te, Domine, ut divinus homo quem misisti iterum ad nos veniat doceatque quid nobis de puero qui nascetur faciendum sit.”
+JDG 13:9	Hac Manoae voce a Deo exaudita, venit iterum divinus angelus ad mulierem ruri agentem, absente Manoa eius viro.
+JDG 13:10	Ad quem mulier protinus currit nuntiatque sibi visum esse eundem hominem qui ad eam superioribus diebus venisset.
+JDG 13:11	Igitur Manoa coniugem subsecutus hominem adit et ex eo quaerit num is homo sit qui cum muliere fuisset collocutus.
+JDG 13:12	Atque illo fatente: “Quid,” inquit Manoa, “cum ista evenerint, quod erit pueri institutum atque opus?”
+JDG 13:13	Cui angelus: “Ab omnibus quae dixi abstineat mulier:
+JDG 13:14	nihil a vite vinaria profectum gustet, vinum temetumve ne bibat, nihil pollutum comedat, omnia sibi a me praecepta servet.”
+JDG 13:15	Tum Manoa: “Volumus te retinere et tibi caprum facere.”
+JDG 13:16	At angelus: “Si me,” inquit, “retines, dapem tuam non gustabo; et si solidum sacrificium facis, Iovae facito.” Nesciebat enim Manoa Iovae angelum esse.
+JDG 13:17	Itaque ex eo quaerit quod sit eius nomen, “ut, cum ea quae tu dicis evenerint,” inquit, “nos te honoremus.”
+JDG 13:18	At angelus: “Cur meum,” inquit, “nomen percontaris, quod mirabile est?”
+JDG 13:19	Tum Manoa sumptum caprum et fertum Iovae in petra cremat; et Iovae angelus, spectantibus Manoa eiusque coniuge, mira fecit.
+JDG 13:20	Nam per flammam, quae ex ara in caelum ferebatur, ascendit; quo viso, ambo ad terram prociderunt,
+JDG 13:21	neque eis deinceps apparuit Iovae angelus. Et tum intellegens Manoa angelum esse Iovae dicit uxori:
+JDG 13:22	“Moriemur, nam Deum vidimus.”
+JDG 13:23	At uxor: “Si nos vellet interficere Iova, non accepisset a nobis solidum sacrificium atque fertum, neque haec tam mira nobis ostendisset, neque nos umquam sic exaudivisset.”
+JDG 13:24	Peperit igitur mulier filium, quem Samsonem nomine vocavit.
+JDG 13:25	Qui puer cum Iova favente adolevisset, Iovae afflatu primum instinctus est in castris Daniis, inter Saraam et Estaol.
+JDG 14:1	Cum autem descendisset aliquando Samson Thamnatham ibique vidisset mulierem quandam Palaestinam, parentes suos adit,
+JDG 14:2	narrat se vidisse Thamnathae mulierem quandam Palaestinam; petere ut eam sibi concilient in matrimonium.
+JDG 14:3	At parentes eum deterrere: quasi vero in tanta consanguineorum et popularium multitudine deessent mulieres, ut uxorem a praeputiatis illis Palaestinis arcesseret. Sed Samson a patre flagitat ut illam sibi asciscat; eam enim sibi placere.
+JDG 14:4	Nesciebant autem eius parentes id a Iova proficisci, occasionem quaerente adversus Palaestinos, qui ea tempestate Israelitis imperabant.
+JDG 14:5	Profectus est igitur Samson cum parentibus Thamnatham. Cumque in Thamnathae vineta venissent, occurrit leoni ex adverso rugienti.
+JDG 14:6	Quem Iovae afflatu instigatus discerpsit, perinde ac si haedum discerperet, cum tamen nihil in manu haberet; neque id factum parentibus indicavit.
+JDG 14:7	Deinde cum muliere in colloquium venit, quae sane ei placuit.
+JDG 14:8	Ad eam ducendam aliquanto post revertens, cum ad visendum leonis cadaver deflexisset, animadvertit in eius corpore examen apum cum melle.
+JDG 14:9	Quod mel vola sua exceptum coepit inter eundum comedere; atque ubi ad parentes venit, eis impertivit, comederuntque; nec tamen eis indicavit se mel illud de leonis sumpsisse corpore.
+JDG 14:10	Ubi pater eius ad mulierem venit, Samson ibi convivium habuit, ut mos erat adulescentum.
+JDG 14:11	Qui, eo viso, ad eum convenere, triginta sodales, ut cum eo essent.
+JDG 14:12	Quibus Samson: “Proponam vobis aenigma, quod si mihi intra septem convivii dies pervestigatum explicaveritis, dabo vobis triginta lintea totidemque vestes elegantes.
+JDG 14:13	Sin autem explicare nequiveritis, dabitis vos mihi triginta lintea totidemque vestes elegantes.” Cumque illi condicionem accepissent et aenigma proponi postularent, sic proposuit:
+JDG 14:14	“Ex edace cibus, ex feroci exiit dulcedo.” Hoc aenigma cum illi per triduum aperire non potuissent,
+JDG 14:15	die septimo petierunt a Samsonis uxore ut a viro suo aenigmatis sententiam eblandiretur quam eis indicaret; alioquin sese et eam et eius domum paternam igni crematuros; an enim se illuc ab ipsis vocatos esse ad suum detrimentum?
+JDG 14:16	Ergo Samsonis uxor apud eum flere et sese ei odio esse, non amari, dicere, qui quod aenigma popularibus ipsius proposuisset sibi non patefaceret.
+JDG 14:17	Cui ille demonstrabat id se ne parentibus quidem explanasse, nedum ut uxori explanaret. Sed illa, cum apud eum per septem dies quibus habitum est convivium fleret, pervicit die tandem septima ut aenigma declararet, idque ipsa suis popularibus exposuit.
+JDG 14:18	Itaque die septima oppidani ante solis occasum sic illi dicunt: “Quid melle dulcius? Et quid leone ferocius?” Et ille: “Nisi vitula mea aravissetis, meum aenigma non pervestigassetis.”
+JDG 14:19	Deinde Iovae afflatu percitus descendit Ascalonem, caesisque inde triginta hominibus, eorum et arma abstulit et elegantes vestes aenigmatis interpretibus dedit, atque ira accensus domum patris repetiit.
+JDG 14:20	Atque eius uxor ipsius Samsonis familiari nupsit, qui ei illius ipsius affinitatis conciliator fuerat.
+JDG 15:1	Aliquanto post, messis tritici tempore, Samson visit uxorem suam caprum ferens et ad eam admitti se in cubiculum postulat.
+JDG 15:2	Sed mulieris pater eum prohibuit, dicens sese, cum eam illi invisam esse putaret, eam eius familiari locasse; esse tamen ei sororem, ut natu minorem, sic forma venustiorem; eam pro illa duceret.
+JDG 15:3	Tum Samson apud illos praefatus sese tum non esse Palaestinis iniuriam facturum, si eis malum inferret, discedit.
+JDG 15:4	Captisque trecentis vulpibus et earum caudis inter se obversis, singulas faces binis caudis interponit.
+JDG 15:5	Iisque incensis, vulpes in Palaestinorum segetes laxat atque ita et metas et segetes et vineas et oliveta combussit.
+JDG 15:6	Huius facinoris auctorem Palaestini cum Samsonem esse, Thamnathensis illius generum, inquirendo comperissent, quoniam ille ereptam ei uxorem eius familiari dedisset, invadunt illos et mulierem eiusque patrem igni comburunt.
+JDG 15:7	At Samson: “Si ita facitis,” inquit, “non ante desistam quam vos ultus fuero.”
+JDG 15:8	Atque illis gravi ingentique clade in quodam tractu affectis, descendit in quandam praeruptam rupem, nomine Etamum, ibique consedit.
+JDG 15:9	At Palaestini expeditionem in Iudaeos faciunt, positisque castris exercitum in Iudaea apud Maxillam explicant.
+JDG 15:10	Et quaerentibus Iudaeis expeditionis causam, respondent se ad Samsonem constringendum venire, ut ei par pari referant.
+JDG 15:11	Tum hominum tria milia de Iudaeis in rupem Etamum descendunt et ex eo quaerunt cur, cum sciret Palaestinos imperium in ipsos habere, tamen id facinus ad Iudaeorum periculum ausus esset.
+JDG 15:12	Cumque respondisset sese illis parem gratiam retulisse, demonstrant se ad eum colligandum Palaestinisque dedendum descendisse.
+JDG 15:13	Petentique Samsoni ut iurarent sese ei non esse manus allaturos, promittunt se dumtaxat vinctum illis tradituros neque ei mortem illaturos. Ita duobus recentibus vinctum loris ex rupe educunt.
+JDG 15:14	Qui, simulac ad Maxillam venit, vociferantibus in occursum eius Palaestinis, Iovae afflatus instinctu, loris quibus constricta bracchia habebat abruptis, perinde ac si ustulatum igne linum foret, manibusque solutis a vinculis,
+JDG 15:15	tabidam nactus asini maxillam corripit et ea mille viros occidit atque ita loquitur:
+JDG 15:16	“Maxilla asini, asini asinarii, maxilla asini prostravi mille viros.”
+JDG 15:17	Haec locutus maxillam de manu abiecit locumque Maxillae iactum denominavit.
+JDG 15:18	Deinde vehementi affectus siti Iovam his verbis invocavit: “Tu mihi tuo hanc tantam concessisti victoriam, et nunc siti moriar? Et in manus praeputiatorum cadam?”
+JDG 15:19	Tum Deus, fisso maxillae dente molari, aquam inde elicuit, unde ille bibit et recreatus evasit; ex quo Fons invocantis nominatus est, qui fons in Maxilla est ad hunc diem.
+JDG 15:20	Rexit autem Israelitas Palaestinorum temporibus annos viginti.
+JDG 16:1	Venit autem aliquando Gazam et ibi, visa quadam meretrice, ad eam introgressus est.
+JDG 16:2	Quod ubi Gazenses intellexerunt, illuc venisse Samsonem, urbem insidiis cinxerunt eumque tota nocte taciti ad urbis portam praestolati sunt, in animo habentes eum ante lucem matutinam interficere.
+JDG 16:3	Sed Samson, postquam ad mediam noctem quievit, surgit de media nocte et portae urbis fores una cum ambobus postibus prehendit; cumque repagulis avulsas et suis impositas umeris exportat in montis cacumen, in Hebronis aspectu positi.
+JDG 16:4	Postea mulierem quandam amavit apud fluvium Sorec, nomine Dalilam.
+JDG 16:5	Ad quam Palaestinorum proceres veniunt persuadentque ut a Samsone per blanditias discat in quo posita sit tanta eius fortitudo et qua ratione possint eum vincere et ad subigendum constringere; eique mille centum argenteos singuli paciscuntur.
+JDG 16:6	Igitur Dalila a Samsone petit ut sibi indicet in quo suum illud tam ingens robur situm sit et qua ratione constringi subigique valeat.
+JDG 16:7	Cui Samson respondet, si septem recentibus nec siccatis viminibus constringatur, fore se debilem et sicut unum de vulgo.
+JDG 16:8	Igitur illi Palaestinae proceres ad eam septem afferunt vimina recentia nec arefacta quibus illa Samsonem colligat,
+JDG 16:9	et insidiis in conclavi collocatis, sic ei dicit: “Imminent tibi Palaestini, Samson!”
+JDG 16:10	Tum ille vitilia tam facile abrupit quam facile stuppea et igne afflata vitta rumpatur, nec est illius cognita vis.
+JDG 16:11	At Dalila, se ab illo fallaciter deceptam querens, postulabat ut tum saltem sibi indicaret quo pacto vinciri posset.
+JDG 16:12	Cui ille respondit, si novis colligaretur funibus et ad nullum opus adhibitis, fore ut enervaretur neque quidquam a vulgo hominum differret.
+JDG 16:13	Igitur Dalila eum novis funibus colligat et ei instare Palaestinos dicit, insidiis in conclavi collocatis. At ille funes a bracchiis, perinde ac filum, abrupit.
+JDG 16:14	Et Dalila, conquesta sibi hactenus ab illo mendaciis imponi, petit ut sibi indicet quo pacto constringi valeret. Cui ille respondit:
+JDG 16:15	“Si septem mei capitis cincinnos tapeti intexueris et clavo parieti affixeris, ero debilis ut vulgus hominum.”
+JDG 16:16	Igitur Dalila eum inter sua genua consopivit et, eo dormiente, cepit septem eius capitis cincinnos eosque tapeti intexuit et clavo fixit in pariete. Deinde ei dixit: “Ingruunt tibi Palaestini, Samson!”
+JDG 16:17	At ille experrectus ex somno et clavum et textum et tapetem revulsit ex pariete, nec eius vires cognitae sunt. Tum illa: “Tune audes me a te amari dicere, cum alienum a me animum habeas, qui mihi iam ter verba dederis nec indicaris in quo tua ista tanta vis posita sit?”
+JDG 16:18	Huiusmodi cottidianis flagitationibus et improbitate mulieris ille taedio enectus omnem suum animum ei aperit: suo capiti novaculam non admoveri ostendit, quoniam Deo a ventre matris sit devotus; quod si tondeatur, abituras a se vires seque infirmum et ceterorum omnium similem fore.
+JDG 16:19	Tum Dalila, videns illum sibi omnem animum suum patefecisse, mittit evocatum Palaestinorum optimates: nunc veniant, nam illum sibi plane animum suum detexisse. Atque illi ad eam veniunt, pecuniam secum afferentes.
+JDG 16:20	Illa Samsonem in genibus suis consopit, vocatoque homine quodam et detonsis de Samsonis capite septem cincinnis, coepit eum iam viribus destitutum urgere et ei Palaestinos instare dicere.
+JDG 16:21	Ille somno experrectus putabat se, ut solitus erat, evasurum ac erupturum, nesciens a se Iovam discessisse.
+JDG 16:22	At Palaestini eum comprehendunt et effossis oculis Gazam perducunt et duabus vinctum catenis in ergastulum ad molendum detrudunt.
+JDG 16:23	Deinde, iam ei renascente post tonsuram caesarie, convenere Palaestini proceres ad ingens sacrificium Dagoni deo suo faciendum et ad laetandum, quod dicerent sibi a deo suo in manum traditum esse Samsonem hostem suum.
+JDG 16:24	Et vulgus, eo viso, deum suum laudare, qui sibi in potestatem dedisset hostem et terrae suae depopulatorem et tam multorum ex suis interfectorem.
+JDG 16:25	Atque in hac animorum hilaritate iubent evocari Samsonem qui eis ludibrio esset. Itaque evocatus Samson ex ergastulo, ut illis ludos praeberet, statuitur inter columnas.
+JDG 16:26	Tum puerum a quo manu ducebatur monet ut se ad columnas applicet quibus domus incumbebat, ut eis innitatur.
+JDG 16:27	Erat viris feminisque referta domus, aderantque omnes Palaestinae optimates, ex tecto insuper circiter tribus virorum mulierumque milibus Samsonis ludibria spectantibus.
+JDG 16:28	Igitur Samson Iovam sic invocat: “Domine Iova, memento quaeso mei meque hoc saltem postremum confirma, Deus, dum pro ambobus oculis meis Palaestinos semel ulciscor.”
+JDG 16:29	Deinde columnas duas medianas, quibus fulta domus sustinebatur, alteram dextra, alteram sinistra manu complexus et ita prolocutus:
+JDG 16:30	“Volo ex vita cum Palaestinis discedere,” eas tanta vi impulit ut collapsae sint aedes in primates et in omnes qui aderant, pluresque moriens occidit quam vivens occiderat.
+JDG 16:31	Illo deinde venerunt eius fratres omnesque patris domestici.
+JDG 16:32	Sublatumque sepelierunt inter Saraam et Estaol, in sepulcro Manoae patris eius. Imperavit autem Israelitis annos viginti.
+JDG 17:1	Fuit vir quidam ex Ephraimitarum monte, nomine Micha.
+JDG 17:2	Qui matri suae confessus est se surripuisse et habere mille centum argenteos nummos, quos illa cum perdidisset, ipso audiente devoverat.
+JDG 17:3	Cumque illa ei a Iova bene precaretur, reddidit matri illos mille centum argenteos, quae dixit id se argentum Iovae consecrasse et filio suo sua manu dare decrevisse ad faciendum signum sculptum et fusile simulacrum. Itaque sese illud ei reddituram.
+JDG 17:4	Ita ille argentum matri reddidit, quae inde ducentos fusori nummos dedit, ex quibus ille signum sculpsit et simulacrum conflavit, quod in Michae domo foret.
+JDG 17:5	Habebat Micha ille aediculam; itaque ephodum fecit et lares et unum filiorum suorum sacris initiavit, ut eo sacerdote uteretur.
+JDG 17:6	Per ea tempora, nullo in Israelitis regnante, suo quisque vivebat arbitratu.
+JDG 17:7	Fuit autem iuvenis quidam ex Bethlehema Iudaeae, quae est generis Iudaici, Levita, Bethlehemae peregrinus.
+JDG 17:8	Is ab oppido Bethlehema profectus, ut sicubi liceret peregrinaretur, pervenit in montem Ephraimitarum, domum Michae, ut iter suum faceret.
+JDG 17:9	Et a Micha interrogatus unde veniret, respondit se Levitam esse ex Bethlehema Iudaeae, qui proficiscatur ad peregrinandum, sicubi dabitur.
+JDG 17:10	Tum Micha hominem hortatur ut secum degat sibique pater sit et sacerdos, eique denos argenteos in singulos annos vestemque qua sit opus et victum promittit.
+JDG 17:11	Ille vero condicionem accipit et ad habitandum cum homine consentit, eique filii loco habitus est.
+JDG 17:12	Et Micha Levitam sacris inaugurat et iuvenem domi suae sacerdotem retinet,
+JDG 17:13	sibi a Iova sine dubio bene factum iri sperans, qui Levitam sacerdotem habeat.
+JDG 18:1	Per ea tempora quibus nullus in Israelitis erat rex, quaerebat sibi Dania tribus possessionem ad habitandum, quippe quae nondum ad id tempus inter Israeliticas tribus hereditatem creverat.
+JDG 18:2	Miserunt igitur Danii suae gentis homines quinque, suorum militum abiectissimos, a Saraa et Estaole, eisque praeceperunt ut regionem exploratum et speculatum irent. Ii cum in Ephraimitarum montem ad domum Michae venissent, ibi pernoctarunt.
+JDG 18:3	Cum enim apud eius Michae domum iuvenis illius Levitae vocem agnovissent, eo diverterunt et ab illo percontati sunt a quo illuc esset adductus, quid ibi ageret aut haberet.
+JDG 18:4	Cumque ille eis narrasset quomodo secum Micha egisset seque ad fungendum sacerdotio conduxisset,
+JDG 18:5	petunt ab eo ut divinum percontetur oraculum, ut sciant an id iter prosperum sint habituri.
+JDG 18:6	Quibus sacerdos respondit ut bona salute pergerent; Iovam eis iter illud prosperare.
+JDG 18:7	Ita illinc digressi quinque illi homines, ubi ad Laim pervenerunt, animadvertunt Laienses secure et Sidoniorum more quiete tutoque agere, nemine illi terrae negotium facessente aut potentatum affectante, procul a Sidoniis remotos et nihil negotii cum quoquam habentes.
+JDG 18:8	Tum ad suos consanguineos ad Saraam Estaolque redeunt et, ab illis interrogati quid egissent, hortantur ut illos invadant.
+JDG 18:9	Sese enim terram comperisse perquam bonam; proinde ne segnes sint aut eam invadere atque occupare dubitent.
+JDG 18:10	Quod si aggrediantur, offensuros esse populum securum, terram spatiosam, eis divinitus in potestatem tradendam, locum nulla earum rerum quae sint in toto orbe terrarum carentem.
+JDG 18:11	Igitur illinc ex gente Dania, Saraa et Estaole profecti homines sescenti, armis instructi, castra fecerunt apud Cariathiarimum in Iudaea.
+JDG 18:12	Unde locus vocatur adhuc Castra Dania, post Cariathiarimum positus.
+JDG 18:13	Inde ubi ad montem Ephraimitarum progressi pervenerunt ad Michae domum,
+JDG 18:14	admonentibus illis quinque, qui Laiensem agrum iverant exploratum, esse in illis aedibus ephodum et penetrales deos sculptumque et conflatum simulacrum, proinde viderent quid agerent, eo deflexerunt.
+JDG 18:15	Et ad domum Michae, in qua iuvenis ille Levita degebat, venerunt eumque salutarunt.
+JDG 18:16	Ac sescentis illis Daniis armatis ante fores stantibus, quinque illi, qui terram iverant exploratum, Michae domum introeunt.
+JDG 18:17	Sculptumque signum et ephodum et penetrales et conflatum simulacrum capiunt.
+JDG 18:18	Et quaerenti sacerdoti, qui tum pro foribus cum sescentis illis armatis stabat, quidnam agerent,
+JDG 18:19	iubent ut taceat et os suum manu compescat ac cum ipsis proficiscatur, pater eis futurus et sacerdos. Utrum enim ei satius esse unius viri domo sacerdotem esse an tribui et nationi Israeliticae?
+JDG 18:20	His delectatus sacerdos ephodum, penetrales simulacrumque sumit et cum illis proficiscitur.
+JDG 18:21	Illi inde digressi parvulos pecusque et impedimenta ante se collocant.
+JDG 18:22	Atque his Daniis iam longe a Michae domo absentibus, homines ex Michae vicinia conciti illos persequuntur et assecuti revocant.
+JDG 18:23	Conversisque et Micham quid haberet ut ita clamaret interrogantibus, respondit Micha:
+JDG 18:24	“Vos, ablatis quos ipse feci diis et sacerdote, disceditis. Quid mihi iam superest? Et adhuc quaeritis quid habeam?”
+JDG 18:25	At Danii: “Noli nos ista voce lacessere, ne, si vos homines irritabiles invaserint, tu et tuam et tuorum domesticorum vitam perdas.”
+JDG 18:26	Haec illi locuti pergebant. Micha, videns sese illis esse viribus imparem, domum reversus est.
+JDG 18:27	Illi, ea quae fecerat Micha et quem habuerat sacerdotem abducentes, Laim aggrediuntur et homines quietos securosque nacti ferro trucidant oppidumque incendunt, nullo defensore,
+JDG 18:28	propterea quod procul a Sidoniis aberant Laienses, nulla cum quoquam hominum controversia dissidentes.
+JDG 18:29	Erat autem situm oppidum in valle, quae erat Bethrohobensium, quod oppidum instaurarunt atque incoluerunt, Danemque a nomine Danis, conditoris sui ab Israele geniti, denominarunt, cum id oppidum antea Lais vocaretur.
+JDG 18:30	Et sibi simulacrum erexerunt, fueruntque Ionathan Gersomi filius, Mosis nepos,
+JDG 18:31	eiusque filii tribus Daniae sacerdotes usque ad tempus captivitatis eius gentis;
+JDG 18:32	factumque a Micha simulacrum habuerunt erectum, quamdiu templum Silunte fuit.
+JDG 19:1	Per eadem tempora quibus nullus in Israelitis rex erat, Levita quidam in latere montis Ephraimitarum peregrinans uxorem duxerat concubinam a Bethlehema Iudaeae.
+JDG 19:2	Quae concubina cum parum pudica erga illum fuisset, discessit ab eo domum patris sui, Bethlehemam Iudaeae.
+JDG 19:3	Ibi cum per quattuor menses fuisset, secutus est eam maritus, ut eam blandis illectam verbis reduceret, famulum secum et par asinorum ducens.
+JDG 19:4	Atque illa eum domum sui patris introduxit, qui puellae pater, hominis adventu delectatus, generum retinuit secumque triduo per convivia et noctes habuit.
+JDG 19:5	Quarto die mane cum gener discessum pararet, persuasit socer ut vires cibo recrearet ante discessum.
+JDG 19:6	Deinde cum ambo accubuissent cibumque una sumpsissent, suadebat homini socer ut ibi pernoctare animumque recreare vellet.
+JDG 19:7	Denique abire parantem coegit secumque in eam noctem retinuit.
+JDG 19:8	Itemque die quinto cum ille mane profecturus surrexisset, hortabatur socer ut animum recrearet.
+JDG 19:9	Atque ubi ita moram fecerunt ad inclinationem diei cibumque ambo sumpserunt, surrexit homo ad proficiscendum una cum sua concubina et famulo.
+JDG 19:10	Et suadente socero ut, quoniam dies iam ad vesperum devexus inclinaret, ibi noctem agerent animosque recrearent, mane profecturi domumque discessuri,
+JDG 19:11	recusavit homo profectusque pervenit ad Iebusam sive Hierosolymam, una cum pari asinorum clitellatorum cumque sua concubina.
+JDG 19:12	Cum apud Iebusam essent et dies multum inclinasset, suadebat domino famulus ut in illud oppidum Iebusaeorum diverterent in noctem.
+JDG 19:13	Sed negavit dominus diversuros esse in oppidum externorum ac non Israelitarum, potiusque perrecturos esse Gabaam,
+JDG 19:14	iussitque ut ad alium quempiam locum pergerent et Gabaae aut Ramae deversatum irent.
+JDG 19:15	Ita progressi, cum sol eis apud Gabaam Beniamitarum occubuisset, eo diverterunt.
+JDG 19:16	Et Gabaam deversandi causa ingressi consederunt in oppidi foro, nemine eos domum in noctem invitante.
+JDG 19:17	Ecce autem senex quidam rure ab opere sero redibat, a monte Ephraimitarum oriundus et Gabaae peregrinus, cuius loci homines erant Iemine prognati.
+JDG 19:18	Is senex viatorem in foro conspicatus quaerit ex eo quo et unde proficiscatur.
+JDG 19:19	Cui ille: “Pergimus,” inquit, “a Bethlehema Iudaeae, quo ego iveram, ad latus montis Ephraimitarum, unde ego sum, et me ad Iovae aedem confero, nec est quisquam qui me domum invitet.
+JDG 19:20	Habemus quidem et stramen et pabulum asinis nostris, panemque et vinum mihi et huic feminae meoque famulo, neque quidquam nobis deest.”
+JDG 19:21	Tum senex: “Bene est,” inquit. “Si quid tibi opus est, ego praestabo; sed in foro non cubabis.”
+JDG 19:22	Ita illum domum suam abducit; praebitaque asinis farragine et lotis hominum pedibus, cibum capiunt.
+JDG 19:23	His ita animos suos exhilarantibus, ecce oppidani, homines perditi, obsessa domo ostium pulsabant, ad senem illum domus dominum clamantes ut hominem apud se deversantem produceret, quo eum cognoscerent.
+JDG 19:24	Sed paterfamilias ad illos egressus sic est eos allocutus: “Nolite quaeso, fratres, nolite scelus facere, postquam venit hic homo domum meam; nolite flagitium istud committere.
+JDG 19:25	Est mihi filia virgo, est et homini concubina; has ego vobis stuprandas et ad vestram libidinem habendas producam; tantum ne in hunc hominem tantae atrocitatis flagitium committatis.”
+JDG 19:26	Huic cum illi obtemperare nollent, prehendit homo concubinam suam et illis foras educit; illi eam tota nocte constupratam et ludibrio habitam mane sub ortum aurorae dimiserunt.
+JDG 19:27	Mulier sub lucem venit et pro foribus aedium hominis, in quibus eius dominus erat, iacuit, donec diluxit.
+JDG 19:28	Mane eius dominus ubi surrexit, apertis aedium foribus egrediens ad iter faciendum, aspicit concubinam suam pro foribus iacentem, manibus limini impositis,
+JDG 19:29	et: “Surge,” inquit, “pergamus.” Sed cum illa non responderet, eam asino imposuit.
+JDG 19:30	Domumque ad se reversus gladium sumpsit et concubinam suam membratim in duodecim partes dissecuit atque in omnes Israelitarum fines dimisit.
+JDG 19:31	Quam rem omnes qui videbant negabant tale facinus exstitisse aut visum fuisse ex quo migraverant ex Aegypto Israelitae ad illum diem; proinde ei rei intendendum consiliumque super ea capiendum esse.
+JDG 20:1	Tum omnium Israeliticarum tribuum homines universi, ex omnibus undique partibus, summo consensu, qua regio a Daniis ad Bersabanos et Galaaditas patet, exciti,
+JDG 20:2	Maspham ad Iovam divinorum conventuum peragendorum gratia convenerunt, quadringenta peditum milia qui arma ferre possent.
+JDG 20:3	Id quod audiverunt Beniamitae, Israelitas Maspham ascendisse. Igitur quaerentibus Israelitis quo pacto scelus illud patratum fuisset,
+JDG 20:4	respondit Levita ille, necatae feminae maritus, in hunc modum: “Gabaam Beniamitarum veneram una cum mea concubina pernoctandi gratia,
+JDG 20:5	cum me Gabaenses adorti domum in qua eram noctu obsederunt, meque necare conati meam concubinam et stupro et morte affecerunt.
+JDG 20:6	Eam ego dissecui et per omnem Israelitici patrimonii agrum dimisi propter tam detestabile in Israelitis commissum flagitium.
+JDG 20:7	Vos universi Israelitae adestis; deliberate et super hoc negotio consultate.”
+JDG 20:8	Tum universi consurgunt seque in sua tabernacula ituros aut domum petituros esse negant.
+JDG 20:9	Sed ita agendum esse adversus Gabaam:
+JDG 20:10	sortiendos esse denos ex centenis et centenos ex millenis et millenos ex denis millenis omnium Israeliticarum tribuum qui exercitui commeatum subministrarent ad res gerendas et Gabaam Beniamitarum invadendam, quae tantum in Israelitis facinus admisisset.
+JDG 20:11	Igitur conspirantes et consentientes omnes Israelitarum tribus adversus illud oppidum, homines in omnem Beniamitarum tribum miserunt
+JDG 20:12	qui de illo apud illos commisso facinore expostularent
+JDG 20:13	peterentque sibi tradi sceleratos illos Gabaenses, ut eos necarent et nefas ab Israelitis auferrent.
+JDG 20:14	Sed Beniamitae non solum consanguineis suis Israelitis non obtemperaverunt, verum etiam Gabaam ex ceteris oppidis convenerunt, ut ad pugnam contra Israelitas exirent.
+JDG 20:15	Recensitique sunt eo tempore Beniamitae ex ceteris oppidis viginti sex milia arma ferentium, praeter Gabaenses, quorum recensiti sunt septingenti lectissimi.
+JDG 20:16	Horum omnium fuerunt septingenti lectissimi, scaevae, iique omnes ita periti funditores ut ne pilum quidem aberrarent.
+JDG 20:17	Israelitarum autem, praeter Beniamitas, recensita sunt omnino quadringenta milia arma ferentium militum, qui Bethel profecti Deum consuluerunt quinam ipsorum Beniamitis principes bellum inferrent.
+JDG 20:18	Cumque Iova Iudaeos principes dixisset, mane castra fecerunt Israelitae apud Gabaam et adversus Beniamitas egressi aciem contra Gabaam instruxerunt.
+JDG 20:19	In eos egressi Gabaa Beniamitae viginti duo milia Israelitarum eo die prostraverunt.
+JDG 20:20	Sed Israeliticae copiae resumptis viribus aciem iterum eodem loco quo primo die instruxerunt.
+JDG 20:21	Cum enim Iovam adivissent et, continuato apud eum ad vesperum usque fletu, quaesivissent an proelium cum Beniamitis consanguineis suis denuo conserere deberent, respondit Iova ut illos aggrederentur.
+JDG 20:22	Itaque adorti sunt Israelitae Beniamitas die secundo; adversum quos illi Gabaa egressi secundo die octodecim hominum milia, qui omnes arma ferrent, prostraverunt.
+JDG 20:23	Tum omnes Israelitarum copiae Bethel petiverunt et illic plorantes ante Iovam manserunt et eo die ad vesperum ieiunarunt.
+JDG 20:24	Eique solida sacrificia et pro salute fecerunt et ex eo quaesiverunt (erat autem illic ea tempestate arca foederis Iovae, cui tum ministrabat Phinees Eleazari filius, Aharonis porro filii) rursumne in proelium exire deberent adversus Beniamitas consanguineos suos an contra.
+JDG 20:25	Quibus Iova respondit ut irent; nam postridie sese eis in illos esse victoriam daturum.
+JDG 20:26	Tum Israelitae, insidiis circa Gabaam collocatis, aciem die tertio contra Beniamitas ante oppidum, sicut antea fecerant, ordinarunt.
+JDG 20:27	Adversum quos egressi Beniamitae extra oppidum pellecti sunt.
+JDG 20:28	Cum enim in semitis, quarum altera fert Bethel, altera Gabaam, principio circiter triginta Israelitas, sicut superioribus proeliis, illi victores occidissent, putabant eos victos cedere, sicut antea.
+JDG 20:29	At Israelitae, qui ex composito, ut illos ex oppido in semitas pertraherent, fugiebant, omnes ex loco suo consurrexerunt
+JDG 20:30	et aciem apud Baalthamar instaurarunt;
+JDG 20:31	simulque Israelitarum insidiae in Gabaanis pratis positae ingruere coeperunt,
+JDG 20:32	et a parte Gabaae venerunt decem hominum milia ex omnibus Israelitis delecta.
+JDG 20:33	Atque ita, commisso atroci proelio, Iova Beniamitas ingruentis sibi mali ignaros Israelitis fudit.
+JDG 20:34	Qui ex illis eo die viginti quinque milia et centum arma ferentium hominum corruperunt.
+JDG 20:35	Beniamitis enim, cum ab eis superari viderentur, locum dederant,
+JDG 20:36	freti insidiis quas contra Gabaam collocaverant.
+JDG 20:37	Quae insidiae repente Gabaam contenderant atque invaserant et totum oppidum ferro perverterant.
+JDG 20:38	Fuerat autem Israelitis statutum cum insidiis tempus, ut tum gladiis rem gererent cum illi fumum ex oppido evectum ostendissent.
+JDG 20:39	Igitur cum ab oppido coepisset fumus columnae in modum efferri et Israelitae proelium instaurarent, Beniamitae (qui initio circiter triginta Israelitarum occiderant, rati eos cedere, sicuti superioribus proeliis fecerant),
+JDG 20:40	ubi simul et a tergo totius oppidi incendium in caelum ferri et a fronte Israelitas in se converti viderunt, urgente malo perturbati terga verterunt Israelitis silvamque petierunt.
+JDG 20:41	In qua proelio excepti ab illis perdebantur qui ex oppidis aderant.
+JDG 20:42	Ita circumventi Beniamitae et in fuga facile protriti sunt,
+JDG 20:43	donec ventum est contra Gabaam ab ortu solis, cecideruntque ex eis octodecim militum milia.
+JDG 20:44	Inde in silvam versi fugerunt ad rupem Remmonis, caesis passim per semitas quinque eorum milibus,
+JDG 20:45	et praeterea, instante a tergo hoste usque ad Gedeomum, duobus milibus.
+JDG 20:46	Summa Beniamitarum arma ferentium militum qui eo die ceciderunt fuit viginti quinque milia.
+JDG 20:47	Reliqui in silvam conversi fugerunt in rupem Remmonis, homines sescenti; in qua rupe manserunt quattuor menses.
+JDG 20:48	Israelitae autem in ceteros Beniamitas conversi, oppidum, mortales, pecudes, breviter omnia quae reperta sunt ferro deleverunt; omniaque insuper quae exstabant oppida igni mandarunt.
+JDG 21:1	Iuraverant autem Israelitae apud Maspham nullum suorum filiam suam ulli Beniamitae daturum esse in matrimonium.
+JDG 21:2	Igitur Bethel profecti ibi apud Deum ad vesperum manserunt et multo cum fletu apud Israelitarum Deum Iovam questi sunt
+JDG 21:3	Israelitis accidisse ut tunc una de tribubus Israeliticis desideraretur.
+JDG 21:4	Postero die mane, constructo illic altari, solida Iovae sacrificia proque salute fecerunt;
+JDG 21:5	ac si qui ex ulla Israeliticarum tribuum ad conventus ad Iovam non adfuissent quaesiverunt.
+JDG 21:6	Intercesserat enim gravissimum sacramentum, quo in eos capitis poena sanciebatur qui ad Iovam apud Maspham non adfuissent.
+JDG 21:7	Cum igitur eos Beniamitarum consanguineorum suorum paeniteret et dolerent unam tunc ex Israelitis abscissam esse tribum, solliciti quo pacto reliquis illorum de uxoribus prospicerent, quod per Iovam iurassent sese illis suas filias non esse nuptum locaturos,
+JDG 21:8	quaerebant ecqui de Israelitarum tribubus apud Maspham Iovae non adfuissent.
+JDG 21:9	Nemo autem in castris ex Iabis Galaaditarum incolis in conventu aderat.
+JDG 21:10	Quod cum lustrato exercitu compertum esset, mittit eo civitas duodecim militum milia cum praecepto ut Iabenses Galaaditas adorti etiam mulieres et parvulos ferro trucident
+JDG 21:11	omnesque mares et feminas, sed eas dumtaxat quae cum viro rem habuissent, funditus evertant.
+JDG 21:12	Inventae sunt autem ex Iabensibus quadringentae puellae virgines et a virorum concubitu intactae, quas illi in castra apud Siluntem in Chananaea sita adduxerunt.
+JDG 21:13	Tum civitas omnis misit ad Beniamitas qui in rupe Remmonis erant, qui cum illis colloquerentur eisque pacem offerrent.
+JDG 21:14	Revocatisque tum Beniamitis, nuptum dederunt conservatas ex Iabensibus mulieres.
+JDG 21:15	Sed cum hae pauciores illis essent et populus Beniamitarum vicem doleret, mutilatis a Iova tribubus Israelitarum,
+JDG 21:16	quaerebant civitatis senatores quanam ratione reliquis providere de uxoribus possent, cum et Beniamiticae feminae periissent et eorum Beniamitarum qui evaserant futura esset hereditas,
+JDG 21:17	ne tribus Israelitica deleretur, neque ipsi possent illis filias suas uxores dare, propterea quod iureiurando eos devovissent Israelitae, qui uxores Beniamitis dedissent.
+JDG 21:18	Igitur cum comperirent festum Iovae quotannis agi Silunte, a septentrione Bethelis, ab oriente semitae quae a Bethele fert Sichemam, et a meridie Lebnae, Beniamitis in hunc modum praeceperunt:
+JDG 21:19	“Ite et vos per vineas in insidiis collocate.
+JDG 21:20	Cumque animadverteritis Siluntias puellas ad saltandum exire, proditote de vineis et, sua quisque rapta de illis in matrimonium, disceditote in agrum Beniamiticum.
+JDG 21:21	Quod si illarum parentes aut fratres ad nos expostulatum venerint, rogabimus ut nobis factum condonent vestrum,
+JDG 21:22	qui non tot mulieres in bello ceperimus ut sua cuique daretur; illos quidem eas vobis non dedisse, ut culpam commisisse videantur.”
+JDG 21:23	Atque ita fecerunt Beniamitae; raptasque de saltantibus totidem quot erant ipsi mulieres abegerunt et in suum patrimonium regressi oppida instaurarunt atque incoluerunt.
+JDG 21:24	Tum inde digressi Israelitae suas quique tribus, gentilitates patrimoniaque repetiverunt.
+JDG 21:25	Per ea tempora, cum nullus Israelitarum rex esset, suo quisque vivebat arbitratu.
